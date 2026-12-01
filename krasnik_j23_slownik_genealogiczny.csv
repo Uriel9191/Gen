@@ -1,22 +1,22 @@
 ﻿Lp;Nazwisko;Imię;Miejsce;Funkcja / Rola;Warianty nazwiska;Skany;Zakres lat;Liczba wystąpień
 1;Górecki;Stefan;Kraśnik;Powód w sprawie o ogród;;#5;1682;1
 2;Brzęczkiewic;Szymon;Kraśnik;Pozwany (alias Bednarz);Bednarz;#5;1682;1
-3;Balusiewic;Sebastian;Kraśnik;Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie / Powód / Opiekun Katarzyny Parsiny;;#5, #12, #30, #31, #32, #36, #45;1682;7
+3;Balusiewic;Sebastian;Kraśnik;"Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie / Powód / Opiekun Katarzyny Parsiny; Ławnik i pisarz miejski kraśnicki";Balusowic, Balusowicz;#5, #12, #30, #31, #32, #36, #45, #63, #69, #70, #72;1682–1684;11
 4;Rzączkowski;Stanisław;Kraśnik;Pozwany / Powód w sprawach sądowych / Powód przeciwko Wawrzyńcowi Filipkowi / Powód o 2 złp;Rządkowic [Rzączkowic?];#5, #7, #9, #33, #46;1682;5
 5;Łożyński;Kazimierz;Kraśnik;Pozwany w sprawie o role w Łanie;;#5;1682;1
 6;Dulski;Marcin;Kraśnik;Powód w sprawie o kradzież;;#5;1682;1
-7;Pionik;Maciej;Kraśnik;Pozwany / Strona w sporach;Pienik [?];#5, #17;1682;2
+7;Pionik;Maciej;Kraśnik;"Pozwany / Strona w sporach; Skazany za zniewagę żony Macieja Ćwikliny";Pienik [?];#5, #17, #53, #56, #57;1682–1684;5
 8;Kowaczek;Benedykt;Kraśnik;Mieszczanin, protestujący przeciwko Kominkowicom / Powód;;#5, #6, #7, #10, #11;1682;5
 9;Pasierb;Szymon;Kraśnik;Pasierb Kominkowiczów, pozwany / Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę;;#6, #7, #10, #11;1682;4
 10;Gryzowa;Anna;Kraśnik;Powódka w sprawie o pobicie;;#6;1682;1
-11;Pankowa;Zuzanna;Kraśnik;Pozwana o pobicie i wyzwiska / Pozwana o zniesławienie / Wdowa, manifestująca przeciwko M. Sitarskiemu;;#6, #25, #27, #33;1682–1684;4
+11;Pankowa;Zuzanna;Kraśnik;"Pozwana o pobicie i wyzwiska / Pozwana o zniesławienie / Wdowa, manifestująca przeciwko M. Sitarskiemu; Współsprawczyni obelg wobec Ćwikliny";;#6, #25, #27, #33, #53;1682–1684;5
 12;Ablak;[Żyd];Kraśnik;Żyd, powód o pobicie nad Suchynią;Ablach [?];#6;1682;1
 13;Kwiecień;Kasper;Kraśnik;Pozwany o pobicie Żyda Ablaka;Kwietek [?];#6;1682;1
 14;Mazurowski;Stanisław;Kraśnik;Świadek w sprawie Ablaka / Pozwany o 2 złp;;#6, #46;1682;2
 15;Filipek;Wawrzyniec;Kraśnik;Pozwany w sporze o szkody w grochu;;#7, #9;1682;2
-16;Kominkowic;Wojciech;Kraśnik;Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę;;#7, #10, #11, #27;1682;4
+16;Kominkowic;Wojciech;Kraśnik;"Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę; Ręczyciel za dług Jana Grudniewicza";;#7, #10, #11, #27, #53;1682–1684;5
 17;Piasecki;Wojciech;Kraśnik;Powód o pobicie / Powód / Świadek;;#7, #25, #26, #27, #28, #31, #41, #46;1670–1684;8
-18;Lisek;Jakub;Kraśnik;Pozwany (skazany zaocznie na wieżę) / Pozwany / Strona w procesach (1682);Lasek [?], Lis;#7, #25, #26, #27, #28, #35, #38, #40, #42, #43, #46, #48;1670–1684;12
+18;Lisek;Jakub;Kraśnik;"Pozwany (skazany zaocznie na wieżę) / Pozwany / Strona w procesach (1682); Powód przeciwko Maciejowi Szczepikowi o 7 złp (1674)";Lasek [?], Lis, Jacobus Lisek;#7, #25, #26, #27, #28, #35, #38, #40, #42, #43, #46, #48, #75;1670–1684;13
 19;Wardęcki;Wojciech;Kraśnik;Protestujący z żoną przeciwko Jajczykom / Powód;;#8, #9, #18, #19;1682;4
 20;Jajczyk;Sebastian;Kraśnik;Mąż Anny Jajczykowej / Mąż pozwanej / Pozwany;;#8, #9, #19;1682;3
 21;Jajczykowa;Anna;Kraśnik;Żona Sebastiana, kontraprotestująca;;#8;1682;1
@@ -30,7 +30,7 @@
 29;Komięga;Sebastian;Kraśnik;Powód przeciwko Wojciechowi Foxowi / Wierzyciel na 24 złp;;#10, #33;1682;2
 30;Fox;Wojciech;Kraśnik;Pozwany (Szlachetny / Ingenuus);;#10;1682;1
 31;Kozaj;Wojciech;Kraśnik;Świadek w sprawie Kowaczka;Kozay [?];#10;1682;1
-32;Grudniewicz;Bartłomiej;Kraśnik;Świadek / Składający relację;;#10;1682;1
+32;Grudniewicz;Bartłomiej;Kraśnik;"Świadek / Składający relację; Ojciec zbiegłego Jana Grudniewicza";;#10, #53, #55, #64;1682–1684;4
 33;Balusiewic;Józef;Kraśnik;Powód / Zlecający relację;Balusiewic [?];#10;1682;1
 34;Kuśnierzowa;Elżbieta;Kraśnik;Wdowa, protestująca przeciwko Żydowi Leybie;;#11;1682;1
 35;Leyba;[Żyd];Kraśnik;Pozwany o zajęcie placu;;#11;1682;1
@@ -46,7 +46,7 @@
 45;Rzącki;Paweł;Kraśnik;Pozwany o napaść na pogrzebie;;#12;1682;1
 46;Plewnik;Kazimierz;Kraśnik;Pozwany o napaść na pogrzebie;;#12;1682;1
 47;Mosiek Cyrulik;[Żyd];Kraśnik;Cyrulik (chirurgus), manifestujący;;#12;1682;1
-48;Janaszkowic;Ubald;Kraśnik;Wójt i sędzia przysięgły kraśnicki (1682) / Wójt kraśnicki;;#13, #15, #19, #20, #45;1682;5
+48;Janaszkowic;Ubald;Kraśnik;"Wójt i sędzia przysięgły kraśnicki (1682) / Wójt kraśnicki; Wójt kraśnicki delegujący na obdukcje";Ubaldus Janaszkowic;#13, #15, #19, #20, #45, #63, #72;1682–1684;7
 49;Kasowski;Stanisław;Kraśnik (Podlesie);Sprzedawca gruntu na Podlesiu za 112 złp;Kasarski [?];#13;1682;1
 50;Pietrusiewic;Sebastian;Kraśnik (Podlesie);Nabywca gruntu na Podlesiu za 112 złp;;#13;1682;1
 51;Pietrusiewicowa;Jadwiga;Kraśnik (Podlesie);Żona Sebastiana, nabywczyni;;#13;1682;1
@@ -61,7 +61,7 @@
 60;Peszkowa;Marina;Kraśnik (Podlesie);Żona Stanisława, nabywczyni;Leszkowa [?];#15;1682;1
 61;Pisarski alias Dubikowic;Stanisław;Kraśnik (Podlesie);Sąsiad ogrodu na Podlesiu;;#15;1682;1
 62;Kurzelowa;[Wdowa po Szymonie];Kraśnik;Wdowa po Szymonie Kurzelu, pozwana;Kurbielowa [?];#15;1682;1
-63;Nawrocki;Stanisław;Kraśnik;Powód / Zakładający areszt / Mocodawca / Rajca starszy kraśnicki, plenipotent (1684) / Składający relację sądową;;#16, #17, #21, #23, #24, #30;1682–1684;6
+63;Nawrocki;Stanisław;Kraśnik;"Powód / Zakładający areszt / Mocodawca / Rajca starszy kraśnicki, plenipotent (1684) / Składający relację sądową; Rajca kraśnicki i plenipotent ręczycieli Grudniewicza";;#16, #17, #21, #23, #24, #30, #55, #58, #59, #64;1682–1684;10
 64;Wardęcki;Jakub;Kraśnik;Pozwany o konie i wóz / Pozwany o 2 złp;;#16, #46;1682;2
 65;Solecki;Stanisław;Kraśnik;Powód o zbiegłą córkę;;#16;1682;1
 66;Lasek;Wojciech;Kraśnik;Pozwany o zbiegłą córkę ze służby;;#16;1682;1
@@ -70,7 +70,7 @@
 69;Kucha;Wojciech;Kraśnik;Świadek w sprawie Kępy;Kucha [?];#16;1682;1
 70;Zydkowic;Wawrzyniec;Kraśnik;Pozwany przez Pinchasa Muchę;Łyskowic [?];#17, #33;1682;2
 71;Radomecki;Grzegorz;Kraśnik;Sługa miejski (woźny);;#17;1682;1
-72;Grudniewicz;Jan;Kraśnik;Pełnomocnik / Prokonsul (1682) / Prokonsul kraśnicki (1682) / Prokonsul / Plenipotent Katarzyny Parsiny;;#17, #20, #27, #29, #33, #40, #41, #45, #46, #47;1682;10
+72;Grudniewicz;Jan;Kraśnik;"Pełnomocnik / Prokonsul (1682) / Prokonsul kraśnicki (1682) / Prokonsul / Plenipotent Katarzyny Parsiny; Zbiegły dłużnik, syn Bartłomieja Grudniewicza";;#17, #20, #27, #29, #33, #40, #41, #45, #46, #47, #53, #55, #64;1682–1684;13
 73;Sulik;Maciej;Kraśnik;Protestujący przeciwko Pionikowi;Sujlik [?];#17;1682;1
 74;Kłopotowa;Jadwiga;Kraśnik;Świadek w sprawie Pionika;;#17;1682;1
 75;Koczanowski;Tomasz;Kraśnik;Pozwany (przysięga za 5 złp);Kocianowski [?];#18, #28, #30;1682;3
@@ -93,7 +93,7 @@
 92;Krogajowa;Katarzyna;Kraśnik;Żona Andrzeja, nabywczyni;Rygajowa [?];#20;1682;1
 93;Szymanowic;Jan;Kraśnik;Ławnik przysięgły (1682);;#20;1682;1
 94;Paszkowic;Sebastian;Kraśnik;Ławnik przysięgły (1682);;#20;1682;1
-95;Dziwanowski;Wojciech;Kraśnik;Obywatel kraśnicki, apelujący do Trybunału / Pisarz miejski kraśnicki, opiekun (1683);;#21, #22, #23, #24, #49, #50;1683–1684;6
+95;Dziwanowski;Wojciech;Kraśnik;"Obywatel kraśnicki, apelujący do Trybunału / Pisarz miejski kraśnicki, opiekun (1683); Opiekun sądowy przy dekrecie Pawła Chmarowica";;#21, #22, #23, #24, #49, #50, #51;1683–1684;7
 96;Kobierzowski;Błażej;Lublin / Kraśnik;Mieszczanin lubelski, ślusarz (alias Ślusarz);Kobierski, Ślusarz;#21, #22, #23, #24;1684;4
 97;Kobierzowska;Maryanna;Lublin;Żona Błażeja Kobierzowskiego;Kobierska;#22;1684;1
 98;Ćwiklina;Krystyna;Kraśnik;Protestująca przeciwko Zuzannie Pankowej / Protestująca w imieniu zięcia Pawła (1670) / Powódka;;#25, #26, #27;1670–1684;3
@@ -149,7 +149,7 @@
 148;Surobiak;Tomasz;Kraśnik;Pozwany o szkodę w pszenicy;Surobiak [?];#36;1682;1
 149;Bąk;Paweł;Kraśnik;Pozwany o szkodę w pszenicy;;#36;1682;1
 150;Kozababa;Katarzyna;Kraśnik;Właścicielka ogrodu, powódka;;#36, #43;1682;2
-151;Chmarowic;Paweł;Kraśnik;Rajca kraśnicki / Pozwany o szkodę / Rajca kraśnicki / Świadek działu / Rajca kraśnicki, opiekun sierot (1677–1683);;#36, #43, #45, #49, #50;1682–1683;5
+151;Chmarowic;Paweł;Kraśnik;"Rajca kraśnicki / Pozwany o szkodę / Rajca kraśnicki / Świadek działu / Rajca kraśnicki, opiekun sierot (1677–1683); Strona dekretu opiekuńczego i rozliczenia długu szpitalnego";Chmarowicz;#36, #43, #45, #49, #50, #51;1682–1683;6
 152;Okoń;Jan;Kraśnik;Poszkodowany (obdukcja ran);Okun [?];#36;1682;1
 153;Balwierzowski;Józef;Kraśnik;Pozwany o pobicie Jana Okonia;Balwierzowski [?];#36;1682;1
 154;Raimund;[Mieszkaniec];Kraśnik;Współpozwany o pobicie Jana Okonia;;#36;1682;1
@@ -173,7 +173,7 @@
 172;Karmowa;[Żydówka];Kraśnik;Chlebodawczyni powódki;Karmowa [?];#44;1682;1
 173;Mażurowa;Krystyna;Kraśnik;Powódka o sukcesję po Zuzannie;Mażurowa [?];#44;1682;1
 174;Grabowski;Tomasz;Kraśnik;Pozwany o sukcesję;;#44;1682;1
-175;Oleśko;Wojciech;Kraśnik;Powód o ogród w Biskupiem;Olesko [?];#44;1682;1
+175;Oleśko;Wojciech;Kraśnik;"Powód o ogród w Biskupiem; Obywatel kraśnicki oskarżający Szymona Rygata";Olesko [?], [Olesko?], Albertus;#44, #65, #66, #68;1682–1684;4
 176;Kowalski;Benedykt;Kraśnik;Pozwany o ogród w Biskupiem;;#44;1682;1
 177;Mażurek;Tomasz;Kraśnik (Podlesie);Brat Bartłomieja i Krystyny, uczestnik działu (60 złp);Mażurek [?];#45;1682;1
 178;Mażurek;Bartłomiej;Kraśnik (Podlesie);Brat Tomasza i Krystyny, uczestnik działu (60 złp);Mażurek [?];#45;1682;1
@@ -181,9 +181,80 @@
 180;Puchalski;Marcin;Kraśnik;Urzędnik / Świadek działu (1682);;#45;1682;1
 181;Erszko;[Żyd];Kraśnik;Obywatel kraśnicki, wierzyciel na 16 złp;;#46;1682;1
 182;Nogaj;Wojciech;Kraśnik;Pozwany o dług 16 złp i wyzwiska;;#46;1682;1
-183;Sadzik;Grzegorz;Kraśnik;Powód o 2 złp;;#46;1682;1
+183;Sadzik;Grzegorz;Kraśnik;"Powód o 2 złp; Świadek przysięgły ze strony Studzika";;#46, #61;1682–1684;2
 184;Zachariasz;[Żyd];Kraśnik;Powód przeciwko M. Sitarskiemu;;#46;1682;1
 185;Sitarska;Marianna;Kraśnik;Żona Marcina Sitarskiego, protestująca (1682);;#48;1682;1
 186;Błażejowa;[Mieszkanka];Kraśnik;Świadek w śledztwie o pożar (4 V 1682);;#48;1682;1
 187;Homierowiczówna;Marianna;Kraśnik;Sierota, powódka o rozliczenie opieki (1683);Kornierowiczówna [?];#49, #50;1683;2
 188;Kożuchnik;[Żyd];Kraśnik;Dłużnik masy sierot na 80 złp (1683);;#50;1683;1
+189;Kołodziej;Piotr;Kraśnik;Powód w sprawie o niedochowanie dekretu i areszt wozu;Petrus Kołodziej;#52;1683;1
+190;Panek;Andrzej;Kraśnik;Pozwany o niedochowanie dekretu i areszt wozu;Andreas Panek;#52;1683;1
+191;Młynarz;Błażej;Stróża;Świadek przysięgły w sprawie zniewagi Ćwikliny;;#53;1684;1
+192;Żyd;Mosiek;Kraśnik;Gospodarz domu, w którym pito gorzałkę;;#53;1684;1
+193;Ćwiklina;Maciej;Kraśnik;Powód w sprawie o zniewagę żony Ćwikliny;[Czyż?], Mathias Ćwiklina;#53, #56, #57;1684;3
+194;Słomka;Paweł;Kraśnik;Ręczyciel za dług Jana Grudniewicza;;#53;1684;1
+195;Bęben;Wojciech;Kraśnik;Ręczyciel za dług Jana Grudniewicza;[Bębenik?];#53;1684;1
+196;Młynarczyk;Jakub;Kraśnik;Ręczyciel za dług Jana Grudniewicza;;#53;1684;1
+197;Lisiński;Wojciech;Kraśnik;Ręczyciel za dług Jana Grudniewicza;[Łysiński?];#53;1684;1
+198;Bielawski;Szlachetny;Lublin / Kraśnik;Wierzyciel w sprawie długu Jana Grudniewicza;[Bielawski?];#55;1684;1
+199;Laskowski;Andrzej;Lublin;Mieszczanin lubelski, wierzyciel na 40 złp;[Łyskowski?];#55;1684;1
+200;Rzeźnik Żyd;Józef;Kraśnik;Strona sporów z Wojciechem Boczkowicem;[Szeznik?], Josefus;#55, #56, #59, #64, #65;1684;5
+201;Baranowski;Stanisław;Kraśnik;Świadek w sprawie Żyda Józefa Rzeźnika;;#55;1684;1
+202;Studnicki;Sebastian;Kraśnik;Drugi świadek w sprawie Żyda Józefa Rzeźnika;;#55, #56;1684;2
+203;(nieznany z imienia);Koczanowski;Kraśnik;Właściciel domu w Kraśniku;;#55;1684;1
+204;Boczkowic;Wojciech;Kraśnik;Mistrz szewski pozwany przez Żyda Józefa Rzeźnika;[Roszkowic?], Albertus;#55, #56, #64, #65;1684;4
+205;Leśnik;Jędrzej;Kraśnik;Skazany na 10 grzywien za obrazę sądu i bicie brata;[Lewicki?];#57;1684;1
+206;Ulanowski Żyd;Marek;Kraśnik;Strona sporów kredytowych i przysięgi;Vlianowski, [Ulanowski?];#58;1684;1
+207;Buszkowska;Katarzyna;Kraśnik;Wdowa pozwana o 20 złp długu po zmarłym mężu;[Buczkowska?];#58;1684;1
+208;Buszkowski;Kazimierz;Kraśnik;Strona przejmująca termin w sprawie długu 20 złp;[Buczkowski?];#58;1684;1
+209;Srebnicki;Jan;Kraśnik;Woźny miejski przysięgły;Joannes Srebnicki;#59;1684;1
+210;Pietrusza;Marcin;Kraśnik;Woźny miejski asystujący przy obdukcji;;#59;1684;1
+211;Rzeźnik Żyd;Jakub;Kraśnik;Sprawca pobicia woźnego Jana Srebnickiego;;#59;1684;1
+212;Pielaszkowic;Maciej;Kraśnik;Rajca kraśnicki, pozwany trybunalski i współkwitujący;Matyasz Pielaszkowic;#59, #64;1684;2
+213;Studziński;Sebastian;Kraśnik;Mieszczanin składający protestacje o zastaw, lichwę i pobicie;[Studzik?];#60, #61, #62, #63, #67;1684;5
+214;Chaim Żyd;Marek;Kraśnik;Lichwiarz pozwany o zatrzymanie zastawu i pobicie;[Chai?];#60, #61, #62, #63, #67;1684;5
+215;Żyd;Mendel;Kraśnik;Zastawnik zbiegły z Kraśnika z żoną;;#60, #62, #67;1684;3
+216;Partika;Stanisław;Kraśnik;Mieszczanin kraśnicki, świadek Studzika;[Partyka?];#62;1684;1
+217;Kabak;Józef;Kraśnik;Trzeci świadek ze strony Studzika;[Rabak?];#63;1684;1
+218;(nieznana z imienia);Dzierlatczyna;Kraśnik;Poszkodowana poddana obdukcji ran;;#63;1684;1
+219;Żona;Mancenberkowa;Kraśnik;Sprawczyni pobicia Dzierlatczyny;[Mautenberkowa?];#63;1684;1
+220;Szyszkowski;Andrzej;Lublin;Mieszczanin lubelski kwitowany z 40 złp;Jan Szyszkowski (w tytule);#64;1684;1
+221;Woźna;Marina;Kraśnik;Żona Józefa Woźnego, świadek Boczkowica;[Woskowa?];#64;1684;1
+222;z Jankowic;Janek;Jankowice / Kraśnik;Rzemieślnik szewski, czeladnik Boczkowica;;#65;1684;1
+223;Jałmużnik Szpitalny;Aleksander;Kraśnik;Jałmużnik ubogiego szpitala kraśnickiego;;#65, #66;1684;2
+224;Rygat;Szymon;Kraśnik;Syn Dymka, sądzony za kradzieże z komory szpitalnej;;#65, #66, #67, #68, #69;1684;5
+225;Rygat;Dymek;Kraśnik;Ojciec oskarżonego Szymona Rygata;;#65;1684;1
+226;Lazarowic Żyd;Jakub;Kraśnik;Zięć Marka Starego, pobity przez Wawrzyńca Żydka;;#67;1684;1
+227;Stary Żyd;Marek;Kraśnik;Teść Jakuba Lazarowica Żyda;;#67;1684;1
+228;Żydek;Wawrzyniec;Kraśnik;Sprawca pobicia Jakuba Lazarowica;[Zydek?];#67;1684;1
+229;Mandemberk;Aleksander;Kraśnik;Świadek przysięgły w sprawie Studzika;;#67;1684;1
+230;Fatmurczyk;Jan;Kraśnik;Plenipotent oskarżający Szymona Rygata;[Fatmurczyk?];#68;1684;1
+231;Dziad;Stanisław;Perica [?];Współoskarżony przez Szymona Rygata o kradzież;;#68;1684;1
+232;Rygat;Wojciech;Kraśnik;Świadek wskazany przez Szymona Rygata;;#68;1684;1
+233;Zdebik;Tomasz;Kraśnik;Kuśnierz poszkodowany przez Stanisława Czeszkowica;Tomas Zdebik;#69;1684;1
+234;Słomkowski;Paweł;Kraśnik;Podwojski miejski kraśnicki;;#69, #70, #72;1684;3
+235;Czeszkowic;Stanisław;Kraśnik;Sprawca napaści na kuśnierza Tomasza Zdebika;;#69;1684;1
+236;Derka;Stanisław;Kraśnik;Poszkodowany przez Wojciecha Biegujczyka;;#69, #70;1684;2
+237;Biegujczyk;Wojciech;Kraśnik;Sprawca pobicia Stanisława Derki;[Biegajczyk?];#70;1684;1
+238;Żelazowski (ks.);Zygmunt;Kraśnik;Proboszcz Kanoników Regularnych Konwentu Kraśnickiego;;#70;1684;1
+239;Roszkowski;Hieronim;Kraśnik;Świadek przy obdukcji Wawrzyńca Maja;;#70;1684;1
+240;Przysłopski;Stanisław;Kraśnik;Świadek przy obdukcji Wawrzyńca Maja;[Przystopski?];#70;1684;1
+241;Puka;Andrzej;Kraśnik;Woźny przysięgły dokonujący obdukcji;;#70, #71;1684;2
+242;Maj;Wawrzyniec;Rzeczyca;Poddany proboszcza ze wsi Rzeczycy, skatowany na Rynku;Laurentius May;#70, #71;1684;2
+243;Łowicki;Jan;ok. Kraśnika;Szlachcic współsprawca skatowania Wawrzyńca Maja;[Łowickimu?];#71;1684;1
+244;Sobieszczański;Franciszek;ok. Kraśnika;Szlachcic współsprawca skatowania Wawrzyńca Maja;;#71;1684;1
+245;Nagórka;Krzysztof;ok. Kraśnika;Szlachcic współsprawca skatowania Wawrzyńca Maja;;#71;1684;1
+246;(pasierb Nagórki);Sobieszczański;ok. Kraśnika;Szlachcic, pasierb P. Nagórki;;#71;1684;1
+247;Szatkowa;Maryna;Kraśnik;Matka śmiertelnie pobitego Jakuba Pruszki [Szatka?];;#72, #73;1684;2
+248;Szotek;Wojciech;Kraśnik;Drugi mąż Maryny Szatkowej, mieszczanin kraśnicki;;#72;1684;1
+249;Łys;Jakub;Kraśnik (Przedmieście);Przedmieszczanin oskarżony o zabicie czeladnika Jakuba;;#72, #73, #74;1684;3
+250;Pruszka;Jakub;Kraśnik;Służebny Jakuba Łysa, śmiertelnie pobity (zmarły);[Szatek?];#72, #73;1684;2
+251;Szatek;Stanisław;Kraśnik;Pierwszy mąż Maryny Szatkowej, ojciec Jakuba;;#72;1684;1
+252;Żyd;Leyba;Kraśnik;Pozwany o wyderkaufy kościelne i grunt (1674);;#75;1674;1
+253;Żyd;Cyrulik;Kraśnik;Cyrulik i właściciel domu w Kraśniku;;#70, #75;1674–1684;2
+254;Szczepik;Maciej;Kraśnik;Pozwany przez Jakuba Liska o 7 złp (1674);[Szezepik?], Mathias;#75;1674;1
+255;Piotrowska;Katarzyna;Kraśnik;Wdowa, powódka przeciwko Stanisławowi Kierdalowi (1674);Catharina Piotrowska;#75;1674;1
+256;Kierdal;Stanisław;Kraśnik;Pozwany przez Katarzynę Piotrowską o 6 złp (1674);Stanislaus Kierdal;#75;1674;1
+257;Orłowski;Jan;Kraśnik;Sławetny, powód w sprawach przeciwko Stolarzowi i Tokarzowi (1674);Joannes Orłowski;#75;1674;1
+258;Stolarz;Kazimierz;Kraśnik;Rzemieślnik pozwany przez Jana Orłowskiego (1674);Casimirus Stolarz;#75;1674;1
+259;Tokarz;Jan;Kraśnik;Rzemieślnik pozwany przez Jana Orłowskiego (1674);Joannes Tokarz;#75;1674;1
