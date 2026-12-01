@@ -1,0 +1,2647 @@
+[
+  {
+    "lp": 1,
+    "nazwisko": "Pichowski",
+    "imie": "[Sławetny]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Świadek (brat Florowej)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Pichowski",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie w sprawie kradzieży pieniędzy u Żyda Rubina (28 I 1664)"
+      }
+    ],
+    "notatka_biograficzna": "[Sławetny] Pichowski (Kraśnik) — Sławetny / Świadek (brat Florowej). Występuje w księdze w latach 1664 (Świadek) na skanach #6."
+  },
+  {
+    "lp": 2,
+    "nazwisko": "Florowa",
+    "imie": "[Szlachetna]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Szlachetna / Siostra Pichowskiego",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Florowa",
+        "rola": "Wzmiankowana",
+        "kwota_ctx": "Wzmiankowana jako siostra sławetnego Pichowskiego"
+      }
+    ],
+    "notatka_biograficzna": "[Szlachetna] Florowa (Kraśnik) — Szlachetna / Siostra Pichowskiego. Występuje w księdze w latach 1664 (Wzmiankowana) na skanach #6."
+  },
+  {
+    "lp": 3,
+    "nazwisko": "Rubin",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Karczmarz / Gospodarz",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Rubin",
+        "rola": "Wzmiankowany",
+        "kwota_ctx": "Gospoda u Żyda Rubina, w której skradziono pieniądze furmanom"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Rubin (Kraśnik) — Karczmarz / Gospodarz. Występuje w księdze w latach 1664 (Wzmiankowany) na skanach #6."
+  },
+  {
+    "lp": 4,
+    "nazwisko": "Rubinowa",
+    "imie": "[Żydówka]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona karczmarza Rubina",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Rubinowa",
+        "rola": "Wzmiankowana",
+        "kwota_ctx": "Rozmowa o pieniądzach liczonych w beczce"
+      }
+    ],
+    "notatka_biograficzna": "[Żydówka] Rubinowa (Kraśnik) — Żona karczmarza Rubina. Występuje w księdze w latach 1664 (Wzmiankowana) na skanach #6."
+  },
+  {
+    "lp": 5,
+    "nazwisko": "Łobodka",
+    "imie": "Izaak",
+    "miejsce": "Kraśnik",
+    "funkcja": "Niewierny / Żyd / Świadek; Niewierny / Żyd / Pozwany w manifeście; Żyd / Powód",
+    "wariant_nazwiska": "Iczek Łobodka",
+    "skany_list": [
+      6,
+      29,
+      37
+    ],
+    "skany_roboczo": "#6, #29, #37",
+    "min_rok": 1664,
+    "zakres_lat": "1664–1667",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Izaak Łobodka",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o dwóch ludziach idących nocą po sabacie ku gospodzie Rubina (28 I 1664)"
+      },
+      {
+        "skan": 29,
+        "rok": "1667",
+        "zapis_oryginalny": "Izaak Łobodka",
+        "rola": "Pozwany",
+        "kwota_ctx": "Niestawiennictwo w sprawie z Pawłem Sandomirskim"
+      },
+      {
+        "skan": 37,
+        "rok": "1667",
+        "zapis_oryginalny": "Izaak Łobodka",
+        "rola": "Powód",
+        "kwota_ctx": "Pozwy przeciw P. Sandomirskiemu (11 złp) i M. Pionikowi (70 gr) (18 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Izaak Łobodka (Kraśnik) — Niewierny / Żyd / Świadek; Niewierny / Żyd / Pozwany w manifeście; Żyd / Powód. Występuje w księdze w latach 1664–1667 (Świadek, Pozwany, Powód) na skanach #6, #29, #37."
+  },
+  {
+    "lp": 6,
+    "nazwisko": "Zandel",
+    "imie": "Dawid",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żyd / Mieszkaniec",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Dawid Zandel",
+        "rola": "Wzmiankowany",
+        "kwota_ctx": "Wzmiankowany w zeznaniu Izaaka Łobodki"
+      }
+    ],
+    "notatka_biograficzna": "Dawid Zandel (Kraśnik) — Żyd / Mieszkaniec. Występuje w księdze w latach 1664 (Wzmiankowany) na skanach #6."
+  },
+  {
+    "lp": 7,
+    "nazwisko": "Sidor",
+    "imie": "Jeremiasz",
+    "miejsce": "Zamość (Przedmieście)",
+    "funkcja": "Uczciwy / Furman zamojski; Furman zamojski / Pozwany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      7,
+      8
+    ],
+    "skany_roboczo": "#6, #7, #8",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Jeremiasz Sidor",
+        "rola": "Poszkodowany",
+        "kwota_ctx": "Kradzież pieniędzy na noclegu w Kraśniku"
+      },
+      {
+        "skan": 7,
+        "rok": "1664",
+        "zapis_oryginalny": "Jeremiasz Sidor",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z kupcem L. Ledelem o 140 złp"
+      },
+      {
+        "skan": 8,
+        "rok": "1664",
+        "zapis_oryginalny": "Jeremiasz Sidor",
+        "rola": "Pozwany",
+        "kwota_ctx": "Nakaz spłaty 140 złp w dwóch ratach"
+      }
+    ],
+    "notatka_biograficzna": "Jeremiasz Sidor (Zamość (Przedmieście)) — Uczciwy / Furman zamojski; Furman zamojski / Pozwany. Występuje w księdze w latach 1664 (Poszkodowany, Pozwany) na skanach #6, #7, #8."
+  },
+  {
+    "lp": 8,
+    "nazwisko": "Białasza",
+    "imie": "Marcin",
+    "miejsce": "Zamość (Przedmieście)",
+    "funkcja": "Uczciwy / Furman zamojski; Furman zamojski / Pozwany",
+    "wariant_nazwiska": "Białacha [?]",
+    "skany_list": [
+      6,
+      7,
+      8
+    ],
+    "skany_roboczo": "#6, #7, #8",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1664",
+        "zapis_oryginalny": "Marcin Białasza",
+        "rola": "Poszkodowany",
+        "kwota_ctx": "Kradzież pieniędzy na noclegu w Kraśniku"
+      },
+      {
+        "skan": 7,
+        "rok": "1664",
+        "zapis_oryginalny": "Marcin Białasza",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z kupcem L. Ledelem o 140 złp"
+      },
+      {
+        "skan": 8,
+        "rok": "1664",
+        "zapis_oryginalny": "Marcin Białasza",
+        "rola": "Pozwany",
+        "kwota_ctx": "Nakaz spłaty 140 złp w dwóch ratach"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Białasza (Zamość (Przedmieście)) — Uczciwy / Furman zamojski; Furman zamojski / Pozwany. Występuje w księdze w latach 1664 (Poszkodowany, Pozwany) na skanach #6, #7, #8."
+  },
+  {
+    "lp": 9,
+    "nazwisko": "Ledel",
+    "imie": "Luvens",
+    "miejsce": "Zamość",
+    "funkcja": "Sławetny / Kupiec zamojski / Powód",
+    "wariant_nazwiska": "Laurentius Ledel [?]",
+    "skany_list": [
+      7,
+      8
+    ],
+    "skany_roboczo": "#7, #8",
+    "min_rok": 1664,
+    "zakres_lat": "1664",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1664",
+        "zapis_oryginalny": "Luvens Ledel",
+        "rola": "Powód",
+        "kwota_ctx": "Pozew przeciw furmanom o 140 złp skradzionych w drodze do Wrocławia (28 I 1664)"
+      },
+      {
+        "skan": 8,
+        "rok": "1664",
+        "zapis_oryginalny": "Luvens Ledel",
+        "rola": "Powód",
+        "kwota_ctx": "Nakaz przysięgi na 140 złp (28 I 1664)"
+      }
+    ],
+    "notatka_biograficzna": "Luvens Ledel (Zamość) — Sławetny / Kupiec zamojski / Powód. Występuje w księdze w latach 1664 (Powód) na skanach #7, #8."
+  },
+  {
+    "lp": 10,
+    "nazwisko": "Postrzygacz",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Egzaktor składek / Powód; Egzaktor / Powód; Egzaktor kontrybucji lubelskiej",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      9,
+      14,
+      15,
+      17
+    ],
+    "skany_roboczo": "#9, #14, #15, #17",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Postrzygacz",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Pozew przeciw Janowi Grzymale o 7 złp składek"
+      },
+      {
+        "skan": 14,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Postrzygacz",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Pozew przeciw Grzegorzowi Działkowicowi o składki (22 IV 1667)"
+      },
+      {
+        "skan": 15,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Postrzygacz",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Skarga na współegzaktora Tomasza Paszkowicza o brak rozliczenia (22 IV 1667)"
+      },
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Postrzygacz",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację cielęcia W. Sadzika za 13 złp 7 gr"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Postrzygacz (Kraśnik) — Egzaktor składek / Powód; Egzaktor / Powód; Egzaktor kontrybucji lubelskiej. Występuje w księdze w latach 1667 (Powód (Egzaktor), Wnioskodawca (Egzaktor)) na skanach #9, #14, #15, #17."
+  },
+  {
+    "lp": 11,
+    "nazwisko": "Grzymała",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Pozwany; Wzmiankowany",
+    "wariant_nazwiska": "Grymuza [?]",
+    "skany_list": [
+      9,
+      11
+    ],
+    "skany_roboczo": "#9, #11",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1667",
+        "zapis_oryginalny": "Jan Grzymała",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór ze Stanisławem Postrzygaczem o 7 złp składek"
+      },
+      {
+        "skan": 11,
+        "rok": "1667",
+        "zapis_oryginalny": "Jan Grzymała",
+        "rola": "Wzmiankowany",
+        "kwota_ctx": "Wzmiankowany w dekrecie sprawy Przyzmuszki"
+      }
+    ],
+    "notatka_biograficzna": "Jan Grzymała (Kraśnik) — Uczciwy / Pozwany; Wzmiankowany. Występuje w księdze w latach 1667 (Pozwany, Wzmiankowany) na skanach #9, #11."
+  },
+  {
+    "lp": 12,
+    "nazwisko": "Baszkowski",
+    "imie": "Kazimierz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Powód",
+    "wariant_nazwiska": "Paszkowski [?]",
+    "skany_list": [
+      9
+    ],
+    "skany_roboczo": "#9",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1667",
+        "zapis_oryginalny": "Kazimierz Baszkowski",
+        "rola": "Powód",
+        "kwota_ctx": "Skarga na służącą Jadwigę Czerepaszcką"
+      }
+    ],
+    "notatka_biograficzna": "Kazimierz Baszkowski (Kraśnik) — Uczciwy / Powód. Występuje w księdze w latach 1667 (Powód) na skanach #9."
+  },
+  {
+    "lp": 13,
+    "nazwisko": "Czerepaszcka",
+    "imie": "Jadwiga",
+    "miejsce": "Kraśnik",
+    "funkcja": "Służąca (Ancilla) / Pozwana; Służąca / Pozwana",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      9,
+      10
+    ],
+    "skany_roboczo": "#9, #10",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1667",
+        "zapis_oryginalny": "Jadwiga Czerepaszcka",
+        "rola": "Pozwana",
+        "kwota_ctx": "Sprawa przeciw Kazimierzowi Baszkowskiemu"
+      },
+      {
+        "skan": 10,
+        "rok": "1667",
+        "zapis_oryginalny": "Jadwiga Czerepaszcka",
+        "rola": "Pozwana",
+        "kwota_ctx": "Wyrok w sprawie z K. Baszkowskim"
+      }
+    ],
+    "notatka_biograficzna": "Jadwiga Czerepaszcka (Kraśnik) — Służąca (Ancilla) / Pozwana; Służąca / Pozwana. Występuje w księdze w latach 1667 (Pozwana) na skanach #9, #10."
+  },
+  {
+    "lp": 14,
+    "nazwisko": "Instygator sądowy",
+    "imie": "[Urzędnik]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Instygator urzędu / Powód; Instygator / Powód",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10,
+      32,
+      33,
+      34,
+      44,
+      45,
+      46
+    ],
+    "skany_roboczo": "#10, #32, #33, #34, #44, #45, #46",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 7,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Pozew przeciw Ewie Przyzmuszce Rogalowszczance (14 IV 1667)"
+      },
+      {
+        "skan": 32,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Pozew przeciw egzaktorowi Michałowi Dubikowi o zaniedbania (10/17 VI 1667)"
+      },
+      {
+        "skan": 33,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Proces przeciw Michałowi Dubikowi o 35 złp i 14 złp"
+      },
+      {
+        "skan": 34,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Nowy pozew przeciw Michałowi Dubikowi (15 VI 1667)"
+      },
+      {
+        "skan": 44,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Protestacja przeciw M. Dubikowi i sprawa przeciw G. Strzyżewskiemu (11 VII 1667)"
+      },
+      {
+        "skan": 45,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Rozprawa przeciw Grzegorzowi Strzyżewskiemu (11 VII 1667)"
+      },
+      {
+        "skan": 46,
+        "rok": "1667",
+        "zapis_oryginalny": "Instygator sądowy",
+        "rola": "Powód (Instygator)",
+        "kwota_ctx": "Uzyskanie kontumacji na Michale Dubiku (11 VII 1667)"
+      }
+    ],
+    "notatka_biograficzna": "[Urzędnik] Instygator sądowy (Kraśnik) — Instygator urzędu / Powód; Instygator / Powód. Występuje w księdze w latach 1667 (Powód (Instygator)) na skanach #10, #32, #33, #34, #44, #45, #46."
+  },
+  {
+    "lp": 15,
+    "nazwisko": "Przyzmuszka",
+    "imie": "Ewa",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwana (Rogalowszczanka)",
+    "wariant_nazwiska": "Przyznuszka [?], Rogalowszczanka",
+    "skany_list": [
+      10,
+      11
+    ],
+    "skany_roboczo": "#10, #11",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1667",
+        "zapis_oryginalny": "Ewa Przyzmuszka",
+        "rola": "Pozwana",
+        "kwota_ctx": "Sprawa o zuchwalstwo z udziałem Grzegorza Stryjewskiego"
+      },
+      {
+        "skan": 11,
+        "rok": "1667",
+        "zapis_oryginalny": "Ewa Przyzmuszka",
+        "rola": "Pozwana",
+        "kwota_ctx": "Wyrok sądu radzieckiego z uwzględnieniem płci"
+      }
+    ],
+    "notatka_biograficzna": "Ewa Przyzmuszka (Kraśnik) — Pozwana (Rogalowszczanka). Występuje w księdze w latach 1667 (Pozwana) na skanach #10, #11."
+  },
+  {
+    "lp": 16,
+    "nazwisko": "Stryjewski",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Cechmistrz kowalski / Wzmiankowany; Uczciwy / Cechmistrz kowalski / Taksator; Starszy cechmistrz kowalski; Mieszczanin / Taksator; Cechmistrz kowalski / Skazany; Cechmistrz kowalski / Pozwany",
+    "wariant_nazwiska": "Strzyżewski [?], Strzyżewski",
+    "skany_list": [
+      10,
+      17,
+      18,
+      21,
+      44,
+      45
+    ],
+    "skany_roboczo": "#10, #17, #18, #21, #44, #45",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 6,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Stryjewski",
+        "rola": "Wzmiankowany",
+        "kwota_ctx": "Wzmiankowany w sprawie Ewy Przyzmuszki"
+      },
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Stryjewski",
+        "rola": "Taksator (Cechmistrz)",
+        "kwota_ctx": "Taksacja bydła Pieniążka i Sadzika (23 IV 1667)"
+      },
+      {
+        "skan": 18,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Stryjewski",
+        "rola": "Wnioskodawca (Cechmistrz)",
+        "kwota_ctx": "Areszt drzewa A. Pieniążka w Budzyniu w imieniu cechu kowalskiego (23 IV 1667)"
+      },
+      {
+        "skan": 21,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Stryjewski",
+        "rola": "Taksator",
+        "kwota_ctx": "Delegowany do taksacji drewna Rożyńskiego"
+      },
+      {
+        "skan": 44,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Stryjewski",
+        "rola": "Skazany",
+        "kwota_ctx": "Skazany na więzienie za nieposłuszeństwo przy suplemencie podymnego (11 VII 1667)"
+      },
+      {
+        "skan": 45,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Stryjewski",
+        "rola": "Pozwany",
+        "kwota_ctx": "Zwolnienie z kary więzienia na prośbę braci cechowych pod rygorem 10 grzywien"
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Stryjewski (Kraśnik) — Cechmistrz kowalski / Wzmiankowany; Uczciwy / Cechmistrz kowalski / Taksator; Starszy cechmistrz kowalski; Mieszczanin / Taksator; Cechmistrz kowalski / Skazany; Cechmistrz kowalski / Pozwany. Występuje w księdze w latach 1667 (Wzmiankowany, Taksator (Cechmistrz), Wnioskodawca (Cechmistrz), Taksator, Skazany, Pozwany) na skanach #10, #17, #18, #21, #44, #45."
+  },
+  {
+    "lp": 17,
+    "nazwisko": "Komięga",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Składający rachunek; Sławetny / Skazany buntownik",
+    "wariant_nazwiska": "Komissa [?], Matyjasz Komissa",
+    "skany_list": [
+      12,
+      24
+    ],
+    "skany_roboczo": "#12, #24",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Komięga",
+        "rola": "Strona",
+        "kwota_ctx": "Kalkulacja rachunków poborowych (22 IV 1667)"
+      },
+      {
+        "skan": 24,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Komięga",
+        "rola": "Skazany",
+        "kwota_ctx": "Skazany na więzienie i 30 złp kary za samowolne sianie na zajętym gruncie"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Komięga (Kraśnik) — Sławetny / Składający rachunek; Sławetny / Skazany buntownik. Występuje w księdze w latach 1667 (Strona, Skazany) na skanach #12, #24."
+  },
+  {
+    "lp": 18,
+    "nazwisko": "Dubiko",
+    "imie": "Michał",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Egzaktor / Powód; Uczciwy / Egzaktor miejski; Egzaktor miejski / Powód; Egzaktor / Wnioskodawca; Egzaktor / Manifestujący; Egzaktor / Pozwany; Egzaktor / Skazany; Egzaktor / Więzień / Pozwany; Mieszczanin / Oskarżony; Skazany (Contumax / Rebellis)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13,
+      16,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29,
+      32,
+      33,
+      34,
+      35,
+      36,
+      44,
+      46
+    ],
+    "skany_roboczo": "#13, #16, #19, #20, #21, #22, #24, #25, #28, #29, #32, #33, #34, #35, #36, #44, #46",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 17,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Spór z Tomaszem Paszkowskim o składki i zastaw (22 IV 1667)"
+      },
+      {
+        "skan": 16,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację jałowicy Andrzeja Pieniążka"
+      },
+      {
+        "skan": 19,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Proces przeciw rajcy Paczanowskiemu o składki (27 IV 1667)"
+      },
+      {
+        "skan": 20,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację żyta Paczanowskiego (27 IV 1667)"
+      },
+      {
+        "skan": 21,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację drewna z ogrodu M. Rożyńskiego (16 V 1667)"
+      },
+      {
+        "skan": 22,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Sprawa z Janem Bałajem i wniosek o sprzedaż drewna Rożyńskiego"
+      },
+      {
+        "skan": 24,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Manifestacja przeciw Maciejowi Komiędze za złamanie intromisji (18 V 1667)"
+      },
+      {
+        "skan": 25,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Pozwany w manifeście",
+        "kwota_ctx": "Niestawiennictwo na termin przeciw Marcinowi Sitarskiemu"
+      },
+      {
+        "skan": 28,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Sprawa egzakcyjna (7 VI 1667)"
+      },
+      {
+        "skan": 29,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Uzyskanie dekretu przeciw dłużnikowi podatkowemu (7 VI 1667)"
+      },
+      {
+        "skan": 32,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Pozwany",
+        "kwota_ctx": "Oskarżenie o zaniedbania w poborze składek"
+      },
+      {
+        "skan": 33,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Skazany",
+        "kwota_ctx": "Wyrok więzienia na ratuszu aż do rozliczenia składek"
+      },
+      {
+        "skan": 34,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Skazany / Pozwany",
+        "kwota_ctx": "Odrzucenie apelacji w sprawie o 39 złp 9 gr i nowy pozew instygatora (15 VI 1667)"
+      },
+      {
+        "skan": 35,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Pozwany",
+        "kwota_ctx": "Warunkowe zwolnienie z więzienia za poręczeniem w sprawie 63 złp 6 gr (15 VI 1667)"
+      },
+      {
+        "skan": 36,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Oskarżony",
+        "kwota_ctx": "Dobycie szabli i obelgi wobec burmistrza podczas osadzania w więzieniu"
+      },
+      {
+        "skan": 44,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Oskarżony o znieważenie osób w urzędzie radzieckim"
+      },
+      {
+        "skan": 46,
+        "rok": "1667",
+        "zapis_oryginalny": "Michał Dubiko",
+        "rola": "Contumax",
+        "kwota_ctx": "Uznany za buntownika przeciw prawu i magistratowi"
+      }
+    ],
+    "notatka_biograficzna": "Michał Dubiko (Kraśnik) — Uczciwy / Egzaktor / Powód; Uczciwy / Egzaktor miejski; Egzaktor miejski / Powód; Egzaktor / Wnioskodawca; Egzaktor / Manifestujący; Egzaktor / Pozwany; Egzaktor / Skazany; Egzaktor / Więzień / Pozwany; Mieszczanin / Oskarżony; Skazany (Contumax / Rebellis). Występuje w księdze w latach 1667 (Powód (Egzaktor), Wnioskodawca (Egzaktor), Pozwany w manifeście, Pozwany, Skazany, Skazany / Pozwany, Oskarżony, Pozwany w proteście, Contumax) na skanach #13, #16, #19, #20, #21, #22, #24, #25, #28, #29, #32, #33, #34, #35, #36, #44, #46."
+  },
+  {
+    "lp": 19,
+    "nazwisko": "Paszkowic",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany; Egzaktor / Pozwany; Egzaktor kontrybucji lubelskiej",
+    "wariant_nazwiska": "Paszkowski [?], Paszkowicz",
+    "skany_list": [
+      13,
+      15,
+      17
+    ],
+    "skany_roboczo": "#13, #15, #17",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1667",
+        "zapis_oryginalny": "Tomasz Paszkowic",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z Michałem Dubikiem o składki"
+      },
+      {
+        "skan": 15,
+        "rok": "1667",
+        "zapis_oryginalny": "Tomasz Paszkowic",
+        "rola": "Pozwany (Egzaktor)",
+        "kwota_ctx": "Nakaz rozliczenia się ze składek przed urzędem radzieckim"
+      },
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Tomasz Paszkowic",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację cielęcia W. Sadzika"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Paszkowic (Kraśnik) — Pozwany; Egzaktor / Pozwany; Egzaktor kontrybucji lubelskiej. Występuje w księdze w latach 1667 (Pozwany, Pozwany (Egzaktor), Wnioskodawca (Egzaktor)) na skanach #13, #15, #17."
+  },
+  {
+    "lp": 20,
+    "nazwisko": "Działkowic",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany",
+    "wariant_nazwiska": "Działkowski [?]",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Działkowic",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z egzaktorem Stanisławem Postrzygaczem o składki"
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Działkowic (Kraśnik) — Pozwany. Występuje w księdze w latach 1667 (Pozwany) na skanach #14."
+  },
+  {
+    "lp": 21,
+    "nazwisko": "Kilianek",
+    "imie": "[Nieznany]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Podatnik",
+    "wariant_nazwiska": "Kilian",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": "1667",
+        "zapis_oryginalny": "Kilianek",
+        "rola": "Składający submisję",
+        "kwota_ctx": "Submisja wobec egzaktorów co do kontrybucji"
+      }
+    ],
+    "notatka_biograficzna": "[Nieznany] Kilianek (Kraśnik) — Podatnik. Występuje w księdze w latach 1667 (Składający submisję) na skanach #14."
+  },
+  {
+    "lp": 22,
+    "nazwisko": "Stadnicki",
+    "imie": "[Nieznany]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Podatnik",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": "1667",
+        "zapis_oryginalny": "Stadnicki",
+        "rola": "Składający submisję",
+        "kwota_ctx": "Submisja wobec egzaktorów co do kontrybucji"
+      }
+    ],
+    "notatka_biograficzna": "[Nieznany] Stadnicki (Kraśnik) — Podatnik. Występuje w księdze w latach 1667 (Składający submisję) na skanach #14."
+  },
+  {
+    "lp": 23,
+    "nazwisko": "Łaś",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Prokonsul kraśnicki",
+    "wariant_nazwiska": "Laś [?]",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Łaś",
+        "rola": "Urzędnik (Prokonsul)",
+        "kwota_ctx": "Obecność przy taksacji jałowicy Andrzeja Pieniążka (23 IV 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Łaś (Kraśnik) — Sławetny / Prokonsul kraśnicki. Występuje w księdze w latach 1667 (Urzędnik (Prokonsul)) na skanach #16."
+  },
+  {
+    "lp": 24,
+    "nazwisko": "Nawrocki",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Rajca kraśnicki; Rajca / Taksator; Rajca rezydent / Relator; Sławetny / Nowy prokonsul; Prokonsul / Burmistrz; Prokonsul kraśnicki; Burmistrz rezydujący / Protestujący",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16,
+      21,
+      22,
+      26,
+      27,
+      28,
+      30,
+      36,
+      39,
+      41,
+      43,
+      47,
+      49
+    ],
+    "skany_roboczo": "#16, #21, #22, #26, #27, #28, #30, #36, #39, #41, #43, #47, #49",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 13,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Rajca)",
+        "kwota_ctx": "Obecność przy taksacji jałowicy Pieniążka (23 IV 1667)"
+      },
+      {
+        "skan": 21,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Taksator (Rajca)",
+        "kwota_ctx": "Delegowany do taksacji drewna Rożyńskiego (16 V 1667)"
+      },
+      {
+        "skan": 22,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Taksator (Rajca)",
+        "kwota_ctx": "Relacja z taksacji drewna Matyjasza Rożyńskiego na 13 złp"
+      },
+      {
+        "skan": 26,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Prokonsul)",
+        "kwota_ctx": "Objęcie urzędu prokonsula kraśnickiego (17 V 1667)"
+      },
+      {
+        "skan": 27,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Burmistrz)",
+        "kwota_ctx": "Objęcie burmistrzostwa wobec protestacji wójta"
+      },
+      {
+        "skan": 28,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Manifestujący (Burmistrz)",
+        "kwota_ctx": "Kontrmanifestacja w obronie legalności elekcji prokonsulatu (17 V 1667)"
+      },
+      {
+        "skan": 30,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Burmistrz)",
+        "kwota_ctx": "Przyjęcie protestacji ks. F. A. Grota (10 VI 1667)"
+      },
+      {
+        "skan": 36,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Protestujący (Burmistrz)",
+        "kwota_ctx": "Protestacja przeciw Michałowi Dubikowi o dobycie szabli i znieważenie urzędu (18 VI 1667)"
+      },
+      {
+        "skan": 39,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Burmistrz)",
+        "kwota_ctx": "Delegowanie rajców na obdukcję Marcina Sitarskiego"
+      },
+      {
+        "skan": 41,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Burmistrz)",
+        "kwota_ctx": "Delegowanie rajców na obdukcję Walentego Sitarskiego"
+      },
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Sędzia (Prokonsul)",
+        "kwota_ctx": "Zasiadanie w sądzie złożonym (25 VI 1667)"
+      },
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Prokonsul)",
+        "kwota_ctx": "Przyjęcie manifestacji ks. F. A. Grota"
+      },
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Nawrocki",
+        "rola": "Urzędnik (Burmistrz)",
+        "kwota_ctx": "Obecność przy relacji wizji domu Paczków"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Nawrocki (Kraśnik) — Sławetny / Rajca kraśnicki; Rajca / Taksator; Rajca rezydent / Relator; Sławetny / Nowy prokonsul; Prokonsul / Burmistrz; Prokonsul kraśnicki; Burmistrz rezydujący / Protestujący. Występuje w księdze w latach 1667 (Urzędnik (Rajca), Taksator (Rajca), Urzędnik (Prokonsul), Urzędnik (Burmistrz), Manifestujący (Burmistrz), Protestujący (Burmistrz), Sędzia (Prokonsul)) na skanach #16, #21, #22, #26, #27, #28, #30, #36, #39, #41, #43, #47, #49."
+  },
+  {
+    "lp": 25,
+    "nazwisko": "Fox",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Rajca kraśnicki; Sławetny / Rajca rezydent / Deputat; Rajca / Deputat",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16,
+      39,
+      40,
+      41,
+      43,
+      47
+    ],
+    "skany_roboczo": "#16, #39, #40, #41, #43, #47",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 6,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Fox",
+        "rola": "Urzędnik (Rajca)",
+        "kwota_ctx": "Obecność przy taksacji jałowicy Pieniążka (23 IV 1667)"
+      },
+      {
+        "skan": 39,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Fox",
+        "rola": "Deputat (Obdukcja)",
+        "kwota_ctx": "Oględziny ran Marcina Sitarskiego (20 VI 1667)"
+      },
+      {
+        "skan": 40,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Fox",
+        "rola": "Deputat (Obdukcja)",
+        "kwota_ctx": "Oględziny ran Reginy Sitarskiej"
+      },
+      {
+        "skan": 41,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Fox",
+        "rola": "Deputat (Obdukcja)",
+        "kwota_ctx": "Oględziny ran Walentego Sitarskiego"
+      },
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Fox",
+        "rola": "Sędzia (Rajca)",
+        "kwota_ctx": "Zasiadanie w sądzie złożonym (25 VI 1667)"
+      },
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Fox",
+        "rola": "Urzędnik (Rajca)",
+        "kwota_ctx": "Przyjęcie manifestacji ks. F. A. Grota"
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Fox (Kraśnik) — Sławetny / Rajca kraśnicki; Sławetny / Rajca rezydent / Deputat; Rajca / Deputat. Występuje w księdze w latach 1667 (Urzędnik (Rajca), Deputat (Obdukcja), Sędzia (Rajca)) na skanach #16, #39, #40, #41, #43, #47."
+  },
+  {
+    "lp": 26,
+    "nazwisko": "Zytomil",
+    "imie": "Matyjasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Egzaktor miejski; Egzaktor miejski / Powód; Egzaktor / Wnioskodawca; Egzaktor / Manifestujący",
+    "wariant_nazwiska": "Zytomił [?], Szytomil [?]",
+    "skany_list": [
+      16,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29
+    ],
+    "skany_roboczo": "#16, #19, #20, #21, #22, #24, #25, #28, #29",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 9,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację jałowicy Andrzeja Pieniążka"
+      },
+      {
+        "skan": 19,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Proces przeciw rajcy Paczanowskiemu o składki"
+      },
+      {
+        "skan": 20,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację żyta Paczanowskiego"
+      },
+      {
+        "skan": 21,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Wnioskodawca (Egzaktor)",
+        "kwota_ctx": "Wniosek o taksację drewna M. Rożyńskiego"
+      },
+      {
+        "skan": 22,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Sprawa z Janem Bałajem i wniosek o sprzedaż drewna Rożyńskiego"
+      },
+      {
+        "skan": 24,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Manifestacja przeciw Maciejowi Komiędze za złamanie intromisji"
+      },
+      {
+        "skan": 25,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Pozwany w manifeście",
+        "kwota_ctx": "Niestawiennictwo na termin przeciw Marcinowi Sitarskiemu"
+      },
+      {
+        "skan": 28,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Sprawa egzakcyjna (7 VI 1667)"
+      },
+      {
+        "skan": 29,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Zytomil",
+        "rola": "Powód (Egzaktor)",
+        "kwota_ctx": "Uzyskanie dekretu przeciw dłużnikowi podatkowemu"
+      }
+    ],
+    "notatka_biograficzna": "Matyjasz Zytomil (Kraśnik) — Uczciwy / Egzaktor miejski; Egzaktor miejski / Powód; Egzaktor / Wnioskodawca; Egzaktor / Manifestujący. Występuje w księdze w latach 1667 (Wnioskodawca (Egzaktor), Powód (Egzaktor), Pozwany w manifeście) na skanach #16, #19, #20, #21, #22, #24, #25, #28, #29."
+  },
+  {
+    "lp": 27,
+    "nazwisko": "Pieniążek",
+    "imie": "Andrzej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Dłużnik podatkowy; Zbiegły dłużnik",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16,
+      17,
+      18
+    ],
+    "skany_roboczo": "#16, #17, #18",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1667",
+        "zapis_oryginalny": "Andrzej Pieniążek",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Zajęcie jałowicy za zaległe kontrybucje publiczne"
+      },
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Andrzej Pieniążek",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Oszacowanie jałowicy na 18 złp"
+      },
+      {
+        "skan": 18,
+        "rok": "1667",
+        "zapis_oryginalny": "Andrzej Pieniążek",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Areszt jego drzewa w Budzyniu po opuszczeniu Kraśnika"
+      }
+    ],
+    "notatka_biograficzna": "Andrzej Pieniążek (Kraśnik) — Dłużnik podatkowy; Zbiegły dłużnik. Występuje w księdze w latach 1667 (Dłużnik) na skanach #16, #17, #18."
+  },
+  {
+    "lp": 28,
+    "nazwisko": "Jada",
+    "imie": "Krzysztof",
+    "miejsce": "Kraśnik (Zarzecze)",
+    "funkcja": "Wójt przedmieścia Zarzecza / Taksator",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Krzysztof Jada",
+        "rola": "Taksator",
+        "kwota_ctx": "Oszacowanie jałowicy A. Pieniążka (18 złp) i cielęcia W. Sadzika (25 złp)"
+      }
+    ],
+    "notatka_biograficzna": "Krzysztof Jada (Kraśnik (Zarzecze)) — Wójt przedmieścia Zarzecza / Taksator. Występuje w księdze w latach 1667 (Taksator) na skanach #17."
+  },
+  {
+    "lp": 29,
+    "nazwisko": "Tkacz",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik (Przedmieście)",
+    "funkcja": "Przedmieszczanin / Taksator",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Tkacz",
+        "rola": "Taksator",
+        "kwota_ctx": "Udział w taksacji bydła Pieniążka i Sadzika (23 IV 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Tkacz (Kraśnik (Przedmieście)) — Przedmieszczanin / Taksator. Występuje w księdze w latach 1667 (Taksator) na skanach #17."
+  },
+  {
+    "lp": 30,
+    "nazwisko": "Jasiewicz",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik (Przedmieście)",
+    "funkcja": "Przedmieszczanin / Taksator",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Sebastian Jasiewicz",
+        "rola": "Taksator",
+        "kwota_ctx": "Udział w taksacji bydła Pieniążka i Sadzika (23 IV 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Jasiewicz (Kraśnik (Przedmieście)) — Przedmieszczanin / Taksator. Występuje w księdze w latach 1667 (Taksator) na skanach #17."
+  },
+  {
+    "lp": 31,
+    "nazwisko": "Durzyr",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik (Przedmieście)",
+    "funkcja": "Przedmieszczanin / Taksator; Powód",
+    "wariant_nazwiska": "Dużyra [?], Duzyr",
+    "skany_list": [
+      17,
+      23,
+      47,
+      49
+    ],
+    "skany_roboczo": "#17, #23, #47, #49",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Durzyr",
+        "rola": "Taksator",
+        "kwota_ctx": "Udział w taksacji bydła Pieniążka i Sadzika (23 IV 1667)"
+      },
+      {
+        "skan": 23,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Durzyr",
+        "rola": "Powód",
+        "kwota_ctx": "Pozew przeciw Janowi Winiarzowi o pobicie i stratowanie chłopa (18 V 1667)"
+      },
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Durzyr",
+        "rola": "Deputat (Wizja)",
+        "kwota_ctx": "Wyznaczony do wizji domu Paczków"
+      },
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Durzyr",
+        "rola": "Taksator (Wizja)",
+        "kwota_ctx": "Wycena pustki po zm. Paczkach na 12 złp"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Durzyr (Kraśnik (Przedmieście)) — Przedmieszczanin / Taksator; Powód. Występuje w księdze w latach 1667 (Taksator, Powód, Deputat (Wizja), Taksator (Wizja)) na skanach #17, #23, #47, #49."
+  },
+  {
+    "lp": 32,
+    "nazwisko": "Słomkowski",
+    "imie": "Paweł",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Cechmistrz kowalski młodszy / Taksator; Młodszy cechmistrz kowalski",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17,
+      18
+    ],
+    "skany_roboczo": "#17, #18",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Paweł Słomkowski",
+        "rola": "Taksator (Cechmistrz)",
+        "kwota_ctx": "Taksacja bydła Pieniążka i Sadzika (23 IV 1667)"
+      },
+      {
+        "skan": 18,
+        "rok": "1667",
+        "zapis_oryginalny": "Paweł Słomkowski",
+        "rola": "Wnioskodawca (Cechmistrz)",
+        "kwota_ctx": "Areszt drzewa A. Pieniążka w Budzyniu"
+      }
+    ],
+    "notatka_biograficzna": "Paweł Słomkowski (Kraśnik) — Uczciwy / Cechmistrz kowalski młodszy / Taksator; Młodszy cechmistrz kowalski. Występuje w księdze w latach 1667 (Taksator (Cechmistrz), Wnioskodawca (Cechmistrz)) na skanach #17, #18."
+  },
+  {
+    "lp": 33,
+    "nazwisko": "Sadzik",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Dłużnik podatkowy",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1667",
+        "zapis_oryginalny": "Wawrzyniec Sadzik",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Zajęcie i taksacja cielęcia na 25 złp za zaległe 13 złp 7 gr"
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Sadzik (Kraśnik) — Dłużnik podatkowy. Występuje w księdze w latach 1667 (Dłużnik) na skanach #17."
+  },
+  {
+    "lp": 34,
+    "nazwisko": "Lęskowic",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik kraśnicki / Dozorca aresztu; Ławnik / Dozorca",
+    "wariant_nazwiska": "Sędkowic [?]",
+    "skany_list": [
+      18,
+      19
+    ],
+    "skany_roboczo": "#18, #19",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Lęskowic",
+        "rola": "Dozorca sądowy",
+        "kwota_ctx": "Przyjęcie pod dozór zaaresztowanego drzewa Pieniążka"
+      },
+      {
+        "skan": 19,
+        "rok": "1667",
+        "zapis_oryginalny": "Stanisław Lęskowic",
+        "rola": "Dozorca sądowy",
+        "kwota_ctx": "Przyjęcie aresztu drzewa Pieniążka"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Lęskowic (Kraśnik) — Ławnik kraśnicki / Dozorca aresztu; Ławnik / Dozorca. Występuje w księdze w latach 1667 (Dozorca sądowy) na skanach #18, #19."
+  },
+  {
+    "lp": 35,
+    "nazwisko": "Paczanowski",
+    "imie": "Łukasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Stary rajca / Pozwany; Stary rajca / Dłużnik",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19,
+      20
+    ],
+    "skany_roboczo": "#19, #20",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1667",
+        "zapis_oryginalny": "Łukasz Paczanowski",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z egzaktorami o zaległe składki publiczne"
+      },
+      {
+        "skan": 20,
+        "rok": "1667",
+        "zapis_oryginalny": "Łukasz Paczanowski",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Taksacja 2 kóp jego żyta na 4 złp 12 gr"
+      }
+    ],
+    "notatka_biograficzna": "Łukasz Paczanowski (Kraśnik) — Sławetny / Stary rajca / Pozwany; Stary rajca / Dłużnik. Występuje w księdze w latach 1667 (Pozwany, Dłużnik) na skanach #19, #20."
+  },
+  {
+    "lp": 36,
+    "nazwisko": "Szygimoto",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Taksator przysięgły",
+    "wariant_nazwiska": "Szygiło [?]",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Szygimoto",
+        "rola": "Taksator",
+        "kwota_ctx": "Oszacowanie 2 kóp żyta Paczanowskiego na 4 złp 12 gr"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Szygimoto (Kraśnik) — Uczciwy / Taksator przysięgły. Występuje w księdze w latach 1667 (Taksator) na skanach #20."
+  },
+  {
+    "lp": 37,
+    "nazwisko": "Sujzik",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Taksator przysięgły",
+    "wariant_nazwiska": "Sujczyk [?]",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1667",
+        "zapis_oryginalny": "Tomasz Sujzik",
+        "rola": "Taksator",
+        "kwota_ctx": "Oszacowanie 2 kóp żyta Paczanowskiego na 4 złp 12 gr"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Sujzik (Kraśnik) — Uczciwy / Taksator przysięgły. Występuje w księdze w latach 1667 (Taksator) na skanach #20."
+  },
+  {
+    "lp": 38,
+    "nazwisko": "Rożyński",
+    "imie": "Matyjasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Dłużnik",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      21,
+      22
+    ],
+    "skany_roboczo": "#21, #22",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Rożyński",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Zajęcie drewna z jego ogrodu za składki"
+      },
+      {
+        "skan": 22,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Rożyński",
+        "rola": "Dłużnik",
+        "kwota_ctx": "Oszacowanie drewna na 13 złp"
+      }
+    ],
+    "notatka_biograficzna": "Matyjasz Rożyński (Kraśnik) — Uczciwy / Dłużnik. Występuje w księdze w latach 1667 (Dłużnik) na skanach #21, #22."
+  },
+  {
+    "lp": 39,
+    "nazwisko": "Kurzewic",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Starszy / Taksator; Ławnik",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      21,
+      43
+    ],
+    "skany_roboczo": "#21, #43",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Kurzewic",
+        "rola": "Taksator",
+        "kwota_ctx": "Delegowany do taksacji drewna Rożyńskiego"
+      },
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Kurzewic",
+        "rola": "Sędzia (Ławnik)",
+        "kwota_ctx": "Zasiadanie w sądzie złożonym (25 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Kurzewic (Kraśnik) — Starszy / Taksator; Ławnik. Występuje w księdze w latach 1667 (Taksator, Sędzia (Ławnik)) na skanach #21, #43."
+  },
+  {
+    "lp": 40,
+    "nazwisko": "Bałaj",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Pozwany",
+    "wariant_nazwiska": "Bataj [?]",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1667",
+        "zapis_oryginalny": "Jan Bałaj",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dekret z 16 V 1667 r. w sprawie z egzaktorami"
+      }
+    ],
+    "notatka_biograficzna": "Jan Bałaj (Kraśnik) — Uczciwy / Pozwany. Występuje w księdze w latach 1667 (Pozwany) na skanach #22."
+  },
+  {
+    "lp": 41,
+    "nazwisko": "Winiarz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      23
+    ],
+    "skany_roboczo": "#23",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1667",
+        "zapis_oryginalny": "Jan Winiarz",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z Marcinem Duzyrem o poranienie chłopa (18 V 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Jan Winiarz (Kraśnik) — Pozwany. Występuje w księdze w latach 1667 (Pozwany) na skanach #23."
+  },
+  {
+    "lp": 42,
+    "nazwisko": "Sitarski",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Dawny rajca / Manifestujący; Dawny rajca / Pozwany w proteście; Przeszły rajca / Poszkodowany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      25,
+      38,
+      39,
+      40
+    ],
+    "skany_roboczo": "#25, #38, #39, #40",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Sitarski",
+        "rola": "Manifestujący",
+        "kwota_ctx": "Manifestacja gotowości przeciw egzaktorom Dubikowi i Zytomilowi (23 IV 1667)"
+      },
+      {
+        "skan": 38,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Sitarski",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Przedmiot protestacji wójta Ubalda Janaszkowica (20 VI 1667)"
+      },
+      {
+        "skan": 39,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Sitarski",
+        "rola": "Obdukowany",
+        "kwota_ctx": "Obdukcja ciężkich ran głowy, oczu i ręki po pobiciu (20 VI 1667)"
+      },
+      {
+        "skan": 40,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Sitarski",
+        "rola": "Obdukowany",
+        "kwota_ctx": "Zeznanie o pobiciu przez wójta U. Janaszkowica przed jego kamienicą (20 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Sitarski (Kraśnik) — Sławetny / Dawny rajca / Manifestujący; Dawny rajca / Pozwany w proteście; Przeszły rajca / Poszkodowany. Występuje w księdze w latach 1667 (Manifestujący, Pozwany w proteście, Obdukowany) na skanach #25, #38, #39, #40."
+  },
+  {
+    "lp": 43,
+    "nazwisko": "Masiarczyk",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód",
+    "wariant_nazwiska": "Maślarczyk [?]",
+    "skany_list": [
+      25,
+      26
+    ],
+    "skany_roboczo": "#25, #26",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1667",
+        "zapis_oryginalny": "Sebastian Masiarczyk",
+        "rola": "Powód",
+        "kwota_ctx": "Skarga przeciw Zofii Kłopotowej o zniesławienie żony w dzień targowy (27 IV 1667)"
+      },
+      {
+        "skan": 26,
+        "rok": "1667",
+        "zapis_oryginalny": "Sebastian Masiarczyk",
+        "rola": "Powód",
+        "kwota_ctx": "Wyrok w sprawie przeciw Zofii Kłopotowej (17 V 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Masiarczyk (Kraśnik) — Powód. Występuje w księdze w latach 1667 (Powód) na skanach #25, #26."
+  },
+  {
+    "lp": 44,
+    "nazwisko": "Kłopotowa",
+    "imie": "Zofia",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwana",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      25,
+      26
+    ],
+    "skany_roboczo": "#25, #26",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1667",
+        "zapis_oryginalny": "Zofia Kłopotowa",
+        "rola": "Pozwana",
+        "kwota_ctx": "Spór z Sebastianem Masiarczykiem o obelgę (27 IV 1667)"
+      },
+      {
+        "skan": 26,
+        "rok": "1667",
+        "zapis_oryginalny": "Zofia Kłopotowa",
+        "rola": "Pozwana",
+        "kwota_ctx": "Nakaz dojścia do zgody z S. Masiarczykiem (17 V 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Zofia Kłopotowa (Kraśnik) — Pozwana. Występuje w księdze w latach 1667 (Pozwana) na skanach #25, #26."
+  },
+  {
+    "lp": 45,
+    "nazwisko": "Pansa",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Ustępujący prokonsul; Rajca / Ustępujący prokonsul; Sławetny / Rajca rezydent / Deputat; Rajca / Deputat; Rajca / Opiekun sierot; Rajca rezydent / Opiekun",
+    "wariant_nazwiska": "Pańsa [?]",
+    "skany_list": [
+      26,
+      27,
+      39,
+      40,
+      41,
+      43,
+      44,
+      47,
+      49,
+      50
+    ],
+    "skany_roboczo": "#26, #27, #39, #40, #41, #43, #44, #47, #49, #50",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 10,
+    "wystapienia": [
+      {
+        "skan": 26,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Urzędnik (Prokonsul)",
+        "kwota_ctx": "Rezygnacja z urzędu prokonsula i przekazanie skrzynki miejskiej (17 V 1667)"
+      },
+      {
+        "skan": 27,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Urzędnik (Prokonsul)",
+        "kwota_ctx": "Przekazanie pieczęci i przywilejów miejskich (17 V 1667)"
+      },
+      {
+        "skan": 39,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Deputat (Obdukcja)",
+        "kwota_ctx": "Oględziny ran Marcina Sitarskiego (20 VI 1667)"
+      },
+      {
+        "skan": 40,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Deputat (Obdukcja)",
+        "kwota_ctx": "Oględziny ran Reginy Sitarskiej"
+      },
+      {
+        "skan": 41,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Deputat (Obdukcja)",
+        "kwota_ctx": "Oględziny ran Walentego Sitarskiego"
+      },
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Sędzia (Rajca)",
+        "kwota_ctx": "Zasiadanie w sądzie złożonym (25 VI 1667)"
+      },
+      {
+        "skan": 44,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Wzmiankowany",
+        "kwota_ctx": "Rozmowa z młynarzem Łacińskim o Szafrankowiczu"
+      },
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Wnioskodawca (Opiekun)",
+        "kwota_ctx": "Wniosek o wizję opustoszałego domu po zm. Paczkach (11 VII 1667)"
+      },
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Manifestujący (Opiekun)",
+        "kwota_ctx": "Manifestacja o sprzedaży pustek po Wawrzyńcu Paczku za 12 złp"
+      },
+      {
+        "skan": 50,
+        "rok": "1667",
+        "zapis_oryginalny": "Maciej Pansa",
+        "rola": "Sprzedający (Opiekun)",
+        "kwota_ctx": "Sprzedaż pustki po zm. Paczkach mularzowi Janowi Soleckiemu za 12 złp"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Pansa (Kraśnik) — Sławetny / Ustępujący prokonsul; Rajca / Ustępujący prokonsul; Sławetny / Rajca rezydent / Deputat; Rajca / Deputat; Rajca / Opiekun sierot; Rajca rezydent / Opiekun. Występuje w księdze w latach 1667 (Urzędnik (Prokonsul), Deputat (Obdukcja), Sędzia (Rajca), Wzmiankowany, Wnioskodawca (Opiekun), Manifestujący (Opiekun), Sprzedający (Opiekun)) na skanach #26, #27, #39, #40, #41, #43, #44, #47, #49, #50."
+  },
+  {
+    "lp": 46,
+    "nazwisko": "Janaszkowic",
+    "imie": "Ubald",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Wójt i radca przysięgły; Wójt przysięgły / Protestujący; Wójt / Protestujący; Wójt kraśnicki / Oskarżony o pobicie; Wójt / Oskarżony; Wójt / Oskarżony i Protestujący",
+    "wariant_nazwiska": "Janaszkowicz",
+    "skany_list": [
+      27,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "skany_roboczo": "#27, #38, #39, #40, #41, #42, #43",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 7,
+    "wystapienia": [
+      {
+        "skan": 27,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Protestujący (Wójt)",
+        "kwota_ctx": "Protestacja przeciw przedwczesnemu złożeniu urzędu przez M. Pansę (17 V 1667)"
+      },
+      {
+        "skan": 38,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Protestujący (Wójt)",
+        "kwota_ctx": "Protestacja przeciw Marcinowi Sitarskiemu i Grzegorzowi Onaszkowicowi (20 VI 1667)"
+      },
+      {
+        "skan": 39,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Protestujący (Wójt)",
+        "kwota_ctx": "Żądanie kopii protestacji przeciw Sitarskiemu i Onaszkowicowi"
+      },
+      {
+        "skan": 40,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Oskarżony",
+        "kwota_ctx": "Oskarżony o pobicie Marcina i Reginy Sitarskich przed kamienicą"
+      },
+      {
+        "skan": 41,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Oskarżony",
+        "kwota_ctx": "Wskazany jako sprawca pobicia Reginy i Walentego Sitarskich"
+      },
+      {
+        "skan": 42,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Oskarżony / Protestujący",
+        "kwota_ctx": "Sprawca pobicia Sitarskiego; protestacja przeciw W. Szafrankowiczowi i synom (25 VI 1667)"
+      },
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Ubald Janaszkowic",
+        "rola": "Protestujący (Wójt)",
+        "kwota_ctx": "Protestacja przed sądem złożonym przeciw Szafrankowiczom (25 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Ubald Janaszkowic (Kraśnik) — Sławetny / Wójt i radca przysięgły; Wójt przysięgły / Protestujący; Wójt / Protestujący; Wójt kraśnicki / Oskarżony o pobicie; Wójt / Oskarżony; Wójt / Oskarżony i Protestujący. Występuje w księdze w latach 1667 (Protestujący (Wójt), Oskarżony, Oskarżony / Protestujący) na skanach #27, #38, #39, #40, #41, #42, #43."
+  },
+  {
+    "lp": 47,
+    "nazwisko": "Sandomirski",
+    "imie": "Paweł",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Szewc (Sutor) / Manifestujący; Szewc / Pozwany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      29,
+      37
+    ],
+    "skany_roboczo": "#29, #37",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 29,
+        "rok": "1667",
+        "zapis_oryginalny": "Paweł Sandomirski",
+        "rola": "Manifestujący",
+        "kwota_ctx": "Manifestacja gotowości przeciw Żydowi Iczkowi Łobodce (7 VI 1667)"
+      },
+      {
+        "skan": 37,
+        "rok": "1667",
+        "zapis_oryginalny": "Paweł Sandomirski",
+        "rola": "Pozwany",
+        "kwota_ctx": "Uznanie długu 11 złp za skóry i prośba o 4 raty"
+      }
+    ],
+    "notatka_biograficzna": "Paweł Sandomirski (Kraśnik) — Uczciwy / Szewc (Sutor) / Manifestujący; Szewc / Pozwany. Występuje w księdze w latach 1667 (Manifestujący, Pozwany) na skanach #29, #37."
+  },
+  {
+    "lp": 48,
+    "nazwisko": "Grot",
+    "imie": "Franciszek Antoni",
+    "miejsce": "Kraśnik",
+    "funkcja": "Szlachetny i Wielebny Ksiądz / Notariusz apostolski i pisarz miejski",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      30,
+      31,
+      32,
+      47,
+      48
+    ],
+    "skany_roboczo": "#30, #31, #32, #47, #48",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 5,
+    "wystapienia": [
+      {
+        "skan": 30,
+        "rok": "1667",
+        "zapis_oryginalny": "Franciszek Antoni Grot",
+        "rola": "Protestujący (Pisarz)",
+        "kwota_ctx": "Uroczysta protestacja przeciwko wszystkim Żydom kraśnickim (10 VI 1667)"
+      },
+      {
+        "skan": 31,
+        "rok": "1667",
+        "zapis_oryginalny": "Franciszek Antoni Grot",
+        "rola": "Protestujący (Pisarz)",
+        "kwota_ctx": "Zarzuty przeciwko Żydom kraśnickim o oszczerstwa i tumulty"
+      },
+      {
+        "skan": 32,
+        "rok": "1667",
+        "zapis_oryginalny": "Franciszek Antoni Grot",
+        "rola": "Protestujący (Pisarz)",
+        "kwota_ctx": "Wpisanie protestacji za zgodą całego magistratu"
+      },
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Franciszek Antoni Grot",
+        "rola": "Manifestujący",
+        "kwota_ctx": "Manifestacja przeciw Żydom kraśnickim o przetrzymywanie zastawów (12 VII 1667)"
+      },
+      {
+        "skan": 48,
+        "rok": "1667",
+        "zapis_oryginalny": "Franciszek Antoni Grot",
+        "rola": "Manifestujący",
+        "kwota_ctx": "Manifestacja o zastaw spódnicy i szuby na 8 i 70 złp (12 VII 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Franciszek Antoni Grot (Kraśnik) — Szlachetny i Wielebny Ksiądz / Notariusz apostolski i pisarz miejski. Występuje w księdze w latach 1667 (Protestujący (Pisarz), Manifestujący) na skanach #30, #31, #32, #47, #48."
+  },
+  {
+    "lp": 49,
+    "nazwisko": "Balusik",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszczanin / Poręczyciel",
+    "wariant_nazwiska": "Batusik",
+    "skany_list": [
+      35
+    ],
+    "skany_roboczo": "#35",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 35,
+        "rok": "1667",
+        "zapis_oryginalny": "Sebastian Balusik",
+        "rola": "Poręczyciel",
+        "kwota_ctx": "Poręczenie za Michała Dubika (15 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Balusik (Kraśnik) — Mieszczanin / Poręczyciel. Występuje w księdze w latach 1667 (Poręczyciel) na skanach #35."
+  },
+  {
+    "lp": 50,
+    "nazwisko": "Wiaszek",
+    "imie": "Szymon",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszczanin / Poręczyciel",
+    "wariant_nazwiska": "Wiązkowic [?]",
+    "skany_list": [
+      35
+    ],
+    "skany_roboczo": "#35",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 35,
+        "rok": "1667",
+        "zapis_oryginalny": "Szymon Wiaszek",
+        "rola": "Poręczyciel",
+        "kwota_ctx": "Poręczenie za Michała Dubika (15 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Wiaszek (Kraśnik) — Mieszczanin / Poręczyciel. Występuje w księdze w latach 1667 (Poręczyciel) na skanach #35."
+  },
+  {
+    "lp": 51,
+    "nazwisko": "Nogaj",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszczanin / Poręczyciel",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      35
+    ],
+    "skany_roboczo": "#35",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 35,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Nogaj",
+        "rola": "Poręczyciel",
+        "kwota_ctx": "Poręczenie za Michała Dubika (15 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Nogaj (Kraśnik) — Mieszczanin / Poręczyciel. Występuje w księdze w latach 1667 (Poręczyciel) na skanach #35."
+  },
+  {
+    "lp": 52,
+    "nazwisko": "Pionik",
+    "imie": "Matyjasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany",
+    "wariant_nazwiska": "Peonik [?]",
+    "skany_list": [
+      37
+    ],
+    "skany_roboczo": "#37",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 37,
+        "rok": "1667",
+        "zapis_oryginalny": "Matyjasz Pionik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z I. Łobodką o 70 gr za skóry"
+      }
+    ],
+    "notatka_biograficzna": "Matyjasz Pionik (Kraśnik) — Pozwany. Występuje w księdze w latach 1667 (Pozwany) na skanach #37."
+  },
+  {
+    "lp": 53,
+    "nazwisko": "Dużyło",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Opatrzny / Sługa urzędu (Famulus) / Świadek; Sługa urzędu / Relator",
+    "wariant_nazwiska": "Ruczyło [?]",
+    "skany_list": [
+      37,
+      46
+    ],
+    "skany_roboczo": "#37, #46",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 37,
+        "rok": "1667",
+        "zapis_oryginalny": "Jakub Dużyło",
+        "rola": "Świadek (Sługa urzędu)",
+        "kwota_ctx": "Wskazany jako świadek w sprawie Łobodki z Pionikiem"
+      },
+      {
+        "skan": 46,
+        "rok": "1667",
+        "zapis_oryginalny": "Jakub Dużyło",
+        "rola": "Urzędnik (Woźny)",
+        "kwota_ctx": "Relacja z pozwania Michała Dubika"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Dużyło (Kraśnik) — Opatrzny / Sługa urzędu (Famulus) / Świadek; Sługa urzędu / Relator. Występuje w księdze w latach 1667 (Świadek (Sługa urzędu), Urzędnik (Woźny)) na skanach #37, #46."
+  },
+  {
+    "lp": 54,
+    "nazwisko": "Onaszkowic",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Rajca rezydent / Pozwany w proteście",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      38,
+      39
+    ],
+    "skany_roboczo": "#38, #39",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 38,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Onaszkowic",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Przedmiot protestacji wójta Ubalda Janaszkowica (20 VI 1667)"
+      },
+      {
+        "skan": 39,
+        "rok": "1667",
+        "zapis_oryginalny": "Grzegorz Onaszkowic",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Dokończenie protestacji wójta"
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Onaszkowic (Kraśnik) — Rajca rezydent / Pozwany w proteście. Występuje w księdze w latach 1667 (Pozwany w proteście) na skanach #38, #39."
+  },
+  {
+    "lp": 55,
+    "nazwisko": "Janaszkowicowa",
+    "imie": "[Pani Wójtowa]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Małżonka wójta Ubalda",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      40,
+      42
+    ],
+    "skany_roboczo": "#40, #42",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 40,
+        "rok": "1667",
+        "zapis_oryginalny": "Janaszkowicowa",
+        "rola": "Świadek / Interweniująca",
+        "kwota_ctx": "Odratowanie pobitego M. Sitarskiego przed kamienicą wójta"
+      },
+      {
+        "skan": 42,
+        "rok": "1667",
+        "zapis_oryginalny": "Janaszkowicowa",
+        "rola": "Interweniująca",
+        "kwota_ctx": "Obrona pobitego Walentego Sitarskiego"
+      }
+    ],
+    "notatka_biograficzna": "[Pani Wójtowa] Janaszkowicowa (Kraśnik) — Małżonka wójta Ubalda. Występuje w księdze w latach 1667 (Świadek / Interweniująca, Interweniująca) na skanach #40, #42."
+  },
+  {
+    "lp": 56,
+    "nazwisko": "Sitarska",
+    "imie": "Regina",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwa / Małżonka Marcina / Poszkodowana",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      40,
+      41
+    ],
+    "skany_roboczo": "#40, #41",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 40,
+        "rok": "1667",
+        "zapis_oryginalny": "Regina Sitarska",
+        "rola": "Obdukowana",
+        "kwota_ctx": "Obdukcja ran ręki i palców zadanych kijem dębowym przez wójta (20 VI 1667)"
+      },
+      {
+        "skan": 41,
+        "rok": "1667",
+        "zapis_oryginalny": "Regina Sitarska",
+        "rola": "Obdukowana",
+        "kwota_ctx": "Dokończenie obdukcji ran po pobiciu przez wójta (20 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Regina Sitarska (Kraśnik) — Uczciwa / Małżonka Marcina / Poszkodowana. Występuje w księdze w latach 1667 (Obdukowana) na skanach #40, #41."
+  },
+  {
+    "lp": 57,
+    "nazwisko": "Sitarski",
+    "imie": "Walenty",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Poszkodowany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      41,
+      42
+    ],
+    "skany_roboczo": "#41, #42",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 41,
+        "rok": "1667",
+        "zapis_oryginalny": "Walenty Sitarski",
+        "rola": "Obdukowany",
+        "kwota_ctx": "Obdukcja stłuczonej lewej ręki i pleców w komorze domu M. Sitarskiego (20 VI 1667)"
+      },
+      {
+        "skan": 42,
+        "rok": "1667",
+        "zapis_oryginalny": "Walenty Sitarski",
+        "rola": "Obdukowany",
+        "kwota_ctx": "Zeznanie o pobiciu przez wójta przed domkiem Paczanowskiego"
+      }
+    ],
+    "notatka_biograficzna": "Walenty Sitarski (Kraśnik) — Uczciwy / Poszkodowany. Występuje w księdze w latach 1667 (Obdukowany) na skanach #41, #42."
+  },
+  {
+    "lp": 58,
+    "nazwisko": "Szafrankowicz",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Rajca / Pozwany w proteście",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      42,
+      43
+    ],
+    "skany_roboczo": "#42, #43",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 42,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Szafrankowicz",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Przedmiot protestacji wójta Ubalda Janaszkowica (25 VI 1667)"
+      },
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Szafrankowicz",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Protestacja wójta przeciw niemu i synom"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Szafrankowicz (Kraśnik) — Sławetny / Rajca / Pozwany w proteście. Występuje w księdze w latach 1667 (Pozwany w proteście) na skanach #42, #43."
+  },
+  {
+    "lp": 59,
+    "nazwisko": "Kołodziejczyk",
+    "imie": "Błażej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik kraśnicki",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      43
+    ],
+    "skany_roboczo": "#43",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Błażej Kołodziejczyk",
+        "rola": "Sędzia (Ławnik)",
+        "kwota_ctx": "Zasiadanie w sądzie złożonym (25 VI 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Błażej Kołodziejczyk (Kraśnik) — Ławnik kraśnicki. Występuje w księdze w latach 1667 (Sędzia (Ławnik)) na skanach #43."
+  },
+  {
+    "lp": 60,
+    "nazwisko": "Szafrankowicz",
+    "imie": "Stefan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Szlachetny (Ingenuus) / Syn Wojciecha; Oskarżony",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      43,
+      44
+    ],
+    "skany_roboczo": "#43, #44",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Stefan Szafrankowicz",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Poszukiwanie wójta na błoniu przez Stefana Szafrankowicza"
+      },
+      {
+        "skan": 44,
+        "rok": "1667",
+        "zapis_oryginalny": "Stefan Szafrankowicz",
+        "rola": "Wzmiankowany",
+        "kwota_ctx": "Szukanie wójta z przypasaną szablą"
+      }
+    ],
+    "notatka_biograficzna": "Stefan Szafrankowicz (Kraśnik) — Szlachetny (Ingenuus) / Syn Wojciecha; Oskarżony. Występuje w księdze w latach 1667 (Pozwany w proteście, Wzmiankowany) na skanach #43, #44."
+  },
+  {
+    "lp": 61,
+    "nazwisko": "Szafrankowicz",
+    "imie": "Baltazar",
+    "miejsce": "Kraśnik",
+    "funkcja": "Szlachetny (Ingenuus) / Syn Wojciecha",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      43
+    ],
+    "skany_roboczo": "#43",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Baltazar Szafrankowicz",
+        "rola": "Pozwany w proteście",
+        "kwota_ctx": "Współpozwany w protestacji wójta"
+      }
+    ],
+    "notatka_biograficzna": "Baltazar Szafrankowicz (Kraśnik) — Szlachetny (Ingenuus) / Syn Wojciecha. Występuje w księdze w latach 1667 (Pozwany w proteście) na skanach #43."
+  },
+  {
+    "lp": 62,
+    "nazwisko": "Łaciński",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Młynarz (Molitor) / Świadek; Młynarz / Świadek",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      43,
+      44
+    ],
+    "skany_roboczo": "#43, #44",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 43,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Łaciński",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie pod przysięgą o spotkaniu Stefana Szafrankowicza przy młynie (25 VI 1667)"
+      },
+      {
+        "skan": 44,
+        "rok": "1667",
+        "zapis_oryginalny": "Wojciech Łaciński",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o biegu Stefana Szafrankowicza z szablą za wójtem"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Łaciński (Kraśnik) — Uczciwy / Młynarz (Molitor) / Świadek; Młynarz / Świadek. Występuje w księdze w latach 1667 (Świadek) na skanach #43, #44."
+  },
+  {
+    "lp": 63,
+    "nazwisko": "Starzyński",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny / Dawny rajca / Taksator",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      47,
+      49
+    ],
+    "skany_roboczo": "#47, #49",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Starzyński",
+        "rola": "Deputat (Wizja)",
+        "kwota_ctx": "Wyznaczony do wizji domu Paczków"
+      },
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Starzyński",
+        "rola": "Taksator (Wizja)",
+        "kwota_ctx": "Relacja z wizji zniszczonego przez żołnierzy i Szwedów domu Paczków (12 VII 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Starzyński (Kraśnik) — Sławetny / Dawny rajca / Taksator. Występuje w księdze w latach 1667 (Deputat (Wizja), Taksator (Wizja)) na skanach #47, #49."
+  },
+  {
+    "lp": 64,
+    "nazwisko": "Łuczek",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik / Taksator",
+    "wariant_nazwiska": "Łuczyk [?]",
+    "skany_list": [
+      47,
+      49
+    ],
+    "skany_roboczo": "#47, #49",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Łuczek",
+        "rola": "Deputat (Wizja)",
+        "kwota_ctx": "Wyznaczony do wizji domu Paczków"
+      },
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Marcin Łuczek",
+        "rola": "Taksator (Wizja)",
+        "kwota_ctx": "Wycena pustki po zm. Paczkach na 12 złp"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Łuczek (Kraśnik) — Ławnik / Taksator. Występuje w księdze w latach 1667 (Deputat (Wizja), Taksator (Wizja)) na skanach #47, #49."
+  },
+  {
+    "lp": 65,
+    "nazwisko": "Marek",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żyd / Wierzyciel zastawny",
+    "wariant_nazwiska": "Miarowicz [?], Mianowicz [?]",
+    "skany_list": [
+      47
+    ],
+    "skany_roboczo": "#47",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 47,
+        "rok": "1667",
+        "zapis_oryginalny": "Marek",
+        "rola": "Pozwany w manifeście",
+        "kwota_ctx": "Zatrzymanie kilimu tureckiego w zastawie"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Marek (Kraśnik) — Żyd / Wierzyciel zastawny. Występuje w księdze w latach 1667 (Pozwany w manifeście) na skanach #47."
+  },
+  {
+    "lp": 66,
+    "nazwisko": "Jakub",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żyd / Wierzyciel zastawny",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      48
+    ],
+    "skany_roboczo": "#48",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 48,
+        "rok": "1667",
+        "zapis_oryginalny": "Jakub",
+        "rola": "Pozwany w manifeście",
+        "kwota_ctx": "Przetrzymywanie zastawionych rzeczy ks. Grota"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Jakub (Kraśnik) — Żyd / Wierzyciel zastawny. Występuje w księdze w latach 1667 (Pozwany w manifeście) na skanach #48."
+  },
+  {
+    "lp": 67,
+    "nazwisko": "Solecki",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwy / Mularz / Nabywca; Uczciwy / Mularz / Dłużnik",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      49,
+      50
+    ],
+    "skany_roboczo": "#49, #50",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Jan Solecki",
+        "rola": "Nabywca",
+        "kwota_ctx": "Kupno pustek po zm. Paczkach za 12 złp (12 VII 1667)"
+      },
+      {
+        "skan": 50,
+        "rok": "1667",
+        "zapis_oryginalny": "Jan Solecki",
+        "rola": "Dłużnik (Nabywca)",
+        "kwota_ctx": "Zeznanie długu 12 złp dla opiekuna M. Pansy i sukcesorów Paczków (12 VII 1667)"
+      }
+    ],
+    "notatka_biograficzna": "Jan Solecki (Kraśnik) — Uczciwy / Mularz / Nabywca; Uczciwy / Mularz / Dłużnik. Występuje w księdze w latach 1667 (Nabywca, Dłużnik (Nabywca)) na skanach #49, #50."
+  },
+  {
+    "lp": 68,
+    "nazwisko": "Paczek",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Zmarły",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      49,
+      50
+    ],
+    "skany_roboczo": "#49, #50",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 49,
+        "rok": "1667",
+        "zapis_oryginalny": "Wawrzyniec Paczek",
+        "rola": "Zmarły",
+        "kwota_ctx": "Wzmiankowany jako zmarły właściciel spustoszałego domu"
+      },
+      {
+        "skan": 50,
+        "rok": "1667",
+        "zapis_oryginalny": "Wawrzyniec Paczek",
+        "rola": "Zmarły",
+        "kwota_ctx": "Wzmiankowany jako zmarły ojciec sierot"
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Paczek (Kraśnik) — Zmarły. Występuje w księdze w latach 1667 (Zmarły) na skanach #49, #50."
+  },
+  {
+    "lp": 69,
+    "nazwisko": "Solecka",
+    "imie": "Zofia",
+    "miejsce": "Kraśnik",
+    "funkcja": "Uczciwa / Małżonka Jana / Dłużniczka",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      50
+    ],
+    "skany_roboczo": "#50",
+    "min_rok": 1667,
+    "zakres_lat": "1667",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 50,
+        "rok": "1667",
+        "zapis_oryginalny": "Zofia Solecka",
+        "rola": "Dłużniczka",
+        "kwota_ctx": "Wspólne zeznanie długu 12 złp z mężem Janem Soleckim"
+      }
+    ],
+    "notatka_biograficzna": "Zofia Solecka (Kraśnik) — Uczciwa / Małżonka Jana / Dłużniczka. Występuje w księdze w latach 1667 (Dłużniczka) na skanach #50."
+  }
+]
