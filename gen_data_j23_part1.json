@@ -1,0 +1,2868 @@
+[
+  {
+    "lp": 1,
+    "nazwisko": "Górecki",
+    "imie": "Stefan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód w sprawie o ogród",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5
+    ],
+    "skany_roboczo": "#5",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Stephanus Gorecki",
+        "rola": "Powód",
+        "kwota_ctx": "Spór o ogród z Szymonem Brzęczkiewicem"
+      }
+    ],
+    "notatka_biograficzna": "Stefan Górecki (Kraśnik) — Powód w sprawie o ogród. Występuje w księdze w latach 1682 (Powód) na skanach #5."
+  },
+  {
+    "lp": 2,
+    "nazwisko": "Brzęczkiewic",
+    "imie": "Szymon",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany (alias Bednarz)",
+    "wariant_nazwiska": "Bednarz",
+    "skany_list": [
+      5
+    ],
+    "skany_roboczo": "#5",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Simon Brzęczkiewic alias Bednarz",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór o ogród i płot"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Brzęczkiewic (Kraśnik) — Pozwany (alias Bednarz). Występuje w księdze w latach 1682 (Pozwany) na skanach #5."
+  },
+  {
+    "lp": 3,
+    "nazwisko": "Balusiewic",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5,
+      12
+    ],
+    "skany_roboczo": "#5, #12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Balusiewic",
+        "rola": "Powód",
+        "kwota_ctx": "Spór o zamek (1 złp) i role w Łanie"
+      },
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Balusiewic",
+        "rola": "Protestujący",
+        "kwota_ctx": "Skarga przeciwko Rząckiemu i Plewnikowi"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Balusiewic (Kraśnik) — Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie. Występuje w księdze w latach 1682 (Powód, Protestujący) na skanach #5, #12."
+  },
+  {
+    "lp": 4,
+    "nazwisko": "Rzączkowski",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany / Powód w sprawach sądowych / Powód przeciwko Wawrzyńcowi Filipkowi",
+    "wariant_nazwiska": "Rządkowic [Rzączkowic?]",
+    "skany_list": [
+      5,
+      7,
+      9
+    ],
+    "skany_roboczo": "#5, #7, #9",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Rządkowic",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór o zamek za 1 złp"
+      },
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Rzączkowski",
+        "rola": "Powód",
+        "kwota_ctx": "Dylacja na świadków"
+      },
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Rzączkowski",
+        "rola": "Powód",
+        "kwota_ctx": "Dekret w sprawie o groch"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Rzączkowski (Kraśnik) — Pozwany / Powód w sprawach sądowych / Powód przeciwko Wawrzyńcowi Filipkowi. Występuje w księdze w latach 1682 (Pozwany, Powód) na skanach #5, #7, #9."
+  },
+  {
+    "lp": 5,
+    "nazwisko": "Łożyński",
+    "imie": "Kazimierz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany w sprawie o role w Łanie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5
+    ],
+    "skany_roboczo": "#5",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Casimirus Łożyński",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór o role w Łanie"
+      }
+    ],
+    "notatka_biograficzna": "Kazimierz Łożyński (Kraśnik) — Pozwany w sprawie o role w Łanie. Występuje w księdze w latach 1682 (Pozwany) na skanach #5."
+  },
+  {
+    "lp": 6,
+    "nazwisko": "Dulski",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód w sprawie o kradzież",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5
+    ],
+    "skany_roboczo": "#5",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Martinus Dulski",
+        "rola": "Powód",
+        "kwota_ctx": "Sprawa przeciwko Maciejowi Pionikowi"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Dulski (Kraśnik) — Powód w sprawie o kradzież. Występuje w księdze w latach 1682 (Powód) na skanach #5."
+  },
+  {
+    "lp": 7,
+    "nazwisko": "Pionik",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany / Strona w sporach",
+    "wariant_nazwiska": "Pienik [?]",
+    "skany_list": [
+      5,
+      17
+    ],
+    "skany_roboczo": "#5, #17",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Mathias Pionik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa o kradzież"
+      },
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Mathias Pionik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa z 3 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Maciej Pionik (Kraśnik) — Pozwany / Strona w sporach. Występuje w księdze w latach 1682 (Pozwany) na skanach #5, #17."
+  },
+  {
+    "lp": 8,
+    "nazwisko": "Kowaczek",
+    "imie": "Benedykt",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszczanin, protestujący przeciwko Kominkowicom / Powód",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5,
+      6,
+      7,
+      10,
+      11
+    ],
+    "skany_roboczo": "#5, #6, #7, #10, #11",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 5,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1682",
+        "zapis_oryginalny": "Benedictus Kowaczek",
+        "rola": "Protestujący / Powód",
+        "kwota_ctx": "Protestacja o znieważenie słowne na rynku"
+      },
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Benedictus Kowaczek",
+        "rola": "Powód",
+        "kwota_ctx": "Kontynuacja protestacji"
+      },
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Benedictus Kowaczek",
+        "rola": "Powód",
+        "kwota_ctx": "Dylacja do poniedziałku"
+      },
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Benedictus Kowaczek",
+        "rola": "Powód",
+        "kwota_ctx": "Wygrany dekret o pobicie"
+      },
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Benedictus Kowaczek",
+        "rola": "Powód",
+        "kwota_ctx": "Dekret ostateczny"
+      }
+    ],
+    "notatka_biograficzna": "Benedykt Kowaczek (Kraśnik) — Mieszczanin, protestujący przeciwko Kominkowicom / Powód. Występuje w księdze w latach 1682 (Protestujący / Powód, Powód) na skanach #5, #6, #7, #10, #11."
+  },
+  {
+    "lp": 9,
+    "nazwisko": "Pasierb",
+    "imie": "Szymon",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pasierb Kominkowiczów, pozwany / Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      7,
+      10,
+      11
+    ],
+    "skany_roboczo": "#6, #7, #10, #11",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Simon Pasierb",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa przeciwko Benedyktowi Kowaczkowi"
+      },
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Simon Pasierb",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dylacja do poniedziałku"
+      },
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Simon Pasierb",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja i dekret"
+      },
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Simon Pasierb",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dekret ostateczny"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Pasierb (Kraśnik) — Pasierb Kominkowiczów, pozwany / Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę. Występuje w księdze w latach 1682 (Pozwany) na skanach #6, #7, #10, #11."
+  },
+  {
+    "lp": 10,
+    "nazwisko": "Gryzowa",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powódka w sprawie o pobicie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Anna Gryzowa",
+        "rola": "Powódka",
+        "kwota_ctx": "Spór z Zuzanną Pankową"
+      }
+    ],
+    "notatka_biograficzna": "Anna Gryzowa (Kraśnik) — Powódka w sprawie o pobicie. Występuje w księdze w latach 1682 (Powódka) na skanach #6."
+  },
+  {
+    "lp": 11,
+    "nazwisko": "Pankowa",
+    "imie": "Zuzanna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwana o pobicie i wyzwiska / Pozwana o zniesławienie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      25
+    ],
+    "skany_roboczo": "#6, #25",
+    "min_rok": 1682,
+    "zakres_lat": "1682–1684",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Zuzanna Pankowa",
+        "rola": "Pozwana",
+        "kwota_ctx": "Spór z Anną Gryzową"
+      },
+      {
+        "skan": 25,
+        "rok": "1684",
+        "zapis_oryginalny": "Zuzanna Pankowa",
+        "rola": "Pozwana",
+        "kwota_ctx": "Protestacja Krystyny Ćwikliny"
+      }
+    ],
+    "notatka_biograficzna": "Zuzanna Pankowa (Kraśnik) — Pozwana o pobicie i wyzwiska / Pozwana o zniesławienie. Występuje w księdze w latach 1682–1684 (Pozwana) na skanach #6, #25."
+  },
+  {
+    "lp": 12,
+    "nazwisko": "Ablak",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żyd, powód o pobicie nad Suchynią",
+    "wariant_nazwiska": "Ablach [?]",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Infidus Judaeus Ablak",
+        "rola": "Powód",
+        "kwota_ctx": "Pobicie nad groblą w Suchyni"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Ablak (Kraśnik) — Żyd, powód o pobicie nad Suchynią. Występuje w księdze w latach 1682 (Powód) na skanach #6."
+  },
+  {
+    "lp": 13,
+    "nazwisko": "Kwiecień",
+    "imie": "Kasper",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o pobicie Żyda Ablaka",
+    "wariant_nazwiska": "Kwietek [?]",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Casparus Kwiecień",
+        "rola": "Pozwany",
+        "kwota_ctx": "Skazany na nawiązkę dla Ablaka"
+      }
+    ],
+    "notatka_biograficzna": "Kasper Kwiecień (Kraśnik) — Pozwany o pobicie Żyda Ablaka. Występuje w księdze w latach 1682 (Pozwany) na skanach #6."
+  },
+  {
+    "lp": 14,
+    "nazwisko": "Mazurowski",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Ablaka",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6
+    ],
+    "skany_roboczo": "#6",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Mazurowski",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o pobiciu na grobli nad Suchynią"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Mazurowski (Kraśnik) — Świadek w sprawie Ablaka. Występuje w księdze w latach 1682 (Świadek) na skanach #6."
+  },
+  {
+    "lp": 15,
+    "nazwisko": "Filipek",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany w sporze o szkody w grochu",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7,
+      9
+    ],
+    "skany_roboczo": "#7, #9",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Laurentius Philipek",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dylacja na świadków"
+      },
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Laurentius Philipek",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dekret w sprawie o groch"
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Filipek (Kraśnik) — Pozwany w sporze o szkody w grochu. Występuje w księdze w latach 1682 (Pozwany) na skanach #7, #9."
+  },
+  {
+    "lp": 16,
+    "nazwisko": "Kominkowic",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7,
+      10,
+      11
+    ],
+    "skany_roboczo": "#7, #10, #11",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Kominkowic",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dylacja do poniedziałku"
+      },
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Kominkowic",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja i dekret"
+      },
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Kominkowic",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dekret ostateczny"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Kominkowic (Kraśnik) — Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę. Występuje w księdze w latach 1682 (Pozwany) na skanach #7, #10, #11."
+  },
+  {
+    "lp": 17,
+    "nazwisko": "Piasecki",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód o pobicie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7,
+      25
+    ],
+    "skany_roboczo": "#7, #25",
+    "min_rok": 1682,
+    "zakres_lat": "1682–1684",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Piasecki",
+        "rola": "Powód",
+        "kwota_ctx": "Skarga na Jakuba Liska"
+      },
+      {
+        "skan": 25,
+        "rok": "1684",
+        "zapis_oryginalny": "Albertus Piasecki",
+        "rola": "Powód",
+        "kwota_ctx": "Zeznania w sprawie przeciwko Laskowi"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Piasecki (Kraśnik) — Powód o pobicie. Występuje w księdze w latach 1682–1684 (Powód) na skanach #7, #25."
+  },
+  {
+    "lp": 18,
+    "nazwisko": "Lisek",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany (skazany zaocznie na wieżę)",
+    "wariant_nazwiska": "Lasek [?]",
+    "skany_list": [
+      7,
+      25
+    ],
+    "skany_roboczo": "#7, #25",
+    "min_rok": 1682,
+    "zakres_lat": "1682–1684",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Lisek",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja i nakaz nawiązki"
+      },
+      {
+        "skan": 25,
+        "rok": "1684",
+        "zapis_oryginalny": "Jacobus Lasek",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa z Piaseckim"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Lisek (Kraśnik) — Pozwany (skazany zaocznie na wieżę). Występuje w księdze w latach 1682–1684 (Pozwany) na skanach #7, #25."
+  },
+  {
+    "lp": 19,
+    "nazwisko": "Wardęcki",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Protestujący z żoną przeciwko Jajczykom / Powód",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      8,
+      9,
+      18,
+      19
+    ],
+    "skany_roboczo": "#8, #9, #18, #19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Wardęcki",
+        "rola": "Protestujący",
+        "kwota_ctx": "Pobicie dziecka i obdukcja ran"
+      },
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Wardęcki",
+        "rola": "Powód",
+        "kwota_ctx": "Sprawa z Jajczykową"
+      },
+      {
+        "skan": 18,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Wardęcki",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Tomaszem Koczanowskim"
+      },
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Wardęcki",
+        "rola": "Powód",
+        "kwota_ctx": "Nakaz zgody z Jajczykiem"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Wardęcki (Kraśnik) — Protestujący z żoną przeciwko Jajczykom / Powód. Występuje w księdze w latach 1682 (Protestujący, Powód) na skanach #8, #9, #18, #19."
+  },
+  {
+    "lp": 20,
+    "nazwisko": "Jajczyk",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mąż Anny Jajczykowej / Mąż pozwanej / Pozwany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      8,
+      9,
+      19
+    ],
+    "skany_roboczo": "#8, #9, #19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Jayczyk",
+        "rola": "Strona",
+        "kwota_ctx": "Spór sąsiedzki z Wardęckimi"
+      },
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Jayczyk",
+        "rola": "Strona",
+        "kwota_ctx": "Sprawa z Wardęckim"
+      },
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Jayczyk",
+        "rola": "Pozwany",
+        "kwota_ctx": "Nakaz zgody z Wardęckim"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Jajczyk (Kraśnik) — Mąż Anny Jajczykowej / Mąż pozwanej / Pozwany. Występuje w księdze w latach 1682 (Strona, Pozwany) na skanach #8, #9, #19."
+  },
+  {
+    "lp": 21,
+    "nazwisko": "Jajczykowa",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Sebastiana, kontraprotestująca",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      8
+    ],
+    "skany_roboczo": "#8",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Anna Jayczykowa",
+        "rola": "Kontraprotestująca",
+        "kwota_ctx": "Obdukcja ran w sporze z Wardęckimi"
+      }
+    ],
+    "notatka_biograficzna": "Anna Jajczykowa (Kraśnik) — Żona Sebastiana, kontraprotestująca. Występuje w księdze w latach 1682 (Kontraprotestująca) na skanach #8."
+  },
+  {
+    "lp": 22,
+    "nazwisko": "Jasiewicz",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek przysięgły kraśnicki",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      8
+    ],
+    "skany_roboczo": "#8",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Jasiewicz",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie w sporze Wardęckich i Jajczyków"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Jasiewicz (Kraśnik) — Świadek przysięgły kraśnicki. Występuje w księdze w latach 1682 (Świadek) na skanach #8."
+  },
+  {
+    "lp": 23,
+    "nazwisko": "Maraszek",
+    "imie": "Augustyn",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód w sprawie o krowy i pomówienie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      8,
+      9,
+      15
+    ],
+    "skany_roboczo": "#8, #9, #15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Augustinus Maraszek",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Pawłem Dziubą"
+      },
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Augustinus Maraszek",
+        "rola": "Powód",
+        "kwota_ctx": "Zeznanie Jakuba Młynarskiego"
+      },
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Augustinus Maraszek",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Kurzelową"
+      }
+    ],
+    "notatka_biograficzna": "Augustyn Maraszek (Kraśnik) — Powód w sprawie o krowy i pomówienie. Występuje w księdze w latach 1682 (Powód) na skanach #8, #9, #15."
+  },
+  {
+    "lp": 24,
+    "nazwisko": "Babiński",
+    "imie": "Frączek",
+    "miejsce": "Wyżnica",
+    "funkcja": "Jałmużnik ze wsi Wyżnicy, świadek",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      8
+    ],
+    "skany_roboczo": "#8",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Frączek Babiński",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o zwadzie o krowy"
+      }
+    ],
+    "notatka_biograficzna": "Frączek Babiński (Wyżnica) — Jałmużnik ze wsi Wyżnicy, świadek. Występuje w księdze w latach 1682 (Świadek) na skanach #8."
+  },
+  {
+    "lp": 25,
+    "nazwisko": "Dziuba",
+    "imie": "Paweł",
+    "miejsce": "Kraśnik / Wyżnica",
+    "funkcja": "Pozwany w sprawie o krowy",
+    "wariant_nazwiska": "Dziuba [?]",
+    "skany_list": [
+      8
+    ],
+    "skany_roboczo": "#8",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1682",
+        "zapis_oryginalny": "Paweł Dziuba [?]",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z Augustynem Maraszkiem"
+      }
+    ],
+    "notatka_biograficzna": "Paweł Dziuba (Kraśnik / Wyżnica) — Pozwany w sprawie o krowy. Występuje w księdze w latach 1682 (Pozwany) na skanach #8."
+  },
+  {
+    "lp": 26,
+    "nazwisko": "Młynarski",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Maraszka",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      9,
+      25
+    ],
+    "skany_roboczo": "#9, #25",
+    "min_rok": 1682,
+    "zakres_lat": "1682–1684",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Jakub Młynarski",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o pomówieniu o czary"
+      },
+      {
+        "skan": 25,
+        "rok": "1684",
+        "zapis_oryginalny": "Jakub Młynarski",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie w sprawie Piaseckiego"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Młynarski (Kraśnik) — Świadek w sprawie Maraszka. Występuje w księdze w latach 1682–1684 (Świadek) na skanach #9, #25."
+  },
+  {
+    "lp": 27,
+    "nazwisko": "Biegaj",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Filipka",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      9
+    ],
+    "skany_roboczo": "#9",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Woyciech Biegay",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o świniach w grochu"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Biegaj (Kraśnik) — Świadek w sprawie Filipka. Występuje w księdze w latach 1682 (Świadek) na skanach #9."
+  },
+  {
+    "lp": 28,
+    "nazwisko": "Grymuza",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek i ławnik kraśnicki (1682) / Delegat sądowy / Ławnik / Ławnik przysięgły (1682)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      9,
+      19,
+      20
+    ],
+    "skany_roboczo": "#9, #19, #20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Grymuza",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie w sprawie Rzączkowskiego"
+      },
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Jan Grymuza",
+        "rola": "Delegat sądowy",
+        "kwota_ctx": "Wizja szkody w ogrodzie Sadzika"
+      },
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Grymuza",
+        "rola": "Ławnik przysięgły",
+        "kwota_ctx": "Skład sądu 5 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Jan Grymuza (Kraśnik) — Świadek i ławnik kraśnicki (1682) / Delegat sądowy / Ławnik / Ławnik przysięgły (1682). Występuje w księdze w latach 1682 (Świadek, Delegat sądowy, Ławnik przysięgły) na skanach #9, #19, #20."
+  },
+  {
+    "lp": 29,
+    "nazwisko": "Komięga",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciwko Wojciechowi Foxowi",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Komięga",
+        "rola": "Powód",
+        "kwota_ctx": "Inkwizycja na grobli"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Komięga (Kraśnik) — Powód przeciwko Wojciechowi Foxowi. Występuje w księdze w latach 1682 (Powód) na skanach #10."
+  },
+  {
+    "lp": 30,
+    "nazwisko": "Fox",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany (Szlachetny / Ingenuus)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Ingenuus Albertus Fox",
+        "rola": "Pozwany",
+        "kwota_ctx": "Inkwizycja na grobli"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Fox (Kraśnik) — Pozwany (Szlachetny / Ingenuus). Występuje w księdze w latach 1682 (Pozwany) na skanach #10."
+  },
+  {
+    "lp": 31,
+    "nazwisko": "Kozaj",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Kowaczka",
+    "wariant_nazwiska": "Kozay [?]",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Kozay",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o zwadzie"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Kozaj (Kraśnik) — Świadek w sprawie Kowaczka. Występuje w księdze w latach 1682 (Świadek) na skanach #10."
+  },
+  {
+    "lp": 32,
+    "nazwisko": "Grudniewicz",
+    "imie": "Bartłomiej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek / Składający relację",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Bartholomaeus Grudniewic",
+        "rola": "Świadek",
+        "kwota_ctx": "Relacja na instancję Balusiewica"
+      }
+    ],
+    "notatka_biograficzna": "Bartłomiej Grudniewicz (Kraśnik) — Świadek / Składający relację. Występuje w księdze w latach 1682 (Świadek) na skanach #10."
+  },
+  {
+    "lp": 33,
+    "nazwisko": "Balusiewic",
+    "imie": "Józef",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód / Zlecający relację",
+    "wariant_nazwiska": "Balusiewic [?]",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1682",
+        "zapis_oryginalny": "Josephus Balusiewic",
+        "rola": "Powód",
+        "kwota_ctx": "Relacja B. Grudniewicza"
+      }
+    ],
+    "notatka_biograficzna": "Józef Balusiewic (Kraśnik) — Powód / Zlecający relację. Występuje w księdze w latach 1682 (Powód) na skanach #10."
+  },
+  {
+    "lp": 34,
+    "nazwisko": "Kuśnierzowa",
+    "imie": "Elżbieta",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wdowa, protestująca przeciwko Żydowi Leybie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Elisabeth Kuśnierzowa",
+        "rola": "Protestująca",
+        "kwota_ctx": "Spór o bezprawne zajęcie placu"
+      }
+    ],
+    "notatka_biograficzna": "Elżbieta Kuśnierzowa (Kraśnik) — Wdowa, protestująca przeciwko Żydowi Leybie. Występuje w księdze w latach 1682 (Protestująca) na skanach #11."
+  },
+  {
+    "lp": 35,
+    "nazwisko": "Leyba",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o zajęcie placu",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Infidus Judaeus Leyba",
+        "rola": "Pozwany",
+        "kwota_ctx": "Protestacja Elżbiety Kuśnierzowej"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Leyba (Kraśnik) — Pozwany o zajęcie placu. Występuje w księdze w latach 1682 (Pozwany) na skanach #11."
+  },
+  {
+    "lp": 36,
+    "nazwisko": "Troyczak",
+    "imie": "Krzysztof",
+    "miejsce": "Kraśnik",
+    "funkcja": "Poszkodowany, składający obdukcję ran / Powód",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11,
+      12,
+      14
+    ],
+    "skany_roboczo": "#11, #12, #14",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Christophorus Troyczak",
+        "rola": "Poszkodowany",
+        "kwota_ctx": "Obdukcja ran zadanych przez Jakuba Plewnika"
+      },
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Christophorus Troyczak",
+        "rola": "Poszkodowany",
+        "kwota_ctx": "Opis ran"
+      },
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Christophorus Troyczak",
+        "rola": "Powód",
+        "kwota_ctx": "Kontumacja Plewnika"
+      }
+    ],
+    "notatka_biograficzna": "Krzysztof Troyczak (Kraśnik) — Poszkodowany, składający obdukcję ran / Powód. Występuje w księdze w latach 1682 (Poszkodowany, Powód) na skanach #11, #12, #14."
+  },
+  {
+    "lp": 37,
+    "nazwisko": "Plewnik",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o pobicie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11,
+      14,
+      20
+    ],
+    "skany_roboczo": "#11, #14, #20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Plewnik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa o pobicie Troyczaka"
+      },
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Plewnik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja"
+      },
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Plewnik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja na instancję Pinchasa"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Plewnik (Kraśnik) — Pozwany o pobicie. Występuje w księdze w latach 1682 (Pozwany) na skanach #11, #14, #20."
+  },
+  {
+    "lp": 38,
+    "nazwisko": "Kowalik",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sługa miejski (mieszczanin) / Sługa urzędu kraśnickiego, świadek",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11,
+      25
+    ],
+    "skany_roboczo": "#11, #25",
+    "min_rok": 1682,
+    "zakres_lat": "1682–1684",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Kowalik",
+        "rola": "Właściciel domu",
+        "kwota_ctx": "Pobicie pod domem Kowalika"
+      },
+      {
+        "skan": 25,
+        "rok": "1684",
+        "zapis_oryginalny": "Jakub Kowalik sługa urzędu",
+        "rola": "Świadek / Sługa urzędu",
+        "kwota_ctx": "Zeznanie w sprawie Piaseckiego"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Kowalik (Kraśnik) — Sługa miejski (mieszczanin) / Sługa urzędu kraśnickiego, świadek. Występuje w księdze w latach 1682–1684 (Właściciel domu, Świadek / Sługa urzędu) na skanach #11, #25."
+  },
+  {
+    "lp": 39,
+    "nazwisko": "Kępa",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód w sprawie o stodołę i drzewo",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12,
+      14,
+      16
+    ],
+    "skany_roboczo": "#12, #14, #16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Mathias Kempa",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Sebastianem Maślarczykiem"
+      },
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Mathias Kempa",
+        "rola": "Powód",
+        "kwota_ctx": "Spory z Dulkową i Maślarczykiem"
+      },
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Mathias Kempa",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Maślarczykiem o 4 złp 15 gr"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Kępa (Kraśnik) — Powód w sprawie o stodołę i drzewo. Występuje w księdze w latach 1682 (Powód) na skanach #12, #14, #16."
+  },
+  {
+    "lp": 40,
+    "nazwisko": "Maślarczyk",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12,
+      14,
+      16
+    ],
+    "skany_roboczo": "#12, #14, #16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Maślarczyk",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z Maciejem Kępą"
+      },
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Maślarczyk",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spory z Lisem i Kępą"
+      },
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Maślarczyk",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór o 4 złp 15 gr"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Maślarczyk (Kraśnik) — Pozwany. Występuje w księdze w latach 1682 (Pozwany) na skanach #12, #14, #16."
+  },
+  {
+    "lp": 41,
+    "nazwisko": "Sender",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód w sprawie o fałszywe srebro",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Infidus Judaeus Sender",
+        "rola": "Powód",
+        "kwota_ctx": "Pozew przeciwko Janowi Cieśli"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Sender (Kraśnik) — Powód w sprawie o fałszywe srebro. Występuje w księdze w latach 1682 (Powód) na skanach #12."
+  },
+  {
+    "lp": 42,
+    "nazwisko": "Cieśla",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o sfałszowane srebro",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Lignifaber",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór z Żydem Senderem"
+      }
+    ],
+    "notatka_biograficzna": "Jan Cieśla (Kraśnik) — Pozwany o sfałszowane srebro. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."
+  },
+  {
+    "lp": 43,
+    "nazwisko": "Kamiński",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Protestujący przeciwko Różkowi",
+    "wariant_nazwiska": "Kamiński [?]",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Kamiński [?]",
+        "rola": "Protestujący",
+        "kwota_ctx": "Zajście w niedzielę"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Kamiński (Kraśnik) — Protestujący przeciwko Różkowi. Występuje w księdze w latach 1682 (Protestujący) na skanach #12."
+  },
+  {
+    "lp": 44,
+    "nazwisko": "Różek",
+    "imie": "[Mieszczanin]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o szukanie zwady",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Różek",
+        "rola": "Pozwany",
+        "kwota_ctx": "Protestacja W. Kamińskiego"
+      }
+    ],
+    "notatka_biograficzna": "[Mieszczanin] Różek (Kraśnik) — Pozwany o szukanie zwady. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."
+  },
+  {
+    "lp": 45,
+    "nazwisko": "Rzącki",
+    "imie": "Paweł",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o napaść na pogrzebie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Paulus Rzącki",
+        "rola": "Pozwany",
+        "kwota_ctx": "Protestacja Balusiewica"
+      }
+    ],
+    "notatka_biograficzna": "Paweł Rzącki (Kraśnik) — Pozwany o napaść na pogrzebie. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."
+  },
+  {
+    "lp": 46,
+    "nazwisko": "Plewnik",
+    "imie": "Kazimierz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o napaść na pogrzebie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Casimirus Plewnik",
+        "rola": "Pozwany",
+        "kwota_ctx": "Protestacja Balusiewica"
+      }
+    ],
+    "notatka_biograficzna": "Kazimierz Plewnik (Kraśnik) — Pozwany o napaść na pogrzebie. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."
+  },
+  {
+    "lp": 47,
+    "nazwisko": "Mosiek Cyrulik",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Cyrulik (chirurgus), manifestujący",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1682",
+        "zapis_oryginalny": "Infidus Judaeus Mosiek Chirurgus",
+        "rola": "Manifestujący",
+        "kwota_ctx": "Manifestacja o pobicie furmana"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Mosiek Cyrulik (Kraśnik) — Cyrulik (chirurgus), manifestujący. Występuje w księdze w latach 1682 (Manifestujący) na skanach #12."
+  },
+  {
+    "lp": 48,
+    "nazwisko": "Janaszkowic",
+    "imie": "Ubald",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wójt i sędzia przysięgły kraśnicki (1682) / Wójt kraśnicki",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13,
+      15,
+      19,
+      20
+    ],
+    "skany_roboczo": "#13, #15, #19, #20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1682",
+        "zapis_oryginalny": "Ubaldus Janaszkowic Wóyt",
+        "rola": "Wójt kraśnicki",
+        "kwota_ctx": "Kontrakt w domu wójta"
+      },
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Ubaldus Janaszkowic",
+        "rola": "Wójt kraśnicki",
+        "kwota_ctx": "Kontrakt na Podlesiu"
+      },
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Ubaldus Janaszkowic",
+        "rola": "Wójt kraśnicki",
+        "kwota_ctx": "Zlecił wizję i przyjął kontrakt"
+      },
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Ubaldus Janaszkowic",
+        "rola": "Wójt kraśnicki",
+        "kwota_ctx": "Skład sądu 5 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Ubald Janaszkowic (Kraśnik) — Wójt i sędzia przysięgły kraśnicki (1682) / Wójt kraśnicki. Występuje w księdze w latach 1682 (Wójt kraśnicki) na skanach #13, #15, #19, #20."
+  },
+  {
+    "lp": 49,
+    "nazwisko": "Kasowski",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Sprzedawca gruntu na Podlesiu za 112 złp",
+    "wariant_nazwiska": "Kasarski [?]",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Kasowski",
+        "rola": "Sprzedawca",
+        "kwota_ctx": "Sprzedaż gruntu na Podlesiu"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Kasowski (Kraśnik (Podlesie)) — Sprzedawca gruntu na Podlesiu za 112 złp. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #13."
+  },
+  {
+    "lp": 50,
+    "nazwisko": "Pietrusiewic",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Nabywca gruntu na Podlesiu za 112 złp",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Pietrusiewic",
+        "rola": "Nabywca",
+        "kwota_ctx": "Kupno gruntu z żoną Jadwigą"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Pietrusiewic (Kraśnik (Podlesie)) — Nabywca gruntu na Podlesiu za 112 złp. Występuje w księdze w latach 1682 (Nabywca) na skanach #13."
+  },
+  {
+    "lp": 51,
+    "nazwisko": "Pietrusiewicowa",
+    "imie": "Jadwiga",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Żona Sebastiana, nabywczyni",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1682",
+        "zapis_oryginalny": "Hedvigis Pietrusiewicowa",
+        "rola": "Nabywczyni",
+        "kwota_ctx": "Kupno gruntu za 112 złp"
+      }
+    ],
+    "notatka_biograficzna": "Jadwiga Pietrusiewicowa (Kraśnik (Podlesie)) — Żona Sebastiana, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #13."
+  },
+  {
+    "lp": 52,
+    "nazwisko": "Dudzic",
+    "imie": "Walenty",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Poprzedni właściciel gruntu",
+    "wariant_nazwiska": "Dudłowic [?]",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1682",
+        "zapis_oryginalny": "Walenty Dudzic [Dudłowic?]",
+        "rola": "Poprzedni właściciel",
+        "kwota_ctx": "Wspomniany w granicach"
+      }
+    ],
+    "notatka_biograficzna": "Walenty Dudzic (Kraśnik (Podlesie)) — Poprzedni właściciel gruntu. Występuje w księdze w latach 1682 (Poprzedni właściciel) na skanach #13."
+  },
+  {
+    "lp": 53,
+    "nazwisko": "Dubikowic",
+    "imie": "Michał",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Sąsiad gruntu na Podlesiu",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1682",
+        "zapis_oryginalny": "Michał Dubikowic",
+        "rola": "Sąsiad",
+        "kwota_ctx": "Sąsiedztwo na Podlesiu"
+      }
+    ],
+    "notatka_biograficzna": "Michał Dubikowic (Kraśnik (Podlesie)) — Sąsiad gruntu na Podlesiu. Występuje w księdze w latach 1682 (Sąsiad) na skanach #13."
+  },
+  {
+    "lp": 54,
+    "nazwisko": "Lis",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany w sprawie Maślarczyka",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Lis",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa o szkodę"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Lis (Kraśnik) — Pozwany w sprawie Maślarczyka. Występuje w księdze w latach 1682 (Pozwany) na skanach #14."
+  },
+  {
+    "lp": 55,
+    "nazwisko": "Dulkowa",
+    "imie": "[Mieszczanka]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwana o drzewo",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Uxor Dulkowa",
+        "rola": "Pozwana",
+        "kwota_ctx": "Spór z Maciejem Kępą"
+      }
+    ],
+    "notatka_biograficzna": "[Mieszczanka] Dulkowa (Kraśnik) — Pozwana o drzewo. Występuje w księdze w latach 1682 (Pozwana) na skanach #14."
+  },
+  {
+    "lp": 56,
+    "nazwisko": "Kmietec",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez instygatora o eksces",
+    "wariant_nazwiska": "Kmieć [?]",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Kmietec [Kmieć?]",
+        "rola": "Pozwany",
+        "kwota_ctx": "Sprawa z urzędu"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Kmietec (Kraśnik) — Pozwany przez instygatora o eksces. Występuje w księdze w latach 1682 (Pozwany) na skanach #14."
+  },
+  {
+    "lp": 57,
+    "nazwisko": "Szafrankowic",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Syn Stanisława, sprzedawca ogrodu za 50 złp",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Szafrankowic",
+        "rola": "Sprzedawca",
+        "kwota_ctx": "Sprzedaż ogrodu na Podlesiu"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Szafrankowic (Kraśnik (Podlesie)) — Syn Stanisława, sprzedawca ogrodu za 50 złp. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #15."
+  },
+  {
+    "lp": 58,
+    "nazwisko": "Szafrankowic",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Zmarły ojciec Wojciecha",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Szafrankowic",
+        "rola": "Zmarły ojciec",
+        "kwota_ctx": "Wspomniany przy sprzedaży"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Szafrankowic (Kraśnik (Podlesie)) — Zmarły ojciec Wojciecha. Występuje w księdze w latach 1682 (Zmarły ojciec) na skanach #15."
+  },
+  {
+    "lp": 59,
+    "nazwisko": "Peszek",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Nabywca ogrodu na Podlesiu za 50 złp",
+    "wariant_nazwiska": "Leszek [?]",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Peszek [Leszek?]",
+        "rola": "Nabywca",
+        "kwota_ctx": "Kupno ogrodu z żoną Mariną"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Peszek (Kraśnik (Podlesie)) — Nabywca ogrodu na Podlesiu za 50 złp. Występuje w księdze w latach 1682 (Nabywca) na skanach #15."
+  },
+  {
+    "lp": 60,
+    "nazwisko": "Peszkowa",
+    "imie": "Marina",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Żona Stanisława, nabywczyni",
+    "wariant_nazwiska": "Leszkowa [?]",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Marina Peszkowa",
+        "rola": "Nabywczyni",
+        "kwota_ctx": "Kupno ogrodu za 50 złp"
+      }
+    ],
+    "notatka_biograficzna": "Marina Peszkowa (Kraśnik (Podlesie)) — Żona Stanisława, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #15."
+  },
+  {
+    "lp": 61,
+    "nazwisko": "Pisarski alias Dubikowic",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik (Podlesie)",
+    "funkcja": "Sąsiad ogrodu na Podlesiu",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Pisarski alias Dubikowic",
+        "rola": "Sąsiad",
+        "kwota_ctx": "Sąsiedztwo na Podlesiu"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Pisarski alias Dubikowic (Kraśnik (Podlesie)) — Sąsiad ogrodu na Podlesiu. Występuje w księdze w latach 1682 (Sąsiad) na skanach #15."
+  },
+  {
+    "lp": 62,
+    "nazwisko": "Kurzelowa",
+    "imie": "[Wdowa po Szymonie]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wdowa po Szymonie Kurzelu, pozwana",
+    "wariant_nazwiska": "Kurbielowa [?]",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": "1682",
+        "zapis_oryginalny": "Relicta Simonis Kurzel [Kurbiel?]",
+        "rola": "Pozwana",
+        "kwota_ctx": "Spór o krowy na polu"
+      }
+    ],
+    "notatka_biograficzna": "[Wdowa po Szymonie] Kurzelowa (Kraśnik) — Wdowa po Szymonie Kurzelu, pozwana. Występuje w księdze w latach 1682 (Pozwana) na skanach #15."
+  },
+  {
+    "lp": 63,
+    "nazwisko": "Nawrocki",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód / Zakładający areszt / Mocodawca / Rajca starszy kraśnicki, plenipotent (1684)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16,
+      17,
+      21,
+      23,
+      24
+    ],
+    "skany_roboczo": "#16, #17, #21, #23, #24",
+    "min_rok": 1682,
+    "zakres_lat": "1682–1684",
+    "liczba_wystapien": 5,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Nawrocki",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Wardęckim i areszt roli"
+      },
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Nawrocki",
+        "rola": "Mocodawca",
+        "kwota_ctx": "Plenipotencja dla Jana Grudniewicza"
+      },
+      {
+        "skan": 21,
+        "rok": "1684",
+        "zapis_oryginalny": "Stanisław Nawrocki Rayca Starszy",
+        "rola": "Rajca starszy / Plenipotent",
+        "kwota_ctx": "Plenipotent B. Kobierskiego (skan #21)"
+      },
+      {
+        "skan": 23,
+        "rok": "1684",
+        "zapis_oryginalny": "Stanisław Nawrocki Rayca Starszy",
+        "rola": "Rajca starszy / Plenipotent",
+        "kwota_ctx": "Plenipotent B. Kobierskiego (skan #23)"
+      },
+      {
+        "skan": 24,
+        "rok": "1684",
+        "zapis_oryginalny": "Stanisław Nawrocki Rayca Starszy",
+        "rola": "Rajca starszy / Plenipotent",
+        "kwota_ctx": "Plenipotent B. Kobierskiego (skan #24)"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Nawrocki (Kraśnik) — Powód / Zakładający areszt / Mocodawca / Rajca starszy kraśnicki, plenipotent (1684). Występuje w księdze w latach 1682–1684 (Powód, Mocodawca, Rajca starszy / Plenipotent) na skanach #16, #17, #21, #23, #24."
+  },
+  {
+    "lp": 64,
+    "nazwisko": "Wardęcki",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o konie i wóz",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Jacobus Wardęcki",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór ze Stanisławem Nawrockim"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Wardęcki (Kraśnik) — Pozwany o konie i wóz. Występuje w księdze w latach 1682 (Pozwany) na skanach #16."
+  },
+  {
+    "lp": 65,
+    "nazwisko": "Solecki",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód o zbiegłą córkę",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Solecki",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z Wojciechem Laskiem"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Solecki (Kraśnik) — Powód o zbiegłą córkę. Występuje w księdze w latach 1682 (Powód) na skanach #16."
+  },
+  {
+    "lp": 66,
+    "nazwisko": "Lasek",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o zbiegłą córkę ze służby",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Lasek",
+        "rola": "Pozwany",
+        "kwota_ctx": "Spór ze Stanisławem Soleckim"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Lasek (Kraśnik) — Pozwany o zbiegłą córkę ze służby. Występuje w księdze w latach 1682 (Pozwany) na skanach #16."
+  },
+  {
+    "lp": 67,
+    "nazwisko": "Piwowarski",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o dług (skazany zaocznie)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Laurentius Piwowarski",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja na instancję Pinchasa"
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Piwowarski (Kraśnik) — Pozwany o dług (skazany zaocznie). Występuje w księdze w latach 1682 (Pozwany) na skanach #16."
+  },
+  {
+    "lp": 68,
+    "nazwisko": "Pinchas Muchowic",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzyciel, powód / Powód",
+    "wariant_nazwiska": "Pinchas Mucha",
+    "skany_list": [
+      16,
+      17,
+      20
+    ],
+    "skany_roboczo": "#16, #17, #20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Pinchas Muchowic",
+        "rola": "Powód",
+        "kwota_ctx": "Sprawa o dług"
+      },
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Pinchas Mucha",
+        "rola": "Powód",
+        "kwota_ctx": "Relacja sługi Radomeckiego"
+      },
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Infidus Judaeus Pinchas",
+        "rola": "Powód",
+        "kwota_ctx": "Kontumacja Plewnika"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Pinchas Muchowic (Kraśnik) — Wierzyciel, powód / Powód. Występuje w księdze w latach 1682 (Powód) na skanach #16, #17, #20."
+  },
+  {
+    "lp": 69,
+    "nazwisko": "Kucha",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Kępy",
+    "wariant_nazwiska": "Kucha [?]",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1682",
+        "zapis_oryginalny": "Woyciech Kucha [?]",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie w sporze o drzewo"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Kucha (Kraśnik) — Świadek w sprawie Kępy. Występuje w księdze w latach 1682 (Świadek) na skanach #16."
+  },
+  {
+    "lp": 70,
+    "nazwisko": "Zydkowic",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Pinchasa Muchę",
+    "wariant_nazwiska": "Łyskowic [?]",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Laurentius Zydkowic [Łyskowic?]",
+        "rola": "Pozwany",
+        "kwota_ctx": "Kontumacja z 26 VI 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Zydkowic (Kraśnik) — Pozwany przez Pinchasa Muchę. Występuje w księdze w latach 1682 (Pozwany) na skanach #17."
+  },
+  {
+    "lp": 71,
+    "nazwisko": "Radomecki",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sługa miejski (woźny)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Grzegorz Radomecki",
+        "rola": "Sługa miejski",
+        "kwota_ctx": "Relacja sądowa 26 VI 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Radomecki (Kraśnik) — Sługa miejski (woźny). Występuje w księdze w latach 1682 (Sługa miejski) na skanach #17."
+  },
+  {
+    "lp": 72,
+    "nazwisko": "Grudniewicz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pełnomocnik / Prokonsul (1682) / Prokonsul kraśnicki (1682)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17,
+      20
+    ],
+    "skany_roboczo": "#17, #20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Grudniewicz",
+        "rola": "Pełnomocnik",
+        "kwota_ctx": "Plenipotencja z 26 VI 1682 r."
+      },
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Grudniewicz Proconsul",
+        "rola": "Prokonsul",
+        "kwota_ctx": "Skład sądu 5 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Jan Grudniewicz (Kraśnik) — Pełnomocnik / Prokonsul (1682) / Prokonsul kraśnicki (1682). Występuje w księdze w latach 1682 (Pełnomocnik, Prokonsul) na skanach #17, #20."
+  },
+  {
+    "lp": 73,
+    "nazwisko": "Sulik",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Protestujący przeciwko Pionikowi",
+    "wariant_nazwiska": "Sujlik [?]",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Mathias Sulik [Sujlik?]",
+        "rola": "Protestujący",
+        "kwota_ctx": "Protestacja z 3 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Maciej Sulik (Kraśnik) — Protestujący przeciwko Pionikowi. Występuje w księdze w latach 1682 (Protestujący) na skanach #17."
+  },
+  {
+    "lp": 74,
+    "nazwisko": "Kłopotowa",
+    "imie": "Jadwiga",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Pionika",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1682",
+        "zapis_oryginalny": "Jadwiga Kłopotowa",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o zwadzie w karczmie"
+      }
+    ],
+    "notatka_biograficzna": "Jadwiga Kłopotowa (Kraśnik) — Świadek w sprawie Pionika. Występuje w księdze w latach 1682 (Świadek) na skanach #17."
+  },
+  {
+    "lp": 75,
+    "nazwisko": "Koczanowski",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany (przysięga za 5 złp)",
+    "wariant_nazwiska": "Kocianowski [?]",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1682",
+        "zapis_oryginalny": "Thomas Koczanowski",
+        "rola": "Pozwany",
+        "kwota_ctx": "Dekret nakazujący przysięgę"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Koczanowski (Kraśnik) — Pozwany (przysięga za 5 złp). Występuje w księdze w latach 1682 (Pozwany) na skanach #18."
+  },
+  {
+    "lp": 76,
+    "nazwisko": "Mucha",
+    "imie": "Andrzej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Strona kontraktu na 50 złp (brat Mikołaja)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1682",
+        "zapis_oryginalny": "Andreas Mucha",
+        "rola": "Strona kontraktu",
+        "kwota_ctx": "Kontrakt ze Stanisławem Kozłem"
+      }
+    ],
+    "notatka_biograficzna": "Andrzej Mucha (Kraśnik) — Strona kontraktu na 50 złp (brat Mikołaja). Występuje w księdze w latach 1682 (Strona kontraktu) na skanach #18."
+  },
+  {
+    "lp": 77,
+    "nazwisko": "Mucha",
+    "imie": "Mikołaj",
+    "miejsce": "Kraśnik",
+    "funkcja": "Strona kontraktu na 50 złp (brat Andrzeja)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1682",
+        "zapis_oryginalny": "Nicolaus Mucha",
+        "rola": "Strona kontraktu",
+        "kwota_ctx": "Kontrakt ze Stanisławem Kozłem"
+      }
+    ],
+    "notatka_biograficzna": "Mikołaj Mucha (Kraśnik) — Strona kontraktu na 50 złp (brat Andrzeja). Występuje w księdze w latach 1682 (Strona kontraktu) na skanach #18."
+  },
+  {
+    "lp": 78,
+    "nazwisko": "Kozieł",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Obywatel kraśnicki, strona kontraktu na 50 złp",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Kozieł",
+        "rola": "Strona kontraktu",
+        "kwota_ctx": "Kontrakt z braćmi Muchami"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Kozieł (Kraśnik) — Obywatel kraśnicki, strona kontraktu na 50 złp. Występuje w księdze w latach 1682 (Strona kontraktu) na skanach #18."
+  },
+  {
+    "lp": 79,
+    "nazwisko": "Sadzik",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Właściciel ogrodu (wizja szkody)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Stanislaus Sadzik",
+        "rola": "Poszkodowany",
+        "kwota_ctx": "Wizja szkody w ogrodzie"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Sadzik (Kraśnik) — Właściciel ogrodu (wizja szkody). Występuje w księdze w latach 1682 (Poszkodowany) na skanach #19."
+  },
+  {
+    "lp": 80,
+    "nazwisko": "Roszkowic",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sprzedawca domu za 60 złp",
+    "wariant_nazwiska": "Roszhowic [?]",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Roszkowic",
+        "rola": "Sprzedawca",
+        "kwota_ctx": "Sprzedaż domu z żoną Ewą"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Roszkowic (Kraśnik) — Sprzedawca domu za 60 złp. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #19."
+  },
+  {
+    "lp": 81,
+    "nazwisko": "Roszkowicowa",
+    "imie": "Ewa",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Wojciecha, sprzedawczyni",
+    "wariant_nazwiska": "Roszhowicowa [?]",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Eva Roszkowicowa",
+        "rola": "Sprzedawczyni",
+        "kwota_ctx": "Sprzedaż domu za 60 złp"
+      }
+    ],
+    "notatka_biograficzna": "Ewa Roszkowicowa (Kraśnik) — Żona Wojciecha, sprzedawczyni. Występuje w księdze w latach 1682 (Sprzedawczyni) na skanach #19."
+  },
+  {
+    "lp": 82,
+    "nazwisko": "Bronowski",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Nabywca domu za 60 złp",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Bronowski",
+        "rola": "Nabywca",
+        "kwota_ctx": "Kupno domu z żoną Maryanną"
+      }
+    ],
+    "notatka_biograficzna": "Jan Bronowski (Kraśnik) — Nabywca domu za 60 złp. Występuje w księdze w latach 1682 (Nabywca) na skanach #19."
+  },
+  {
+    "lp": 83,
+    "nazwisko": "Bronowska",
+    "imie": "Maryanna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Jana, nabywczyni",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Marianna Bronowska",
+        "rola": "Nabywczyni",
+        "kwota_ctx": "Kupno domu za 60 złp"
+      }
+    ],
+    "notatka_biograficzna": "Maryanna Bronowska (Kraśnik) — Żona Jana, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #19."
+  },
+  {
+    "lp": 84,
+    "nazwisko": "Biernat",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sąsiad domu Bronowskich",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Marcin Biernat",
+        "rola": "Sąsiad",
+        "kwota_ctx": "Wspomniany w granicach"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Biernat (Kraśnik) — Sąsiad domu Bronowskich. Występuje w księdze w latach 1682 (Sąsiad) na skanach #19."
+  },
+  {
+    "lp": 85,
+    "nazwisko": "Turbiński alias Tkacz",
+    "imie": "Piotr",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sąsiad placu Bronowskich",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1682",
+        "zapis_oryginalny": "Piotr Turbiński alias Tkacz",
+        "rola": "Sąsiad",
+        "kwota_ctx": "Wspomniany w granicach"
+      }
+    ],
+    "notatka_biograficzna": "Piotr Turbiński alias Tkacz (Kraśnik) — Sąsiad placu Bronowskich. Występuje w księdze w latach 1682 (Sąsiad) na skanach #19."
+  },
+  {
+    "lp": 86,
+    "nazwisko": "Szymek",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Strona w sprawie o konie",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Szymek",
+        "rola": "Strona",
+        "kwota_ctx": "Zeznanie Tomasza Jaska"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Szymek (Kraśnik) — Strona w sprawie o konie. Występuje w księdze w latach 1682 (Strona) na skanach #20."
+  },
+  {
+    "lp": 87,
+    "nazwisko": "Jasek",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Thomas Jasek",
+        "rola": "Świadek",
+        "kwota_ctx": "Zeznanie o koniach na stawisku"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Jasek (Kraśnik) — Świadek. Występuje w księdze w latach 1682 (Świadek) na skanach #20."
+  },
+  {
+    "lp": 88,
+    "nazwisko": "Heliasz Mołennik",
+    "imie": "[Żyd]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód o rzeczy z pożaru",
+    "wariant_nazwiska": "Mołennik [?]",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Helias Mołennik [?]",
+        "rola": "Powód",
+        "kwota_ctx": "Spór z żoną W. Lisowskiego"
+      }
+    ],
+    "notatka_biograficzna": "[Żyd] Heliasz Mołennik (Kraśnik) — Powód o rzeczy z pożaru. Występuje w księdze w latach 1682 (Powód) na skanach #20."
+  },
+  {
+    "lp": 89,
+    "nazwisko": "Lisowski",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mąż pozwanej o rzeczy z pożaru",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Albertus Lisowski",
+        "rola": "Strona",
+        "kwota_ctx": "Sprawa o rzeczy z ognia"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Lisowski (Kraśnik) — Mąż pozwanej o rzeczy z pożaru. Występuje w księdze w latach 1682 (Strona) na skanach #20."
+  },
+  {
+    "lp": 90,
+    "nazwisko": "Tkacz",
+    "imie": "Zachariasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sprzedawca domu/gruntu",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Zacharias Tkacz",
+        "rola": "Sprzedawca",
+        "kwota_ctx": "Kontrakt z Andrzejem Krogajem"
+      }
+    ],
+    "notatka_biograficzna": "Zachariasz Tkacz (Kraśnik) — Sprzedawca domu/gruntu. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #20."
+  },
+  {
+    "lp": 91,
+    "nazwisko": "Krogaj",
+    "imie": "Andrzej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Nabywca domu/gruntu",
+    "wariant_nazwiska": "Rygaj [?]",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Andreas Krogaj [Rygaj?]",
+        "rola": "Nabywca",
+        "kwota_ctx": "Kontrakt z Zachariaszem Tkaczem"
+      }
+    ],
+    "notatka_biograficzna": "Andrzej Krogaj (Kraśnik) — Nabywca domu/gruntu. Występuje w księdze w latach 1682 (Nabywca) na skanach #20."
+  },
+  {
+    "lp": 92,
+    "nazwisko": "Krogajowa",
+    "imie": "Katarzyna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Andrzeja, nabywczyni",
+    "wariant_nazwiska": "Rygajowa [?]",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Catharina Krogajowa",
+        "rola": "Nabywczyni",
+        "kwota_ctx": "Kontrakt z Zachariaszem Tkaczem"
+      }
+    ],
+    "notatka_biograficzna": "Katarzyna Krogajowa (Kraśnik) — Żona Andrzeja, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #20."
+  },
+  {
+    "lp": 93,
+    "nazwisko": "Szymanowic",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik przysięgły (1682)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Joannes Szymanowic",
+        "rola": "Ławnik przysięgły",
+        "kwota_ctx": "Skład sądu 5 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Jan Szymanowic (Kraśnik) — Ławnik przysięgły (1682). Występuje w księdze w latach 1682 (Ławnik przysięgły) na skanach #20."
+  },
+  {
+    "lp": 94,
+    "nazwisko": "Paszkowic",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik przysięgły (1682)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1682,
+    "zakres_lat": "1682",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1682",
+        "zapis_oryginalny": "Sebastianus Paszkowic",
+        "rola": "Ławnik przysięgły",
+        "kwota_ctx": "Skład sądu 5 VII 1682 r."
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Paszkowic (Kraśnik) — Ławnik przysięgły (1682). Występuje w księdze w latach 1682 (Ławnik przysięgły) na skanach #20."
+  },
+  {
+    "lp": 95,
+    "nazwisko": "Dziwanowski",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Obywatel kraśnicki, apelujący do Trybunału",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "skany_roboczo": "#21, #22, #23, #24",
+    "min_rok": 1684,
+    "zakres_lat": "1684",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1684",
+        "zapis_oryginalny": "Albertus Dziwanowski",
+        "rola": "Powód / Pozwany",
+        "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #21)"
+      },
+      {
+        "skan": 22,
+        "rok": "1684",
+        "zapis_oryginalny": "Albertus Dziwanowski",
+        "rola": "Powód / Pozwany",
+        "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #22)"
+      },
+      {
+        "skan": 23,
+        "rok": "1684",
+        "zapis_oryginalny": "Albertus Dziwanowski",
+        "rola": "Powód / Pozwany",
+        "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #23)"
+      },
+      {
+        "skan": 24,
+        "rok": "1684",
+        "zapis_oryginalny": "Albertus Dziwanowski",
+        "rola": "Powód / Pozwany",
+        "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #24)"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Dziwanowski (Kraśnik) — Obywatel kraśnicki, apelujący do Trybunału. Występuje w księdze w latach 1684 (Powód / Pozwany) na skanach #21, #22, #23, #24."
+  },
+  {
+    "lp": 96,
+    "nazwisko": "Kobierzowski",
+    "imie": "Błażej",
+    "miejsce": "Lublin / Kraśnik",
+    "funkcja": "Mieszczanin lubelski, ślusarz (alias Ślusarz)",
+    "wariant_nazwiska": "Kobierski, Ślusarz",
+    "skany_list": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "skany_roboczo": "#21, #22, #23, #24",
+    "min_rok": 1684,
+    "zakres_lat": "1684",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1684",
+        "zapis_oryginalny": "Blasius Kobierzowski / Kobierski",
+        "rola": "Pozwany / Kontraprotestujący",
+        "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #21)"
+      },
+      {
+        "skan": 22,
+        "rok": "1684",
+        "zapis_oryginalny": "Blasius Kobierzowski / Kobierski",
+        "rola": "Pozwany / Kontraprotestujący",
+        "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #22)"
+      },
+      {
+        "skan": 23,
+        "rok": "1684",
+        "zapis_oryginalny": "Blasius Kobierzowski / Kobierski",
+        "rola": "Pozwany / Kontraprotestujący",
+        "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #23)"
+      },
+      {
+        "skan": 24,
+        "rok": "1684",
+        "zapis_oryginalny": "Blasius Kobierzowski / Kobierski",
+        "rola": "Pozwany / Kontraprotestujący",
+        "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #24)"
+      }
+    ],
+    "notatka_biograficzna": "Błażej Kobierzowski (Lublin / Kraśnik) — Mieszczanin lubelski, ślusarz (alias Ślusarz). Występuje w księdze w latach 1684 (Pozwany / Kontraprotestujący) na skanach #21, #22, #23, #24."
+  },
+  {
+    "lp": 97,
+    "nazwisko": "Kobierzowska",
+    "imie": "Maryanna",
+    "miejsce": "Lublin",
+    "funkcja": "Żona Błażeja Kobierzowskiego",
+    "wariant_nazwiska": "Kobierska",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1684,
+    "zakres_lat": "1684",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1684",
+        "zapis_oryginalny": "Marianna Kobierzowska",
+        "rola": "Pozwana",
+        "kwota_ctx": "Protestacja W. Dziwanowskiego 6 X 1684 r."
+      }
+    ],
+    "notatka_biograficzna": "Maryanna Kobierzowska (Lublin) — Żona Błażeja Kobierzowskiego. Występuje w księdze w latach 1684 (Pozwana) na skanach #22."
+  },
+  {
+    "lp": 98,
+    "nazwisko": "Ćwiklina",
+    "imie": "Krystyna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Protestująca przeciwko Zuzannie Pankowej",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      25
+    ],
+    "skany_roboczo": "#25",
+    "min_rok": 1684,
+    "zakres_lat": "1684",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1684",
+        "zapis_oryginalny": "Christina Ćwiklina",
+        "rola": "Protestująca",
+        "kwota_ctx": "Skarga o zniesławienie"
+      }
+    ],
+    "notatka_biograficzna": "Krystyna Ćwiklina (Kraśnik) — Protestująca przeciwko Zuzannie Pankowej. Występuje w księdze w latach 1684 (Protestująca) na skanach #25."
+  }
+]

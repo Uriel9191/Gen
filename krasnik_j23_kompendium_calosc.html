@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Jednostka 23 – Akta Miasta Kraśnika (1669–1684) | Cyfrowe Kompendium Źródłowe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --bg-tertiary: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --gold-primary: #f59e0b;
+      --gold-glow: rgba(245, 158, 11, 0.25);
+      --purple-accent: #8b5cf6;
+      --accent-cyan: #06b6d4;
+      --border: #334155;
+      --card-bg: rgba(30, 41, 59, 0.85);
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.5rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .portal-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--gold-primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      transition: all 0.2s;
+    }
+    .portal-back-link:hover {
+      background: rgba(245, 158, 11, 0.2);
+      transform: translateY(-1px);
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* NAV TABS */
+    .tabs-nav {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      color: #fff;
+      background: var(--bg-tertiary);
+      border-color: var(--border);
+    }
+
+    .tab-btn.gold-tab.active {
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold-primary);
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.15rem 0.45rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* KONTENER GŁÓWNY I ZAKŁADKI */
+    .container {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* KARTY KPI */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card.gold { border-top: 3px solid var(--gold-primary); }
+    .stat-card.purple { border-top: 3px solid var(--purple-accent); }
+    .stat-card.cyan { border-top: 3px solid var(--accent-cyan); }
+    .stat-card.success { border-top: 3px solid var(--success); }
+
+    .stat-title {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      font-weight: 500;
+    }
+    .stat-value {
+      font-size: 1.8rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .stat-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .info-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* KONTROLKI, WYSZUKIWARKA, PRZYCISKI */
+    .controls-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+      min-width: 200px;
+    }
+    .control-group.wide {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    input[type="text"], input[type="number"], select {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 0.6rem 0.85rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+      border-color: var(--gold-primary);
+    }
+
+    /* UNIFIED PAGINATION BAR STYLES */
+    .pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .pagination-info { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }
+    .pagination-controls { display: flex; align-items: center; gap: 0.4rem; }
+    .page-indicator { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 600; padding: 0 0.5rem; color: #fff; }
+    .page-jump { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem; }
+    .page-jump input { width: 65px; padding: 0.35rem 0.5rem; background: var(--bg-primary); border: 1px solid var(--border); color: #fff; border-radius: 4px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+    .page-btn { background: var(--bg-tertiary); border: 1px solid var(--border); color: #fff; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }
+    .page-btn:hover:not(:disabled) { background: #475569; border-color: var(--gold-primary); color: var(--gold-primary); }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* TABELA I KONTENER TABLE-WRAPPER */
+    .table-wrapper {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    thead th:hover { color: #fff; }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+      transition: background 0.15s;
+      cursor: pointer;
+    }
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    tbody td {
+      padding: 0.85rem 1rem;
+      vertical-align: middle;
+    }
+
+    .badge-scan {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--gold-primary);
+      background: rgba(245, 158, 11, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      display: inline-block;
+    }
+
+    .badge-district {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: rgba(139, 92, 246, 0.15);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      margin: 0.1rem;
+    }
+
+    .badge-variant {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      margin-top: 2px;
+      display: inline-block;
+      padding: 1px 5px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 3px;
+      border: 1px solid #334155;
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-content {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 85vh;
+      margin: 5vh auto;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.5);
+    }
+
+    .modal-header h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-close:hover { color: #fff; }
+
+    .modal-tabs-bar {
+      display: flex;
+      background: rgba(15, 23, 42, 0.75);
+      border-bottom: 1px solid var(--border);
+      padding: 0 1rem;
+    }
+
+    .modal-tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .modal-tab-btn:hover { color: #fff; }
+    .modal-tab-btn.active {
+      color: var(--gold-primary);
+      border-bottom-color: var(--gold-primary);
+    }
+
+    .modal-body {
+      padding: 1.5rem;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .transcription-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    .swa-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .swa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold-primary);
+      color: #000;
+      font-weight: 700;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.2s;
+    }
+    .swa-btn:hover {
+      background: #d97706;
+      transform: translateY(-1px);
+    }
+
+    .occs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    .occs-table th, .occs-table td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .occs-table th {
+      background: rgba(15, 23, 42, 0.5);
+      color: var(--text-muted);
+      text-align: left;
+    }
+
+    /* MONOGRAFIA I KARTY */
+    .monograph-content, .analytics-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .monograph-chapter, .analytic-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .analytic-card {
+      border-left: 4px solid var(--gold-primary);
+    }
+
+    .chapter-title, .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: var(--gold-primary);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding-bottom: 0.5rem;
+    }
+
+    .chapter-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    .monograph-content p, .analytics-content p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 1.6rem; }
+      .container { padding: 0.75rem; }
+      .tabs-nav { padding: 0.5rem; }
+      .tab-btn { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+      .controls-panel { flex-direction: column; }
+      .control-group { width: 100%; }
+      .pagination-bar { flex-direction: column; align-items: stretch; }
+    }
+  
+    /* UNIFIED MODAL SECTION & BUTTON STYLES */
+    .modal-section {
+      margin-bottom: 1.25rem;
+    }
+    .modal-section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-primary);
+      margin-bottom: 0.4rem;
+    }
+    .btn-copy-trans {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--gold-primary);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-copy-trans:hover {
+      background: var(--gold-primary);
+      color: #0f172a;
+    }
+
+
+    .btn {
+      background: var(--bg-tertiary);
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn:hover { background: #475569; }
+    .btn-gold {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(245, 158, 11, 0.4);
+      color: var(--gold-primary);
+    }
+    .btn-gold:hover { background: rgba(245, 158, 11, 0.25); }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      width: 100%;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+    <a href="index.html" class="portal-back-link">← Powrót do Portalu Głównego Kompendiów</a>
+    <div style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:#94a3b8;">
+      AP Lublin • Zespół 35/40/0 • Sygn. 35/40/0/1/23 (dawna sygn. 9 / mikr. 110401) [1669–1684]
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <h1>Akta Miasta Kraśnika – Księga Wójtowsko-Ławnicza i Acta Fundorum (J23)</h1>
+    <div class="subtitle">Księga Wójtowsko-Ławnicza i Acta Fundorum (1669–1684) • Partia 1 (skany 1–25 z 360) • Sygn. 35/40/0/1/23</div>
+  </header>
+
+  <!-- PŁASKI PASEK GŁÓWNYCH ZAKŁADEK (DOKŁADNIE 4 ZAKŁADKI) -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('main-tab', this)">
+      <span>📊 Tabela Indeksowa Skanów</span>
+      <span class="tab-badge" id="mainTabBadge">25</span>
+    </button>
+    <button class="tab-btn gold-tab" onclick="switchTab('genealogy-tab', this)">
+      <span>👥 Słownik Genealogiczny Mieszkańców</span>
+      <span class="tab-badge" id="genTabBadge">98</span>
+    </button>
+    <button class="tab-btn cyan-tab" onclick="switchTab('monograph-tab', this)">
+      <span>📜 Monografia Historyczna i Kancelaria</span>
+      <span class="tab-badge">Rozdziały I–IV</span>
+    </button>
+    <button class="tab-btn purple-tab" onclick="switchTab('analytics-tab', this)">
+      <span>💡 Karty Analityczne i Odkrycia</span>
+      <span class="tab-badge">Karty 1–4</span>
+    </button>
+  </nav>
+
+  <main class="container">
+
+    <!-- SEKCJA 1: TABELA GŁÓWNA SKANÓW -->
+    <section id="main-tab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card primary">
+          <div class="stat-title">Postęp Indeksacji Jednostki 22</div>
+          <div class="stat-value" id="kpiMainCount">25</div>
+          <div class="stat-desc">Partia 1: skany 1–25 z 360 (fol. 1r–11r + metryki) • AP Lublin</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-title">Zindeksowani Mieszkańcy</div>
+          <div class="stat-value" id="kpiGenCount">98</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Transkrypcje In Extenso</div>
+          <div class="stat-value">100% PASS</div>
+          <div class="stat-desc">Pełny odczyt całych kart, dublety mikrofilmowe, warianty [?]</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Ramy Chronologiczne Jednostki</div>
+          <div class="stat-value">1669–1684 r.</div>
+          <div class="stat-desc">4 karty analityczne • 4 rozdziały syntezy</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="mainSearchInput">Szukaj w rejestrze czynności sądowych:</label>
+          <input type="text" id="mainSearchInput" placeholder="Szukaj osoby, paginy, kategorii, opisu sprawy, kwoty lub fragmentu transkrypcji..." oninput="filterMainData()">
+        </div>
+        <div class="control-group">
+          <label for="mainCategoryFilter">Kategoria:</label>
+          <select id="mainCategoryFilter" onchange="filterMainData()">
+            <option value="">Wszystkie kategorie akt</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="mainCenturyFilter">Okres / Rok:</label>
+          <select id="mainCenturyFilter" onchange="filterMainData()">
+            <option value="">Wszystkie lata / okresy</option>
+            <option value="1656">Rok 1656</option>
+            <option value="1657">Rok 1657</option>
+            <option value="1658">Rok 1658</option>
+            <option value="1664">Rok 1664</option>
+            <option value="1668">Rok 1668</option>
+            <option value="1683">Rok 1683</option>
+            <option value="1686">Rok 1686</option>
+            <option value="1695">Rok 1695</option>
+            <option value="1697">Lata 1697–1700</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetMainFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportMainCSV()" style="white-space:nowrap;">📥 Eksportuj Indeks CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA REJESTRU -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="mainPaginationInfo">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtn" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicator">1 / 1</span>
+          <button class="page-btn" id="mainNextBtn" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInput" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GŁÓWNA (DOKŁADNIE 7 KOLUMN KANONU J40) -->
+      <div class="table-wrapper">
+        <table id="mainTable">
+          <thead>
+            <tr>
+              <th onclick="sortMainTable('nr_skanu')" style="width: 7%;">Skan ↕</th>
+              <th onclick="sortMainTable('strona_pagina')" style="width: 13%;">Pagina ↕</th>
+              <th onclick="sortMainTable('data_rok')" style="width: 10%;">Rok ↕</th>
+              <th style="width: 24%;">Osoby i Podmioty</th>
+              <th onclick="sortMainTable('kategoria')" style="width: 14%;">Kategoria ↕</th>
+              <th style="width: 22%;">Opis Sprawy / Treść Aktu</th>
+              <th style="width: 10%;">Kwoty / Podatki</th>
+            </tr>
+          </thead>
+          <tbody id="mainTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA REJESTRU -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="mainPaginationInfoBot">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtnBot" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="mainNextBtnBot" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInputBot" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: SŁOWNIK GENEALOGICZNY -->
+    <section id="genealogy-tab" class="tab-content">
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-title">Mieszkańcy Kraśnika (unikalne profile)</div>
+          <div class="stat-value" id="genStatCount">98</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Łączna Liczba Wzmianek</div>
+          <div class="stat-value" id="genMentionsCount">150</div>
+          <div class="stat-desc">Zeznania, dekrety, transakcje, asysty</div>
+        </div>
+        <div class="stat-card cyan">
+          <div class="stat-title">De-duplikacja Tożsamości</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-desc">1 osoba fizyczna = 1 rekord</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Format Danych</div>
+          <div class="stat-value">CSV + HTML</div>
+          <div class="stat-desc">Eksport UTF-8-SIG • 9 kolumn relacyjnych</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="genSearchInput">Szukaj mieszkańca (nazwisko, imię, wariant, przedmieście, rola):</label>
+          <input type="text" id="genSearchInput" placeholder="Szukaj po nazwisku, imieniu, roli, wariancie, numerze skanu..." oninput="filterGenData()">
+        </div>
+        <div class="control-group">
+          <label for="genRoleFilter">Funkcja / Rola:</label>
+          <select id="genRoleFilter" onchange="filterGenData()">
+            <option value="">Wszystkie role i urzędy</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="genDistrictFilter">Miejsce:</label>
+          <select id="genDistrictFilter" onchange="filterGenData()">
+            <option value="">Wszystkie dzielnice / przedmieścia</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetGenFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportGenCSV()" style="white-space:nowrap;">📥 Eksportuj Słownik CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA GENEALOGII -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="genPaginationInfo">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtn" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicator">1 / 1</span>
+          <button class="page-btn" id="genNextBtn" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInput" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GENEALOGICZNA (DOKŁADNIE 7 KOLUMN) -->
+      <div class="table-wrapper">
+        <table id="genTable">
+          <thead>
+            <tr>
+              <th onclick="sortGenTable('lp')" style="width: 5%;">Lp. ↕</th>
+              <th onclick="sortGenTable('nazwisko')" style="width: 18%;">Nazwisko ↕</th>
+              <th onclick="sortGenTable('imie')" style="width: 15%;">Imię ↕</th>
+              <th onclick="sortGenTable('miejsce')" style="width: 18%;">Miejsce zamieszkania ↕</th>
+              <th onclick="sortGenTable('funkcja')" style="width: 16%;">Funkcja społeczna ↕</th>
+              <th style="width: 16%;">Roboczo: Nr skanów ↕</th>
+              <th onclick="sortGenTable('zakres_lat')" style="width: 12%;">Zakres lat ↕</th>
+            </tr>
+          </thead>
+          <tbody id="genTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA GENEALOGII -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="genPaginationInfoBot">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtnBot" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="genNextBtnBot" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInputBot" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: PEŁNA SYNTEZA MONOGRAFICZNA -->
+    <section id="monograph-tab" class="tab-content">
+      <div class="monograph-content">
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział I: Kodykologia i Metryka Księgi Nr 9 (skany 1–4)</h2>
+          <div class="chapter-content">
+            <p>Jednostka archiwalna o sygnaturze <strong>35/40/0/1/23</strong> (dawna sygnatura <strong>Nr 9</strong>, mikrofilm AP Lublin nr <code>110401</code> z <code>3 XI 1959 r.</code>, przygotowana do mikrofilmowania <code>10 IV 1959 r.</code>, format <code>33 × 22,5 cm</code>, łącznie <code>360</code> skanów) nosi tytuł <em>Książka różnych czynności cywilnych miasta Kraśnika z lat 1682–1684, 1680, 1678, 1676, 1675, 1671, 1670, 1679, 1669</em> i liczy 178 kart. Karta informacyjna (<code>#3</code>) podaje wykaz 11 stron pustych niefilmowanych.</p>
+          </div>
+        </article>
+
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział II: Sądownictwo Wójtowsko-Ławnicze Roku 1682 — Bójki, Zniewagi i Ochrona Żydów (skany 5–12)</h2>
+          <div class="chapter-content">
+            <p>Pierwsza składka księgi obejmuje protokoły z maja–czerwca <strong>1682 r.</strong> (<code>fol. 1r–4v</code>). Obok licznych spraw o pobicie i zniesławienie (proces <strong>Benedykta Kowaczka</strong> przeciwko <strong>Kominkowicom</strong> i <strong>Szymonowi Pasierbowi</strong>, wzajemne obdukcje <strong>Wojciecha Wardęckiego</strong> i <strong>Anny Jajczykowej</strong>, obdukcja ran <strong>Krzysztofa Troyczaka</strong> pobitego przez <strong>Jakuba Plewnika</strong>), akta ujawniają ochronę prawną ludności żydowskiej: skazanie <strong>Kaspra Kwietnia</strong> za pobicie Żyda <strong>Ablaka</strong> nad groblą w Suchyni (<code>#6</code>), protestację wdowy <strong>Elżbiety Kuśnierzowej</strong> przeciwko Żydowi <strong>Leybie</strong> o plac (<code>#11</code>) oraz sprawę Żyda <strong>Sendera</strong> z <strong>Janem Cieślą</strong> o fałszywe srebro i manifestację cyrulika <strong>Mośka</strong> (<code>#12</code>).</p>
+          </div>
+        </article>
+
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział III: Obrót Nieruchomościami na Podlesiu i w Mieście w 1682 r. (skany 13–20)</h2>
+          <div class="chapter-content">
+            <p>Pod przewodnictwem wójta kraśnickiego <strong>Ubalda Janaszkowica</strong>, prokonsula <strong>Jana Grudniewicza</strong> i ławników (<strong>Jana Szymanowica</strong>, <strong>Sebastiana Paszkowica</strong>, <strong>Jana Grymuzy</strong>) wpisano rezygnacje gruntowe na przedmieściu <strong>Podlesiu</strong> i w mieście: sprzedaż gruntu przez <strong>Stanisława Kasowskiego</strong> małżonkom <strong>Sebastianowi i Jadwidze Pietrusiewicom</strong> za <code>112 złp</code> (<code>#13</code>), sprzedaż ogrodu przez <strong>Wojciecha Szafrankowica</strong> małżonkom <strong>Stanisławowi i Marinie Peszkom</strong> za <code>50 złp</code> (<code>#15</code>), kontrakt braci <strong>Andrzeja i Mikołaja Muchów</strong> ze <strong>Stanisławem Kozłem</strong> na <code>50 złp</code> (<code>#18</code>), sprzedaż domu przez <strong>Wojciecha i Ewę Roszkowiców</strong> małżonkom <strong>Janowi i Maryannie Bronowskim</strong> za <code>60 złp</code> (<code>#19</code>) oraz transakcję <strong>Zachariasza Tkacza</strong> z <strong>Andrzejem i Katarzyną Krogajami</strong> (<code>#20</code>).</p>
+          </div>
+        </article>
+
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział IV: Proces Apelacyjny Wojciecha Dziwanowskiego z Błażejem Kobierzowskim z 1684 r. (skany 21–25)</h2>
+          <div class="chapter-content">
+            <p>Skany <strong>#21–#24</strong> dokumentują zacięty spór między obywatelem kraśnickim <strong>Wojciechem Dziwanowskim</strong> a ślusarzem lubelskim <strong>Błażejem Kobierzowskim [Kobierskim]</strong> i jego żoną <strong>Maryanną</strong> z października <strong>1684 r.</strong> (6–7 X 1684 r.). Po wyroku w sprawie zwrotu zatrzymanego kontusza i apelacji Dziwanowskiego do Trybunału Zamojskiego strony obrzucały się obelgami przed ratuszem, a Kobierski ustanowił swoim plenipotentem rajcę starszego kraśnickiego <strong>Stanisława Nawrockiego</strong>. Na skanie <strong>#25</strong> zeznania złożyli m.in. sługa miejski <strong>Jakub Kowalik</strong> i <strong>Jakub Młynarski</strong> w sprawie <strong>Wojciecha Piaseckiego</strong>.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEKCJA 4: KLUCZOWE ODKRYCIA I PRZEŁOMY -->
+    <section id="analytics-tab" class="tab-content">
+      <div class="analytics-content">
+        <article class="analytic-card">
+          <h2 class="card-title">📦 1. Kodykologia Księgi Nr 9 (1669–1684, skany #1–#4)</h2>
+          <div class="card-content">
+            <p>Wolumin <strong>35/40/0/1/23</strong> (<code>178</code> kart, format <code>33 × 22,5 cm</code>) zawiera akta wójtowsko-ławnicze z dziesięciu roczników z lat <strong>1669–1684</strong> ułożonych w porządku niechronologicznym (na czele poszyty z lat 1682 i 1684).</p>
+          </div>
+        </article>
+
+        <article class="analytic-card">
+          <h2 class="card-title">⚖️ 2. Sprawy Karne, Obdukcje i Pomówienia o Czary (1682, skany #5–#12)</h2>
+          <div class="card-content">
+            <p>Protokoły z maja–czerwca 1682 r. pokazują rolę urzędu wójtowskiego w rozstrzyganiu bójek sąsiedzkich (<strong>Wardęccy</strong> vs <strong>Jajczykowie</strong>, <strong>Troyczak</strong> vs <strong>Plewnik</strong>), karaniu za obrazę honoru oraz ściganiu pomówień o czary (zeznanie <strong>Jakuba Młynarskiego</strong> na <code>#9</code>, skarga <strong>Krystyny Ćwikliny</strong> na <code>#25</code>).</p>
+          </div>
+        </article>
+
+        <article class="analytic-card">
+          <h2 class="card-title">🏘️ 3. Rynek Nieruchomości na Podlesiu i Topografia Miasta (1682, skany #13–#20)</h2>
+          <div class="card-content">
+            <p>Kontrakty z 1682 r. (od <code>50</code> do <code>112 złp</code>) ujawniają gęstą sieć sąsiedzką na przedmieściu <strong>Podlesiu</strong> (<strong>Dubikowice</strong>, <strong>Szafrankowice</strong>) oraz w ulicach miejskich (<strong>Marcin Biernat</strong>, <strong>Piotr Turbiński alias Tkacz</strong>), a także wzmiankę o pożarze w mieście (<code>#20</code>).</p>
+          </div>
+        </article>
+
+        <article class="analytic-card">
+          <h2 class="card-title">📜 4. Apelacje do Trybunału Zamojskiego i Relacje Kraśnik–Lublin (1684, skany #21–#24)</h2>
+          <div class="card-content">
+            <p>Proces między <strong>Wojciechem Dziwanowskim</strong> a mieszczaninem lubelskim <strong>Błażejem Kobierzowskim alias Ślusarzem</strong> (6–7 X 1684 r.) ukazuje procedurę apelacji od sądu miejskiego do Sądów Głównych Trybunalskich w Zamościu oraz rolę rajcy starszego <strong>Stanisława Nawrockiego</strong> jako plenipotenta.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL SZCZEGÓŁÓW (3 ZAKŁADKI KANONU J40 DLA SKANU / MODAL DLA GENEALOGII) -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">SZCZEGÓŁY</h3>
+        <button class="modal-close" onclick="closeModal()">×</button>
+      </div>
+
+      <!-- Pasek 3 zakładek modalu skanu (ukrywany w modalu osoby) -->
+      <div id="modalTabsBar" class="modal-tabs-bar" style="display: none;">
+        <button class="modal-tab-btn active" id="tabBtnMeta" onclick="switchModalTab('meta')">📋 Opis i metadane</button>
+        <button class="modal-tab-btn" id="tabBtnTrans" onclick="switchModalTab('trans')">📜 Transkrypcja</button>
+        <button class="modal-tab-btn" id="tabBtnLink" onclick="switchModalTab('link')">🔗 Link do oryginału</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Zawartość wstrzykiwana przez JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DANE ŹRÓDŁOWE J19
+    const mainData = [{"nr_skanu": 1, "sygnatura_arch": "35/40/0/1/23", "pagina": "Metryka początkowa", "data_rok": "1959", "data_szczegolowa": "1959-11-03", "kategoria": "Metryka mikrofilmu", "osoby_i_podmioty": ["Wojewódzkie Archiwum Państwowe w Lublinie"], "kwoty_podatki": "Brak", "opis_pozycji": "Metryka początkowa mikrofilmu AP Lublin nr 110401 (Akta Miasta Kraśnika, nr tomu 9, początek, 3 XI 1959 r.).", "transkrypcja": "WOJEWÓDZKIE ARCHIWUM PAŃSTWOWE LUBLIN\nAKTA MIASTA: KRAŚNIKA\nNR TOMU 9\nNR MIKROFILMU 110401\nLAB. MIKROFILM. ARCH. DOKUM. MECHANICZNEJ\nPOCZĄTEK\nDN. 3 M-C 11 ROK 1959 r.", "uwagi": "Klatka tytułowa mikrofilmu.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 2, "sygnatura_arch": "35/40/0/1/23", "pagina": "Metryczka akt", "data_rok": "1959", "data_szczegolowa": "1959-04-10", "kategoria": "Metryka archiwalna", "osoby_i_podmioty": ["Wojewódzkie Archiwum Państwowe w Lublinie"], "kwoty_podatki": "Brak", "opis_pozycji": "Metryczka akt WAP w Lublinie: Księga m. Kraśnika różnych czynności cywilnych, sygnatura archiwalna 9, data przygotowania 10 IV 1959 r., ilość zdjęć 349.", "transkrypcja": "Wojewódzkie Archiwum Państwowe w Lublinie — Wzór Nr 1.\nMETRYCZKA AKT\n2. Nazwa zespołu lub zbioru: Księga m. Kraśnika różnych czynności cywiln.\n3. Sygnatura archiwalna: 9\n4. Data przygotowania akt do mikrofilmowania: 10. IV. 1959 r.\n5. Ilość zdjęć: 349\n6. Nr książki kontrolnej: 110.401.", "uwagi": "Formularz archiwalny z 1959 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 3, "sygnatura_arch": "35/40/0/1/23", "pagina": "Karta informacyjna", "data_rok": "1959", "data_szczegolowa": "1959", "kategoria": "Metryka archiwalna", "osoby_i_podmioty": ["Wojewódzkie Archiwum Państwowe w Lublinie"], "kwoty_podatki": "Brak", "opis_pozycji": "Karta informacyjna mikrofilmu Kraśnik 9: łączna ilość zdjęć 349, wykaz stron pustych niefilmowanych (34, 34v, 36, 36v, 76v, 77, 110v, 114v, 147, 149v, 166v), wymiary 33 x 22,5 cm.", "transkrypcja": "Kraśnik 9. KARTA INFORMACYJNA.\nŁączna ilość zdjęć: 349.\nWykaz stron pustych niefilmowanych: 34, 34v, 36, 36v, 76v, 77, 110v, 114v, 147, 149v, 166v.\nWymiary dokumentu, obmiar jednostki archiwalnej w cm (wysokość x szerokość): 33 x 22,5.", "uwagi": "Karta kodykologiczna mikrofilmu.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 4, "sygnatura_arch": "35/40/0/1/23", "pagina": "Karta tytułowa", "data_rok": "1669–1684", "data_szczegolowa": "1669–1684", "kategoria": "Karta tytułowa", "osoby_i_podmioty": ["Urząd Wójtowsko-Ławniczy Kraśnicki"], "kwoty_podatki": "Brak", "opis_pozycji": "Karta tytułowa rękopisu Nr 9: Książka różnych czynności cywilnych miasta Kraśnika z lat 1682–1684, 1680, 1678, 1676, 1675, 1671, 1670, 1679, 1669 (178 kart).", "transkrypcja": "No 9.\nKsiążka różnych czynności cywilnych miasta Kraśnika z lat:\n1682–1684, 1680, 1678, 1676, 1675, 1671, 1670, 1679, 1669.\nRękopis zawiera 178 kart.", "uwagi": "Okładka/karta tytułowa z XIX/XX-wiecznym spisem roczników.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 5, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 1r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Pozwy i protestacje", "osoby_i_podmioty": ["Stefan Górecki", "Szymon Brzęczkiewic alias Bednarz", "Sebastian Balusiewic", "Stanisław Rządkowic [Rzączkowic?]", "Kazimierz Łożyński", "Marcin Dulski", "Maciej Pionik [Pienik?]", "Benedykt Kowaczek", "Kominkowicowie"], "kwoty_podatki": "Zamek za 1 złp", "opis_pozycji": "Wpisy sądowe z 1682 r.: spór Góreckiego z Brzęczkiewicem o ogród, Balusiewica z Rządkowicem o zamek, Balusiewica z Łożyńskim o role, Dulskiego z Pionikiem oraz protestacja Benedykta Kowaczka przeciwko Kominkowicom.", "transkrypcja": "1682. fol. 1r.\n1. Inter Stephanum Gorecki Actorem ac Simonem Brzęczkiewic alias Bednarz Citatum: Ponieważ pozwany Brzęczkiewic żadney sprawy nie produkuje do pomienionego ogroda, który Aktor kupił... żadney gradney płot oprawił tedy słusznie...\n2. Inter Hnt. Sebastianum Balusiewic Actorem ac Hnt. Stanislaum Rządkowic [Rzączkowic?] Cit.: W sprawie o przedanie zamku królewskiego [?] za złp 1, nakazuje pozwanemu oddać za dwie niedzieli.\nActum Feria Quarta ante Octavam Corporis Christi Anno Dni 1682:\n3. Inter Hnt. Sebastianum Balusiewic Actorem ac Casimirum Łożyński Cit.: W sprawie o zadane ról w Łanie, bez dekretu odesłane między stronami.\n4. Inter Hnt. Martinum Dulski Actorem ac Mathiam Pionik [Pienik?] et Consortem ejus Cit.: W sprawie o zadanie kradzieży, odesłane do dnia piątkowego.\n5. Protestatur Benedictus Kowaczek contra Kominkowicae: Przyszedłszy przed Urząd Wójtowski Kraśnicki Benedykt Kowaczek żałobliwie protestuje przeciwko Kominkowicom z pasierbami o znieważenie słowne na rynku ('ty złodzieju, psie bracie') i groźby; apeluje do akt wójtowskich.", "uwagi": "Kontynuacja protestacji Kowaczka na fol. 1v (#6).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 6, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 1v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Protestacje i zeznania", "osoby_i_podmioty": ["Benedykt Kowaczek", "Szymon Pasierb", "Kominkowicowie", "Anna Gryzowa", "Zuzanna Pankowa", "Żyd Ablak [Ablach]", "Kasper Kwiecień [Kwietek?]", "Stanisław Mazurowski"], "kwoty_podatki": "Nawiązka dla Żyda Ablaka", "opis_pozycji": "Dalszy ciąg protestacji B. Kowaczka przeciwko Kominkowicom i Sz. Pasierbowi, sprawa Anny Gryzowej przeciwko Zuzannie Pankowej oraz zeznanie Stanisława Mazurowskiego i dekret w sprawie pobicia Żyda Ablaka nad Suchynią.", "transkrypcja": "fol. 1v.\n1. Dokończenie protestacji przeciwko Kominkowicom y Szymonowi Pasierbowi o najście i zbicie za domkiem...\nActum Feria Sexta post Octavam Corporis Christi Anno Dni 1682:\n2. Inter Annam Gryzowa Actorem ac Hnt. Zuzannam Pankowa Citatam: W sprawie o pobicie y przezwiska, odłożone do poniedziałku.\n3. Inter Infidum Judaeum Ablak [Ablach] Actorem ac Hnt. Casparum Kwiecień [Kwietek?] Citatum: Testimonium ex parte Infidi Actoris: Stanisław Mazurowski pod sumieniem zeznał, że przed ś. Świątkami jechał do grobli nad Suchynią, gdzie konie zbiegły i Kwiecień rzucił się na Żyda Ablaka, zbił go i odarł. Decretum: Ponieważ się pokazało z relacji, Kwiecień ma Aktorowi nawiązkę oddać i szkodę zapłacić.", "uwagi": "Wpis z piątku po oktawie Bożego Ciała 1682 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 7, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 2r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Dekrety kontumacyjne", "osoby_i_podmioty": ["Stanisław Rzączkowski", "Wawrzyniec Filipek", "Benedykt Kowaczek", "Wojciech Kominkowic", "Szymon Pasierb", "Wojciech Piasecki", "Jakub Lisek"], "kwoty_podatki": "Nawiązka i wina sądowa", "opis_pozycji": "Dylacje i dekrety zaoczne (kontumacyjne) z 1682 r.: Rzączkowski przeciwko Filipkowi, Kowaczek przeciwko Kominkowicowi i Pasierbowi oraz Wojciech Piasecki przeciwko Jakubowi Liskowi o pobicie.", "transkrypcja": "fol. 2r.\n1. Inter Stanislaum Rzączkowski Actorem ac Laurentium Philipek Citatum: Dana dylacja stronom obiema na świadki do poniedziałku.\n2. Inter Benedictum Kowaczek Actorem ac Hnt. Albertum Kominkowic et Simonem Pasierb Citatos: W sprawie o zadanie słów niepoczciwych, dylacja do poniedziałku.\n3. Contumax Albertus Lisek ex Instantia Alberti Piasecki: Wojciech Piasecki żałobliwie stawił przed sądem skargę na Jakuba Liska o zadanie ran; pozwany nie stanął, skazany na nawiązkę i wieżę.\n4. Contumax Jacobus Lisek ex Instantia Alberti Piasecki: Na terminie zawitym nie stanął, ma dać nawiązkę i nakłady duple Aktorowi.\n5. Inter Albertum Piasecki Actorem ac Jacobum Lisek Citatum: Dana dylacja na przyprowadzenie świadków.", "uwagi": "Liczne kontumacje w sprawach o pobicie.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 8, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 2v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Protestacje i zeznania", "osoby_i_podmioty": ["Wojciech Wardęcki", "Sebastian Jajczyk", "Anna Jajczykowa", "Sebastian Jasiewicz", "Augustyn Maraszek", "Frączek Babiński", "Paweł Dziuba [?]"], "kwoty_podatki": "Brak", "opis_pozycji": "Wzajemne protestacje Wojciecha Wardęckiego i Anny Jajczykowej o pobicie dzieci i dorosłych oraz zeznania świadków (Sebastiana Jasiewicza i jałmużnika Frączka Babińskiego z Wyżnicy).", "transkrypcja": "fol. 2v.\n1. Protestatur Hnt. Albertus Wardęcki contra Consortem suam Sebastiani Jayczyk: Wojciech Wardęcki wspólnie z małżonką swoją protestują przeciwko małżonce Sebastiana Jajczyka o pobicie małoletniego dziecka i wyzwiska; obdukcja ran.\n2. Et hic in continenti Reprotestatur Hnt. Anna Jayczykowa contra Albertum Wardęcki et Consortem ejus: Anna Jajczykowa kontraprotestuje przeciwko Wojciechowi Wardęckiemu i żonie jego o pobicie na gruncie i obdukcję ran.\nActum Feria Secunda post Dnicam Tertiam Pentecostes [1682]:\n3. Testimonium ex parte Alberti Wardęcki: Sebastian Jasiewicz przysięgły kraśnicki zeznał o zwadzie między Jajczykową, dzieckiem Wardęckiego a Wardęcką.\n4. Testis ex parte Augustini Maraszek: Jałmużnik Frączek Babiński ze wsi Wyżnicy pod sumieniem zeznał o zwadzie między Maraszkiem a Pawłem Dziubą [?] o krowy.", "uwagi": "Wzajemne skargi sąsiedzkie Wardęckich i Jajczyków.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 9, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 3r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Zeznania i dekrety", "osoby_i_podmioty": ["Augustyn Maraszek", "Jakub Młynarski", "Stanisław Rzączkowski", "Wawrzyniec Filipek", "Wojciech Biegaj", "Jan Grymuza", "Wojciech Wardęcki", "Sebastian Jajczyk"], "kwoty_podatki": "Spór o szkody w grochu", "opis_pozycji": "Zeznania świadków (Jakub Młynarski o pomówieniu o czary, Wojciech Biegaj i Jan Grymuza w sporze Rzączkowskiego z Filipkiem o świnie w grochu) oraz dekrety sądowe z 1682 r.", "transkrypcja": "fol. 3r.\n1. Secundus Testis [ex parte Maraszek]: Jakub Młynarski pod sumieniem zeznał, że Rzączkowski mówił Maraszkowi, iż ma żonę czarownicę.\n2. Testimonium ex parte Laurentii Philipek: Wojciech Biegaj pod sumieniem zeznał o świniach Rzączkowskiego w grochu Filipka.\n3. Testimonium ex parte Rzączkowski: Jan Grymuza zeznał o szkodzie w grochu przez świnie Filipka.\nActum Feria Quarta post Octavam Pentecostes proxima Anno Dni 1682:\n4. Inter Stanislaum Rzączkowski Actorem ac Laurentium Philipek Cit.: Dekret nakazujący przysięgę pozwanemu i uwolnienie od grochu.\n5. Inter Albertum Wardęcki Actorem ac Consortem Sebastiani Jayczyk Cit.: Sprawa o pobicie na bliskim grobli przekazana na termin zawity.", "uwagi": "Wątek oskarżenia o czary w zeznaniu Jakuba Młynarskiego.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 10, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 3v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Dekrety i zeznania", "osoby_i_podmioty": ["Sebastian Komięga", "Wojciech Fox", "Wojciech Kominkowic", "Szymon Pasierb", "Benedykt Kowaczek", "Wojciech Kozaj [Kozay?]", "Bartłomiej Grudniewicz", "Józef Balusiewic [?]"], "kwoty_podatki": "Ekspensa prawna i kara wieży", "opis_pozycji": "Sprawa Komięgi z Foxem, kontumacja Kominkowica i Pasierba, zeznanie Wojciecha Kozaja i dekret przeciwko B. Kowaczkowi / Kominkowicom z 1682 r. oraz relacja B. Grudniewicza.", "transkrypcja": "fol. 3v.\n1. Inter Sebastianum Komięga Actorem ac Ingenuum Albertum Fox Cit.: Obie strony stawiły inkwizycję na bliskim grobli.\n2. Contumaces Hnt. Albertus Kominkowic et Simon Pasierb ex Instantia Benedicti Kowaczek: Skazani na ekspensę prawną za niestawiennictwo.\nActum Feria Sexta ante Diem S. Trinitatis Anno 1682:\n3. Inter Benedictum Kowaczek Actorem ac Albertum Kominkowic et Simonem Pasierb Cit.: Testimonium ex parte Kowaczek: Wojciech Kozaj [Kozay?] pod sumieniem zeznał o zwadzie u Pasternakowego i o słowach 'ty złodzieju'.\n4. Decretum inter Benedictum Kowaczek Actorem: Dekret skazujący pozwanych za pobicie i najście domu aktora na karę wieży i nawiązkę.\n5. Relatio Hnt. Bartholomaei Grudniewic ex Instantia Infidi Josephi Balusiewic [?]: Bartłomiej Grudniewicz zeznał o słowach.", "uwagi": "Kontynuacja procesu Kowaczka z Kominkowicami.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 11, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 4r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Protestacje i obdukcje", "osoby_i_podmioty": ["Elżbieta Kuśnierzowa", "Żyd Leyba", "Benedykt Kowaczek", "Wojciech Kominkowic", "Szymon Pasierb", "Krzysztof Troyczak", "Jakub Plewnik", "Jakub Kowalik"], "kwoty_podatki": "Brak", "opis_pozycji": "Protestacja Elżbiety Kuśnierzowej wdowy przeciwko Żydowi Leybie o bezprawne zajęcie placu, dekret w sprawie Kowaczka z Kominkowicami oraz obdukcja ran Krzysztofa Troyczaka pobitego przez Jakuba Plewnika.", "transkrypcja": "fol. 4r.\n1. Protestatur Hnt. Elisabeth Kuśnierzowa contra Infidum Judaeum Leyba: Wdowa Elżbieta Kuśnierzowa protestuje przeciwko Żydowi Leybie o bezprawne zajęcie placu i budowanie się na nim.\n2. Inter Benedictum Kowaczek Actorem ac Albertum Kominkowic atque Simonem Pasierb Cit.: Dekret ostateczny skazujący Kominkowica i Pasierba na wieżę i zwrot kosztów.\nActum Feria Secunda post Dnicam S. Trinitatis Anno 1682:\n3. Obductio Vulnerum Hnt. Christophori Troyczak et Protestatio contra Jacobum Plewnik: Krzysztof Troyczak przed sądem składa obdukcję ran zadanych przez Jakuba Plewnika pod domem Jakuba Kowalika.", "uwagi": "Dalszy ciąg obdukcji Troyczaka na fol. 4v (#12).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 12, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 4v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Protestacje i manifestacje", "osoby_i_podmioty": ["Krzysztof Troyczak", "Jakub Plewnik", "Maciej Kępa", "Sebastian Maślarczyk", "Żyd Sender", "Jan Cieśla [Lignifaber]", "Wojciech Kamiński [?]", "Różek", "Sebastian Balusiewic", "Paweł Rzącki", "Kazimierz Plewnik", "Żyd Mosiek Cyrulik"], "kwoty_podatki": "Spór o sfałszowane srebro", "opis_pozycji": "Dokończenie obdukcji K. Troyczaka, spory M. Kępy z S. Maślarczykiem, Żyda Sendera z Janem Cieślą o fałszywe srebro, protestacje W. Kamińskiego i S. Balusiewica oraz manifestacja Żyda Mośka cyrulika.", "transkrypcja": "fol. 4v.\n1. Dokończenie obdukcji ran Krzysztofa Troyczaka: raz siny pod okiem lewym, drapanie na nosie, raz na głowie i włosy wyrwane.\n2. Inter Mathiam Kempa Actorem ac Hnt. Sebastianum Maślarczyk Cit.: O prawo do stodoły.\n3. Inter Infidum Judaeum Sender Actorem ac Joannem Lignifabrum [Cieślę] Cit.: Sprawa o sfałszowane srebro/obrączkę.\n4. Protestatur Hnt. Albertus Kamiński [?] contra famosum Różek: O szukanie zwady w niedzielę.\n5. Protestatur Hnt. Sebastianus Balusiewic contra Paulum Rzącki et Casimirum Plewnik: O napaść na pogrzebie.\n6. Manifestatio Infidi Judaei Mosiek (Chirurgi): Manifestacja Żyda Mośka cyrulika o pobicie pewnego furmana.", "uwagi": "Występuje Żyd Mosiek cyrulik (chirurgus).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 13, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 5r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Kontrakt kupna-sprzedaży", "osoby_i_podmioty": ["Ubald Janaszkowic", "Stanisław Kasowski [Kasarski?]", "Sebastian Pietrusiewic", "Jadwiga Pietrusiewicowa", "Walenty Dudzic [Dudłowic?]", "Michał Dubikowic", "Szafrankowski"], "kwoty_podatki": "112 złp", "opis_pozycji": "Rezygnacja i sprzedaż gruntu na przedmieściu Podlesiu z 1682 r.: Stanisław Kasowski sprzedaje grunt (nabyty od Walentego Dudzica, graniczący z Michałem Dubikowicem i ogrodem Szafrankowskiego) Sebastianowi i Jadwidze Pietrusiewicom za 112 złp.", "transkrypcja": "fol. 5r.\nResignatio inter Hnt. Stanislaum Kasowski [Kasarski?] ex una et Sebastianum Pietrusiewic et Hedvigim Consortes ejus ex altera.\nW Domu Sławetnego P. Ubalda Janaszkowica Wóyta y Sędziego Przysięgłego Kraśnickiego w przytomności tegoż samego y Panów Ławników... Stanisław Kasowski Mieszczanin Kraśnicki z jedney, a Sebastian Pietrusiewic z Jadwigą Małżonką z drugiey strony... sprzedał swój grunt własny z budynkiem, który kupnem nabył od Walentego Dudzica [Dudłowica?]... położony od Michała Dubikowica... na Przedmieściu nazwanym Podlesie między drogami pospolitymi... od ogrodu Szafrankowskiego... za Summę Złotych Polskich Sto Dwanaście (złp 112)...\nZapisano y do akt podano z intromisją.", "uwagi": "Wpis własnościowy na Podlesiu z 1682 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 14, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 5v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Dekrety i kontumacje", "osoby_i_podmioty": ["Sebastian Maślarczyk", "Jakub Lis", "Jakub Plewnik", "Krzysztof Troyczak", "Maciej Kępa", "Dulkowa", "Instygator Urzędowy", "Wojciech Kmietec [Kmieć?]"], "kwoty_podatki": "Brak", "opis_pozycji": "Wpisy sądowe z środy i piątku po św. Trójcy 1682 r.: kontumacja Jakuba Plewnika w sprawie Troyczaka, spory Macieja Kępy z Dulkową i Sebastianem Maślarczykiem oraz sprawa Instygatora przeciwko Wojciechowi Kmietecowi.", "transkrypcja": "fol. 5v.\nActum Feria Quarta post Dnicam Trinitatis Anno Dni 1682:\n1. Inter Consortem Hnt. Sebastiani Maślarczyk Actorem ac Jacobum Lis Cit.: Sprawa o szkodę.\n2. Contumax Jacobus Plewnik ex Instantia Christophori Troyczak: Skazany zaocznie za niestawiennictwo.\n3. Inter Mathiam Kempa Actorem ac uxorem Dulkową Cit.: O drzewo.\n4. Contumax Sebastianus Maślarczyk ex Instantia Laboriosi Mathiae Kempa: Skazany zaocznie.\n5. Inter Instigatorem Officii Actorem ac Albertum Kmietec [Kmieć?] Cit.: Za pewien eksces.\nActum Feria Sexta ante Diem S. Trinitatis 1682:\n6. Inter Mathiam Kempa Actorem ac Sebastianum Maślarczyk Cit.: Spór o chrust i drzewo, naznaczony termin zawity.", "uwagi": "Wpisy z maja/czerwca 1682 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 15, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 6r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Kontrakt kupna-sprzedaży", "osoby_i_podmioty": ["Ubald Janaszkowic", "Wojciech Szafrankowic", "Stanisław Szafrankowic", "Stanisław Peszek [Leszek?]", "Marina Peszkowa [Leszkowa?]", "Stanisław Pisarski alias Dubikowic", "Augustyn Maraszek", "Szymonowa Kurzelowa [Kurbielowa?]"], "kwoty_podatki": "50 złp", "opis_pozycji": "Rezygnacja i sprzedaż ogrodu na Podlesiu (między ogrodem Stanisława Pisarskiego alias Dubikowica) przez Wojciecha Szafrankowica na rzecz Stanisława i Mariny Peszków za 50 złp oraz sprawa A. Maraszka przeciwko wdowie po Szymonie Kurzelu.", "transkrypcja": "fol. 6r.\n1. Resignatio inter Ingenuum Albertum Szafrankowic ex una et Hnt. Stanislaum Peszek [Leszek?] ex altera.\nW Domu Sławetnego P. Ubalda Janaszkowica Wóyta Kraśnickiego... Wojciech Szafrankowic syn niegdy Stanisława Szafrankowica sprzedał swój grunt alias ogród w Podlesiu między drogami... aż do ogrodu Stanisława Pisarskiego alias Dubikowica... Stanisławowi Peszkowi [Leszkowi?] i Marinie małżonkom za Summę Złotych Polskich Pięćdziesiąt (złp 50)...\nActum Feria Secunda post Dnicam post Festum S. Trinitatis Anno 1682:\n2. Inter Augustinum Maraszek Actorem ac Hnt. Relictam uxorem Simonis Kurzel [Kurbiel?]: O krowy na polu i szkodę, naznaczony termin zawity.", "uwagi": "Kontrakt na 50 złp w Podlesiu.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 16, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 6v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Zeznania i areszty", "osoby_i_podmioty": ["Stanisław Nawrocki", "Jakub Wardęcki", "Stanisław Solecki", "Wojciech Lasek", "Wawrzyniec Piwowarski", "Żyd Pinchas Muchowic", "Maciej Kępa", "Wojciech Kucha [?]", "Sebastian Maślarczyk"], "kwoty_podatki": "4 złp 15 gr", "opis_pozycji": "Wpisy sądowe z 1682 r.: Nawrocki przeciwko Wardęckiemu o konie, areszt na rolę Kwaśnikowską, Solecki przeciwko Laskowi o zbiegłą córkę, Pinchas Muchowic przeciwko W. Piwowarskiemu oraz zeznanie W. Kuchy w sprawie Kępy z Maślarczykiem.", "transkrypcja": "fol. 6v.\n1. Inter Stanislaum Nawrocki Actorem ac Jacobum Wardęcki Cit.: O zwrot koni i wozu.\n2. Stanislaus Nawrocki ponit Primum Arrestum na rolę Kwaśnikowską.\n3. Inter Hnt. Stanislaum Solecki Actorem ac Hnt. Albertum Lasek Cit.: O zbiegłą córkę ze służby.\n4. Contumax Hnt. Laurentius Piwowarski ex Instantia Infidi Pinchas Muchowic: O dług.\n5. Testimonium ex parte Mathiae Kempa: Wojciech Kucha [?] zeznał o zwadzie Kępy z Maślarczykiem.\n6. Inter Mathiam Kempa Actorem ac Sebastianum Maślarczyk Cit.: O drzewo i zwrot 4 złp 15 gr.", "uwagi": "Zróżnicowane sprawy majątkowe i o służbę.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 17, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 7r", "data_rok": "1682", "data_szczegolowa": "1682-07-03", "kategoria": "Akta sądowe / Pełnomocnictwa i zeznania", "osoby_i_podmioty": ["Wawrzyniec Zydkowic [Łyskowic?]", "Żyd Pinchas Mucha", "Grzegorz Radomecki", "Stanisław Nawrocki", "Jan Grudniewicz", "Maciej Sulik [Sujlik?]", "Maciej Pionik", "Jadwiga Kłopotowa"], "kwoty_podatki": "Brak", "opis_pozycji": "Wpisy z 26 VI i 3 VII 1682 r.: kontumacja W. Zydkowica na instancję Żyda Pinchasa Muchy (relacja sługi G. Radomeckiego), plenipotencja Stanisława Nawrockiego dla Jana Grudniewicza, protestacja M. Sulika i zeznanie Jadwigi Kłopotowej.", "transkrypcja": "fol. 7r.\nActum Feria Sexta post Festum S. Joannis Baptistae Anno 1682 [26 VI 1682]:\n1. Contumax Hnt. Laurentius Zydkowic [Łyskowic?] ex Instantia Infidi Pinchas Mucha: Relacja sługi miejskiego Grzegorza Radomeckiego o nieobecności pozwanego.\n2. Hnt. Stanislaus Nawrocki Plenipotentiarius confitetur Joannis Grudniewicz: Plenipotencja dana Janowi Grudniewiczowi.\nActum Feria Sexta post Festum Visitationis B.M.V. Anno 1682 [3 VII 1682]:\n3. Protestatur Hnt. Mathias Sulik [Sujlik?] contra Mathiam Pionik: O niemożność popierania sprawy.\n4. Testimonium ex parte Mathiae Pionik: Jadwiga Kłopotowa zeznała o zwadzie z Pionikową w karczmie.", "uwagi": "Daty dzienne 26 VI i 3 VII 1682 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 18, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 7v", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Akta sądowe / Dekrety i kontrakty", "osoby_i_podmioty": ["Wojciech Wardęcki", "Tomasz Koczanowski [Kocianowski?]", "Andrzej Mucha", "Mikołaj Mucha", "Stanisław Kozieł"], "kwoty_podatki": "5 złp (dekret); 50 złp (kontrakt)", "opis_pozycji": "Dekret w sprawie Wojciecha Wardęckiego przeciwko Tomaszowi Koczanowskiemu (przysięga za 5 złp) oraz oblatowany kontrakt między braćmi Andrzejem i Mikołajem Muchami a Stanisławem Kozłem na sumę 50 złp.", "transkrypcja": "fol. 7v.\n1. Inter Hnt. Albertum Wardęcki Actorem ac Thomam Koczanowski [Kocianowski?] Cit.: Sąd nakazuje pozwanemu przysiąc na 5 złotych... z Małgorzatą Złotą [?].\n2. Contractus certus per Oblatam susceptus ad Acta: Kontrakt między Andrzejem Muchą i Mikołajem braćmi rodzonymi z jednej, a Stanisławem Kozłem obywatelem kraśnickim z drugiej strony za sumę pięćdziesiąt złotych (Florenorum Quinquaginta).", "uwagi": "Oblata kontraktu na 50 złp.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 19, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 8r", "data_rok": "1682", "data_szczegolowa": "1682", "kategoria": "Kontrakt kupna-sprzedaży / Wizja szkody", "osoby_i_podmioty": ["Wojciech Wardęcki", "Sebastian Jajczyk", "Stanisław Sadzik", "Ubald Janaszkowic", "Jan Grymuza", "Wojciech Roszkowic [Roszhowic?]", "Ewa Roszkowicowa", "Jan Bronowski", "Maryanna Bronowska", "Marcin Biernat", "Piotr Turbiński alias Tkacz"], "kwoty_podatki": "60 złp (dom i plac)", "opis_pozycji": "Zamknięcie sprawy Wardęckiego z Jajczykiem, wizja szkody w ogrodzie Stanisława Sadzika oraz sprzedaż domu przy ulicy koło Marcina Biernata i Piotra Turbińskiego przez Wojciecha i Ewę Roszkowiców Janowi i Maryannie Bronowskim za 60 złp.", "transkrypcja": "fol. 8r.\n1. Inter Albertum Wardęcki et Consortem Actores ac Sebastianum Jayczyk et Consortem ejus Cit.: Nakaz zgody między stronami.\n2. Visio Damni in horto Stanislai Sadzik: Z ramienia Ubalda Janaszkowica wójta delegowani Jan Grymuza i Pisarz dokonali wizji szkody w ogrodzie Stanisława Sadzika.\n3. Resignatio inter Hnt. Albertum Roszkowic [Roszhowic?] et Evam Consortem ejus ex una et Hnt. Joannem Bronowski et Mariannam Consortem ejus ex altera: W domu Ubalda Janaszkowica wójta, Wojciech Roszkowic z żoną Ewą sprzedają dom w ulicy koło Marcina Biernata i placu Piotra Turbińskiego alias Tkacza Janowi Bronowskiemu i Maryannie za Summę Złotych Polskich Sześćdziesiąt (złp 60).", "uwagi": "Kontrakt na 60 złp.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 20, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 8v", "data_rok": "1682", "data_szczegolowa": "1682-07-05", "kategoria": "Kontrakt kupna-sprzedaży / Akta sądowe", "osoby_i_podmioty": ["Wojciech Szymek", "Tomasz Jasek", "Żyd Heliasz Mołennik [?]", "Wojciech Lisowski", "Jakub Plewnik", "Żyd Pinchas", "Zachariasz Tkacz", "Andrzej Krogaj [Rygaj?]", "Katarzyna Krogajowa [Rygajowa?]", "Ubald Janaszkowic", "Jan Grudniewicz", "Jan Szymanowic", "Sebastian Paszkowic", "Jan Grymuza"], "kwoty_podatki": "Brak", "opis_pozycji": "Wpisy z 5 VII 1682 r.: zeznanie T. Jaska, sprawa Żyda Heliasza przeciwko W. Lisowskiej o rzeczy zaginione w pożarze, kontumacja J. Plewnika oraz kontrakt Zachariasza Tkacza z Andrzejem i Katarzyną Krogajami wobec sądu (U. Janaszkowic, J. Grudniewicz, J. Szymanowic, S. Paszkowic, J. Grymuza).", "transkrypcja": "fol. 8v.\nActum Feria Quarta ante Octavam Visitationis B.M.V. Anno Dni 1682 [5 VII 1682]:\n1. Testimonium ex parte Alberti Szymek: Tomasz Jasek zeznał o koniach na stawisku.\n2. Inter Infidum Judaeum Heliam Mołennik [?] Actorem ac Consortem Alberti Lisowski Cit.: O rzeczy zginione podczas ognia (poduszka, koraliki sprzedane Żydówce).\n3. Contumax Jacobus Plewnik ex Instantia Infidi Judaei Pinchas: Skazany zaocznie.\n4. Resignatio inter Hnt. Zachariam Tkacz una et Andream Krogaj [Rygaj?] et Catharinam Consortes: W domu Ubalda Janaszkowica wójta i ławników Jana Grudniewicza (prokonsula), Jana Szymanowica, Sebastiana Paszkowica i Jana Grymuzy, Zachariasz Tkacz sprzedaje grunt/dom Andrzejowi Krogajowi i Katarzynie.", "uwagi": "Wzmianka o pożarze w mieście ('podczas ognia teraźnieyszego').", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 21, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 9r", "data_rok": "1684", "data_szczegolowa": "1684", "kategoria": "Akta sądowe / Dekret i apelacja", "osoby_i_podmioty": ["Wojciech Dziwanowski", "Błażej Kobierzowski [Kobierski]", "Stanisław Nawrocki", "Burgrabia Zamku Lubelskiego"], "kwoty_podatki": "4 złp (spór o zwrot)", "opis_pozycji": "Dekret w sporze Wojciecha Dziwanowskiego z Kobierzowskim/Kobierskim (zwrot zatrzymanego kontusza, przysięga za 4 złp, przypis Stanisława Nawrockiego) oraz apelacja Dziwanowskiego do Trybunału Zamojskiego.", "transkrypcja": "fol. 9r.\n...na ten czas będącego przesłuchawszy pilnie kontrowersyj stron obydwu... ponieważ pozwana małżonka Kobierskiego... przez Sąd y Dekret ImP. Burgrabiego Zamku Lubelskiego kontusz zatrzymany Aktorowi Dziwanowskiemu oddała... Aktor przysięgą... Stanisław Nawrocki przypowiadając się w tey sprawie... Aktor z tej strony o 4 złp...\nKtóry Dekret strona pozwana pro rato et grato przyjęła, Aktor zaś appellował do Sądów Głównych Trybunalskich Zamoyskich...", "uwagi": "Początek wielkiego sporu Dziwanowskiego z Kobierskim (ciąg dalszy na #22–#24).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 22, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 9v", "data_rok": "1684", "data_szczegolowa": "1684-10-06", "kategoria": "Akta sądowe / Protestacja", "osoby_i_podmioty": ["Wojciech Dziwanowski", "Błażej Kobierzowski alias Ślusarz", "Maryanna Kobierzowska"], "kwoty_podatki": "Apelacja do Trybunału Zamojskiego", "opis_pozycji": "Zakończenie apelacji do Trybunału Zamojskiego oraz protestacja Wojciecha Dziwanowskiego z 6 X 1684 r. przeciwko Błażejowi Kobierzowskiemu alias Ślusarzowi i żonie jego Maryannie o znieważenie słowne po wyjściu z sądu.", "transkrypcja": "fol. 9v.\n1. Dokończenie apelacji do Sądów Głównych Trybunalskich Zamoyskich.\n2. Protestatio Dziwanowskiego. Sub Actu Feria Sexta post Festum S. Francisci Confessoris proxima 1684 [6 X 1684]:\nProtestans Albertus Dziwanowski contra Blasium Kobierzowski alias Ślusarz et Mariannam Consortem ejus.\nUczciwy Wojciech Dziwanowski obywatel kraśnicki uczynił solenną protestacją przeciwko małżonkom Kobierzowskim alias Ślusarzom... mając sprawę przed Sądem Radzieckim i Wójtowskim miasta Kraśnika (30 Sept. 1684)... którzy wyszedłszy z sądu na ustęp zelżywą gębą protestanta zprofanowali przy kupie ludzi ('ty krupkarzu, psie bracie, taki synu')...", "uwagi": "Data dzienna 6 października 1684 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 23, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 10r", "data_rok": "1684", "data_szczegolowa": "1684-10-07", "kategoria": "Akta sądowe / Kontraprotestacja i plenipotencja", "osoby_i_podmioty": ["Błażej Kobierski [Kobierzowski]", "Wojciech Dziwanowski", "Stanisław Nawrocki"], "kwoty_podatki": "Brak", "opis_pozycji": "Kontraprotestacja Błażeja Kobierskiego mieszczanina lubelskiego z 7 X 1684 r. przeciwko Wojciechowi Dziwanowskiemu o bezpodstawne ciąganie po sądach oraz ustanowienie plenipotentem Stanisława Nawrockiego rajcy starszego kraśnickiego.", "transkrypcja": "fol. 10r. Protestatio Kobierski.\nActum Coram eodem Judicio die Sabbatino post Festum S. Francisci Confessoris proxima Anno eodem 1684 [7 X 1684].\nDo Urzędu y Akt ninieyszych Wójtowskich... przyszedłszy Błażey Kobierski z żoną i z małżonką swoją mieszczanami lubelskimi... protestował przeciwko Dziwanowskiemu... iż on do sądu w Lublinie turbował i tu do sądu kraśnickiego niewinnie zaciągnął... i apelował do Trybunału... Zlecają tę sprawę przed Urzędem na miejscu swoim Sławetnemu Stanisławowi Nawrockiemu Raycy Starszemu Kraśnickiemu...", "uwagi": "Kontynuacja i zamknięcie na fol. 10v (#24).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 24, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 10v", "data_rok": "1684", "data_szczegolowa": "1684-10-07", "kategoria": "Akta sądowe / Plenipotencja", "osoby_i_podmioty": ["Błażej Kobierski [Kobierzowski]", "Stanisław Nawrocki", "Wojciech Dziwanowski"], "kwoty_podatki": "Brak", "opis_pozycji": "Zakończenie plenipotencji Błażeja Kobierskiego dla Stanisława Nawrockiego przeciwko Wojciechowi Dziwanowskiemu (7 X 1684 r.).", "transkrypcja": "fol. 10v.\n...swemu dając mu moc y władzę y zupełną plenipotencyą in Juris absolutissimam z pomienionym Dziwanowskim sprawę kończyć, krzywd y strat dochodzić jako najlepiej będzie mógł. Co do akt jest zapisano y przyjęto.", "uwagi": "Większa część karty niezapisana.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}, {"nr_skanu": 25, "sygnatura_arch": "35/40/0/1/23", "pagina": "fol. 11r", "data_rok": "1684", "data_szczegolowa": "1684", "kategoria": "Akta sądowe / Zeznania i protestacje", "osoby_i_podmioty": ["Wojciech Piasecki", "Jakub Lasek [Lisek?]", "Jakub Młynarski", "Jakub Kowalik", "Krystyna Ćwiklina", "Zuzanna Pankowa"], "kwoty_podatki": "Brak", "opis_pozycji": "Zeznania świadków (Jakub Młynarski i sługa miejski Jakub Kowalik) w sprawie Wojciecha Piaseckiego przeciwko Jakubowi Laskowi oraz protestacja Krystyny Ćwikliny przeciwko Zuzannie Pankowej o zniesławienie.", "transkrypcja": "fol. 11r.\n1. Inter Hnt. Albertum Piasecki ac Jacobum Lasek Cit.: Dana dylacja na świadków. Testimonium ex parte Alberti Piasecki: Pierwszy Jakub Młynarski pod sumieniem zeznał, że Lasek wołał złodziejami na Piaseckiego i bił się z nim. Secundus Testis: Jakub Kowalik sługa urzędu kraśnickiego toż samo zeznał.\n2. Actum Feria Quarta ante Festum Ascensionis Christi Dni: Protestatur Hnt. Christina Ćwiklina contra Zuzannam Pankowa: Krystyna Ćwiklina przed urzędem żałobliwie protestuje przeciwko Zuzannie Pankowej o wyzwiska ('czarownica, syn bękart').", "uwagi": "Zamyka Partię 1 (skany 1–25 z 360).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144"}];
+    const genData = [{"lp": 1, "nazwisko": "Górecki", "imie": "Stefan", "miejsce": "Kraśnik", "funkcja": "Powód w sprawie o ogród", "wariant_nazwiska": "", "skany_list": [5], "skany_roboczo": "#5", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Stephanus Gorecki", "rola": "Powód", "kwota_ctx": "Spór o ogród z Szymonem Brzęczkiewicem"}], "notatka_biograficzna": "Stefan Górecki (Kraśnik) — Powód w sprawie o ogród. Występuje w księdze w latach 1682 (Powód) na skanach #5."}, {"lp": 2, "nazwisko": "Brzęczkiewic", "imie": "Szymon", "miejsce": "Kraśnik", "funkcja": "Pozwany (alias Bednarz)", "wariant_nazwiska": "Bednarz", "skany_list": [5], "skany_roboczo": "#5", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Simon Brzęczkiewic alias Bednarz", "rola": "Pozwany", "kwota_ctx": "Spór o ogród i płot"}], "notatka_biograficzna": "Szymon Brzęczkiewic (Kraśnik) — Pozwany (alias Bednarz). Występuje w księdze w latach 1682 (Pozwany) na skanach #5."}, {"lp": 3, "nazwisko": "Balusiewic", "imie": "Sebastian", "miejsce": "Kraśnik", "funkcja": "Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie", "wariant_nazwiska": "", "skany_list": [5, 12], "skany_roboczo": "#5, #12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 2, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Sebastianus Balusiewic", "rola": "Powód", "kwota_ctx": "Spór o zamek (1 złp) i role w Łanie"}, {"skan": 12, "rok": "1682", "zapis_oryginalny": "Sebastianus Balusiewic", "rola": "Protestujący", "kwota_ctx": "Skarga przeciwko Rząckiemu i Plewnikowi"}], "notatka_biograficzna": "Sebastian Balusiewic (Kraśnik) — Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie. Występuje w księdze w latach 1682 (Powód, Protestujący) na skanach #5, #12."}, {"lp": 4, "nazwisko": "Rzączkowski", "imie": "Stanisław", "miejsce": "Kraśnik", "funkcja": "Pozwany / Powód w sprawach sądowych / Powód przeciwko Wawrzyńcowi Filipkowi", "wariant_nazwiska": "Rządkowic [Rzączkowic?]", "skany_list": [5, 7, 9], "skany_roboczo": "#5, #7, #9", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Stanislaus Rządkowic", "rola": "Pozwany", "kwota_ctx": "Spór o zamek za 1 złp"}, {"skan": 7, "rok": "1682", "zapis_oryginalny": "Stanislaus Rzączkowski", "rola": "Powód", "kwota_ctx": "Dylacja na świadków"}, {"skan": 9, "rok": "1682", "zapis_oryginalny": "Stanislaus Rzączkowski", "rola": "Powód", "kwota_ctx": "Dekret w sprawie o groch"}], "notatka_biograficzna": "Stanisław Rzączkowski (Kraśnik) — Pozwany / Powód w sprawach sądowych / Powód przeciwko Wawrzyńcowi Filipkowi. Występuje w księdze w latach 1682 (Pozwany, Powód) na skanach #5, #7, #9."}, {"lp": 5, "nazwisko": "Łożyński", "imie": "Kazimierz", "miejsce": "Kraśnik", "funkcja": "Pozwany w sprawie o role w Łanie", "wariant_nazwiska": "", "skany_list": [5], "skany_roboczo": "#5", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Casimirus Łożyński", "rola": "Pozwany", "kwota_ctx": "Spór o role w Łanie"}], "notatka_biograficzna": "Kazimierz Łożyński (Kraśnik) — Pozwany w sprawie o role w Łanie. Występuje w księdze w latach 1682 (Pozwany) na skanach #5."}, {"lp": 6, "nazwisko": "Dulski", "imie": "Marcin", "miejsce": "Kraśnik", "funkcja": "Powód w sprawie o kradzież", "wariant_nazwiska": "", "skany_list": [5], "skany_roboczo": "#5", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Martinus Dulski", "rola": "Powód", "kwota_ctx": "Sprawa przeciwko Maciejowi Pionikowi"}], "notatka_biograficzna": "Marcin Dulski (Kraśnik) — Powód w sprawie o kradzież. Występuje w księdze w latach 1682 (Powód) na skanach #5."}, {"lp": 7, "nazwisko": "Pionik", "imie": "Maciej", "miejsce": "Kraśnik", "funkcja": "Pozwany / Strona w sporach", "wariant_nazwiska": "Pienik [?]", "skany_list": [5, 17], "skany_roboczo": "#5, #17", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 2, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Mathias Pionik", "rola": "Pozwany", "kwota_ctx": "Sprawa o kradzież"}, {"skan": 17, "rok": "1682", "zapis_oryginalny": "Mathias Pionik", "rola": "Pozwany", "kwota_ctx": "Sprawa z 3 VII 1682 r."}], "notatka_biograficzna": "Maciej Pionik (Kraśnik) — Pozwany / Strona w sporach. Występuje w księdze w latach 1682 (Pozwany) na skanach #5, #17."}, {"lp": 8, "nazwisko": "Kowaczek", "imie": "Benedykt", "miejsce": "Kraśnik", "funkcja": "Mieszczanin, protestujący przeciwko Kominkowicom / Powód", "wariant_nazwiska": "", "skany_list": [5, 6, 7, 10, 11], "skany_roboczo": "#5, #6, #7, #10, #11", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 5, "wystapienia": [{"skan": 5, "rok": "1682", "zapis_oryginalny": "Benedictus Kowaczek", "rola": "Protestujący / Powód", "kwota_ctx": "Protestacja o znieważenie słowne na rynku"}, {"skan": 6, "rok": "1682", "zapis_oryginalny": "Benedictus Kowaczek", "rola": "Powód", "kwota_ctx": "Kontynuacja protestacji"}, {"skan": 7, "rok": "1682", "zapis_oryginalny": "Benedictus Kowaczek", "rola": "Powód", "kwota_ctx": "Dylacja do poniedziałku"}, {"skan": 10, "rok": "1682", "zapis_oryginalny": "Benedictus Kowaczek", "rola": "Powód", "kwota_ctx": "Wygrany dekret o pobicie"}, {"skan": 11, "rok": "1682", "zapis_oryginalny": "Benedictus Kowaczek", "rola": "Powód", "kwota_ctx": "Dekret ostateczny"}], "notatka_biograficzna": "Benedykt Kowaczek (Kraśnik) — Mieszczanin, protestujący przeciwko Kominkowicom / Powód. Występuje w księdze w latach 1682 (Protestujący / Powód, Powód) na skanach #5, #6, #7, #10, #11."}, {"lp": 9, "nazwisko": "Pasierb", "imie": "Szymon", "miejsce": "Kraśnik", "funkcja": "Pasierb Kominkowiczów, pozwany / Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę", "wariant_nazwiska": "", "skany_list": [6, 7, 10, 11], "skany_roboczo": "#6, #7, #10, #11", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 4, "wystapienia": [{"skan": 6, "rok": "1682", "zapis_oryginalny": "Simon Pasierb", "rola": "Pozwany", "kwota_ctx": "Sprawa przeciwko Benedyktowi Kowaczkowi"}, {"skan": 7, "rok": "1682", "zapis_oryginalny": "Simon Pasierb", "rola": "Pozwany", "kwota_ctx": "Dylacja do poniedziałku"}, {"skan": 10, "rok": "1682", "zapis_oryginalny": "Simon Pasierb", "rola": "Pozwany", "kwota_ctx": "Kontumacja i dekret"}, {"skan": 11, "rok": "1682", "zapis_oryginalny": "Simon Pasierb", "rola": "Pozwany", "kwota_ctx": "Dekret ostateczny"}], "notatka_biograficzna": "Szymon Pasierb (Kraśnik) — Pasierb Kominkowiczów, pozwany / Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę. Występuje w księdze w latach 1682 (Pozwany) na skanach #6, #7, #10, #11."}, {"lp": 10, "nazwisko": "Gryzowa", "imie": "Anna", "miejsce": "Kraśnik", "funkcja": "Powódka w sprawie o pobicie", "wariant_nazwiska": "", "skany_list": [6], "skany_roboczo": "#6", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1682", "zapis_oryginalny": "Anna Gryzowa", "rola": "Powódka", "kwota_ctx": "Spór z Zuzanną Pankową"}], "notatka_biograficzna": "Anna Gryzowa (Kraśnik) — Powódka w sprawie o pobicie. Występuje w księdze w latach 1682 (Powódka) na skanach #6."}, {"lp": 11, "nazwisko": "Pankowa", "imie": "Zuzanna", "miejsce": "Kraśnik", "funkcja": "Pozwana o pobicie i wyzwiska / Pozwana o zniesławienie", "wariant_nazwiska": "", "skany_list": [6, 25], "skany_roboczo": "#6, #25", "min_rok": 1682, "zakres_lat": "1682–1684", "liczba_wystapien": 2, "wystapienia": [{"skan": 6, "rok": "1682", "zapis_oryginalny": "Zuzanna Pankowa", "rola": "Pozwana", "kwota_ctx": "Spór z Anną Gryzową"}, {"skan": 25, "rok": "1684", "zapis_oryginalny": "Zuzanna Pankowa", "rola": "Pozwana", "kwota_ctx": "Protestacja Krystyny Ćwikliny"}], "notatka_biograficzna": "Zuzanna Pankowa (Kraśnik) — Pozwana o pobicie i wyzwiska / Pozwana o zniesławienie. Występuje w księdze w latach 1682–1684 (Pozwana) na skanach #6, #25."}, {"lp": 12, "nazwisko": "Ablak", "imie": "[Żyd]", "miejsce": "Kraśnik", "funkcja": "Żyd, powód o pobicie nad Suchynią", "wariant_nazwiska": "Ablach [?]", "skany_list": [6], "skany_roboczo": "#6", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1682", "zapis_oryginalny": "Infidus Judaeus Ablak", "rola": "Powód", "kwota_ctx": "Pobicie nad groblą w Suchyni"}], "notatka_biograficzna": "[Żyd] Ablak (Kraśnik) — Żyd, powód o pobicie nad Suchynią. Występuje w księdze w latach 1682 (Powód) na skanach #6."}, {"lp": 13, "nazwisko": "Kwiecień", "imie": "Kasper", "miejsce": "Kraśnik", "funkcja": "Pozwany o pobicie Żyda Ablaka", "wariant_nazwiska": "Kwietek [?]", "skany_list": [6], "skany_roboczo": "#6", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1682", "zapis_oryginalny": "Casparus Kwiecień", "rola": "Pozwany", "kwota_ctx": "Skazany na nawiązkę dla Ablaka"}], "notatka_biograficzna": "Kasper Kwiecień (Kraśnik) — Pozwany o pobicie Żyda Ablaka. Występuje w księdze w latach 1682 (Pozwany) na skanach #6."}, {"lp": 14, "nazwisko": "Mazurowski", "imie": "Stanisław", "miejsce": "Kraśnik", "funkcja": "Świadek w sprawie Ablaka", "wariant_nazwiska": "", "skany_list": [6], "skany_roboczo": "#6", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1682", "zapis_oryginalny": "Stanislaus Mazurowski", "rola": "Świadek", "kwota_ctx": "Zeznanie o pobiciu na grobli nad Suchynią"}], "notatka_biograficzna": "Stanisław Mazurowski (Kraśnik) — Świadek w sprawie Ablaka. Występuje w księdze w latach 1682 (Świadek) na skanach #6."}, {"lp": 15, "nazwisko": "Filipek", "imie": "Wawrzyniec", "miejsce": "Kraśnik", "funkcja": "Pozwany w sporze o szkody w grochu", "wariant_nazwiska": "", "skany_list": [7, 9], "skany_roboczo": "#7, #9", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 2, "wystapienia": [{"skan": 7, "rok": "1682", "zapis_oryginalny": "Laurentius Philipek", "rola": "Pozwany", "kwota_ctx": "Dylacja na świadków"}, {"skan": 9, "rok": "1682", "zapis_oryginalny": "Laurentius Philipek", "rola": "Pozwany", "kwota_ctx": "Dekret w sprawie o groch"}], "notatka_biograficzna": "Wawrzyniec Filipek (Kraśnik) — Pozwany w sporze o szkody w grochu. Występuje w księdze w latach 1682 (Pozwany) na skanach #7, #9."}, {"lp": 16, "nazwisko": "Kominkowic", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę", "wariant_nazwiska": "", "skany_list": [7, 10, 11], "skany_roboczo": "#7, #10, #11", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 7, "rok": "1682", "zapis_oryginalny": "Albertus Kominkowic", "rola": "Pozwany", "kwota_ctx": "Dylacja do poniedziałku"}, {"skan": 10, "rok": "1682", "zapis_oryginalny": "Albertus Kominkowic", "rola": "Pozwany", "kwota_ctx": "Kontumacja i dekret"}, {"skan": 11, "rok": "1682", "zapis_oryginalny": "Albertus Kominkowic", "rola": "Pozwany", "kwota_ctx": "Dekret ostateczny"}], "notatka_biograficzna": "Wojciech Kominkowic (Kraśnik) — Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę. Występuje w księdze w latach 1682 (Pozwany) na skanach #7, #10, #11."}, {"lp": 17, "nazwisko": "Piasecki", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Powód o pobicie", "wariant_nazwiska": "", "skany_list": [7, 25], "skany_roboczo": "#7, #25", "min_rok": 1682, "zakres_lat": "1682–1684", "liczba_wystapien": 2, "wystapienia": [{"skan": 7, "rok": "1682", "zapis_oryginalny": "Albertus Piasecki", "rola": "Powód", "kwota_ctx": "Skarga na Jakuba Liska"}, {"skan": 25, "rok": "1684", "zapis_oryginalny": "Albertus Piasecki", "rola": "Powód", "kwota_ctx": "Zeznania w sprawie przeciwko Laskowi"}], "notatka_biograficzna": "Wojciech Piasecki (Kraśnik) — Powód o pobicie. Występuje w księdze w latach 1682–1684 (Powód) na skanach #7, #25."}, {"lp": 18, "nazwisko": "Lisek", "imie": "Jakub", "miejsce": "Kraśnik", "funkcja": "Pozwany (skazany zaocznie na wieżę)", "wariant_nazwiska": "Lasek [?]", "skany_list": [7, 25], "skany_roboczo": "#7, #25", "min_rok": 1682, "zakres_lat": "1682–1684", "liczba_wystapien": 2, "wystapienia": [{"skan": 7, "rok": "1682", "zapis_oryginalny": "Jacobus Lisek", "rola": "Pozwany", "kwota_ctx": "Kontumacja i nakaz nawiązki"}, {"skan": 25, "rok": "1684", "zapis_oryginalny": "Jacobus Lasek", "rola": "Pozwany", "kwota_ctx": "Sprawa z Piaseckim"}], "notatka_biograficzna": "Jakub Lisek (Kraśnik) — Pozwany (skazany zaocznie na wieżę). Występuje w księdze w latach 1682–1684 (Pozwany) na skanach #7, #25."}, {"lp": 19, "nazwisko": "Wardęcki", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Protestujący z żoną przeciwko Jajczykom / Powód", "wariant_nazwiska": "", "skany_list": [8, 9, 18, 19], "skany_roboczo": "#8, #9, #18, #19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 4, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Albertus Wardęcki", "rola": "Protestujący", "kwota_ctx": "Pobicie dziecka i obdukcja ran"}, {"skan": 9, "rok": "1682", "zapis_oryginalny": "Albertus Wardęcki", "rola": "Powód", "kwota_ctx": "Sprawa z Jajczykową"}, {"skan": 18, "rok": "1682", "zapis_oryginalny": "Albertus Wardęcki", "rola": "Powód", "kwota_ctx": "Spór z Tomaszem Koczanowskim"}, {"skan": 19, "rok": "1682", "zapis_oryginalny": "Albertus Wardęcki", "rola": "Powód", "kwota_ctx": "Nakaz zgody z Jajczykiem"}], "notatka_biograficzna": "Wojciech Wardęcki (Kraśnik) — Protestujący z żoną przeciwko Jajczykom / Powód. Występuje w księdze w latach 1682 (Protestujący, Powód) na skanach #8, #9, #18, #19."}, {"lp": 20, "nazwisko": "Jajczyk", "imie": "Sebastian", "miejsce": "Kraśnik", "funkcja": "Mąż Anny Jajczykowej / Mąż pozwanej / Pozwany", "wariant_nazwiska": "", "skany_list": [8, 9, 19], "skany_roboczo": "#8, #9, #19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Sebastianus Jayczyk", "rola": "Strona", "kwota_ctx": "Spór sąsiedzki z Wardęckimi"}, {"skan": 9, "rok": "1682", "zapis_oryginalny": "Sebastianus Jayczyk", "rola": "Strona", "kwota_ctx": "Sprawa z Wardęckim"}, {"skan": 19, "rok": "1682", "zapis_oryginalny": "Sebastianus Jayczyk", "rola": "Pozwany", "kwota_ctx": "Nakaz zgody z Wardęckim"}], "notatka_biograficzna": "Sebastian Jajczyk (Kraśnik) — Mąż Anny Jajczykowej / Mąż pozwanej / Pozwany. Występuje w księdze w latach 1682 (Strona, Pozwany) na skanach #8, #9, #19."}, {"lp": 21, "nazwisko": "Jajczykowa", "imie": "Anna", "miejsce": "Kraśnik", "funkcja": "Żona Sebastiana, kontraprotestująca", "wariant_nazwiska": "", "skany_list": [8], "skany_roboczo": "#8", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Anna Jayczykowa", "rola": "Kontraprotestująca", "kwota_ctx": "Obdukcja ran w sporze z Wardęckimi"}], "notatka_biograficzna": "Anna Jajczykowa (Kraśnik) — Żona Sebastiana, kontraprotestująca. Występuje w księdze w latach 1682 (Kontraprotestująca) na skanach #8."}, {"lp": 22, "nazwisko": "Jasiewicz", "imie": "Sebastian", "miejsce": "Kraśnik", "funkcja": "Świadek przysięgły kraśnicki", "wariant_nazwiska": "", "skany_list": [8], "skany_roboczo": "#8", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Sebastianus Jasiewicz", "rola": "Świadek", "kwota_ctx": "Zeznanie w sporze Wardęckich i Jajczyków"}], "notatka_biograficzna": "Sebastian Jasiewicz (Kraśnik) — Świadek przysięgły kraśnicki. Występuje w księdze w latach 1682 (Świadek) na skanach #8."}, {"lp": 23, "nazwisko": "Maraszek", "imie": "Augustyn", "miejsce": "Kraśnik", "funkcja": "Powód w sprawie o krowy i pomówienie", "wariant_nazwiska": "", "skany_list": [8, 9, 15], "skany_roboczo": "#8, #9, #15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Augustinus Maraszek", "rola": "Powód", "kwota_ctx": "Spór z Pawłem Dziubą"}, {"skan": 9, "rok": "1682", "zapis_oryginalny": "Augustinus Maraszek", "rola": "Powód", "kwota_ctx": "Zeznanie Jakuba Młynarskiego"}, {"skan": 15, "rok": "1682", "zapis_oryginalny": "Augustinus Maraszek", "rola": "Powód", "kwota_ctx": "Spór z Kurzelową"}], "notatka_biograficzna": "Augustyn Maraszek (Kraśnik) — Powód w sprawie o krowy i pomówienie. Występuje w księdze w latach 1682 (Powód) na skanach #8, #9, #15."}, {"lp": 24, "nazwisko": "Babiński", "imie": "Frączek", "miejsce": "Wyżnica", "funkcja": "Jałmużnik ze wsi Wyżnicy, świadek", "wariant_nazwiska": "", "skany_list": [8], "skany_roboczo": "#8", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Frączek Babiński", "rola": "Świadek", "kwota_ctx": "Zeznanie o zwadzie o krowy"}], "notatka_biograficzna": "Frączek Babiński (Wyżnica) — Jałmużnik ze wsi Wyżnicy, świadek. Występuje w księdze w latach 1682 (Świadek) na skanach #8."}, {"lp": 25, "nazwisko": "Dziuba", "imie": "Paweł", "miejsce": "Kraśnik / Wyżnica", "funkcja": "Pozwany w sprawie o krowy", "wariant_nazwiska": "Dziuba [?]", "skany_list": [8], "skany_roboczo": "#8", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1682", "zapis_oryginalny": "Paweł Dziuba [?]", "rola": "Pozwany", "kwota_ctx": "Spór z Augustynem Maraszkiem"}], "notatka_biograficzna": "Paweł Dziuba (Kraśnik / Wyżnica) — Pozwany w sprawie o krowy. Występuje w księdze w latach 1682 (Pozwany) na skanach #8."}, {"lp": 26, "nazwisko": "Młynarski", "imie": "Jakub", "miejsce": "Kraśnik", "funkcja": "Świadek w sprawie Maraszka", "wariant_nazwiska": "", "skany_list": [9, 25], "skany_roboczo": "#9, #25", "min_rok": 1682, "zakres_lat": "1682–1684", "liczba_wystapien": 2, "wystapienia": [{"skan": 9, "rok": "1682", "zapis_oryginalny": "Jakub Młynarski", "rola": "Świadek", "kwota_ctx": "Zeznanie o pomówieniu o czary"}, {"skan": 25, "rok": "1684", "zapis_oryginalny": "Jakub Młynarski", "rola": "Świadek", "kwota_ctx": "Zeznanie w sprawie Piaseckiego"}], "notatka_biograficzna": "Jakub Młynarski (Kraśnik) — Świadek w sprawie Maraszka. Występuje w księdze w latach 1682–1684 (Świadek) na skanach #9, #25."}, {"lp": 27, "nazwisko": "Biegaj", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Świadek w sprawie Filipka", "wariant_nazwiska": "", "skany_list": [9], "skany_roboczo": "#9", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1682", "zapis_oryginalny": "Woyciech Biegay", "rola": "Świadek", "kwota_ctx": "Zeznanie o świniach w grochu"}], "notatka_biograficzna": "Wojciech Biegaj (Kraśnik) — Świadek w sprawie Filipka. Występuje w księdze w latach 1682 (Świadek) na skanach #9."}, {"lp": 28, "nazwisko": "Grymuza", "imie": "Jan", "miejsce": "Kraśnik", "funkcja": "Świadek i ławnik kraśnicki (1682) / Delegat sądowy / Ławnik / Ławnik przysięgły (1682)", "wariant_nazwiska": "", "skany_list": [9, 19, 20], "skany_roboczo": "#9, #19, #20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 9, "rok": "1682", "zapis_oryginalny": "Joannes Grymuza", "rola": "Świadek", "kwota_ctx": "Zeznanie w sprawie Rzączkowskiego"}, {"skan": 19, "rok": "1682", "zapis_oryginalny": "Jan Grymuza", "rola": "Delegat sądowy", "kwota_ctx": "Wizja szkody w ogrodzie Sadzika"}, {"skan": 20, "rok": "1682", "zapis_oryginalny": "Joannes Grymuza", "rola": "Ławnik przysięgły", "kwota_ctx": "Skład sądu 5 VII 1682 r."}], "notatka_biograficzna": "Jan Grymuza (Kraśnik) — Świadek i ławnik kraśnicki (1682) / Delegat sądowy / Ławnik / Ławnik przysięgły (1682). Występuje w księdze w latach 1682 (Świadek, Delegat sądowy, Ławnik przysięgły) na skanach #9, #19, #20."}, {"lp": 29, "nazwisko": "Komięga", "imie": "Sebastian", "miejsce": "Kraśnik", "funkcja": "Powód przeciwko Wojciechowi Foxowi", "wariant_nazwiska": "", "skany_list": [10], "skany_roboczo": "#10", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1682", "zapis_oryginalny": "Sebastianus Komięga", "rola": "Powód", "kwota_ctx": "Inkwizycja na grobli"}], "notatka_biograficzna": "Sebastian Komięga (Kraśnik) — Powód przeciwko Wojciechowi Foxowi. Występuje w księdze w latach 1682 (Powód) na skanach #10."}, {"lp": 30, "nazwisko": "Fox", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Pozwany (Szlachetny / Ingenuus)", "wariant_nazwiska": "", "skany_list": [10], "skany_roboczo": "#10", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1682", "zapis_oryginalny": "Ingenuus Albertus Fox", "rola": "Pozwany", "kwota_ctx": "Inkwizycja na grobli"}], "notatka_biograficzna": "Wojciech Fox (Kraśnik) — Pozwany (Szlachetny / Ingenuus). Występuje w księdze w latach 1682 (Pozwany) na skanach #10."}, {"lp": 31, "nazwisko": "Kozaj", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Świadek w sprawie Kowaczka", "wariant_nazwiska": "Kozay [?]", "skany_list": [10], "skany_roboczo": "#10", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1682", "zapis_oryginalny": "Albertus Kozay", "rola": "Świadek", "kwota_ctx": "Zeznanie o zwadzie"}], "notatka_biograficzna": "Wojciech Kozaj (Kraśnik) — Świadek w sprawie Kowaczka. Występuje w księdze w latach 1682 (Świadek) na skanach #10."}, {"lp": 32, "nazwisko": "Grudniewicz", "imie": "Bartłomiej", "miejsce": "Kraśnik", "funkcja": "Świadek / Składający relację", "wariant_nazwiska": "", "skany_list": [10], "skany_roboczo": "#10", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1682", "zapis_oryginalny": "Bartholomaeus Grudniewic", "rola": "Świadek", "kwota_ctx": "Relacja na instancję Balusiewica"}], "notatka_biograficzna": "Bartłomiej Grudniewicz (Kraśnik) — Świadek / Składający relację. Występuje w księdze w latach 1682 (Świadek) na skanach #10."}, {"lp": 33, "nazwisko": "Balusiewic", "imie": "Józef", "miejsce": "Kraśnik", "funkcja": "Powód / Zlecający relację", "wariant_nazwiska": "Balusiewic [?]", "skany_list": [10], "skany_roboczo": "#10", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1682", "zapis_oryginalny": "Josephus Balusiewic", "rola": "Powód", "kwota_ctx": "Relacja B. Grudniewicza"}], "notatka_biograficzna": "Józef Balusiewic (Kraśnik) — Powód / Zlecający relację. Występuje w księdze w latach 1682 (Powód) na skanach #10."}, {"lp": 34, "nazwisko": "Kuśnierzowa", "imie": "Elżbieta", "miejsce": "Kraśnik", "funkcja": "Wdowa, protestująca przeciwko Żydowi Leybie", "wariant_nazwiska": "", "skany_list": [11], "skany_roboczo": "#11", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 11, "rok": "1682", "zapis_oryginalny": "Elisabeth Kuśnierzowa", "rola": "Protestująca", "kwota_ctx": "Spór o bezprawne zajęcie placu"}], "notatka_biograficzna": "Elżbieta Kuśnierzowa (Kraśnik) — Wdowa, protestująca przeciwko Żydowi Leybie. Występuje w księdze w latach 1682 (Protestująca) na skanach #11."}, {"lp": 35, "nazwisko": "Leyba", "imie": "[Żyd]", "miejsce": "Kraśnik", "funkcja": "Pozwany o zajęcie placu", "wariant_nazwiska": "", "skany_list": [11], "skany_roboczo": "#11", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 11, "rok": "1682", "zapis_oryginalny": "Infidus Judaeus Leyba", "rola": "Pozwany", "kwota_ctx": "Protestacja Elżbiety Kuśnierzowej"}], "notatka_biograficzna": "[Żyd] Leyba (Kraśnik) — Pozwany o zajęcie placu. Występuje w księdze w latach 1682 (Pozwany) na skanach #11."}, {"lp": 36, "nazwisko": "Troyczak", "imie": "Krzysztof", "miejsce": "Kraśnik", "funkcja": "Poszkodowany, składający obdukcję ran / Powód", "wariant_nazwiska": "", "skany_list": [11, 12, 14], "skany_roboczo": "#11, #12, #14", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 11, "rok": "1682", "zapis_oryginalny": "Christophorus Troyczak", "rola": "Poszkodowany", "kwota_ctx": "Obdukcja ran zadanych przez Jakuba Plewnika"}, {"skan": 12, "rok": "1682", "zapis_oryginalny": "Christophorus Troyczak", "rola": "Poszkodowany", "kwota_ctx": "Opis ran"}, {"skan": 14, "rok": "1682", "zapis_oryginalny": "Christophorus Troyczak", "rola": "Powód", "kwota_ctx": "Kontumacja Plewnika"}], "notatka_biograficzna": "Krzysztof Troyczak (Kraśnik) — Poszkodowany, składający obdukcję ran / Powód. Występuje w księdze w latach 1682 (Poszkodowany, Powód) na skanach #11, #12, #14."}, {"lp": 37, "nazwisko": "Plewnik", "imie": "Jakub", "miejsce": "Kraśnik", "funkcja": "Pozwany o pobicie", "wariant_nazwiska": "", "skany_list": [11, 14, 20], "skany_roboczo": "#11, #14, #20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 11, "rok": "1682", "zapis_oryginalny": "Jacobus Plewnik", "rola": "Pozwany", "kwota_ctx": "Sprawa o pobicie Troyczaka"}, {"skan": 14, "rok": "1682", "zapis_oryginalny": "Jacobus Plewnik", "rola": "Pozwany", "kwota_ctx": "Kontumacja"}, {"skan": 20, "rok": "1682", "zapis_oryginalny": "Jacobus Plewnik", "rola": "Pozwany", "kwota_ctx": "Kontumacja na instancję Pinchasa"}], "notatka_biograficzna": "Jakub Plewnik (Kraśnik) — Pozwany o pobicie. Występuje w księdze w latach 1682 (Pozwany) na skanach #11, #14, #20."}, {"lp": 38, "nazwisko": "Kowalik", "imie": "Jakub", "miejsce": "Kraśnik", "funkcja": "Sługa miejski (mieszczanin) / Sługa urzędu kraśnickiego, świadek", "wariant_nazwiska": "", "skany_list": [11, 25], "skany_roboczo": "#11, #25", "min_rok": 1682, "zakres_lat": "1682–1684", "liczba_wystapien": 2, "wystapienia": [{"skan": 11, "rok": "1682", "zapis_oryginalny": "Jacobus Kowalik", "rola": "Właściciel domu", "kwota_ctx": "Pobicie pod domem Kowalika"}, {"skan": 25, "rok": "1684", "zapis_oryginalny": "Jakub Kowalik sługa urzędu", "rola": "Świadek / Sługa urzędu", "kwota_ctx": "Zeznanie w sprawie Piaseckiego"}], "notatka_biograficzna": "Jakub Kowalik (Kraśnik) — Sługa miejski (mieszczanin) / Sługa urzędu kraśnickiego, świadek. Występuje w księdze w latach 1682–1684 (Właściciel domu, Świadek / Sługa urzędu) na skanach #11, #25."}, {"lp": 39, "nazwisko": "Kępa", "imie": "Maciej", "miejsce": "Kraśnik", "funkcja": "Powód w sprawie o stodołę i drzewo", "wariant_nazwiska": "", "skany_list": [12, 14, 16], "skany_roboczo": "#12, #14, #16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Mathias Kempa", "rola": "Powód", "kwota_ctx": "Spór z Sebastianem Maślarczykiem"}, {"skan": 14, "rok": "1682", "zapis_oryginalny": "Mathias Kempa", "rola": "Powód", "kwota_ctx": "Spory z Dulkową i Maślarczykiem"}, {"skan": 16, "rok": "1682", "zapis_oryginalny": "Mathias Kempa", "rola": "Powód", "kwota_ctx": "Spór z Maślarczykiem o 4 złp 15 gr"}], "notatka_biograficzna": "Maciej Kępa (Kraśnik) — Powód w sprawie o stodołę i drzewo. Występuje w księdze w latach 1682 (Powód) na skanach #12, #14, #16."}, {"lp": 40, "nazwisko": "Maślarczyk", "imie": "Sebastian", "miejsce": "Kraśnik", "funkcja": "Pozwany", "wariant_nazwiska": "", "skany_list": [12, 14, 16], "skany_roboczo": "#12, #14, #16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Sebastianus Maślarczyk", "rola": "Pozwany", "kwota_ctx": "Spór z Maciejem Kępą"}, {"skan": 14, "rok": "1682", "zapis_oryginalny": "Sebastianus Maślarczyk", "rola": "Pozwany", "kwota_ctx": "Spory z Lisem i Kępą"}, {"skan": 16, "rok": "1682", "zapis_oryginalny": "Sebastianus Maślarczyk", "rola": "Pozwany", "kwota_ctx": "Spór o 4 złp 15 gr"}], "notatka_biograficzna": "Sebastian Maślarczyk (Kraśnik) — Pozwany. Występuje w księdze w latach 1682 (Pozwany) na skanach #12, #14, #16."}, {"lp": 41, "nazwisko": "Sender", "imie": "[Żyd]", "miejsce": "Kraśnik", "funkcja": "Powód w sprawie o fałszywe srebro", "wariant_nazwiska": "", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Infidus Judaeus Sender", "rola": "Powód", "kwota_ctx": "Pozew przeciwko Janowi Cieśli"}], "notatka_biograficzna": "[Żyd] Sender (Kraśnik) — Powód w sprawie o fałszywe srebro. Występuje w księdze w latach 1682 (Powód) na skanach #12."}, {"lp": 42, "nazwisko": "Cieśla", "imie": "Jan", "miejsce": "Kraśnik", "funkcja": "Pozwany o sfałszowane srebro", "wariant_nazwiska": "", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Joannes Lignifaber", "rola": "Pozwany", "kwota_ctx": "Spór z Żydem Senderem"}], "notatka_biograficzna": "Jan Cieśla (Kraśnik) — Pozwany o sfałszowane srebro. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."}, {"lp": 43, "nazwisko": "Kamiński", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Protestujący przeciwko Różkowi", "wariant_nazwiska": "Kamiński [?]", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Albertus Kamiński [?]", "rola": "Protestujący", "kwota_ctx": "Zajście w niedzielę"}], "notatka_biograficzna": "Wojciech Kamiński (Kraśnik) — Protestujący przeciwko Różkowi. Występuje w księdze w latach 1682 (Protestujący) na skanach #12."}, {"lp": 44, "nazwisko": "Różek", "imie": "[Mieszczanin]", "miejsce": "Kraśnik", "funkcja": "Pozwany o szukanie zwady", "wariant_nazwiska": "", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Różek", "rola": "Pozwany", "kwota_ctx": "Protestacja W. Kamińskiego"}], "notatka_biograficzna": "[Mieszczanin] Różek (Kraśnik) — Pozwany o szukanie zwady. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."}, {"lp": 45, "nazwisko": "Rzącki", "imie": "Paweł", "miejsce": "Kraśnik", "funkcja": "Pozwany o napaść na pogrzebie", "wariant_nazwiska": "", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Paulus Rzącki", "rola": "Pozwany", "kwota_ctx": "Protestacja Balusiewica"}], "notatka_biograficzna": "Paweł Rzącki (Kraśnik) — Pozwany o napaść na pogrzebie. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."}, {"lp": 46, "nazwisko": "Plewnik", "imie": "Kazimierz", "miejsce": "Kraśnik", "funkcja": "Pozwany o napaść na pogrzebie", "wariant_nazwiska": "", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Casimirus Plewnik", "rola": "Pozwany", "kwota_ctx": "Protestacja Balusiewica"}], "notatka_biograficzna": "Kazimierz Plewnik (Kraśnik) — Pozwany o napaść na pogrzebie. Występuje w księdze w latach 1682 (Pozwany) na skanach #12."}, {"lp": 47, "nazwisko": "Mosiek Cyrulik", "imie": "[Żyd]", "miejsce": "Kraśnik", "funkcja": "Cyrulik (chirurgus), manifestujący", "wariant_nazwiska": "", "skany_list": [12], "skany_roboczo": "#12", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1682", "zapis_oryginalny": "Infidus Judaeus Mosiek Chirurgus", "rola": "Manifestujący", "kwota_ctx": "Manifestacja o pobicie furmana"}], "notatka_biograficzna": "[Żyd] Mosiek Cyrulik (Kraśnik) — Cyrulik (chirurgus), manifestujący. Występuje w księdze w latach 1682 (Manifestujący) na skanach #12."}, {"lp": 48, "nazwisko": "Janaszkowic", "imie": "Ubald", "miejsce": "Kraśnik", "funkcja": "Wójt i sędzia przysięgły kraśnicki (1682) / Wójt kraśnicki", "wariant_nazwiska": "", "skany_list": [13, 15, 19, 20], "skany_roboczo": "#13, #15, #19, #20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 4, "wystapienia": [{"skan": 13, "rok": "1682", "zapis_oryginalny": "Ubaldus Janaszkowic Wóyt", "rola": "Wójt kraśnicki", "kwota_ctx": "Kontrakt w domu wójta"}, {"skan": 15, "rok": "1682", "zapis_oryginalny": "Ubaldus Janaszkowic", "rola": "Wójt kraśnicki", "kwota_ctx": "Kontrakt na Podlesiu"}, {"skan": 19, "rok": "1682", "zapis_oryginalny": "Ubaldus Janaszkowic", "rola": "Wójt kraśnicki", "kwota_ctx": "Zlecił wizję i przyjął kontrakt"}, {"skan": 20, "rok": "1682", "zapis_oryginalny": "Ubaldus Janaszkowic", "rola": "Wójt kraśnicki", "kwota_ctx": "Skład sądu 5 VII 1682 r."}], "notatka_biograficzna": "Ubald Janaszkowic (Kraśnik) — Wójt i sędzia przysięgły kraśnicki (1682) / Wójt kraśnicki. Występuje w księdze w latach 1682 (Wójt kraśnicki) na skanach #13, #15, #19, #20."}, {"lp": 49, "nazwisko": "Kasowski", "imie": "Stanisław", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Sprzedawca gruntu na Podlesiu za 112 złp", "wariant_nazwiska": "Kasarski [?]", "skany_list": [13], "skany_roboczo": "#13", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1682", "zapis_oryginalny": "Stanislaus Kasowski", "rola": "Sprzedawca", "kwota_ctx": "Sprzedaż gruntu na Podlesiu"}], "notatka_biograficzna": "Stanisław Kasowski (Kraśnik (Podlesie)) — Sprzedawca gruntu na Podlesiu za 112 złp. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #13."}, {"lp": 50, "nazwisko": "Pietrusiewic", "imie": "Sebastian", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Nabywca gruntu na Podlesiu za 112 złp", "wariant_nazwiska": "", "skany_list": [13], "skany_roboczo": "#13", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1682", "zapis_oryginalny": "Sebastianus Pietrusiewic", "rola": "Nabywca", "kwota_ctx": "Kupno gruntu z żoną Jadwigą"}], "notatka_biograficzna": "Sebastian Pietrusiewic (Kraśnik (Podlesie)) — Nabywca gruntu na Podlesiu za 112 złp. Występuje w księdze w latach 1682 (Nabywca) na skanach #13."}, {"lp": 51, "nazwisko": "Pietrusiewicowa", "imie": "Jadwiga", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Żona Sebastiana, nabywczyni", "wariant_nazwiska": "", "skany_list": [13], "skany_roboczo": "#13", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1682", "zapis_oryginalny": "Hedvigis Pietrusiewicowa", "rola": "Nabywczyni", "kwota_ctx": "Kupno gruntu za 112 złp"}], "notatka_biograficzna": "Jadwiga Pietrusiewicowa (Kraśnik (Podlesie)) — Żona Sebastiana, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #13."}, {"lp": 52, "nazwisko": "Dudzic", "imie": "Walenty", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Poprzedni właściciel gruntu", "wariant_nazwiska": "Dudłowic [?]", "skany_list": [13], "skany_roboczo": "#13", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1682", "zapis_oryginalny": "Walenty Dudzic [Dudłowic?]", "rola": "Poprzedni właściciel", "kwota_ctx": "Wspomniany w granicach"}], "notatka_biograficzna": "Walenty Dudzic (Kraśnik (Podlesie)) — Poprzedni właściciel gruntu. Występuje w księdze w latach 1682 (Poprzedni właściciel) na skanach #13."}, {"lp": 53, "nazwisko": "Dubikowic", "imie": "Michał", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Sąsiad gruntu na Podlesiu", "wariant_nazwiska": "", "skany_list": [13], "skany_roboczo": "#13", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1682", "zapis_oryginalny": "Michał Dubikowic", "rola": "Sąsiad", "kwota_ctx": "Sąsiedztwo na Podlesiu"}], "notatka_biograficzna": "Michał Dubikowic (Kraśnik (Podlesie)) — Sąsiad gruntu na Podlesiu. Występuje w księdze w latach 1682 (Sąsiad) na skanach #13."}, {"lp": 54, "nazwisko": "Lis", "imie": "Jakub", "miejsce": "Kraśnik", "funkcja": "Pozwany w sprawie Maślarczyka", "wariant_nazwiska": "", "skany_list": [14], "skany_roboczo": "#14", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1682", "zapis_oryginalny": "Jacobus Lis", "rola": "Pozwany", "kwota_ctx": "Sprawa o szkodę"}], "notatka_biograficzna": "Jakub Lis (Kraśnik) — Pozwany w sprawie Maślarczyka. Występuje w księdze w latach 1682 (Pozwany) na skanach #14."}, {"lp": 55, "nazwisko": "Dulkowa", "imie": "[Mieszczanka]", "miejsce": "Kraśnik", "funkcja": "Pozwana o drzewo", "wariant_nazwiska": "", "skany_list": [14], "skany_roboczo": "#14", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1682", "zapis_oryginalny": "Uxor Dulkowa", "rola": "Pozwana", "kwota_ctx": "Spór z Maciejem Kępą"}], "notatka_biograficzna": "[Mieszczanka] Dulkowa (Kraśnik) — Pozwana o drzewo. Występuje w księdze w latach 1682 (Pozwana) na skanach #14."}, {"lp": 56, "nazwisko": "Kmietec", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Pozwany przez instygatora o eksces", "wariant_nazwiska": "Kmieć [?]", "skany_list": [14], "skany_roboczo": "#14", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1682", "zapis_oryginalny": "Albertus Kmietec [Kmieć?]", "rola": "Pozwany", "kwota_ctx": "Sprawa z urzędu"}], "notatka_biograficzna": "Wojciech Kmietec (Kraśnik) — Pozwany przez instygatora o eksces. Występuje w księdze w latach 1682 (Pozwany) na skanach #14."}, {"lp": 57, "nazwisko": "Szafrankowic", "imie": "Wojciech", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Syn Stanisława, sprzedawca ogrodu za 50 złp", "wariant_nazwiska": "", "skany_list": [15], "skany_roboczo": "#15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1682", "zapis_oryginalny": "Albertus Szafrankowic", "rola": "Sprzedawca", "kwota_ctx": "Sprzedaż ogrodu na Podlesiu"}], "notatka_biograficzna": "Wojciech Szafrankowic (Kraśnik (Podlesie)) — Syn Stanisława, sprzedawca ogrodu za 50 złp. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #15."}, {"lp": 58, "nazwisko": "Szafrankowic", "imie": "Stanisław", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Zmarły ojciec Wojciecha", "wariant_nazwiska": "", "skany_list": [15], "skany_roboczo": "#15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1682", "zapis_oryginalny": "Stanislaus Szafrankowic", "rola": "Zmarły ojciec", "kwota_ctx": "Wspomniany przy sprzedaży"}], "notatka_biograficzna": "Stanisław Szafrankowic (Kraśnik (Podlesie)) — Zmarły ojciec Wojciecha. Występuje w księdze w latach 1682 (Zmarły ojciec) na skanach #15."}, {"lp": 59, "nazwisko": "Peszek", "imie": "Stanisław", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Nabywca ogrodu na Podlesiu za 50 złp", "wariant_nazwiska": "Leszek [?]", "skany_list": [15], "skany_roboczo": "#15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1682", "zapis_oryginalny": "Stanislaus Peszek [Leszek?]", "rola": "Nabywca", "kwota_ctx": "Kupno ogrodu z żoną Mariną"}], "notatka_biograficzna": "Stanisław Peszek (Kraśnik (Podlesie)) — Nabywca ogrodu na Podlesiu za 50 złp. Występuje w księdze w latach 1682 (Nabywca) na skanach #15."}, {"lp": 60, "nazwisko": "Peszkowa", "imie": "Marina", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Żona Stanisława, nabywczyni", "wariant_nazwiska": "Leszkowa [?]", "skany_list": [15], "skany_roboczo": "#15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1682", "zapis_oryginalny": "Marina Peszkowa", "rola": "Nabywczyni", "kwota_ctx": "Kupno ogrodu za 50 złp"}], "notatka_biograficzna": "Marina Peszkowa (Kraśnik (Podlesie)) — Żona Stanisława, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #15."}, {"lp": 61, "nazwisko": "Pisarski alias Dubikowic", "imie": "Stanisław", "miejsce": "Kraśnik (Podlesie)", "funkcja": "Sąsiad ogrodu na Podlesiu", "wariant_nazwiska": "", "skany_list": [15], "skany_roboczo": "#15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1682", "zapis_oryginalny": "Stanislaus Pisarski alias Dubikowic", "rola": "Sąsiad", "kwota_ctx": "Sąsiedztwo na Podlesiu"}], "notatka_biograficzna": "Stanisław Pisarski alias Dubikowic (Kraśnik (Podlesie)) — Sąsiad ogrodu na Podlesiu. Występuje w księdze w latach 1682 (Sąsiad) na skanach #15."}, {"lp": 62, "nazwisko": "Kurzelowa", "imie": "[Wdowa po Szymonie]", "miejsce": "Kraśnik", "funkcja": "Wdowa po Szymonie Kurzelu, pozwana", "wariant_nazwiska": "Kurbielowa [?]", "skany_list": [15], "skany_roboczo": "#15", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1682", "zapis_oryginalny": "Relicta Simonis Kurzel [Kurbiel?]", "rola": "Pozwana", "kwota_ctx": "Spór o krowy na polu"}], "notatka_biograficzna": "[Wdowa po Szymonie] Kurzelowa (Kraśnik) — Wdowa po Szymonie Kurzelu, pozwana. Występuje w księdze w latach 1682 (Pozwana) na skanach #15."}, {"lp": 63, "nazwisko": "Nawrocki", "imie": "Stanisław", "miejsce": "Kraśnik", "funkcja": "Powód / Zakładający areszt / Mocodawca / Rajca starszy kraśnicki, plenipotent (1684)", "wariant_nazwiska": "", "skany_list": [16, 17, 21, 23, 24], "skany_roboczo": "#16, #17, #21, #23, #24", "min_rok": 1682, "zakres_lat": "1682–1684", "liczba_wystapien": 5, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Stanislaus Nawrocki", "rola": "Powód", "kwota_ctx": "Spór z Wardęckim i areszt roli"}, {"skan": 17, "rok": "1682", "zapis_oryginalny": "Stanislaus Nawrocki", "rola": "Mocodawca", "kwota_ctx": "Plenipotencja dla Jana Grudniewicza"}, {"skan": 21, "rok": "1684", "zapis_oryginalny": "Stanisław Nawrocki Rayca Starszy", "rola": "Rajca starszy / Plenipotent", "kwota_ctx": "Plenipotent B. Kobierskiego (skan #21)"}, {"skan": 23, "rok": "1684", "zapis_oryginalny": "Stanisław Nawrocki Rayca Starszy", "rola": "Rajca starszy / Plenipotent", "kwota_ctx": "Plenipotent B. Kobierskiego (skan #23)"}, {"skan": 24, "rok": "1684", "zapis_oryginalny": "Stanisław Nawrocki Rayca Starszy", "rola": "Rajca starszy / Plenipotent", "kwota_ctx": "Plenipotent B. Kobierskiego (skan #24)"}], "notatka_biograficzna": "Stanisław Nawrocki (Kraśnik) — Powód / Zakładający areszt / Mocodawca / Rajca starszy kraśnicki, plenipotent (1684). Występuje w księdze w latach 1682–1684 (Powód, Mocodawca, Rajca starszy / Plenipotent) na skanach #16, #17, #21, #23, #24."}, {"lp": 64, "nazwisko": "Wardęcki", "imie": "Jakub", "miejsce": "Kraśnik", "funkcja": "Pozwany o konie i wóz", "wariant_nazwiska": "", "skany_list": [16], "skany_roboczo": "#16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Jacobus Wardęcki", "rola": "Pozwany", "kwota_ctx": "Spór ze Stanisławem Nawrockim"}], "notatka_biograficzna": "Jakub Wardęcki (Kraśnik) — Pozwany o konie i wóz. Występuje w księdze w latach 1682 (Pozwany) na skanach #16."}, {"lp": 65, "nazwisko": "Solecki", "imie": "Stanisław", "miejsce": "Kraśnik", "funkcja": "Powód o zbiegłą córkę", "wariant_nazwiska": "", "skany_list": [16], "skany_roboczo": "#16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Stanislaus Solecki", "rola": "Powód", "kwota_ctx": "Spór z Wojciechem Laskiem"}], "notatka_biograficzna": "Stanisław Solecki (Kraśnik) — Powód o zbiegłą córkę. Występuje w księdze w latach 1682 (Powód) na skanach #16."}, {"lp": 66, "nazwisko": "Lasek", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Pozwany o zbiegłą córkę ze służby", "wariant_nazwiska": "", "skany_list": [16], "skany_roboczo": "#16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Albertus Lasek", "rola": "Pozwany", "kwota_ctx": "Spór ze Stanisławem Soleckim"}], "notatka_biograficzna": "Wojciech Lasek (Kraśnik) — Pozwany o zbiegłą córkę ze służby. Występuje w księdze w latach 1682 (Pozwany) na skanach #16."}, {"lp": 67, "nazwisko": "Piwowarski", "imie": "Wawrzyniec", "miejsce": "Kraśnik", "funkcja": "Pozwany o dług (skazany zaocznie)", "wariant_nazwiska": "", "skany_list": [16], "skany_roboczo": "#16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Laurentius Piwowarski", "rola": "Pozwany", "kwota_ctx": "Kontumacja na instancję Pinchasa"}], "notatka_biograficzna": "Wawrzyniec Piwowarski (Kraśnik) — Pozwany o dług (skazany zaocznie). Występuje w księdze w latach 1682 (Pozwany) na skanach #16."}, {"lp": 68, "nazwisko": "Pinchas Muchowic", "imie": "[Żyd]", "miejsce": "Kraśnik", "funkcja": "Wierzyciel, powód / Powód", "wariant_nazwiska": "Pinchas Mucha", "skany_list": [16, 17, 20], "skany_roboczo": "#16, #17, #20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 3, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Pinchas Muchowic", "rola": "Powód", "kwota_ctx": "Sprawa o dług"}, {"skan": 17, "rok": "1682", "zapis_oryginalny": "Pinchas Mucha", "rola": "Powód", "kwota_ctx": "Relacja sługi Radomeckiego"}, {"skan": 20, "rok": "1682", "zapis_oryginalny": "Infidus Judaeus Pinchas", "rola": "Powód", "kwota_ctx": "Kontumacja Plewnika"}], "notatka_biograficzna": "[Żyd] Pinchas Muchowic (Kraśnik) — Wierzyciel, powód / Powód. Występuje w księdze w latach 1682 (Powód) na skanach #16, #17, #20."}, {"lp": 69, "nazwisko": "Kucha", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Świadek w sprawie Kępy", "wariant_nazwiska": "Kucha [?]", "skany_list": [16], "skany_roboczo": "#16", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1682", "zapis_oryginalny": "Woyciech Kucha [?]", "rola": "Świadek", "kwota_ctx": "Zeznanie w sporze o drzewo"}], "notatka_biograficzna": "Wojciech Kucha (Kraśnik) — Świadek w sprawie Kępy. Występuje w księdze w latach 1682 (Świadek) na skanach #16."}, {"lp": 70, "nazwisko": "Zydkowic", "imie": "Wawrzyniec", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Pinchasa Muchę", "wariant_nazwiska": "Łyskowic [?]", "skany_list": [17], "skany_roboczo": "#17", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1682", "zapis_oryginalny": "Laurentius Zydkowic [Łyskowic?]", "rola": "Pozwany", "kwota_ctx": "Kontumacja z 26 VI 1682 r."}], "notatka_biograficzna": "Wawrzyniec Zydkowic (Kraśnik) — Pozwany przez Pinchasa Muchę. Występuje w księdze w latach 1682 (Pozwany) na skanach #17."}, {"lp": 71, "nazwisko": "Radomecki", "imie": "Grzegorz", "miejsce": "Kraśnik", "funkcja": "Sługa miejski (woźny)", "wariant_nazwiska": "", "skany_list": [17], "skany_roboczo": "#17", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1682", "zapis_oryginalny": "Grzegorz Radomecki", "rola": "Sługa miejski", "kwota_ctx": "Relacja sądowa 26 VI 1682 r."}], "notatka_biograficzna": "Grzegorz Radomecki (Kraśnik) — Sługa miejski (woźny). Występuje w księdze w latach 1682 (Sługa miejski) na skanach #17."}, {"lp": 72, "nazwisko": "Grudniewicz", "imie": "Jan", "miejsce": "Kraśnik", "funkcja": "Pełnomocnik / Prokonsul (1682) / Prokonsul kraśnicki (1682)", "wariant_nazwiska": "", "skany_list": [17, 20], "skany_roboczo": "#17, #20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 2, "wystapienia": [{"skan": 17, "rok": "1682", "zapis_oryginalny": "Joannes Grudniewicz", "rola": "Pełnomocnik", "kwota_ctx": "Plenipotencja z 26 VI 1682 r."}, {"skan": 20, "rok": "1682", "zapis_oryginalny": "Joannes Grudniewicz Proconsul", "rola": "Prokonsul", "kwota_ctx": "Skład sądu 5 VII 1682 r."}], "notatka_biograficzna": "Jan Grudniewicz (Kraśnik) — Pełnomocnik / Prokonsul (1682) / Prokonsul kraśnicki (1682). Występuje w księdze w latach 1682 (Pełnomocnik, Prokonsul) na skanach #17, #20."}, {"lp": 73, "nazwisko": "Sulik", "imie": "Maciej", "miejsce": "Kraśnik", "funkcja": "Protestujący przeciwko Pionikowi", "wariant_nazwiska": "Sujlik [?]", "skany_list": [17], "skany_roboczo": "#17", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1682", "zapis_oryginalny": "Mathias Sulik [Sujlik?]", "rola": "Protestujący", "kwota_ctx": "Protestacja z 3 VII 1682 r."}], "notatka_biograficzna": "Maciej Sulik (Kraśnik) — Protestujący przeciwko Pionikowi. Występuje w księdze w latach 1682 (Protestujący) na skanach #17."}, {"lp": 74, "nazwisko": "Kłopotowa", "imie": "Jadwiga", "miejsce": "Kraśnik", "funkcja": "Świadek w sprawie Pionika", "wariant_nazwiska": "", "skany_list": [17], "skany_roboczo": "#17", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1682", "zapis_oryginalny": "Jadwiga Kłopotowa", "rola": "Świadek", "kwota_ctx": "Zeznanie o zwadzie w karczmie"}], "notatka_biograficzna": "Jadwiga Kłopotowa (Kraśnik) — Świadek w sprawie Pionika. Występuje w księdze w latach 1682 (Świadek) na skanach #17."}, {"lp": 75, "nazwisko": "Koczanowski", "imie": "Tomasz", "miejsce": "Kraśnik", "funkcja": "Pozwany (przysięga za 5 złp)", "wariant_nazwiska": "Kocianowski [?]", "skany_list": [18], "skany_roboczo": "#18", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1682", "zapis_oryginalny": "Thomas Koczanowski", "rola": "Pozwany", "kwota_ctx": "Dekret nakazujący przysięgę"}], "notatka_biograficzna": "Tomasz Koczanowski (Kraśnik) — Pozwany (przysięga za 5 złp). Występuje w księdze w latach 1682 (Pozwany) na skanach #18."}, {"lp": 76, "nazwisko": "Mucha", "imie": "Andrzej", "miejsce": "Kraśnik", "funkcja": "Strona kontraktu na 50 złp (brat Mikołaja)", "wariant_nazwiska": "", "skany_list": [18], "skany_roboczo": "#18", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1682", "zapis_oryginalny": "Andreas Mucha", "rola": "Strona kontraktu", "kwota_ctx": "Kontrakt ze Stanisławem Kozłem"}], "notatka_biograficzna": "Andrzej Mucha (Kraśnik) — Strona kontraktu na 50 złp (brat Mikołaja). Występuje w księdze w latach 1682 (Strona kontraktu) na skanach #18."}, {"lp": 77, "nazwisko": "Mucha", "imie": "Mikołaj", "miejsce": "Kraśnik", "funkcja": "Strona kontraktu na 50 złp (brat Andrzeja)", "wariant_nazwiska": "", "skany_list": [18], "skany_roboczo": "#18", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1682", "zapis_oryginalny": "Nicolaus Mucha", "rola": "Strona kontraktu", "kwota_ctx": "Kontrakt ze Stanisławem Kozłem"}], "notatka_biograficzna": "Mikołaj Mucha (Kraśnik) — Strona kontraktu na 50 złp (brat Andrzeja). Występuje w księdze w latach 1682 (Strona kontraktu) na skanach #18."}, {"lp": 78, "nazwisko": "Kozieł", "imie": "Stanisław", "miejsce": "Kraśnik", "funkcja": "Obywatel kraśnicki, strona kontraktu na 50 złp", "wariant_nazwiska": "", "skany_list": [18], "skany_roboczo": "#18", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1682", "zapis_oryginalny": "Stanislaus Kozieł", "rola": "Strona kontraktu", "kwota_ctx": "Kontrakt z braćmi Muchami"}], "notatka_biograficzna": "Stanisław Kozieł (Kraśnik) — Obywatel kraśnicki, strona kontraktu na 50 złp. Występuje w księdze w latach 1682 (Strona kontraktu) na skanach #18."}, {"lp": 79, "nazwisko": "Sadzik", "imie": "Stanisław", "miejsce": "Kraśnik", "funkcja": "Właściciel ogrodu (wizja szkody)", "wariant_nazwiska": "", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Stanislaus Sadzik", "rola": "Poszkodowany", "kwota_ctx": "Wizja szkody w ogrodzie"}], "notatka_biograficzna": "Stanisław Sadzik (Kraśnik) — Właściciel ogrodu (wizja szkody). Występuje w księdze w latach 1682 (Poszkodowany) na skanach #19."}, {"lp": 80, "nazwisko": "Roszkowic", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Sprzedawca domu za 60 złp", "wariant_nazwiska": "Roszhowic [?]", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Albertus Roszkowic", "rola": "Sprzedawca", "kwota_ctx": "Sprzedaż domu z żoną Ewą"}], "notatka_biograficzna": "Wojciech Roszkowic (Kraśnik) — Sprzedawca domu za 60 złp. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #19."}, {"lp": 81, "nazwisko": "Roszkowicowa", "imie": "Ewa", "miejsce": "Kraśnik", "funkcja": "Żona Wojciecha, sprzedawczyni", "wariant_nazwiska": "Roszhowicowa [?]", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Eva Roszkowicowa", "rola": "Sprzedawczyni", "kwota_ctx": "Sprzedaż domu za 60 złp"}], "notatka_biograficzna": "Ewa Roszkowicowa (Kraśnik) — Żona Wojciecha, sprzedawczyni. Występuje w księdze w latach 1682 (Sprzedawczyni) na skanach #19."}, {"lp": 82, "nazwisko": "Bronowski", "imie": "Jan", "miejsce": "Kraśnik", "funkcja": "Nabywca domu za 60 złp", "wariant_nazwiska": "", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Joannes Bronowski", "rola": "Nabywca", "kwota_ctx": "Kupno domu z żoną Maryanną"}], "notatka_biograficzna": "Jan Bronowski (Kraśnik) — Nabywca domu za 60 złp. Występuje w księdze w latach 1682 (Nabywca) na skanach #19."}, {"lp": 83, "nazwisko": "Bronowska", "imie": "Maryanna", "miejsce": "Kraśnik", "funkcja": "Żona Jana, nabywczyni", "wariant_nazwiska": "", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Marianna Bronowska", "rola": "Nabywczyni", "kwota_ctx": "Kupno domu za 60 złp"}], "notatka_biograficzna": "Maryanna Bronowska (Kraśnik) — Żona Jana, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #19."}, {"lp": 84, "nazwisko": "Biernat", "imie": "Marcin", "miejsce": "Kraśnik", "funkcja": "Sąsiad domu Bronowskich", "wariant_nazwiska": "", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Marcin Biernat", "rola": "Sąsiad", "kwota_ctx": "Wspomniany w granicach"}], "notatka_biograficzna": "Marcin Biernat (Kraśnik) — Sąsiad domu Bronowskich. Występuje w księdze w latach 1682 (Sąsiad) na skanach #19."}, {"lp": 85, "nazwisko": "Turbiński alias Tkacz", "imie": "Piotr", "miejsce": "Kraśnik", "funkcja": "Sąsiad placu Bronowskich", "wariant_nazwiska": "", "skany_list": [19], "skany_roboczo": "#19", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1682", "zapis_oryginalny": "Piotr Turbiński alias Tkacz", "rola": "Sąsiad", "kwota_ctx": "Wspomniany w granicach"}], "notatka_biograficzna": "Piotr Turbiński alias Tkacz (Kraśnik) — Sąsiad placu Bronowskich. Występuje w księdze w latach 1682 (Sąsiad) na skanach #19."}, {"lp": 86, "nazwisko": "Szymek", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Strona w sprawie o konie", "wariant_nazwiska": "", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Albertus Szymek", "rola": "Strona", "kwota_ctx": "Zeznanie Tomasza Jaska"}], "notatka_biograficzna": "Wojciech Szymek (Kraśnik) — Strona w sprawie o konie. Występuje w księdze w latach 1682 (Strona) na skanach #20."}, {"lp": 87, "nazwisko": "Jasek", "imie": "Tomasz", "miejsce": "Kraśnik", "funkcja": "Świadek", "wariant_nazwiska": "", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Thomas Jasek", "rola": "Świadek", "kwota_ctx": "Zeznanie o koniach na stawisku"}], "notatka_biograficzna": "Tomasz Jasek (Kraśnik) — Świadek. Występuje w księdze w latach 1682 (Świadek) na skanach #20."}, {"lp": 88, "nazwisko": "Heliasz Mołennik", "imie": "[Żyd]", "miejsce": "Kraśnik", "funkcja": "Powód o rzeczy z pożaru", "wariant_nazwiska": "Mołennik [?]", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Helias Mołennik [?]", "rola": "Powód", "kwota_ctx": "Spór z żoną W. Lisowskiego"}], "notatka_biograficzna": "[Żyd] Heliasz Mołennik (Kraśnik) — Powód o rzeczy z pożaru. Występuje w księdze w latach 1682 (Powód) na skanach #20."}, {"lp": 89, "nazwisko": "Lisowski", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Mąż pozwanej o rzeczy z pożaru", "wariant_nazwiska": "", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Albertus Lisowski", "rola": "Strona", "kwota_ctx": "Sprawa o rzeczy z ognia"}], "notatka_biograficzna": "Wojciech Lisowski (Kraśnik) — Mąż pozwanej o rzeczy z pożaru. Występuje w księdze w latach 1682 (Strona) na skanach #20."}, {"lp": 90, "nazwisko": "Tkacz", "imie": "Zachariasz", "miejsce": "Kraśnik", "funkcja": "Sprzedawca domu/gruntu", "wariant_nazwiska": "", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Zacharias Tkacz", "rola": "Sprzedawca", "kwota_ctx": "Kontrakt z Andrzejem Krogajem"}], "notatka_biograficzna": "Zachariasz Tkacz (Kraśnik) — Sprzedawca domu/gruntu. Występuje w księdze w latach 1682 (Sprzedawca) na skanach #20."}, {"lp": 91, "nazwisko": "Krogaj", "imie": "Andrzej", "miejsce": "Kraśnik", "funkcja": "Nabywca domu/gruntu", "wariant_nazwiska": "Rygaj [?]", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Andreas Krogaj [Rygaj?]", "rola": "Nabywca", "kwota_ctx": "Kontrakt z Zachariaszem Tkaczem"}], "notatka_biograficzna": "Andrzej Krogaj (Kraśnik) — Nabywca domu/gruntu. Występuje w księdze w latach 1682 (Nabywca) na skanach #20."}, {"lp": 92, "nazwisko": "Krogajowa", "imie": "Katarzyna", "miejsce": "Kraśnik", "funkcja": "Żona Andrzeja, nabywczyni", "wariant_nazwiska": "Rygajowa [?]", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Catharina Krogajowa", "rola": "Nabywczyni", "kwota_ctx": "Kontrakt z Zachariaszem Tkaczem"}], "notatka_biograficzna": "Katarzyna Krogajowa (Kraśnik) — Żona Andrzeja, nabywczyni. Występuje w księdze w latach 1682 (Nabywczyni) na skanach #20."}, {"lp": 93, "nazwisko": "Szymanowic", "imie": "Jan", "miejsce": "Kraśnik", "funkcja": "Ławnik przysięgły (1682)", "wariant_nazwiska": "", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Joannes Szymanowic", "rola": "Ławnik przysięgły", "kwota_ctx": "Skład sądu 5 VII 1682 r."}], "notatka_biograficzna": "Jan Szymanowic (Kraśnik) — Ławnik przysięgły (1682). Występuje w księdze w latach 1682 (Ławnik przysięgły) na skanach #20."}, {"lp": 94, "nazwisko": "Paszkowic", "imie": "Sebastian", "miejsce": "Kraśnik", "funkcja": "Ławnik przysięgły (1682)", "wariant_nazwiska": "", "skany_list": [20], "skany_roboczo": "#20", "min_rok": 1682, "zakres_lat": "1682", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1682", "zapis_oryginalny": "Sebastianus Paszkowic", "rola": "Ławnik przysięgły", "kwota_ctx": "Skład sądu 5 VII 1682 r."}], "notatka_biograficzna": "Sebastian Paszkowic (Kraśnik) — Ławnik przysięgły (1682). Występuje w księdze w latach 1682 (Ławnik przysięgły) na skanach #20."}, {"lp": 95, "nazwisko": "Dziwanowski", "imie": "Wojciech", "miejsce": "Kraśnik", "funkcja": "Obywatel kraśnicki, apelujący do Trybunału", "wariant_nazwiska": "", "skany_list": [21, 22, 23, 24], "skany_roboczo": "#21, #22, #23, #24", "min_rok": 1684, "zakres_lat": "1684", "liczba_wystapien": 4, "wystapienia": [{"skan": 21, "rok": "1684", "zapis_oryginalny": "Albertus Dziwanowski", "rola": "Powód / Pozwany", "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #21)"}, {"skan": 22, "rok": "1684", "zapis_oryginalny": "Albertus Dziwanowski", "rola": "Powód / Pozwany", "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #22)"}, {"skan": 23, "rok": "1684", "zapis_oryginalny": "Albertus Dziwanowski", "rola": "Powód / Pozwany", "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #23)"}, {"skan": 24, "rok": "1684", "zapis_oryginalny": "Albertus Dziwanowski", "rola": "Powód / Pozwany", "kwota_ctx": "Spór z Błażejem Kobierzowskim (skan #24)"}], "notatka_biograficzna": "Wojciech Dziwanowski (Kraśnik) — Obywatel kraśnicki, apelujący do Trybunału. Występuje w księdze w latach 1684 (Powód / Pozwany) na skanach #21, #22, #23, #24."}, {"lp": 96, "nazwisko": "Kobierzowski", "imie": "Błażej", "miejsce": "Lublin / Kraśnik", "funkcja": "Mieszczanin lubelski, ślusarz (alias Ślusarz)", "wariant_nazwiska": "Kobierski, Ślusarz", "skany_list": [21, 22, 23, 24], "skany_roboczo": "#21, #22, #23, #24", "min_rok": 1684, "zakres_lat": "1684", "liczba_wystapien": 4, "wystapienia": [{"skan": 21, "rok": "1684", "zapis_oryginalny": "Blasius Kobierzowski / Kobierski", "rola": "Pozwany / Kontraprotestujący", "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #21)"}, {"skan": 22, "rok": "1684", "zapis_oryginalny": "Blasius Kobierzowski / Kobierski", "rola": "Pozwany / Kontraprotestujący", "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #22)"}, {"skan": 23, "rok": "1684", "zapis_oryginalny": "Blasius Kobierzowski / Kobierski", "rola": "Pozwany / Kontraprotestujący", "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #23)"}, {"skan": 24, "rok": "1684", "zapis_oryginalny": "Blasius Kobierzowski / Kobierski", "rola": "Pozwany / Kontraprotestujący", "kwota_ctx": "Spór z Wojciechem Dziwanowskim (skan #24)"}], "notatka_biograficzna": "Błażej Kobierzowski (Lublin / Kraśnik) — Mieszczanin lubelski, ślusarz (alias Ślusarz). Występuje w księdze w latach 1684 (Pozwany / Kontraprotestujący) na skanach #21, #22, #23, #24."}, {"lp": 97, "nazwisko": "Kobierzowska", "imie": "Maryanna", "miejsce": "Lublin", "funkcja": "Żona Błażeja Kobierzowskiego", "wariant_nazwiska": "Kobierska", "skany_list": [22], "skany_roboczo": "#22", "min_rok": 1684, "zakres_lat": "1684", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1684", "zapis_oryginalny": "Marianna Kobierzowska", "rola": "Pozwana", "kwota_ctx": "Protestacja W. Dziwanowskiego 6 X 1684 r."}], "notatka_biograficzna": "Maryanna Kobierzowska (Lublin) — Żona Błażeja Kobierzowskiego. Występuje w księdze w latach 1684 (Pozwana) na skanach #22."}, {"lp": 98, "nazwisko": "Ćwiklina", "imie": "Krystyna", "miejsce": "Kraśnik", "funkcja": "Protestująca przeciwko Zuzannie Pankowej", "wariant_nazwiska": "", "skany_list": [25], "skany_roboczo": "#25", "min_rok": 1684, "zakres_lat": "1684", "liczba_wystapien": 1, "wystapienia": [{"skan": 25, "rok": "1684", "zapis_oryginalny": "Christina Ćwiklina", "rola": "Protestująca", "kwota_ctx": "Skarga o zniesławienie"}], "notatka_biograficzna": "Krystyna Ćwiklina (Kraśnik) — Protestująca przeciwko Zuzannie Pankowej. Występuje w księdze w latach 1684 (Protestująca) na skanach #25."}];
+
+    let filteredMain = [...mainData];
+    let filteredGen = [...genData];
+
+    let mainCurrentPage = 1;
+    const mainPageSize = 25;
+    let mainSortCol = 'nr_skanu';
+    let mainSortAsc = true;
+
+    let genCurrentPage = 1;
+    const genPageSize = 25;
+    let genSortCol = 'lp';
+    let genSortAsc = true;
+
+    let currentModalScan = null;
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '';
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'main-tab') renderMainTable();
+      if (tabId === 'genealogy-tab') renderGenTable();
+      if (typeof window.scrollTo === 'function') window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GŁÓWNEJ
+    function filterMainData() {
+      const q = (document.getElementById('mainSearchInput').value || '').toLowerCase().trim();
+      const cat = document.getElementById('mainCategoryFilter').value;
+      const cent = document.getElementById('mainCenturyFilter').value;
+
+      filteredMain = mainData.filter(d => {
+        if (cat && d.kategoria !== cat) return false;
+        if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
+        if (!q) return true;
+        const opis = d.opis_pozycji || d.opis_sprawy || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        return (
+          String(d.nr_skanu).includes(q) ||
+          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
+          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
+          opis.toLowerCase().includes(q) ||
+          kwoty.toLowerCase().includes(q) ||
+          (d.transkrypcja && d.transkrypcja.toLowerCase().includes(q))
+        );
+      });
+
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function resetMainFilters() {
+      document.getElementById('mainSearchInput').value = '';
+      document.getElementById('mainCategoryFilter').value = '';
+      document.getElementById('mainCenturyFilter').value = '';
+      filteredMain = [...mainData];
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function sortMainTable(col) {
+      if (mainSortCol === col) {
+        mainSortAsc = !mainSortAsc;
+      } else {
+        mainSortCol = col;
+        mainSortAsc = true;
+      }
+      filteredMain.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'nr_skanu') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return mainSortAsc ? -1 : 1;
+        if (vA > vB) return mainSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderMainTable();
+    }
+
+    function renderMainTable() {
+      const tbody = document.getElementById('mainTableBody');
+      if (!tbody) return;
+      const total = filteredMain.length;
+      const totalPages = Math.ceil(total / mainPageSize) || 1;
+      if (mainCurrentPage > totalPages) mainCurrentPage = totalPages;
+
+      const start = (mainCurrentPage - 1) * mainPageSize;
+      const end = Math.min(start + mainPageSize, total);
+      const pageData = filteredMain.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} wpisów (Strona ${mainCurrentPage} z ${totalPages})`
+        : 'Brak wyników wyszukiwania';
+      const pageText = `${mainCurrentPage} / ${totalPages}`;
+
+      ['mainPaginationInfo', 'mainPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['mainPageIndicator', 'mainPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['mainJumpInput', 'mainJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = mainCurrentPage; }
+      });
+      ['mainPrevBtn', 'mainPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage <= 1);
+      });
+      ['mainNextBtn', 'mainNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        html += `
+          <tr onclick="openMainModal(${r.nr_skanu})">
+            <td><span class="badge-scan">#${r.nr_skanu}</span></td>
+            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
+            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
+            <td>${escapeHtml(opis)}</td>
+            <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevMainPage() { if (mainCurrentPage > 1) { mainCurrentPage--; renderMainTable(); } }
+    function nextMainPage() { const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1; if (mainCurrentPage < totalPages) { mainCurrentPage++; renderMainTable(); } }
+    function jumpMainPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('mainJumpInput') || document.getElementById('mainJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        mainCurrentPage = p;
+        renderMainTable();
+      }
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GENEALOGICZNEJ
+    function filterGenData() {
+      const q = (document.getElementById('genSearchInput').value || '').toLowerCase().trim();
+      const role = document.getElementById('genRoleFilter').value;
+      const dist = document.getElementById('genDistrictFilter').value;
+
+      filteredGen = genData.filter(d => {
+        if (role && (!d.funkcja || !d.funkcja.includes(role))) return false;
+        if (dist && (!d.miejsce || !d.miejsce.includes(dist))) return false;
+        if (!q) return true;
+        return (
+          (d.nazwisko && d.nazwisko.toLowerCase().includes(q)) ||
+          (d.imie && d.imie.toLowerCase().includes(q)) ||
+          (d.wariant_nazwiska && d.wariant_nazwiska.toLowerCase().includes(q)) ||
+          (d.miejsce && d.miejsce.toLowerCase().includes(q)) ||
+          (d.funkcja && d.funkcja.toLowerCase().includes(q)) ||
+          (d.skany_roboczo && d.skany_roboczo.toLowerCase().includes(q))
+        );
+      });
+
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function resetGenFilters() {
+      document.getElementById('genSearchInput').value = '';
+      document.getElementById('genRoleFilter').value = '';
+      document.getElementById('genDistrictFilter').value = '';
+      filteredGen = [...genData];
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function sortGenTable(col) {
+      if (genSortCol === col) {
+        genSortAsc = !genSortAsc;
+      } else {
+        genSortCol = col;
+        genSortAsc = true;
+      }
+      filteredGen.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'lp') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return genSortAsc ? -1 : 1;
+        if (vA > vB) return genSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderGenTable();
+    }
+
+    function renderGenTable() {
+      const tbody = document.getElementById('genTableBody');
+      if (!tbody) return;
+      const total = filteredGen.length;
+      const totalPages = Math.ceil(total / genPageSize) || 1;
+      if (genCurrentPage > totalPages) genCurrentPage = totalPages;
+
+      const start = (genCurrentPage - 1) * genPageSize;
+      const end = Math.min(start + genPageSize, total);
+      const pageData = filteredGen.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} profili (Strona ${genCurrentPage} z ${totalPages})`
+        : 'Brak wyników w słowniku';
+      const pageText = `${genCurrentPage} / ${totalPages}`;
+
+      ['genPaginationInfo', 'genPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['genPageIndicator', 'genPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['genJumpInput', 'genJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = genCurrentPage; }
+      });
+      ['genPrevBtn', 'genPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage <= 1);
+      });
+      ['genNextBtn', 'genNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(p => {
+        let surnameDisplay = `<strong>${escapeHtml(p.nazwisko)}</strong>`;
+        if (p.wariant_nazwiska) {
+          surnameDisplay += `<br/><span class="badge-variant">wariant: ${escapeHtml(p.wariant_nazwiska)}</span>`;
+        }
+
+        html += `
+          <tr onclick="openGenModal(${p.lp})">
+            <td style="font-family:'JetBrains Mono', monospace; color:var(--text-muted);">${p.lp}</td>
+            <td>${surnameDisplay}</td>
+            <td>${escapeHtml(p.imie || '—')}</td>
+            <td><span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span></td>
+            <td>${escapeHtml(p.funkcja || 'Mieszkaniec')}</td>
+            <td><span class="badge-scan">${escapeHtml(p.skany_roboczo)}</span></td>
+            <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(p.zakres_lat || '')}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevGenPage() { if (genCurrentPage > 1) { genCurrentPage--; renderGenTable(); } }
+    function nextGenPage() { const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1; if (genCurrentPage < totalPages) { genCurrentPage++; renderGenTable(); } }
+    function jumpGenPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('genJumpInput') || document.getElementById('genJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        genCurrentPage = p;
+        renderGenTable();
+      }
+    }
+
+    // MODAL SKANU (3 ZAKŁADKI KANONU J40 — IDENTYCZNY Z J16)
+    function openMainModal(scanNr) {
+      const item = mainData.find(d => parseInt(d.nr_skanu) === parseInt(scanNr));
+      if (!item) return;
+
+      currentModalScan = item;
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'flex';
+
+      const transFormatted = item.transkrypcja
+        ? escapeHtml(item.transkrypcja)
+        : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
+      const opis = item.opis_pozycji || item.opis_sprawy || '—';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990144';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div id="modalTabContentMeta" class="modal-tab-content">
+          <div class="modal-section">
+            <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
+            <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Regest i opis historyczno-dyplomatyczny</div>
+            <div style="font-size:0.95rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(opis)}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
+            <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
+              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Wymiary finansowe, taksy i jednostki monetarne</div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.9rem; color:var(--gold-primary);">
+              ${escapeHtml(kwoty)}
+            </div>
+          </div>
+        </div>
+
+        <div id="modalTabContentTrans" class="modal-tab-content" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">Transkrypcja dyplomatyczna in extenso z aparatem krytycznym i kodykologicznym</span>
+            ${item.transkrypcja ? '<button class="btn-copy-trans" onclick="copyTranscription()">📋 Kopiuj transkrypcję</button>' : ''}
+          </div>
+          <div class="transcription-box" id="transcriptionText">${transFormatted}</div>
+        </div>
+
+        <div id="modalTabContentLink" class="modal-tab-content" style="display:none;">
+          <div class="modal-section">
+            <div class="modal-section-title">Dostęp do skanu cyfrowego w zasobie Archiwum Państwowego</div>
+            <p style="color:#cbd5e1; font-size:0.9rem; margin-bottom:1rem;">
+              Oryginalny skan w pełnej rozdzielczości dostępny jest w państwowym portalu <strong>SzukajwArchiwach.gov.pl</strong> w zespole <em>35/40/0 Akta miasta Kraśnika</em>.
+            </p>
+            <div style="background:#0f172a; padding:1rem; border-radius:6px; border:1px solid var(--border); word-break:break-all; font-family:'JetBrains Mono', monospace; font-size:0.85rem; margin-bottom:1rem; font-weight:700; color:#f8fafc;">
+              ${escapeHtml(linkUrl)}
+            </div>
+            <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+              Instrukcja: Aby wyświetlić skan #${item.nr_skanu}, kliknij poniższy przycisk, przejdź do zakładki <strong>„Skany”</strong> w serwisie archiwalnym i wybierz skan numer <strong>${item.nr_skanu}</strong>.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="${escapeHtml(linkUrl)}" target="_blank" rel="noopener" class="btn btn-gold" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.25rem; font-weight:700;">
+                🌐 Otwórz Skan #${item.nr_skanu} w Szukaj w Archiwach
+              </a>
+              <a href="https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/1890" target="_blank" rel="noopener" class="btn" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.1rem; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:#e2e8f0;">
+                📁 Zespół 35/40/0 (Akta m. Kraśnika)
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      switchModalTab('meta');
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    // MODAL GENEALOGICZNY (PROFIL MIESZKAŃCA — IDENTYCZNY Z J16)
+    function openGenModal(lp) {
+      currentModalScan = null;
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'none';
+
+      const p = genData.find(d => parseInt(d.lp) === parseInt(lp));
+      if (!p) return;
+
+      const imieStr = p.imie || '';
+      const funkcjaStr = p.funkcja || 'Mieszkaniec';
+      const isWidow = imieStr.endsWith('owa') || imieStr.includes('Wdowa') || funkcjaStr.toLowerCase().includes('wdowa');
+      const mentions = p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1);
+
+      let occsHtml = '';
+      if (p.wystapienia && p.wystapienia.length > 0) {
+        occsHtml = `
+          <table class="occs-table">
+            <thead>
+              <tr>
+                <th style="width:14%;">Skan</th>
+                <th style="width:16%;">Rok</th>
+                <th style="width:34%;">Zapis w rękopisie</th>
+                <th style="width:36%;">Podatek / Rola / Kontekst</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.wystapienia.map(o => `
+                <tr>
+                  <td style="font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--gold-primary);"><a href="javascript:void(0)" onclick="closeModal(); setTimeout(() => openMainModal(${parseInt(o.skan)}), 150);" class="badge-scan" style="text-decoration:none; cursor:pointer;">#${o.skan}</a></td>
+                  <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(o.rok)}</td>
+                  <td style="font-style:italic;"><strong>${escapeHtml(o.zapis_oryginalny || (imieStr + ' ' + p.nazwisko))}</strong></td>
+                  <td>${escapeHtml(o.kwota_ctx || o.rola || '—')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('modalTitle').innerText = `${imieStr} ${p.nazwisko} (${p.miejsce || 'Kraśnik'})`.toUpperCase();
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-section">
+          <div class="modal-section-title">Dane biograficzne i status społeczno-prawny</div>
+          <div style="font-size:1.05rem; margin-bottom:0.5rem;">
+            <strong>${escapeHtml(imieStr)} ${escapeHtml(p.nazwisko)}</strong>
+            &nbsp;•&nbsp; <span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span>
+            &nbsp;•&nbsp; <span class="badge-role ${isWidow ? 'badge-widow' : ''}">${escapeHtml(funkcjaStr)}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--text-muted);">
+            Zakres poświadczeń w księdze: <strong>${escapeHtml(p.zakres_lat || '—')}</strong> &nbsp;|&nbsp; Łączna liczba wzmianek źródłowych: <strong>${mentions}</strong>
+          </div>
+          ${p.wariant_nazwiska ? `
+            <div style="background:#1e293b; border-left:3px solid var(--gold-primary); padding:0.6rem 0.85rem; border-radius:4px; margin-top:0.75rem; font-size:0.88rem; color:#e2e8f0;">
+              <strong style="color:var(--gold-primary);">💡 Lekcje i warianty zapisu w rękopisie:</strong> ${escapeHtml(p.wariant_nazwiska)}
+              <div style="font-size:0.78rem; color:#94a3b8; margin-top:3px;">Wpisanie dowolnej z tych form w wyszukiwarce natychmiast filtruje ten profil (zasada 1 osoba = 1 rekord).</div>
+            </div>
+          ` : ''}
+        </div>
+
+        ${p.notatka_biograficzna ? `
+          <div class="modal-section">
+            <div class="modal-section-title">Notatka biograficzna i rola historyczna</div>
+            <div style="font-size:0.92rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(p.notatka_biograficzna)}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="modal-section">
+          <div class="modal-section-title">Poświadczenia źródłowe w jednostce (kliknij skan aby otworzyć)</div>
+          ${occsHtml}
+        </div>
+      `;
+
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    function switchModalTab(tabKey) {
+      const tabs = ['meta', 'trans', 'link'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const pane = document.getElementById('modalTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (btn) btn.classList.toggle('active', t === tabKey);
+        if (pane) pane.style.display = (t === tabKey) ? 'block' : 'none';
+      });
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+      currentModalScan = null;
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detailModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+
+    function copyTranscription() {
+      if (!currentModalScan || !currentModalScan.transkrypcja) return;
+      navigator.clipboard.writeText(currentModalScan.transkrypcja).then(() => {
+        const btn = document.querySelector('.btn-copy-trans');
+        if (btn) {
+          const orig = btn.innerText;
+          btn.innerText = '✅ Skopiowano do schowka!';
+          setTimeout(() => { btn.innerText = orig; }, 2000);
+        }
+      }).catch(err => {
+        console.error('Błąd kopiowania:', err);
+      });
+    }
+
+    function downloadBlob(content, filename, contentType) {
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const pom = document.createElement('a');
+      pom.href = url;
+      pom.setAttribute('download', filename);
+      pom.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMainCSV() {
+      const headers = ['Nr skanu', 'Paginacja', 'Datacja', 'Kategoria', 'Opis / Regest', 'Osoby / Podmioty', 'Kwoty / Miary'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredMain.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+          .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j18_indeks_skanow.csv', 'text/csv;charset=utf-8;');
+    }
+
+    function exportGenCSV() {
+      const headers = ['Lp', 'Nazwisko', 'Imię', 'Miejsce', 'Funkcja społeczna / zawód', 'Skany źródłowe', 'Zakres lat', 'Liczba wzmianek', 'Warianty nazwiska'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredGen.forEach(p => {
+        const row = [
+          p.lp,
+          p.nazwisko,
+          p.imie,
+          p.miejsce,
+          p.funkcja || '',
+          p.skany_roboczo || '',
+          p.zakres_lat,
+          p.liczba_wystapien || 1,
+          p.wariant_nazwiska || ''
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j18_slownik_genealogiczny.csv', 'text/csv;charset=utf-8;');
+    }
+
+    // DYNAMIC COUNTERS & INITIAL RENDER
+    if (document.getElementById('mainTabBadge')) document.getElementById('mainTabBadge').innerText = mainData.length;
+    if (document.getElementById('kpiMainCount')) document.getElementById('kpiMainCount').innerText = mainData.length;
+    if (document.getElementById('genTabBadge')) document.getElementById('genTabBadge').innerText = genData.length;
+    if (document.getElementById('kpiGenCount')) document.getElementById('kpiGenCount').innerText = genData.length;
+    if (document.getElementById('genStatCount')) document.getElementById('genStatCount').innerText = genData.length;
+    const totalMentionsCalc = genData.reduce((acc, p) => acc + (p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1)), 0);
+    if (document.getElementById('genMentionsCount')) document.getElementById('genMentionsCount').innerText = totalMentionsCalc;
+
+    const catSelect = document.getElementById('mainCategoryFilter');
+    if (catSelect) {
+      const categories = [...new Set(mainData.map(d => d.kategoria))].filter(Boolean).sort();
+      categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.innerText = cat;
+        catSelect.appendChild(opt);
+      });
+    }
+
+    const roleSelect = document.getElementById('genRoleFilter');
+    if (roleSelect) {
+      const roles = [...new Set(genData.map(d => d.funkcja))].filter(Boolean).sort();
+      roles.forEach(role => {
+        const opt = document.createElement('option');
+        opt.value = role;
+        opt.innerText = role;
+        roleSelect.appendChild(opt);
+      });
+    }
+
+    const distSelect = document.getElementById('genDistrictFilter');
+    if (distSelect) {
+      const dists = [...new Set(genData.map(d => d.miejsce))].filter(Boolean).sort();
+      dists.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.innerText = d;
+        distSelect.appendChild(opt);
+      });
+    }
+
+    renderMainTable();
+    renderGenTable();
+  </script>
+</body>
+</html>
