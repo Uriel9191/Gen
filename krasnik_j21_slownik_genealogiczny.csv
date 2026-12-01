@@ -1,8 +1,8 @@
 ﻿Lp;Nazwisko;Imię;Miejsce;Funkcja społeczna / zawód;Skany źródłowe;Zakres lat;Liczba wzmianek;Warianty nazwiska
-1;Kępka;Bartłomiej;Kraśnik (Przedmieście);"Przedmieszczanin; Przedmieszczanin / Świadek";#5, #21, #47, #49, #64;1671–1672;5;
+1;Kępka;Bartłomiej;Kraśnik (Przedmieście);"Przedmieszczanin; Przedmieszczanin / Świadek; Stryjeczny (Patruelis) / Pozwany";#5, #21, #47, #49, #64, #104;1671–1672;6;
 2;Karczewic;Wojciech;Kraśnik;Ławnik przysięgły;#5, #21;1671;2;Karczewic [?]
 3;Smarowic;Paweł;Kraśnik;"Ławnik przysięgły; Ławnik przysięgły / Prokurator Bractwa Różańcowego";#5, #9, #12, #15, #17, #19, #20, #21, #23, #27, #30, #34, #38, #39, #49, #50, #61, #64, #74;1671–1672;19;
-4;Nawrocki;Stanisław;Kraśnik;"Sławetny / Przedmieszczanin; Stary rajca (Antiquus Consul)";#5, #9, #14, #16, #17, #18, #19, #21, #23, #24, #26, #28, #31, #33, #35, #36, #40, #41, #43, #44, #52, #53, #55, #58, #69, #76, #77, #89;1671–1672;28;
+4;Nawrocki;Stanisław;Kraśnik;"Sławetny / Przedmieszczanin; Stary rajca (Antiquus Consul); Rajca / Poborca akcyzy; Właściciel pola";#5, #9, #14, #16, #17, #18, #19, #21, #23, #24, #26, #28, #31, #33, #35, #36, #40, #41, #43, #44, #52, #53, #55, #58, #69, #76, #77, #89, #103, #119, #121, #122;1671–1673;32;
 5;Maraszek;Antoni;Kraśnik (Przedmieście);Przedmieszczanin;#5, #21;1671;2;Maraszek [?], Augustyn Maraszek [?], Augustyn Maraszek
 6;Batusik;Maciej;Kraśnik;Ławnik przysięgły;#5;1671;1;Batusik [?], Balusik
 7;Łabędź;Jan;Kraśnik;Wzmiankowany;#5;1671;1;Łabędź [?]
@@ -22,11 +22,11 @@
 21;Grymuza;Jan;Kraśnik;Mieszczanin;#8, #17, #18, #20, #34, #37, #41;1671;7;Frymusz [?], Małbok
 22;Wygdor;[Żyd];Kraśnik;Żyd kraśnicki (obywatel);#8, #23, #29, #43;1671;4;
 23;Pieniążek;Andrzej;Kraśnik;Ślusarz (ferrifaber) / Mieszczanin;#8, #9, #23, #29, #43, #55, #58, #59, #60, #61, #89, #91, #94, #95, #98, #100;1671–1672;16;
-24;Kołodziejczyk;Błażej;Kraśnik;Ławnik przysięgły;#9, #15, #23, #30, #50, #60, #83, #84, #91, #96, #98, #100;1671–1672;12;
+24;Kołodziejczyk;Błażej;Kraśnik;Ławnik przysięgły;#9, #15, #23, #30, #50, #60, #83, #84, #91, #96, #98, #100, #101, #102, #104;1671–1672;15;
 25;Łeżyk;Adam;Kraśnik;Uczciwy;#9, #12, #14, #19, #23, #24, #26, #28, #36, #44, #45, #47, #64;1671–1672;13;Łężyk [?]
 26;Kępka;Piotr;Kraśnik;Uczciwy;#9, #23, #24, #26, #28;1671;5;
-27;Fox;Grzegorz;Kraśnik;Prokonsul / Rajca kraśnicki;#9, #10, #19, #24, #35, #43, #44, #51, #68, #70;1671–1672;10;
-28;Wiązkowic;Szymon;Kraśnik;"Burmistrz / Prokonsul kraśnicki; Rajca kraśnicki";#10, #24, #31, #32, #33, #42, #51, #53, #54, #56;1671;10;Wiaznowicz [?], Wigozkowic [?]
+27;Fox;Grzegorz;Kraśnik;"Prokonsul / Rajca kraśnicki; Rajca / Opiekun";#9, #10, #19, #24, #35, #43, #44, #51, #68, #70, #103, #110, #125;1671–1673;13;
+28;Wiązkowic;Szymon;Kraśnik;"Burmistrz / Prokonsul kraśnicki; Rajca kraśnicki; Prowizor Bractwa Różańcowego";#10, #24, #31, #32, #33, #42, #51, #53, #54, #56, #103, #123;1671–1673;12;Wiaznowicz [?], Wigozkowic [?]
 29;Miecznik;Grzegorz;Kraśnik;Sławetny / Miecznik (Ensifaber);#10, #12, #16, #24, #33, #62;1671–1672;6;Ensifaber, Gladiator
 30;Magierowski;Stanisław;Kraśnik;Uczciwy / Szewc;#10, #25;1671;2;
 31;Kępka;Matyjasz;Kraśnik;"Aktor / Powód; Strona produkująca świadków";#10, #12, #25, #26, #42, #44, #47, #49, #64;1671–1672;9;
@@ -36,7 +36,7 @@
 35;Koziński;Paweł;Kraśnik;Uczciwy;#11, #43, #46;1671;3;
 36;Koziński;Stanisław;Kraśnik;Młodzieniec;#11, #25;1671;2;
 37;Sandomierski;Paweł;Kraśnik;Szewc;#11, #26;1671;2;
-38;Balusik;Sebastian;Kraśnik;Ławnik przysięgły;#12, #16, #17, #18, #19, #20, #27, #34, #38, #39, #49, #50, #51, #64;1671–1672;14;Batusik
+38;Balusik;Sebastian;Kraśnik;Ławnik przysięgły;#12, #16, #17, #18, #19, #20, #27, #34, #38, #39, #49, #50, #51, #64, #108, #121, #122, #123, #124;1671–1673;19;Batusik
 39;Maraszkowa;Zofia;Kraśnik (Przedmieście);Żona Augustyna Maraszka;#12, #27;1671;2;
 40;Maraszek;Augustyn;Kraśnik (Przedmieście);Przedmieszczanin;#12, #15, #27, #29;1671;4;
 41;Gromanowicz;Paweł;Kraśnik;Sławetny;#12;1671;1;Gromanowicz [?]
@@ -46,11 +46,11 @@
 45;Łatka;Szymon;Budzyń;Pracowity / Poddany ze wsi Budzyń;#13, #27, #28;1671;3;Zatka
 46;Wronka;Jan;Budzyń;Pracowity / Poddany ze wsi Budzyń;#13, #27, #28;1671;3;
 47;Wróbel;Jakub;Kraśnik;Uczciwy / Świadek;#13;1671;1;Wróbel [?]
-48;Stolarz;Kazimierz;Kraśnik;"Aktor / Powód; Mieszczanin";#14, #28, #29, #92, #93;1671–1672;5;
+48;Stolarz;Kazimierz;Kraśnik;"Aktor / Powód; Mieszczanin";#14, #28, #29, #92, #93, #124;1671–1673;6;
 49;Sztymaszek;Tomasz;Kraśnik;Pozwany;#14;1671;1;Sztymaszek [?]
 50;Jasiek;Tomasz;Kraśnik;Uczciwy;#14, #29;1671;2;Jasiek [?]
-51;Kurewic;Wojciech;Kraśnik;"Sławetny / Ławnik przysięgły; Podwojci / Ławnik przysięgły";#14, #15, #16, #29, #30, #31, #38, #43, #50, #51, #59, #64, #74;1671–1672;13;Kuzewic [?]
-52;Pieniążek;Jan;Kraśnik;Mieszczanin;#14;1671;1;
+51;Kurewic;Wojciech;Kraśnik;"Sławetny / Ławnik przysięgły; Podwojci / Ławnik przysięgły; Burmistrz kraśnicki; Rajca kraśnicki";#14, #15, #16, #29, #30, #31, #38, #43, #50, #51, #59, #64, #74, #110, #124;1671–1673;15;Kuzewic [?]
+52;Pieniążek;Jan;Kraśnik;"Mieszczanin; Pozwany";#14, #101;1671–1672;2;
 53;Góralowa;[Wierzycielka];Kraśnik;Wierzycielka;#14;1671;1;Góralowa [?]
 54;Stachyra;Tomasz;Kraśnik;Pozwany;#14, #28, #29, #64;1671–1672;4;Stachyra [?], Starybracik [?]
 55;Bartłomiejowic;Wojciech;Kraśnik;Furman / Uczciwy;#15;1671;1;Bartłomiejowic [?]
@@ -59,16 +59,16 @@
 58;Pałęga;Tomasz;Kraśnik;Ławnik przysięgły;#15;1671;1;
 59;Bielaszkowic;Maciej;Kraśnik;Ławnik przysięgły;#15, #16, #17, #19, #31, #32, #33, #35, #36, #40, #41, #43, #44, #45, #52, #53, #54, #58, #76, #77, #89;1671–1672;21;Matyjasz Ratuszny [alias Bielaszkowic], Ratuszny
 60;Nawrocka;Marianna;Kraśnik;Żona Stanisława Nawrockiego (brzemienna);#16, #32;1671;2;
-61;Dubielowic;Michał;Kraśnik;"Burmistrz kraśnicki (Mercipotus); Rajca kraśnicki (Consul)";#16, #32, #96, #97, #100;1671–1672;5;
+61;Dubielowic;Michał;Kraśnik;"Burmistrz kraśnicki (Mercipotus); Rajca kraśnicki (Consul); Rajca / Opiekun; Ławnik przysięgły; Prowizor Bractwa Różańcowego";#16, #32, #96, #97, #100, #101, #102, #110, #115, #122, #123, #124, #125;1671–1673;13;
 62;Dębski;Maciej;Kraśnik;Mieszczanin / Sprzedawca;#16;1671;1;Dębski [?]
 63;Szafrańcowa;[Nabywczyni];Kraśnik;Nabywczyni domu;#16;1671;1;Szafrańcowa [?]
-64;Łążkowic;Tomasz;Kraśnik;"Mieszczanin; Mieszczanin / Kuśnierz";#16, #20, #31, #37, #38, #39, #41, #47, #49, #50, #51, #54, #56;1671;13;
+64;Łążkowic;Tomasz;Kraśnik;"Mieszczanin; Mieszczanin / Kuśnierz; Kuśnierz (Pellio)";#16, #20, #31, #37, #38, #39, #41, #47, #49, #50, #51, #54, #56, #103;1671–1672;14;
 65;Studiator;Andrzej;Kraśnik;Aktor / Powód;#16;1671;1;
 66;Pajorowic;Tomasz;Kraśnik;Mieszczanin;#17, #33;1671;2;Paiorowic [?]
 67;Kaczanowski;Jan;Kraśnik;Sławetny;#17;1671;1;
 68;Trojczak;Krzysztof;Kraśnik;Uczciwy;#18, #34;1671;2;
 69;Janaszkowicz;Ubald;Kraśnik;Wójt kraśnicki;#18, #31, #32, #51, #59, #74;1671–1672;6;
-70;Pacanowski;Łukasz;Kraśnik;"Uczciwy; Mieszczanin";#18, #20, #34, #37, #39, #41, #42, #93, #94;1671–1672;9;Zacanowski [?]
+70;Pacanowski;Łukasz;Kraśnik;"Uczciwy; Mieszczanin; Pozwany";#18, #20, #34, #37, #39, #41, #42, #93, #94, #102;1671–1672;10;Zacanowski [?]
 71;Kotowa;Maryna;Kraśnik;Uczciwa / Świadek;#18;1671;1;Kotowa [?]
 72;Żydowska;Regina;Kraśnik;Żona Żydowskiego / Świadek;#18, #35;1671;2;Żydowska [?], Jachowa
 73;Jan;[Sługa Foxa];Kraśnik;Sługa rajcy Grzegorza Foxa;#19, #35;1671;2;
@@ -93,7 +93,7 @@
 92;Jędrzejczyk;Szymon;Modliborzyce;Kuśnierz z Modliborzyc;#31;1671;1;
 93;Dudkowic;Wawrzyniec;Kraśnik;Mieszczanin;#31;1671;1;Dudkowic [?]
 94;Fortuna;Mikołaj;Kraśnik;Mieszczanin;#31;1671;1;
-95;Kresowski;Jan;Kraśnik;Bedel przysięgły sądu wójtowskiego;#31, #40, #52, #61;1671–1672;4;
+95;Kresowski;Jan;Kraśnik;Bedel przysięgły sądu wójtowskiego;#31, #40, #52, #61, #123;1671–1673;5;
 96;Starosta;Grzegorz;Kraśnik;Pozwany;#31;1671;1;
 97;Dubielowicowa;Anna;Kraśnik;Żona Michała Dubielowica;#32;1671;1;
 98;Solecki;Jan;Kraśnik;Malarz;#32;1671;1;
@@ -115,19 +115,19 @@
 114;Skoraczowa;Anna;Kraśnik;Siostra Wawrzyńca Młynarczyka;#39, #45, #46;1671;3;
 115;Kaczkowski;Stanisław;Kraśnik;Poprzedni posiadacz dóbr;#39;1671;1;Kaczkowski [?]
 116;Balasiona;Maryna;Kraśnik;Wdowa / Uczciwa;#40, #66, #67, #73;1671–1672;4;Balaowa
-117;Szadzik;Grzegorz;Kraśnik;Mieszkaniec (incola);#40, #57, #67;1671–1672;3;
+117;Szadzik;Grzegorz;Kraśnik;"Mieszkaniec (incola); Wierzyciel / Aresztujący";#40, #57, #67, #107;1671–1673;4;
 118;Grot;Jan;Kraśnik;"Młodzieniec (syn Józefa, lat 19); Młodzieniec / Świadek";#40, #51;1671;2;
 119;Reszka;Stanisław;Kraśnik;Młodzieniec / Świadek;#40, #51;1671;2;
 120;Banasikowa;Jadwiga;Kraśnik;Żona Benedykta Nowaka [?];#40;1671;1;Nowaczka [?]
 121;Kępkowa;Anna;Kraśnik;Żona Matyasza Kępki;#41;1671;1;
 122;Zaziebło;Wojciech;Kraśnik;Dłużnik;#41;1671;1;Zaziebło [?]
-123;Lisek;Jakub;Kraśnik;"Uczciwy / Świadek; Aktor / Powód";#42, #75;1671–1672;2;
+123;Lisek;Jakub;Kraśnik;"Uczciwy / Świadek; Aktor / Powód; Rękojmia / Pozwany";#42, #75, #105;1671–1673;3;
 124;Gorabałka;Stanisław;Kraśnik;Uczciwy / Świadek;#42;1671;1;Gorabałka [?]
 125;Piasecka;Maryna;Kraśnik;Żona Jana Piaseckiego;#42;1671;1;
 126;Górna;Zofia;Kraśnik;Wdowa / Uczciwa;#42;1671;1;
 127;Koziński;Matyjasz;Kraśnik;Pozwany;#42;1671;1;
 128;Kondupak;Wojciech;Kraśnik;Aktor / Powód;#43, #48;1671;2;Kondupak [?]
-129;Szczygieł;Szymon;Kraśnik;Pozwany / Oczyszczony;#43;1671;1;
+129;Szczygieł;Szymon;Kraśnik;Pozwany / Oczyszczony;#43, #106;1671–1673;2;
 130;Mendel;[Żyd];Kraśnik;Żyd kraśnicki;#44;1671;1;
 131;Skoracz;Andrzej;Kraśnik;Mąż Agnieszki/Anny Skoraczowej;#45;1671;1;
 132;Jasiewicz;Sebastian;Kraśnik;"Pisarz / Dłużnik; Pisarz / Pozwany w protestacji";#45, #49, #50;1671;3;
@@ -160,11 +160,11 @@
 159;Babiarzczyk;Stanisław;Kraśnik;Pozwany;#52, #53;1671;2;
 160;Drzewiecki;Adam;Kiełczowice;Szlachetny / Dziedzic;#52;1671;1;
 161;Kołaczek;Ignacy;Stróża;Pomocnik;#52;1671;1;Kołaczek [?]
-162;Łaziński;Wojciech;Kraśnik;Młynarz;#52, #61;1671–1672;2;Lagiński [?]
+162;Łaziński;Wojciech;Kraśnik;Młynarz;#52, #61, #114;1671–1673;3;Lagiński [?]
 163;Nowaczek;Paweł;Suchynia;Pracowity ze wsi Suchynia;#53;1671;1;
 164;Berecki;Stanisław;Kraśnik;Komornik / Sługa Sz. Wiązkowica;#53, #54, #55, #56, #57;1671;5;
 165;Kalwa;Marcin;Kraśnik;Kowal / Oskarżony;#54;1671;1;
-166;Dzierżek;Piotr;Kraśnik;"Szlachetny / Sędzia; Szlachetny / Sędzia kraśnicki";#55, #58, #59, #60, #68, #75;1671–1672;6;
+166;Dzierżek;Piotr;Kraśnik;"Szlachetny / Sędzia; Szlachetny / Sędzia kraśnicki; Szlachetny / Obducent";#55, #58, #59, #60, #68, #75, #109;1671–1673;7;
 167;Cieślina;Agnieszka;Kraśnik;Żona Wojciecha Cieśli;#55;1671;1;
 168;Cieśla;Wojciech;Kraśnik;Mąż Agnieszki Cieśliny;#55;1671;1;
 169;Kopel;[Starszy synagogi];Kraśnik;Starszy zboru żydowskiego;#57;1671;1;
@@ -180,7 +180,7 @@
 179;Kuśmierz;Bartosz;Kraśnik;Mieszczanin;#60;1672;1;
 180;Żydek;Wawrzyniec;Kraśnik;"Krawiec (sartor); Pozwany / Protestujący";#61, #62, #93;1672;3;
 181;Szafrankowic;Baltazar;Kraśnik;Pozwany / Kontumax;#62, #63;1672;2;Szafar [?], Szafar
-182;Grudzień;Bartłomiej;Kraśnik;Kuśnierz / Mieszczanin;#62, #63, #64, #83, #86, #87, #88, #92;1672;8;
+182;Grudzień;Bartłomiej;Kraśnik;"Kuśnierz / Mieszczanin; Mieszczanin / Świadek";#62, #63, #64, #83, #86, #87, #88, #92, #111, #113, #120;1672–1673;11;
 183;Kowaliczek;Wawrzyniec;Kraśnik (Podlesie);Przedmieszczanin;#62, #63;1672;2;
 184;Czelew;Jan;Kraśnik;Pozwany;#63;1672;1;Czelew [?]
 185;Jędryk;Jan;Kraśnik;Zięć / Possessor sumy;#65;1672;1;Jędryk [?]
@@ -198,7 +198,7 @@
 197;Ziębik;Wojciech;Kraśnik;Pozwany;#69, #70;1672;2;Ziębik [?]
 198;Kubica;Wojciech;Kraśnik;Wzmiankowany;#69;1672;1;Kubica [?]
 199;Sitarski;Walenty;Kraśnik;"Mieszczanin / Piwowar; Aktor / Powód";#71, #72, #97;1672;3;
-200;Musza;Dawid;Kraśnik;Żyd kraśnicki;#71, #72;1672;2;
+200;Musza;Dawid;Kraśnik;Żyd kraśnicki;#71, #72, #123;1672–1673;3;
 201;Zając;Wawrzyniec;Kraśnik;"Mieszczanin / Świadek; Wzmiankowany; Poprzedni właściciel";#71, #79, #90;1672;3;
 202;Izaak;[Żyd];Stróża;Żyd ze Stróży;#71;1672;1;
 203;Piwowar;Jędrzej;Kraśnik;Piwowar / Świadek;#72;1672;1;
@@ -221,7 +221,7 @@
 220;Sascewicz;Jan;Kraśnik (Przedmieście);Przedmieszczanin kraśnicki;#76;1672;1;Sascewic [?]
 221;Baszkowski;Kazimierz;Kraśnik;Mieszczanin kraśnicki;#76;1672;1;Baszkowic [?]
 222;Kurowic;Wojciech;Kraśnik;"Ławnik przysięgły; Ławnik / Kupujący";#76, #90;1672;2;
-223;Czarowicz;Paweł;Kraśnik;Ławnik przysięgły;#76, #84, #91;1672;3;Szarowicz [?]
+223;Czarowicz;Paweł;Kraśnik;"Ławnik przysięgły; Burmistrz kraśnicki";#76, #84, #91, #124;1672–1673;4;Szarowicz [?]
 224;Kordaczek;Wojciech;Kraśnik;Aktor / Powód;#77;1672;1;Kordaszek [?]
 225;Madyj;Piotr;Kraśnik;Pozwany;#77;1672;1;Madey [?]
 226;Sopelka;Marcin;Kraśnik;"Strona / Obdukowany; Obwiniony";#77, #78;1672;2;
@@ -231,19 +231,19 @@
 230;Kołodziejczyk;Łukasz;Kraśnik;Mieszczanin / Wozak;#78;1672;1;Błażek [Błażej?]
 231;Saczek;Kasper;Kraśnik (Przedmieście);Przedmieszczanin kraśnicki;#78;1672;1;Sacek [?]
 232;Moszko;Moszko;Kraśnik;Żyd kraśnicki;#79, #91;1672;2;
-233;Wolak;Grzegorz;Kraśnik;Pozwany;#79;1672;1;
-234;Więzikowic;Szymon;Kraśnik;"Aktor / Powód; Pozwany; Mieszczanin";#80, #94, #95, #96, #97;1672;5;
+233;Wolak;Grzegorz;Kraśnik;Pozwany;#79, #106, #114;1672–1673;3;
+234;Więzikowic;Szymon;Kraśnik;"Aktor / Powód; Pozwany; Mieszczanin";#80, #94, #95, #96, #97, #104;1672;6;
 235;Starybracik;Marcin;Kraśnik;Sąsiad / Pozwany;#80;1672;1;Starybrat [?]
 236;Stadnicki;Marcin;Kraśnik;Sąsiad / Pozwany;#80;1672;1;
-237;Sitarski;Marcin;Kraśnik;Aktor / Powód;#81;1672;1;
-238;Paichowic;Tomasz;Kraśnik;"Pozwany / Składający przysięgę; Pozwany / Kontumax; Mieszczanin";#81, #84, #87, #92, #93;1672;5;Paychowicz [?]
+237;Sitarski;Marcin;Kraśnik;"Aktor / Powód; Aktor / Protestujący";#81, #104;1672;2;
+238;Paichowic;Tomasz;Kraśnik;"Pozwany / Składający przysięgę; Pozwany / Kontumax; Mieszczanin; Kuśnierz (Pellio)";#81, #84, #87, #92, #93, #103, #104, #112;1672–1673;8;Paychowicz [?]
 239;Okropowa;Dorota;Kraśnik;Strona;#81;1672;1;Okropowczanka [?]
 240;Sado;Krzysztof;Kraśnik;Mieszczanin / Pokrzywdzony;#81, #82;1672;2;Szado / Sadowski [?]
 241;Łazenkowska;Agnieszka;Wiśniówka / Korona;Skazana za podpalenie;#81, #82, #83;1672;3;Łazękowska [?]
-242;Balaj;Jan;Kraśnik;"Wspólnik / Poszukiwany; Poszukiwany listem gończym";#81, #82;1672;2;
+242;Balaj;Jan;Kraśnik;"Wspólnik / Poszukiwany; Poszukiwany listem gończym; Podżegacz; Mąż Maryny Balajowej";#81, #82, #102, #104;1672;4;
 243;Czałowski;Jan;Kraśnik;Mieszczanin;#83;1672;1;
 244;Zięba;Jan;Kraśnik;Pozwany;#83;1672;1;
-245;Szafankowic;Wojciech;Kraśnik;Mieszczanin / Pozwany;#83, #88, #99;1672;3;Szafankowicz [?]
+245;Szafankowic;Wojciech;Kraśnik;"Mieszczanin / Pozwany; Aktor / Powód";#83, #88, #99, #106;1672–1673;4;Szafankowicz [?]
 246;Strzelewski;Jan;Kraśnik;Organista kraśnicki;#83, #84, #85, #86, #88;1672;5;Strzelecki [?]
 247;Gorajski;Aleksander;Kraśnik;Świadek;#84;1672;1;Goraiski [?]
 248;Balcerowic;Bartosz;Kraśnik;Uczestnik bójki;#84;1672;1;Balcerek [?]
@@ -273,7 +273,7 @@
 272;Świętosławski;Adam;Kraśnik;Wzmiankowany;#89;1671;1;
 273;Kwiatek;Piotr;Kraśnik;Świadek;#89;1671;1;
 274;Zielenkowski;Wojciech;Kraśnik;Aktor / Powód;#89;1671;1;
-275;Tonkowski;Paweł;Kraśnik;"Pozwany; Mieszczanin; Świadek";#89, #92, #93;1671–1672;3;
+275;Tonkowski;Paweł;Kraśnik;"Pozwany; Mieszczanin; Świadek; Aktor / Protestujący";#89, #92, #93, #102;1671–1672;4;
 276;Dziorzek;Piotr;Kraśnik;Szlachetny / Pozwany;#89, #91, #95, #97, #98, #99;1671–1672;6;Dziorek [?]
 277;Polak;Jan;Kraśnik;Wzmiankowany;#89;1671;1;
 278;Skarbek;Stanisław;Kraśnik;Szlachetny / Opiekun;#90;1672;1;
@@ -310,7 +310,7 @@
 309;Olchowiak;Olchowiak;Kraśnik;Świadek;#94;1672;1;Olech [?]
 310;Stryjowski;Maciej;Kraśnik;Aktor / Powód;#94;1672;1;
 311;Siennicki;Wojciech;Kraśnik;Pozwany;#94;1672;1;Siniak [?]
-312;Cukielka;Maciej;Kraśnik;"Aktor / Powód; Mieszczanin";#94, #95;1672;2;Kukielka [?]
+312;Cukielka;Maciej;Kraśnik;"Aktor / Powód; Mieszczanin; Przedmieszczanin";#94, #95, #115;1672–1673;3;Kukielka [?]
 313;Rimanik;Rimanik;Kraśnik;Pozwany;#95;1672;1;Rymarczyk [?]
 314;Piotrowic;Stanisław;Kraśnik;Skarżący;#95;1672;1;Piotrowski [?]
 315;Kudelkowic;Matyska;Budzyń;Pozwany;#95;1672;1;
@@ -324,12 +324,12 @@
 323;Strykowski;Maciej;Kraśnik;Aktor / Powód;#96;1672;1;
 324;Zaziębło;Grzegorz;Kraśnik;Świadek / Aktor;#96;1672;1;
 325;Hankowska;Marianna;Kraśnik;Świadek;#96;1672;1;Hanczowska [?]
-326;Balajowa;Balajowa;Kraśnik;Pozwana;#96;1672;1;
+326;Balajowa;Balajowa;Kraśnik;"Pozwana; Aktorka / Powódka; Właścicielka domu";#96, #102, #110;1672–1673;3;
 327;Stoparka;Stoparka;Kraśnik;Wdowa / Pozwana;#96;1672;1;
 328;Kołodziejczyk;Bartłomiej;Kraśnik;Świadek;#96;1672;1;
 329;Piekarz;Walenty;Kraśnik;"Mieszczanin; Aktor / Powód";#96, #97;1672;2;
 330;Dzieżyk;Maciej;Kraśnik;Wzmiankowany;#96;1672;1;Dziezik [?]
-331;Majerowska;Zuzanna;Kraśnik;"Obdukowana; Pozwana";#97, #98, #100;1672;3;
+331;Majerowska;Zuzanna;Kraśnik;"Obdukowana; Pozwana";#97, #98, #100, #101;1672;4;
 332;Bąk;Piotr;Kraśnik;Ławnik / Relator;#97;1672;1;
 333;Orzeł;Jan;Kraśnik;"Ławnik / Relator; Ławnik przysięgły";#97, #100;1672;2;
 334;Zielińska;Zofia;Kraśnik;Świadek;#97;1672;1;
@@ -338,8 +338,8 @@
 337;Więzikowa;Maryna;Kraśnik;Małżonka Sz. Więzikowica;#97;1672;1;
 338;Zaikowic;Paweł;Kraśnik;Szlachetny;#98;1672;1;Zaikowski [?]
 339;Litanek;Sebastian;Kraśnik;Pozwany;#98;1672;1;Litanik [?]
-340;Rodzonek;Bartłomiej;Kraśnik;Aktor / Powód;#98;1672;1;
-341;Majerowski;Stanisław;Kraśnik;Pozwany;#98, #100;1672;2;
+340;Rodzonek;Bartłomiej;Kraśnik;Aktor / Powód;#98, #101;1672;2;
+341;Majerowski;Stanisław;Kraśnik;Pozwany;#98, #100, #101;1672;3;
 342;Kondusek;Wojciech;Kraśnik;Pozwany;#98;1672;1;Kondrasek [?]
 343;Copelkowa;Krystyna;Kraśnik;Żona Marcina Copelki;#98;1672;1;Sopelkowa [?]
 344;Turek;Maciej;Kraśnik;Świadek;#98;1672;1;
@@ -355,14 +355,136 @@
 354;Piskorzowa;Dorota;Kraśnik;Wzmiankowana;#99;1672;1;
 355;Kurowa;Katarzyna;Kraśnik;Aktorka / Powódka;#99;1672;1;Kurowska [?]
 356;Rodzonek;Maciej;Kraśnik;Aktor / Powód;#100;1672;1;
-357;Kilianek;Sebastian;Kraśnik;Pozwany / Poborca;#100;1672;1;
+357;Kilianek;Sebastian;Kraśnik;"Pozwany / Poborca; Pozwany / Składający przysięgę; Zmarły mąż / Syn";#100, #102, #105;1672–1673;3;
 358;Łapka;Paweł;Kraśnik;Szlachetny;#100;1672;1;
 359;Ryniewicz;Bartłomiej;Kraśnik;Pozwany;#100;1672;1;
-360;Balajowski;Stanisław;Kraśnik;Pozwany;#100;1672;1;Balajowic [?]
+360;Balajowski;Stanisław;Kraśnik;"Pozwany; Kontumax";#100, #104;1672;2;Balajowic [?]
 361;Lejzor;Lejzor;Kraśnik / Janowiec;Żyd;#100;1672;1;
 362;Bel;Ber;Kraśnik;Żyd (świadek);#100;1672;1;
 363;Opatowski;Tomasz;Kraśnik;Pozwany;#100;1672;1;
-364;Zdeb;Adam;Kraśnik;Pozwany;#100;1672;1;
+364;Zdeb;Adam;Kraśnik;"Pozwany; Pozwany / Właściciel";#100, #101, #102;1672;3;Zdebik [?]
 365;Kępka;Bartosz;Kraśnik;Aktor / Powód;#100;1672;1;Kępa [?]
 366;Turek;Bartłomiej;Kraśnik;Pozwany / Kontumax;#100;1672;1;Grochowski
 367;Skorkowski;Paweł;Kraśnik;Kontumax;#100;1672;1;
+368;Kowalczyńska;Marianna;Kraśnik;Aktorka / Powódka;#101;1672;1;
+369;Wielicki;Bartosz;Kraśnik;Pozwany;#101;1672;1;Winiączek [?]
+370;Winiarz;Samuel;Kraśnik;Stolarz / Świadek;#101;1672;1;Winiarski [?]
+371;Zdebik;Błażej;Kraśnik;Świadek;#101;1672;1;
+372;Jabłonic;Matys;Kraśnik;Świadek;#101;1672;1;Jabłoński [?]
+373;Brzękowski;Jan;Kraśnik;Aktor / Powód;#101;1672;1;Brzękowic [?]
+374;Biały;Stanisław;Kraśnik;Pozwany;#101;1672;1;
+375;Targosz;Jerzy;Kraśnik;Aktor / Powód;#101;1672;1;
+376;Kukułkowa;Marianna;Kraśnik;Pozwana;#101;1672;1;Kukułka [?]
+377;Szwedowa;Katarzyna;Kraśnik;Świadek;#101;1672;1;
+378;Nowak;Benedykt;Kraśnik;Świadek;#101;1672;1;
+379;Taiczykowic;Tomasz;Kraśnik;Aktor / Powód;#102;1672;1;
+380;Pacanowski;Sebastian;Kraśnik;Protestujący;#102;1672;1;
+381;Troicki;Krzysztof;Kraśnik;Pokrzywdzony / Manifestant;#102, #103;1672;2;
+382;Foxowa;Anna;Kraśnik;Małżonka G. Foxa;#103;1672;1;
+383;Kępka;Maciej;Kraśnik;"Aktor / Powód; Poddany z Łomny";#104, #107, #122;1672–1673;3;
+384;Balajowa;Maryna;Kraśnik;Żona Jana Balaja / Skazana;#104;1672;1;
+385;Kiliankowa;Katarzyna;Kraśnik;"Aktorka / Powódka; Wdowa";#105, #115;1673;2;
+386;Kilian;Wojciech;Kraśnik;Pozwany;#105;1673;1;
+387;Mazianowski;Sebastian;Kraśnik;Aktor / Powód;#105;1673;1;Mazianowicz [?]
+388;Wilczek;Jan;Kraśnik;"Rękojmia / Pozwany; Aktor / Powód";#105, #106, #114;1673;3;
+389;Wilczek;Maciej;Kraśnik;Dłużnik;#105;1673;1;
+390;Kulka;Jakub;Kraśnik;Aktor / Powód;#106;1673;1;
+391;Tokarz;Piotr;Kraśnik;Pozwany;#106;1673;1;
+392;Zwięglowicz;Wojciech;Kraśnik;Pozwany;#106;1673;1;Zwięzłowicz [?]
+393;Poddubski;Poddubski;Kraśnik;Wzmiankowany;#106;1673;1;Poddębski [?]
+394;Smoczek;Smoczek;Kraśnik;Aktor / Powód;#106;1673;1;Smoszek [?]
+395;Sasiolski;Szymon;Kraśnik;Pozwany;#106;1673;1;Jasielski [?], Porecza
+396;Olechowa;Regina;Kraśnik;Sprzedająca (z domu Srebińska);#106, #107;1673;2;Srebińska [?]
+397;Olech;Marcin;Kraśnik;Mąż Reginy;#106;1673;1;
+398;Wardęszka;Jakub;Kraśnik;"Kupujący; Pozwany";#106, #107, #116, #117;1673;4;
+399;Bartoszek;Wojciech;Kraśnik;"Aresztujący (prawo bliskości); Aktor / Powód; Aktor / Wykupujący";#107, #116, #117;1673;3;
+400;Bartoszkowa;Zofia;Kraśnik;Małżonka W. Bartoszka;#107;1673;1;
+401;Decek;Marcin;Kraśnik;Pozwany / Skazany;#107;1673;1;Dec [?]
+402;Dobroski;Dobroski;Wolbrom (Chorągiew);Namiestnik chorągwi;#108;1673;1;
+403;Psarski;Stanisław;Wolbrom;Starosta wolbromski;#108;1673;1;
+404;Zaleski;Zaleski;Kraśnik / Lublin;Sługa wojewodziński;#108;1673;1;
+405;Wiśniowiecki;Dymitr;Rzeczpospolita;Hetman polny koronny;#108;1673;1;
+406;Zydkowicz;Wawrzyniec;Kraśnik;Burmistrz kraśnicki;#108;1673;1;
+407;Kędziora;Krzysztof;Kraśnik;Poszkodowany;#108;1673;1;Królik [?]
+408;Kochański;Tomasz;Kraśnik;"Mieszczanin kraśnicki; Aktor / Powód";#108, #114;1673;2;
+409;Kamieński;Jan;Kraśnik;Kowal;#108;1673;1;
+410;Koziński;Kazimierz;Kraśnik;Mieszczanin / Ranny;#109;1673;1;
+411;Macala;Andrzej;Kraśnik;Mieszczanin / Ranny;#109;1673;1;
+412;Częstkowski;Stanisław;Kraśnik;Wdowiec / Mieszczanin;#109;1673;1;
+413;Horowicz;Jakub;Kraśnik;Żyd kraśnicki;#109;1673;1;
+414;Necha;Abraham;Kraśnik;Żyd kraśnicki;#109;1673;1;Neika [?]
+415;Kowalik;Marcin;Kraśnik;Woźny przysięgły;#109, #120;1673;2;
+416;Dzierżanowski;Stanisław;Bełżyce;Syn burmistrza bełżyckiego;#109;1673;1;
+417;Dzierżanowski;Jakub;Bełżyce;Burmistrz bełżycki;#109, #110;1673;2;
+418;Dęmba;Grzegorz;Kraśnik;Kowal / Gospodarz;#109;1673;1;
+419;Michałowski;Michałowski;Kraśnik;Sługa JM P. Zaleskiego;#109, #110;1673;2;
+420;Feliks;Feliks;Kraśnik;Żyd kraśnicki;#110, #115;1673;2;
+421;Świdnicki;Jan;Kraśnik;Obwiniony;#110;1673;1;
+422;Szafrankowicz;Wojciech;Kraśnik;Obywatel kraśnicki;#111;1673;1;Szafankowic
+423;Więcek;Szymon;Kraśnik;Pozwany;#111;1673;1;Więzikowic [?]
+424;Szymański;Jędrzej;Kraśnik;Poprzedni właściciel sadu;#111;1673;1;
+425;Kołodziejczykowa;Zofia;Kraśnik;"Wdowa / Mieszka kraśnicka; Wdowa / Pokrzywdzona";#111, #112, #125;1673;3;
+426;Grudzieńek;Jan;Kraśnik;"Syn B. Grudnia / Obwiniony; Skazany";#111, #112, #113, #125;1673;4;
+427;Pańkowa;Pańkowa;Kraśnik;"Wdowa; Wdowa / Pokrzywdzona";#112, #125;1673;2;
+428;Janowa;Zofia;Kraśnik;Wdowa / Paserka;#113;1673;1;
+429;Oraśkowicowa;Monika;Kraśnik;Wdowa;#113, #114;1673;2;Orzechowicowa [?]
+430;Muszka;Piotr;Kraśnik (Przedmieście);"Przedmieszczanin; Przedmieszczanin / Skazany";#113, #114;1673;2;
+431;Scrybowska;Dorota;Kraśnik;Małżonka G. Scrybowskiego;#115;1673;1;Bambina [?]
+432;Scrybowski;Grzegorz;Kraśnik;Mieszkaniec Kraśnika;#115;1673;1;
+433;Budzik;Jan;Kraśnik;Aktor / Powód;#115;1673;1;
+434;Postrzygaczka;Zuzanna;Kraśnik;Wdowa / Pozwana;#115;1673;1;
+435;Klecowa;Krystyna;Kraśnik;Wdowa;#115;1673;1;Kleczowa [?]
+436;Sobolczyk;Józef;Kraśnik;Pozwany;#115;1673;1;
+437;Skrzypek;Mateusz;Kraśnik;Pozwany;#115;1673;1;
+438;Miedźwiedzek;Szymon;Kraśnik;Pozwany;#115;1673;1;
+439;Głuszek;Wawrzyniec;Rzeczyca;"Poddany z Rzeczycy; Poddany z Rzeczycy / Skazany; Ułaskawiony / Skazany";#115, #116, #118;1673;3;
+440;Szumna;Wojciech;Pasieka;Poddany z Pasieki;#116;1673;1;
+441;Koniecpolski;Stanisław;Zamość / Koniecpol;Starosta doliński;#117;1673;1;
+442;Zarzeczna;Zofia;Bobów;Aktorka / Powódka;#117;1673;1;
+443;Pawłowicz;Wawrzyniec;Bobów;Aktor / Powód;#117;1673;1;
+444;Łysiak;Maciej;Blinów;Pozwany;#117;1673;1;
+445;Zarzeczna;Katarzyna;Bobów / Blinów;Zmarła żona M. Łysiaka;#117;1673;1;
+446;Troyczak;Krzysztof;Kraśnik;Aktor / Powód;#118;1673;1;
+447;Lesik;Grzegorz;Kraśnik;Pozwany;#118;1673;1;Leśnik [?]
+448;Maj;Jędrzej;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+449;Maj;Jakub;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+450;Krocik;Szymon;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+451;Surmaczka;Jakub;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+452;Krocik;Wawrzyniec;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+453;Szost;Stanisław;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+454;Kostka;Jędrzej;Rzeczyca;Gospodarz / Rękojmia;#118;1673;1;
+455;Kosień;Jan;Rzeczyca;Wójt z Rzeczycy;#118;1673;1;
+456;Maruszek;Marcin;Pasieka;Woźny z Pasieki;#118;1673;1;
+457;Krupka;Piotr;Pasieka;Gospodarz / Rękojmia;#118;1673;1;
+458;Skała;Wawrzyniec;Pasieka;Gospodarz / Rękojmia;#118;1673;1;
+459;Sałabuga;Stanisław;Pasieka;Gospodarz / Rękojmia;#118;1673;1;
+460;Josko;Szymon;Blinów;Żyd / Arendarz blinowski;#119, #121;1673;2;Joszek [?]
+461;Wróbel;Wojciech;Kraśnik;Świadek;#119;1673;1;Mikołajczyk [?]
+462;Judzielski;Szymon;Kraśnik;Obywatel kraśnicki / Świadek;#119;1673;1;
+463;Krawczyk;Stanisław;Kraśnik;Świadek;#119;1673;1;Kacper [?]
+464;Dzięcioł;Marcin;Opoka;Wójt z Opoki;#120;1673;1;Dziurdzel [?]
+465;Piech;Wincenty;Opoka;Gospodarz z Opoki / Świadek;#120;1673;1;Piec [?]
+466;Skowronek;Matyjasz;Rzeczyca;Wzmiankowany;#120;1673;1;
+467;Obrzowski;Matyjasz;Kraśnik;Pozwany w protestacji;#120;1673;1;
+468;Kociuba;Matysz;Kraśnik;Sprzedający konia;#121;1673;1;Kocuba [?]
+469;Szymura;Jan;Kraśnik;Ławnik przysięgły;#121, #122, #124;1673;3;
+470;Skoczek;Maciej;Rzeczyca;Świadek;#121;1673;1;
+471;Strzemiecki;Maciej;Rudnik Mały;Świadek;#121;1673;1;Strzelecki [?]
+472;Kufira;Stanisław;Chrzanów;Świadek;#121;1673;1;
+473;Chrzelewski;Jan;Kraśnik;Ławnik przysięgły;#122, #123;1673;2;Chrzanowski [?]
+474;Janaszkowic;Ubald;Kraśnik;Wójt kraśnicki;#122, #124;1673;2;
+475;Balusik;Michał;Kraśnik;Mieszczanin / Świadek wizji;#122;1673;1;
+476;Młynarczek;Jakub;Kraśnik;Świadek wizji;#122;1673;1;
+477;Rymarzek;Marcin;Kraśnik;Świadek wizji;#122;1673;1;
+478;Karbek;Walenty;Kraśnik;"Świadek wizji; Kontumax";#122, #123;1673;2;
+479;Surmacz;Matyjasz;Kraśnik;Współprzysięgły;#123;1673;1;
+480;Ćwikiełka;Matyjasz;Kraśnik;Współprzysięgły;#123;1673;1;
+481;Zaziębło;Wojciech;Kraśnik;Kontumax;#123;1673;1;
+482;Macał;Andrzej;Kraśnik;Kontumax;#123;1673;1;
+483;Szypłowa;Szypłowa;Kraśnik;Miecznikowa / Pozwana;#123;1673;1;Szypulowa [?]
+484;Stolarzowa;Ewa;Kraśnik;Małżonka K. Stolarza;#124;1673;1;
+485;Tokarka;Anna;Kraśnik;Wdowa / Pozwana;#124;1673;1;
+486;Karemowski;Ignacy;Kraśnik;Proboszcz konwentu kraśnickiego;#124;1673;1;Karczewski [?]
+487;Kondupek;Jan;Kraśnik;Cieśla / Taksator;#124;1673;1;
+488;Badubek;Jan;Kraśnik;Cieśla / Taksator;#124;1673;1;Poddubek [?]
+489;Butka;Wojciech;Kraśnik;Właściciel chałupy;#124;1673;1;
