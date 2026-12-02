@@ -101,7 +101,7 @@
 100;Sosnowy;;Matyjasz;Kraśnik;Uczestnik rozmowy na Podwalu o krowie i siodle (1682);#28;1682;1
 101;Sowicki;Sowiński?;Sebastian;Kraśnik;Powód przeciw Stanisławowi Paryce (1682);#28;1682;1
 102;Paryka;Pacyka?;Stanisław;Kraśnik;Pozwany przez Sebastiana Sowickiego (1682);#28;1682;1
-103;Szubartowski;;Jan;Kraśnik;Mieszczanin i ławnik kraśnicki (1757, 1776);#29, #49;1757–1776;2
+103;Szubartowski;;Jan;Kraśnik;"Mieszczanin i ławnik kraśnicki (1757, 1776); Pozwany o kopce graniczne i ławnik na wizji domów (1757)";#29, #49, #51, #59, #60, #74;1757–1776;6
 104;Cudykiewicz;;Aron;Kraśnik;Żyd kraśnicki zeznający w inkwizycji propinacyjnej o 15 korczykach słodu (1776);#29, #30;1776;2
 105;Boguta;;Antoni;Kraśnik;Parobek zeznający w inkwizycji propinacyjnej przeciw Szubartowskiemu (1776);#29, #30;1776;2
 106;Winiarz;;Jura;Kraśnik;Żyd kraśnicki zeznający w inkwizycji propinacyjnej o zaginionym worze słodu (1776);#29, #30;1776;2
@@ -125,7 +125,7 @@
 124;Pilaszkiewicz;;Stanisław;Kraśnik;Syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
 125;Pilaszkiewicz;;Wawrzyniec;Kraśnik;Syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
 126;Korycki;Koszycki?;Michał;Kraśnik;Rajca i wójt kraśnicki (1757–1758);#41, #49;1757–1758;2
-127;Suleżyński;Suleżycki?;Antoni;Kraśnik;Rajca, pisarz przysięgły i ławnik kraśnicki (1757–1758);#41, #49;1757–1758;2
+127;Suleżyński;Suleżycki?;Antoni;Kraśnik;"Rajca, pisarz przysięgły i ławnik kraśnicki (1757–1758); Ławnik pozwany w inkwizycji Szymona Kruszowskiego (1757)";#41, #49, #61;1757–1758;3
 128;Barankiewicz;;Jan;Kraśnik;Ławnik przysięgły kraśnicki (1758);#41;1758;1
 129;Bogucka;Boguczka;Jędrzejowa;Kraśnik;Wdowa poszkodowana pobiciem i wyrwaniem kołtuna (1758);#42;1758;1
 130;Baiatska;Białecka?;Aleksandrowa;Kraśnik;Mieszczka skazana za pobicie Jędrzejowej Boguckiej i wyrwanie kołtuna (1758);#42;1758;1
@@ -136,7 +136,7 @@
 135;Owczarek;;Wawrzyniec;Kraśnik;Brat Andrzeja Owczarka objęty aresztem (1757);#43;1757;1
 136;Owczarek;;Marcin;Kraśnik;Brat Andrzeja Owczarka objęty aresztem (1757);#43;1757;1
 137;Morel;;Marcin;Kraśnik;Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757);#44;1757;1
-138;Jorgiel;Gorgiel?;Walenty;Kraśnik;Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757);#44;1757;1
+138;Jorgiel;Gorgiel?;Walenty;Kraśnik;"Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757); Niepiśmienny mieszczanin (znak O) w sprawach o rękojmię i komin (1757)";#44, #53, #54, #73;1757;4
 139;Kosecki;Kostecki?;Samuel;Kraśnik (okolice);Urodzony powód w sprawie o pobicie przeciw Morelowi i Jorgielowi (1757);#44;1757;1
 140;Posuniak;;Michał;Kraśnik;Magister kunsztu szewskiego skazany za nieposłuszeństwo prawu (1757);#44;1757;1
 141;Kmita;;Wojciech;Kraśnik;Magister kunsztu szewskiego skazany za nieposłuszeństwo prawu (1757);#44;1757;1
@@ -144,9 +144,61 @@
 143;Szukański;;Łukasz;Kraśnik;Prezydent i ławnik kraśnicki (1757);#45, #49;1757;2
 144;Kielianek;;Piotr;Kraśnik;Przedmieszczanin kraśnicki poszkodowany w obdukcji ran (1757);#45;1757;1
 145;Królikiewicz;Królik;Wawrzyniec;Józefów;Sitarz i posesor z miasta Józefowa pobity przez Franciszka Barankiewicza (1757);#46, #47, #48, #49;1757;4
-146;Barankiewicz;;Franciszek;Kraśnik;Ławnik kraśnicki skazany za pobicie sitarza z Józefowa, apelujący do Trybunału Zamojskiego (1757);#46, #47, #48, #49, #50;1757;5
-147;Potokowicz;Potokowicki?;Wojciech;Kraśnik;Sławetny mieszczanin wymuszający zakup przetaka od sitarza z Józefowa (1757);#46, #47, #48;1757;3
-148;Kruszowski;Kruczkowski?;Szymon;Kraśnik;Ławnik kraśnicki zapraszający sitarza Królikiewicza na obiad (1757);#47;1757;1
-149;Pilaszkiewicz;;Antoni;Kraśnik;Ławnik kraśnicki zasiadający w sprawie sitarza z Józefowa (1757);#49;1757;1
+146;Barankiewicz;;Franciszek;Kraśnik;"Ławnik kraśnicki skazany za pobicie sitarza z Józefowa, apelujący do Trybunału Zamojskiego (1757); Ławnik w sporze z Szymonem Kruszowskim i Trybunałem Zamojskim (1757)";#46, #47, #48, #49, #50, #52, #53, #61;1757;8
+147;Potokowicz;Potokowicki?;Wojciech;Kraśnik;"Sławetny mieszczanin wymuszający zakup przetaka od sitarza z Józefowa (1757); Mieszczanin manifestujący przeciw Barankiewiczowi i świadek cechu szewskiego (1757)";#46, #47, #48, #53, #67;1757;5
+148;Kruszowski;Kruczkowski?;Szymon;Kraśnik;"Ławnik kraśnicki zapraszający sitarza Królikiewicza na obiad (1757); Ławnik kraśnicki w sporach z Barankiewiczem, Suleżyńskim i Młynarskim (1757)";#47, #52, #53, #61, #71, #72, #73;1757;7
+149;Pilaszkiewicz;;Antoni;Kraśnik;"Ławnik kraśnicki zasiadający w sprawie sitarza z Józefowa (1757); Uczestnik sprawy Młynarskiego oraz ławnik na wizji domków (1757)";#49, #61, #74;1757;3
 150;Baś;Bąk?;Wojciech;Kraśnik;Powód przeciw Mikołajowi Kańce o bezprawne zaoranie pola (1757);#50;1757;1
-151;Kańka;Kanka?;Mikołaj;Kraśnik;Skazany na grzywnę i wieżę za bezprawne zaoranie pola Wojciecha Basia (1757);#50;1757;1
+151;Kańka;Kanka?;Mikołaj;Kraśnik;"Skazany na grzywnę i wieżę za bezprawne zaoranie pola Wojciecha Basia (1757); Szafarz miejski i przedmieszczanin w sprawach o niwkę (24 złp) i konopie (1757)";#50, #54, #55, #56, #57;1757;5
+152;Karwocki;Karwecki?;Antoni;Kraśnik (okolice);Urodzony powód w sprawie kopców granicznych (1757);#51;1757;1
+153;Kruszowski;;Łukasz;Kraśnik;Prezydent i ławnik kraśnicki w sporze z cechem bednarskim (1757);#51, #52, #56, #57;1757;4
+154;Bednarz;;Tomasz;Kraśnik;Brat cechowy bednarski w sporze z prezydentem Kruszowskim (1757);#51;1757;1
+155;Petrykowski;Strykowski?;Antoni;Kraśnik;Radca starszy i cechmistrz bednarski (1757);#51, #52;1757;2
+156;Marcinkiewicz;;Jędrzej;Kraśnik;Brat cechowy bednarski (1757);#51;1757;1
+157;Szankiewicz;Stankiewicz?;Szymon;Kraśnik;Burmistrz kraśnicki zeznający w inkwizycji (1757);#52;1757;1
+158;Postawski;Piłostawski?;Jan;Kraśnik;Mieszczanin manifestujący przeciw Franciszkowi Barankiewiczowi (1757);#53;1757;1
+159;Młynarski;;Kazimierz;Kraśnik;Cechmistrz szewski w sporach z Szymonem Kruszowskim i Antonim Okoniem (1757);#53, #56, #57, #61, #67, #68, #71, #72, #73;1757;9
+160;Fruga;;Matyjasz;Kraśnik;Niepiśmienny mieszczanin (znak +) składający rękojmię (1757);#53, #54, #61;1757;3
+161;Kańka;;Tomasz;Kraśnik;Zmarły ojciec Mikołaja Kańki (wzm. 1757);#54;1757;1
+162;Kruczak;Kuyczak?;Wojciech;Kraśnik;Pozwany o niwkę wartości 24 złp (1757);#54;1757;1
+163;Posuniak;;Wawrzyniec;Kraśnik;Skazany na karę chłosty miejskiej za zuchwałą kontumację (1757);#54, #55;1757;2
+164;Gundel;Gundek?;Adam;Kraśnik;Ławnik pozwany przez Mikołaja Kańkę o zaoranie konopi (1757);#55;1757;1
+165;Pastuszek;Pastoski;Krzysztof;Kraśnik;Ojciec Antoniego Pastuszka, zawierający ugodę pod wadium 15 grzywien (1757);#55, #56;1757;2
+166;Pastuszek;Pastoski;Antoni;Kraśnik;Magister kunsztu mularskiego godzący się z ojcem Krzysztofem (1757);#55, #56;1757;2
+167;Pączek;;Józef;Kraśnik;Świadek ugody Pastuszków (1757);#56;1757;1
+168;Piestawski;Pielawski?, Postawski?;Jan;Kraśnik;Skazany na kontumację w sprawie Antoniego Kaweckiego (1757);#57;1757;1
+169;Kawecki;;Antoni;Kraśnik;Powód przeciw Janowi Piestawskiemu (1757);#57;1757;1
+170;Troyczak;;Wojciech;Kraśnik;Przedmieszczanin skazany na kontumację na instancję Mikołaja Kańki (1757);#57;1757;1
+171;Piryk;Piżyk?;Antoni;Kraśnik;Przedmieszczanin pobity cepami przez Pawła Bieńka (1757);#57, #58;1757;2
+172;Bieniek;Bieniecki?;Paweł;Kraśnik;Oskarżony o pobicie cepami Antoniego Piryka i szkody w kapuście (1757);#57, #58;1757;2
+173;Pryszkiewicz;Przyśkiewicz?;Stanisław;Kraśnik;Burmistrz i pisarz miejski w sporach z Szubartowskim i Jorgielem (1757);#59, #60, #73;1757;3
+174;Panek;;Antoni;Kraśnik;Mieszczanin protestujący przeciw Łukaszowi Pałce o posądzenie o kradzież siekiery (1757);#60;1757;1
+175;Pałka;;Łukasz;Kraśnik;Oskarżony o bezpodstawne posądzenie Antoniego Panka o kradzież siekiery (1757);#60;1757;1
+176;Woźniak;;Michał;Kraśnik (okolice);Pracowity poddany starościny lubelskiej zeznający o kradzieży wołów (1757);#60;1757;1
+177;Rymarczyk;;Marcin;Kraśnik;Świadek zeznania Michała Woźniaka (1757);#60;1757;1
+178;Kozak;;Sebastian;Kraśnik;Wzmiankowany w zeznaniu o kradzieży wołów i 300 złp (1757);#60;1757;1
+179;Fruga;;Maryja;Kraśnik;Wzmiankowana w inkwizycji w sprawie Młynarskiego (1757);#61;1757;1
+180;Pawłowski;;Antoni;Kraśnik;Mularz, syn Krzysztofa Pawłowskiego, w sporze rodzinnym o ogród (1757);#61, #62;1757;2
+181;Pawłowski;;Krzysztof;Kraśnik;Ojciec mularza Antoniego Pawłowskiego (1757);#61, #62;1757;2
+182;Czapliński;;Józef;Kraśnik;Świadek zeznający przed krucyfiksem w sprawie rodziny Pawłowskich (1757);#61, #62, #63;1757;3
+183;Pawłowska;;Krzysztofowa;Kraśnik;Teściowa w sporze z synową Antoniową Pawłowską o ogród i marchew (1757);#61, #62, #63;1757;3
+184;Pawłowska;;Antoniowa;Kraśnik;Synowa w sporze z Krzysztofową Pawłowską o ogród i marchew (1757);#62, #63;1757;2
+185;Kwiatkowska;;Apolonia;Kraśnik;Świadek w sprawie rodziny Pawłowskich (1757);#63;1757;1
+186;Czaplińska;;Katarzyna;Kraśnik;Świadek w sprawie rodziny Pawłowskich (1757);#63;1757;1
+187;Iruckowicz;Iruchowicz?;Lewek;Włostowice;Arendarz żydowski z Włostowic protestujący przeciw Majerowi Chaponowiczowi o 16 dukatów (1757);#64, #65;1757;2
+188;Ardan;;Kalman;Wólka Brzostecka;Arendarz żydowski z Wólki Brzosteckiej protestujący przeciw Majerowi Chaponowiczowi (1757);#64, #65;1757;2
+189;Jurowicz;;Joś;Włostowice;Żyd z Włostowic protestujący z Lewkiem i Kalmanem przeciw Majerowi Chaponowiczowi (1757);#64, #65;1757;2
+190;Chaponowicz;Chaskowicz?;Majer;Kraśnik;Żyd kraśnicki oskarżony o przechowywanie skradzionych dukatów i obrazę w kahale (1757);#64, #65;1757;2
+191;Pyszka;Gyszka?;Józef;Kraśnik;Powód przeciw Antoniemu Wilczyńskiemu o dwa roje pszczół, apelujący do Trybunału (1757);#65, #66, #67, #68, #69, #70;1757;6
+192;Wilczyński;;Antoni;Kraśnik;Pozwany przez Józefa Pyszkę o zatrzymanie dwóch rojów pszczół (1757);#66, #67, #68, #69, #70;1757;5
+193;Okoń;Okoński?;Antoni;Kraśnik;Cechmistrz szewski w sporze z Kazimierzem Młynarskim i oskarżający Jakuba Wróbla (1757);#67, #68, #71, #72;1757;4
+194;Kociatkiewicz;Rosiatkowicz?;Stanisław;Kraśnik;Czeladnik lub brat szewski zwołany przez Młynarskiego (1757);#68;1757;1
+195;Troyczak;;Antoni;Kraśnik;Skazany na kondemnatę w sprawie Krzysztofa Kulaka (1757);#68;1757;1
+196;Kulak;;Krzysztof;Kraśnik;Powód przeciw Antoniemu Troyczakowi (1757);#68;1757;1
+197;Wróbel;;Jakub;Kraśnik;Oskarżony o pobicie kijem małoletniego syna Antoniego Okonia (1757);#71, #72;1757;2
+198;Boguta;;Jan;Kraśnik;Zmarły właściciel zdezelowanego domku oglądanego podczas wizji (wzm. 1757);#74;1757;1
+199;Bogucka;Bogucina;Janowa;Kraśnik;Wdowa po Janie Bogucie odpowiedzialna za zły stan domku (1757);#74;1757;1
+200;Horic;Korycki?;Józef;Kraśnik;Mieszkaniec domku po Janie Bogucie odpowiedzialny za zagrożenie pożarowe (1757);#74;1757;1
+201;Bujarski;Szujarski?;Aleksander;Kraśnik;Właściciel zdezelowanego domku grożącego pożarem (1757);#74;1757;1
+202;Krzywicki;Korycki?;Michał;Kraśnik;Wójt kraśnicki manifestujący przeciw burmistrzowi Szymonowi Kańkiewiczowi o oszczerstwo (1757);#74, #75;1757;2
+203;Kańkiewicz;Stankiewicz?;Szymon;Kraśnik;Burmistrz kraśnicki oskarżony przez wójta o oszczerstwo przed Chrzanowskim (1757);#75;1757;1
