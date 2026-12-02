@@ -1,5 +1,5 @@
 ﻿Lp.;Nazwisko;Wariant nazwiska;Imię;Miejsce zamieszkania;Funkcja / Zawód;Nr skanów;Zakres lat;Liczba wystąpień
-1;Paźkiewicz;;Tomasz;Kraśnik;Ławnik przysięgły kraśnicki (1682);#6, #7, #11, #20;1682;4
+1;Paźkiewicz;;Tomasz;Kraśnik;Ławnik przysięgły kraśnicki (1682);#6, #7, #11, #20, #26;1682;5
 2;Jozefowic;;Jakub;Kraśnik;Żyd kraśnicki dochodzący długów i rachunków (1682);#6, #7, #11;1682;3
 3;Śmiebanowski;Śmietanowski?;Jakub;Kraśnik;Powód w sprawie o obmowę i deprecjację (1682);#6;1682;1
 4;Kubota;Maciej?;Wojciech;Kraśnik;Pozwany w sprawie o obmowę (1682);#6;1682;1
@@ -11,8 +11,8 @@
 10;Parsza;Parsina;Katarzyna;Kraśnik;Wdowa po rajcy Macieju Parszy procesująca się o spadek po Marynie Susowskiej (1682);#7, #8;1682;2
 11;Parsza;;Maciej;Kraśnik;Zmarły rajca i burmistrz kraśnicki (wzmiankowany 1682);#7, #8;1682;2
 12;Susowska;;Maryna;Kraśnik;Zmarła małżonka Marcina Sitarskiego, krewna Katarzyny Parsiny (wzm. 1682);#7, #8;1682;2
-13;Grudniewicz;;Jan;Kraśnik;Asystent Katarzyny Parsiny przy protestacji spadkowej (1682);#8;1682;1
-14;Lis;;Jakub;Kraśnik;Mieszczanin w procesie z Żydem Feliksem o wykup ćwierci roli po Kieliance (1682);#9, #10, #15, #20, #22, #23;1682;6
+13;Grudniewicz;;Jan;Kraśnik;"Asystent Katarzyny Parsiny przy protestacji spadkowej (1682); Strona reprezentowana przez Sebastiana Kłobuckiego (1682)";#8, #28;1682;2
+14;Lis;;Jakub;Kraśnik;"Mieszczanin w procesie z Żydem Feliksem o wykup ćwierci roli po Kieliance (1682); Mieszczanin kwitowany z 50 złp przez Judkę Feliksa (1682)";#9, #10, #15, #20, #22, #23, #26;1682;7
 15;Kielianka;;Wojciech;Kraśnik;Świadek w sprawie Jakuba Lisa (1682);#9;1682;1
 16;Żyd;;Feliks;Kraśnik;Wierzyciel w sporze z Jakubem Lisem o ćwierć roli po Kieliance (1682);#9, #10, #15, #20, #22, #23;1682;6
 17;Sobol;;Jakub;Kraśnik;Świadek w sprawie Jakuba Lisa (1682);#9;1682;1
@@ -22,8 +22,8 @@
 21;Szada;;Krzysztof;Kraśnik;Świadek w sprawie Jakuba Lisa (1682);#9;1682;1
 22;Cwiklina;;Krystyna;Kraśnik;Świadek w sprawie Jakuba Lisa (1682);#9;1682;1
 23;Strzelecki;;Jan;Kraśnik (okolice);Urodzony szlachcic pozywający braci Wardęgów o dług (1682);#10;1682;1
-24;Wardęga;Wardęski;Jakub;Kraśnik;Syn zmarłego Andrzeja Wardęgi, pozwany o wyderkaf 50 złp przez Konwent (1682–1683);#10, #17, #18, #19, #21, #24;1682–1683;6
-25;Wardęga;Wardęski;Wojciech;Kraśnik;Syn zmarłego Andrzeja Wardęgi, pozwany o wyderkaf 50 złp przez Konwent (1682–1683);#10, #17, #18, #19, #21, #24;1682–1683;6
+24;Wardęga;Wardęski;Jakub;Kraśnik;"Syn zmarłego Andrzeja Wardęgi, pozwany o wyderkaf 50 złp przez Konwent (1682–1683); Powód przeciw Stanisławowi Magierowskiemu (1682)";#10, #17, #18, #19, #21, #24, #28;1682–1683;7
+25;Wardęga;Wardęski;Wojciech;Kraśnik;"Syn zmarłego Andrzeja Wardęgi, pozwany o wyderkaf 50 złp przez Konwent (1682–1683); Powód przeciw Stanisławowi Magierowskiemu (1682)";#10, #17, #18, #19, #21, #24, #28;1682–1683;7
 26;Baranowski;;Łukasz;Kraśnik;Powód przeciw Maciejowi Cwikiełce o ćwierć roli (1682);#11, #16, #23, #24;1682;4
 27;Zrok;Trok?;Filip;Kraśnik;Pozwany przez Żyda Lendera o korzec żyta (1682);#11;1682;1
 28;Ligon;Pigon?;Wojciech;Kraśnik;Pozwany przez zakrystiana konwentu o wosk z pasieki (1682);#11;1682;1
@@ -57,22 +57,22 @@
 56;Winiarz;Winiarka?, Winiarzowa?;Zofia;Kraśnik;Protestująca przeciw Zofii Babie o zniewagi słowne (1682);#16;1682;1
 57;Baba;;Zofia;Kraśnik;Pozwana przez Zofię Winiarkę o zniewagi (1682);#16;1682;1
 58;Strzelowski;;Jan;Kraśnik;Organista i plenipotent Konwentu Kraśnickiego w sprawie wyderkafu Wardęgów (1683);#17, #19;1683;2
-59;Wardęga;;Andrzej;Kraśnik;Zmarły przedmieszczanin kraśnicki, ojciec Jakuba i Wojciecha (wzm. 1683);#17;1683;1
+59;Wardęga;;Andrzej;Kraśnik;"Zmarły przedmieszczanin kraśnicki, ojciec Jakuba i Wojciecha (wzm. 1683); Dawny mąż Doroty, wymieniony w zeznaniu o ogrodzie (wzm. 1682)";#17, #27;1682–1683;2
 60;Woyczik;Woycik?;Wojciech;Kraśnik;Powód w sprawach o oranie na Budzynku i ugodę na 6 złp (1683);#19;1683;1
 61;Boroński;Borowski?;Wojciech;Kraśnik;Pozwany o przedpłacenie za oranie na Budzynku (1683);#19;1683;1
 62;Szadzik;;Grzegorz;Podlesie (Kraśnik);Sukcesor wyderkafu (1683) oraz sprzedający chałupkę z ogrodem na Podlesiu z żoną Agnieszką za 66 złp (1682);#20, #25;1682;2
 63;Kielianek;;Wawrzyniec;Kraśnik;Sukcesor dóbr obciążonych wyderkafem Konwentu (1682);#20;1682;1
 64;Kowalik;;Maciej;Kraśnik;Powód i nabywca gruntu na Zarasowie od Grzegorza Wolaka za 12 złp (1682);#20, #21;1682;2
 65;Wolak;;Grzegorz;Kraśnik;Pozwany i ustępujący z gruntu na Zarasowie za 12 złp (1682);#20, #21;1682;2
-66;Magierowski;;Stanisław;Kraśnik;Strona sporu z braćmi Wardęgami o 50 złp wyderkafu (1682);#21, #24;1682;2
+66;Magierowski;;Stanisław;Kraśnik;"Strona sporu z braćmi Wardęgami o 50 złp wyderkafu (1682); Strona sporu z braćmi Wardęgami (1682)";#21, #24, #27, #28;1682;4
 67;Sobacki;;Jakub;Kraśnik;Świadek w sprawie Gołębia o parę wołów (1682);#21;1682;1
 68;Bleib;Plewka?;Aleksander;Stróża;Świadek ze wsi Stróża w sprawie Gołębia o dług za woły (1682);#21;1682;1
 69;Gołąb;Gołębiowa;Katarzyna;Kraśnik;Powódka przeciw Zofii Kondupce o dług za woły (1682);#22;1682;1
 70;Kondupka;Kondupkowa?;Zofia;Kraśnik;Pozwana przez Katarzynę Gołębiową o dług za woły (1682);#22;1682;1
 71;Dzierżkowa;Dzierżanowska?;Zofia;Kraśnik;Pozwana nakazem zapłaty 12 złp Pawłowi Słonkowskiemu (1682);#22;1682;1
 72;Słonkowski;;Paweł;Kraśnik;Sławetny mieszczanin otrzymujący 12 złp od Zofii Dzierżkowej (1682);#22;1682;1
-73;Szadzik;;Stanisław;Kraśnik;Pozwany przez Sochę, Jajczyka i Zofię Lisową (1682);#23, #24;1682;2
-74;Świstek;;Kasper;Podlesie (Kraśnik);Uczciwy świadek (lat ok. 60) zeznający o dawnym podziale ról na Podlesiu (1682);#24;1682;1
+73;Szadzik;;Stanisław;Kraśnik;"Pozwany przez Sochę, Jajczyka i Zofię Lisową (1682); Mąż pozwanej w sprawie wdowy Frissowej (1682)";#23, #24, #27;1682;3
+74;Świstek;;Kasper;Podlesie (Kraśnik);"Uczciwy świadek (lat ok. 60) zeznający o dawnym podziale ról na Podlesiu (1682); Uczestnik rozmowy na Podwalu (1682)";#24, #28;1682;2
 75;Bernak;;Michał;Podlesie (Kraśnik);Zmarły gospodarz na Podlesiu (wzmiankowany 1682);#24;1682;1
 76;Janaszkowic;;Ubald;Kraśnik;Wójt i sędzia ordynaryjny kraśnicki (1682);#24, #25;1682;2
 77;Świderski;;Sebastian;Kraśnik;Szewc protestujący przeciw Stanisławowi Pączkowi o obelgi w cechu i pobicie (1682);#25;1682;1
@@ -83,3 +83,70 @@
 82;Kłopotek;Kłapouch?;Józef;Podlesie (Kraśnik);Sąsiad chałupki Szadzików na Podlesiu (1682);#25;1682;1
 83;Piec;Siwiec?;Jan;Rzeczyca;Pracowity ze wsi Rzeczycy protestujący przeciw Maciejowi Kubarczukowi (1682);#25;1682;1
 84;Kubarczuk;Kubarczyk?;Maciej;Kraśnik;Mieszczanin oskarżony o pobicie syna Jana Pieca z Rzeczycy (1682);#25;1682;1
+85;Janaszkowic;;Walenty;Kraśnik;Wójt kraśnicki (1682);#26;1682;1
+86;Bałusieński;;Sebastian;Kraśnik;Ławnik przysięgły kraśnicki (1682);#26;1682;1
+87;Piasecki;Jan?;Tomasz;Kraśnik;Poszkodowany w obdukcji ran szyi i rąk (1682);#26;1682;1
+88;Maślanek;Maślak?;Tomasz;Kraśnik;Oskarżony o pobicie Piaseckiego (1682);#26;1682;1
+89;Feliks;;Judka;Kraśnik;Żyd kraśnicki kwitujący z żoną Mirel Jakuba Lisa z 50 złp (1682);#26;1682;1
+90;Feliks;Mirianna?;Mirel;Kraśnik;Żydówka, małżonka Judki Feliksa kwitująca 50 złp (1682);#26;1682;1
+91;Lis;;Katarzyna;Kraśnik;Małżonka Jakuba Lisa kwitowana z 50 złp (1682);#26;1682;1
+92;Kielianka;;Sebastian;Kraśnik;Zmarły posiadacz ćwierci roli Bałajowskiej (wzm. 1682);#26;1682;1
+93;Jajczyk;;Dorota;Kraśnik;Małżonka Sebastiana Jajczyka składająca zeznanie o ogrodzie Wardęgów i Kozłów (1682);#27, #28;1682;2
+94;Kozieł;;Janowa;Kraśnik;Wzmiankowana w zeznaniu Doroty Jajczykowej (1682);#27;1682;1
+95;Wardęga;;Marcin;Kraśnik;Wzmiankowany w zeznaniu Doroty Jajczykowej (1682);#27;1682;1
+96;Wardęga;;Józef;Kraśnik;Wzmiankowany w zeznaniu Doroty Jajczykowej (1682);#27;1682;1
+97;Kłobucki;Kłobuszewski?;Sebastian;Kraśnik;Plenipotent w sprawie Jana Grudniewica (1682);#28;1682;1
+98;Czyrski;Czyż?;Szymon;Kraśnik;Przysięgły świadek rozmowy na Podwalu o krowie i siodle (1682);#28;1682;1
+99;Kozieł;;Wojciech;Kraśnik;Uczestnik rozmowy na Podwalu o krowie i siodle (1682);#28;1682;1
+100;Sosnowy;;Matyjasz;Kraśnik;Uczestnik rozmowy na Podwalu o krowie i siodle (1682);#28;1682;1
+101;Sowicki;Sowiński?;Sebastian;Kraśnik;Powód przeciw Stanisławowi Paryce (1682);#28;1682;1
+102;Paryka;Pacyka?;Stanisław;Kraśnik;Pozwany przez Sebastiana Sowickiego (1682);#28;1682;1
+103;Szubartowski;;Jan;Kraśnik;Mieszczanin i ławnik kraśnicki (1757, 1776);#29, #49;1757–1776;2
+104;Cudykiewicz;;Aron;Kraśnik;Żyd kraśnicki zeznający w inkwizycji propinacyjnej o 15 korczykach słodu (1776);#29, #30;1776;2
+105;Boguta;;Antoni;Kraśnik;Parobek zeznający w inkwizycji propinacyjnej przeciw Szubartowskiemu (1776);#29, #30;1776;2
+106;Winiarz;;Jura;Kraśnik;Żyd kraśnicki zeznający w inkwizycji propinacyjnej o zaginionym worze słodu (1776);#29, #30;1776;2
+107;Biedkowski;Białkowski?;Szymon;Kraśnik;Młynarczyk u Jana Szubartowskiego, świadek w inkwizycji (1776);#29;1776;1
+108;Bogdanowski;Bogdański?;Stanisław;Kraśnik;Komornik u Jana Szubartowskiego, świadek w inkwizycji (1776);#29;1776;1
+109;Drewnowski;;Florian Junosza;Warszawa (gród);Podczaszy łomżyński, sekretarz konfederacji generalnej i sejmu oblatujący konstytucję 1775 r.;#31;1775;1
+110;Rutkowski;;Wojciech;Kraśnik;Cieśla gościnny poszkodowany w obdukcji ran głowy i rąk (1757);#37;1757;1
+111;Synow;Synowski?;Mikołaj;Kraśnik;Oskarżony o pobicie cieśli Rutkowskiego i Karoka oraz najście na Zelmana Moskowicza (1757);#37, #38;1757;2
+112;Karok;;Maciej;Opatów / Kraśnik;Cieśla z Opatowa poszkodowany w obdukcji ran głowy i ręki (1757);#38;1757;1
+113;Moskowicz;;Zelman;Kraśnik;Żyd kraśnicki poszkodowany zbrojnym najściem na arendowany dom i rabunkiem cyny (1757);#38, #39;1757;2
+114;Łonart;Konart?;Andrzej;Kraśnik;Syn Jana Łonarta oskarżony o najście na dom Zelmana Moskowicza (1757);#38;1757;1
+115;Łonart;Konart?;Jędrzej;Kraśnik;Syn Jana Łonarta oskarżony o najście na dom Zelmana Moskowicza (1757);#38;1757;1
+116;Łonart;Konart?;Maciej;Kraśnik;Syn Jana Łonarta oskarżony o najście na dom Zelmana Moskowicza (1757);#38;1757;1
+117;Łonart;Konart?;Jan;Kraśnik;Ojciec braci Łonartów (wzm. 1757);#38;1757;1
+118;Nowacki;;Szymon;Kraśnik;Mieszczanin kraśnicki w sporze o pobicie i zniewagę malarzy Dereszowskiego i Sowińskiego (1757);#39, #40, #45, #48;1757;4
+119;Szafrański;;Walenty;Kraśnik;Uczciwy mieszczanin w sporze z Szymonem Nowackim (1757);#39, #40;1757;2
+120;Przybyszowski;Przybyłowski?, Przybyłowicz?;Stanisław;Kraśnik;Burmistrz i ławnik kraśnicki (1757);#39, #40, #45, #49;1757;4
+121;Kańciarz;Kanciarz?;Szymon;Kraśnik;Sławetny mieszczanin i ławnik kraśnicki (1757);#40, #49;1757;2
+122;Pilaszkiewicz;Relaszkiewicz?;Grzegorz;Kraśnik;Sławetny rajca i ławnik pobity i związany przez własnych synów (1757–1758);#41, #49;1757–1758;2
+123;Pilaszkiewicz;;Tomasz;Kraśnik;Najstarszy syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
+124;Pilaszkiewicz;;Stanisław;Kraśnik;Syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
+125;Pilaszkiewicz;;Wawrzyniec;Kraśnik;Syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
+126;Korycki;Koszycki?;Michał;Kraśnik;Rajca i wójt kraśnicki (1757–1758);#41, #49;1757–1758;2
+127;Suleżyński;Suleżycki?;Antoni;Kraśnik;Rajca, pisarz przysięgły i ławnik kraśnicki (1757–1758);#41, #49;1757–1758;2
+128;Barankiewicz;;Jan;Kraśnik;Ławnik przysięgły kraśnicki (1758);#41;1758;1
+129;Bogucka;Boguczka;Jędrzejowa;Kraśnik;Wdowa poszkodowana pobiciem i wyrwaniem kołtuna (1758);#42;1758;1
+130;Baiatska;Białecka?;Aleksandrowa;Kraśnik;Mieszczka skazana za pobicie Jędrzejowej Boguckiej i wyrwanie kołtuna (1758);#42;1758;1
+131;Bogatz;Bogacz?;Abram;Kraśnik;Żyd kraśnicki procesujący się z Teresą Kacprową o fartuch (1758);#42;1758;1
+132;Kacprowa;;Teresa;Kraśnik;Pozwana przez Abrama Bogatza o fartuch (1758);#42;1758;1
+133;Dereszowski;;Józef;Opatów / Kraśnik;Urodzony magister kunsztu malarskiego z Opatowa działający w Kraśniku (1757);#43, #45, #48;1757;3
+134;Owczarek;;Andrzej;Kraśnik;Przedmieszczanin czyniący areszt na braci Wawrzyńca i Marcina (1757);#43;1757;1
+135;Owczarek;;Wawrzyniec;Kraśnik;Brat Andrzeja Owczarka objęty aresztem (1757);#43;1757;1
+136;Owczarek;;Marcin;Kraśnik;Brat Andrzeja Owczarka objęty aresztem (1757);#43;1757;1
+137;Morel;;Marcin;Kraśnik;Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757);#44;1757;1
+138;Jorgiel;Gorgiel?;Walenty;Kraśnik;Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757);#44;1757;1
+139;Kosecki;Kostecki?;Samuel;Kraśnik (okolice);Urodzony powód w sprawie o pobicie przeciw Morelowi i Jorgielowi (1757);#44;1757;1
+140;Posuniak;;Michał;Kraśnik;Magister kunsztu szewskiego skazany za nieposłuszeństwo prawu (1757);#44;1757;1
+141;Kmita;;Wojciech;Kraśnik;Magister kunsztu szewskiego skazany za nieposłuszeństwo prawu (1757);#44;1757;1
+142;Sowiński;;Franciszek;Kraśnik;Urodzony towarzysz kunsztu malarskiego podpisujący ugodę z Nowackim (1757);#45, #48;1757;2
+143;Szukański;;Łukasz;Kraśnik;Prezydent i ławnik kraśnicki (1757);#45, #49;1757;2
+144;Kielianek;;Piotr;Kraśnik;Przedmieszczanin kraśnicki poszkodowany w obdukcji ran (1757);#45;1757;1
+145;Królikiewicz;Królik;Wawrzyniec;Józefów;Sitarz i posesor z miasta Józefowa pobity przez Franciszka Barankiewicza (1757);#46, #47, #48, #49;1757;4
+146;Barankiewicz;;Franciszek;Kraśnik;Ławnik kraśnicki skazany za pobicie sitarza z Józefowa, apelujący do Trybunału Zamojskiego (1757);#46, #47, #48, #49, #50;1757;5
+147;Potokowicz;Potokowicki?;Wojciech;Kraśnik;Sławetny mieszczanin wymuszający zakup przetaka od sitarza z Józefowa (1757);#46, #47, #48;1757;3
+148;Kruszowski;Kruczkowski?;Szymon;Kraśnik;Ławnik kraśnicki zapraszający sitarza Królikiewicza na obiad (1757);#47;1757;1
+149;Pilaszkiewicz;;Antoni;Kraśnik;Ławnik kraśnicki zasiadający w sprawie sitarza z Józefowa (1757);#49;1757;1
+150;Baś;Bąk?;Wojciech;Kraśnik;Powód przeciw Mikołajowi Kańce o bezprawne zaoranie pola (1757);#50;1757;1
+151;Kańka;Kanka?;Mikołaj;Kraśnik;Skazany na grzywnę i wieżę za bezprawne zaoranie pola Wojciecha Basia (1757);#50;1757;1
