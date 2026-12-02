@@ -1,7 +1,7 @@
 ﻿Lp;Nazwisko;Imię;Miejsce;Funkcja / Rola;Warianty nazwiska;Skany;Zakres lat;Liczba wystąpień
 1;Górecki;Stefan;Kraśnik;Powód w sprawie o ogród;;#5;1682;1
 2;Brzęczkiewic;Szymon;Kraśnik;Pozwany (alias Bednarz);Bednarz;#5;1682;1
-3;Balusiewic;Sebastian;Kraśnik;"Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie / Powód / Opiekun Katarzyny Parsiny; Ławnik i pisarz miejski kraśnicki; Ławnik i strona sporów z Marcinem Sitarskim oraz opiekun Rogalewskich; Ławnik kraśnicki dokonujący wizji wygonu i obdukcji (1682); Ławnik kraśnicki i opiekun Rogalewskich (1681–1682)";Balusowic, Balusowicz;#5, #12, #30, #31, #32, #36, #45, #63, #69, #70, #72, #77, #78, #79, #80, #82, #88, #89, #90, #91, #93, #95, #117, #125, #129, #130, #132, #134, #135, #138;1674–1684;30
+3;Balusiewic;Sebastian;Kraśnik;"Powód w sprawach o zamek i role / Protestujący o napaść na pogrzebie / Powód / Opiekun Katarzyny Parsiny; Ławnik i pisarz miejski kraśnicki; Ławnik i strona sporów z Marcinem Sitarskim oraz opiekun Rogalewskich; Ławnik kraśnicki dokonujący wizji wygonu i obdukcji (1682); Ławnik kraśnicki i opiekun Rogalewskich (1681–1682); Ławnik kraśnicki (relacja, wizje szkód, 1680)";Balusowic, Balusowicz;#5, #12, #30, #31, #32, #36, #45, #63, #69, #70, #72, #77, #78, #79, #80, #82, #88, #89, #90, #91, #93, #95, #117, #125, #129, #130, #132, #134, #135, #138, #157, #158, #174;1674–1684;33
 4;Rzączkowski;Stanisław;Kraśnik;Pozwany / Powód w sprawach sądowych / Powód przeciwko Wawrzyńcowi Filipkowi / Powód o 2 złp;Rządkowic [Rzączkowic?];#5, #7, #9, #33, #46;1682;5
 5;Łożyński;Kazimierz;Kraśnik;Pozwany w sprawie o role w Łanie;;#5;1682;1
 6;Dulski;Marcin;Kraśnik;Powód w sprawie o kradzież;;#5;1682;1
@@ -14,9 +14,9 @@
 13;Kwiecień;Kasper;Kraśnik;Pozwany o pobicie Żyda Ablaka;Kwietek [?];#6;1682;1
 14;Mazurowski;Stanisław;Kraśnik;Świadek w sprawie Ablaka / Pozwany o 2 złp;;#6, #46;1682;2
 15;Filipek;Wawrzyniec;Kraśnik;Pozwany w sporze o szkody w grochu;;#7, #9;1682;2
-16;Kominkowic;Wojciech;Kraśnik;"Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę; Ręczyciel za dług Jana Grudniewicza";;#7, #10, #11, #27, #53;1682–1684;5
+16;Kominkowic;Wojciech;Kraśnik;"Pozwany w sprawie Kowaczka / Pozwany, skazany na wieżę; Ręczyciel za dług Jana Grudniewicza; Powód o 100 złp pożyczki przeciwko Wojciechowi Kozie (1680)";;#7, #10, #11, #27, #53, #154;1680–1684;6
 17;Piasecki;Wojciech;Kraśnik;Powód o pobicie / Powód / Świadek;;#7, #25, #26, #27, #28, #31, #41, #46;1670–1684;8
-18;Lisek;Jakub;Kraśnik;"Pozwany (skazany zaocznie na wieżę) / Pozwany / Strona w procesach (1682); Powód przeciwko Maciejowi Szczepikowi o 7 złp (1674); Powód o 7 złp za rolę (1674); Dziesiętnik oskarżający Wojciecha Grzymka o wyoranie wygonu (1682); Przedmieszczanin pobity prawie na śmierć przez Józefa Rabaka (1682)";Lasek [?], Lis, Jacobus Lisek;#7, #25, #26, #27, #28, #35, #38, #40, #42, #43, #46, #48, #75, #76, #117, #119, #120, #121, #124, #125, #139;1670–1684;21
+18;Lisek;Jakub;Kraśnik;"Pozwany (skazany zaocznie na wieżę) / Pozwany / Strona w procesach (1682); Powód przeciwko Maciejowi Szczepikowi o 7 złp (1674); Powód o 7 złp za rolę (1674); Dziesiętnik oskarżający Wojciecha Grzymka o wyoranie wygonu (1682); Przedmieszczanin pobity prawie na śmierć przez Józefa Rabaka (1682); Skazany na 15 grzywien za naruszenie aresztu w sprawie Żyda Felixa (1680)";Lasek [?], Lis, Jacobus Lisek;#7, #25, #26, #27, #28, #35, #38, #40, #42, #43, #46, #48, #75, #76, #117, #119, #120, #121, #124, #125, #139, #159, #161, #162, #163;1670–1684;25
 19;Wardęcki;Wojciech;Kraśnik;Protestujący z żoną przeciwko Jajczykom / Powód;;#8, #9, #18, #19;1682;4
 20;Jajczyk;Sebastian;Kraśnik;Mąż Anny Jajczykowej / Mąż pozwanej / Pozwany;;#8, #9, #19;1682;3
 21;Jajczykowa;Anna;Kraśnik;Żona Sebastiana, kontraprotestująca;;#8;1682;1
@@ -31,7 +31,7 @@
 30;Fox;Wojciech;Kraśnik;Pozwany (Szlachetny / Ingenuus);;#10;1682;1
 31;Kozaj;Wojciech;Kraśnik;Świadek w sprawie Kowaczka;Kozay [?];#10;1682;1
 32;Grudniewicz;Bartłomiej;Kraśnik;"Świadek / Składający relację; Ojciec zbiegłego Jana Grudniewicza; Powód przeciwko Marcinowi Sitarskiemu i Czeszkowicowi";;#10, #53, #55, #64, #79, #86, #88;1681–1684;7
-33;Balusiewic;Józef;Kraśnik;Powód / Zlecający relację;Balusiewic [?];#10;1682;1
+33;Balusiewic;Józef;Kraśnik;"Powód / Zlecający relację; Ławnik kraśnicki dokonujący wizji szkody w życie (1680)";Balusiewic [?];#10, #158;1680–1682;2
 34;Kuśnierzowa;Elżbieta;Kraśnik;Wdowa, protestująca przeciwko Żydowi Leybie;;#11;1682;1
 35;Leyba;[Żyd];Kraśnik;Pozwany o zajęcie placu;;#11;1682;1
 36;Troyczak;Krzysztof;Kraśnik;Poszkodowany, składający obdukcję ran / Powód;;#11, #12, #14;1682;3
@@ -97,12 +97,12 @@
 96;Kobierzowski;Błażej;Lublin / Kraśnik;Mieszczanin lubelski, ślusarz (alias Ślusarz);Kobierski, Ślusarz;#21, #22, #23, #24;1684;4
 97;Kobierzowska;Maryanna;Lublin;Żona Błażeja Kobierzowskiego;Kobierska;#22;1684;1
 98;Ćwiklina;Krystyna;Kraśnik;"Protestująca przeciwko Zuzannie Pankowej / Protestująca w imieniu zięcia Pawła (1670) / Powódka; Żona Macieja Ćwikły, protestująca przeciwko Ewie Łasinie (1680)";;#25, #26, #27, #146;1670–1684;4
-99;Sitarski;Marcin;Kraśnik;"Prokonsul kraśnicki (1682) / Pozwany w procesach / Prokonsul kraśnicki / Pozwany (banicja 1682); Pozwany przez Grudniewicza i Balusiewica o pobicie (1682); Składający manifestację i pozwany o niestanne (1682); Rajca kraśnicki w sporach z Piaseckim, Ruszczakiem i Skrzypkową (1682)";;#26, #27, #33, #37, #39, #40, #41, #44, #45, #46, #47, #48, #79, #80, #82, #107, #114, #129, #130, #131;1670–1682;20
+99;Sitarski;Marcin;Kraśnik;"Prokonsul kraśnicki (1682) / Pozwany w procesach / Prokonsul kraśnicki / Pozwany (banicja 1682); Pozwany przez Grudniewicza i Balusiewica o pobicie (1682); Składający manifestację i pozwany o niestanne (1682); Rajca kraśnicki w sporach z Piaseckim, Ruszczakiem i Skrzypkową (1682); Rajca kraśnicki w sporach kredytowych i majątkowych (1680)";;#26, #27, #33, #37, #39, #40, #41, #44, #45, #46, #47, #48, #79, #80, #82, #107, #114, #129, #130, #131, #153, #155, #156, #157, #159, #160, #162, #167, #173, #174;1670–1682;30
 100;Haim;[Żyd];Kraśnik;Powód w sprawie przeciwko Marcinowi Sitarskiemu;Chain [?];#26;1670;1
 101;Kacper Pinkwas;[Żyd];Kraśnik;Świadek;;#26;1670;1
 102;Swozey;Paweł;Kraśnik;Zięć Krystyny Ćwikliny (1670);Swozey [?];#26;1670;1
 103;Pankowa;Zofia;Kraśnik;Pozwana o wyzwiska (1670);;#26;1670;1
-104;Parsina;Katarzyna;Kraśnik;Wdowa, powódka przeciwko Marcinowi Sitarskiemu;;#27, #29, #32, #39, #44, #45, #47, #48;1682;8
+104;Parsina;Katarzyna;Kraśnik;"Wdowa, powódka przeciwko Marcinowi Sitarskiemu; Wdowa po rajcy Macieju Parsie, sprzedająca ogród za 50 złp (1680)";[Parszowa?];#27, #29, #32, #39, #44, #45, #47, #48, #158, #159;1680–1682;10
 105;Krogaj;Wojciech;Kraśnik;Powód;;#27;1682;1
 106;Lemek;[Żyd];Kraśnik;Powód o stargowanie żelaza;Lewek [?];#27, #30;1682;2
 107;Gueka;Grzegorz;Kraśnik;Pozwany o żelazo;Gniewek [?], Żebro [?];#27, #30;1682;2
@@ -111,7 +111,7 @@
 110;Jakub Josefowic;[Żyd];Kraśnik;Wierzyciel, powód;Josefowic;#28, #30;1682;2
 111;Rymarczyk;Marcin;Kraśnik;"Powód o ćwierć roli (5 złp); Powód przeciwko Maciejowi Isikowi o drogę do wody i zniewagę (1682)";;#28, #110, #111;1682;3
 112;Świecki;Kacper;Kraśnik;Pozwany o ćwierć roli (5 złp) / Powód o 1 złp;;#28, #35;1682;2
-113;Madej;Paweł;Kraśnik (Budzyń);Wójt gromadzki (1682);;#28, #29, #43;1682;3
+113;Madej;Paweł;Kraśnik (Budzyń);"Wójt gromadzki (1682); Opiekun Reginy Blechowej i świadek Smolskiego (1680)";;#28, #29, #43, #160, #173, #174;1680–1682;6
 114;Jagiełko;Tomasz;Kraśnik;Ławnik / Przysięgły w sprawie polowej (1682);;#28;1682;1
 115;Petek Paluszek;Ludwik;Kraśnik;Pozwany o wypasienie zboża;Paluszek [?];#29;1682;1
 116;Kamiński;Marcin;Kraśnik;Powód;;#29;1682;1
@@ -187,10 +187,10 @@
 186;Błażejowa;[Mieszkanka];Kraśnik;Świadek w śledztwie o pożar (4 V 1682);;#48;1682;1
 187;Homierowiczówna;Marianna;Kraśnik;Sierota, powódka o rozliczenie opieki (1683);Kornierowiczówna [?];#49, #50;1683;2
 188;Kożuchnik;[Żyd];Kraśnik;Dłużnik masy sierot na 80 złp (1683);;#50;1683;1
-189;Kołodziej;Piotr;Kraśnik;Powód w sprawie o niedochowanie dekretu i areszt wozu;Petrus Kołodziej;#52;1683;1
-190;Panek;Andrzej;Kraśnik;Pozwany o niedochowanie dekretu i areszt wozu;Andreas Panek;#52;1683;1
+189;Kołodziej;Piotr;Kraśnik;"Powód w sprawie o niedochowanie dekretu i areszt wozu; Sąsiad ogrodu przy kościółku szpitalnym (1680)";Petrus Kołodziej;#52, #158;1680–1683;2
+190;Panek;Andrzej;Kraśnik;"Pozwany o niedochowanie dekretu i areszt wozu; Świadek Kazimierza Rosyńskiego o bójce na jarmarku (1680)";Andreas Panek;#52, #169;1680–1683;2
 191;Młynarz;Błażej;Stróża;Świadek przysięgły w sprawie zniewagi Ćwikliny;;#53;1684;1
-192;Żyd;Mosiek;Kraśnik;Gospodarz domu, w którym pito gorzałkę;;#53;1684;1
+192;Żyd;Mosiek;Kraśnik;"Gospodarz domu, w którym pito gorzałkę; Gospodarz domu i pierwszy świadek Jana Grudniewicza (1680)";;#53, #151;1680–1684;2
 193;Ćwiklina;Maciej;Kraśnik;"Powód w sprawie o zniewagę żony Ćwikliny; Opiekun dóbr Rogalewskich (1681)";[Czyż?], Mathias Ćwiklina, Ćwikła;#53, #56, #57, #91, #93, #94;1681–1684;6
 194;Słomka;Paweł;Kraśnik;Ręczyciel za dług Jana Grudniewicza;;#53;1684;1
 195;Bęben;Wojciech;Kraśnik;Ręczyciel za dług Jana Grudniewicza;[Bębenik?];#53;1684;1
@@ -210,7 +210,7 @@
 209;Srebnicki;Jan;Kraśnik;Woźny miejski przysięgły;Joannes Srebnicki;#59;1684;1
 210;Pietrusza;Marcin;Kraśnik;Woźny miejski asystujący przy obdukcji;;#59;1684;1
 211;Rzeźnik Żyd;Jakub;Kraśnik;Sprawca pobicia woźnego Jana Srebnickiego;;#59;1684;1
-212;Pielaszkowic;Maciej;Kraśnik;"Rajca kraśnicki, pozwany trybunalski i współkwitujący; Powód przeciwko Adamowi Zaklikowskiemu o niwkę (1682)";Matyasz Pielaszkowic, Pielaszkiewic;#59, #64, #100;1682–1684;3
+212;Pielaszkowic;Maciej;Kraśnik;"Rajca kraśnicki, pozwany trybunalski i współkwitujący; Powód przeciwko Adamowi Zaklikowskiemu o niwkę (1682); Opiekun wdowy Nawrockiej dochodzący 6 złp od Dadka (1680)";Matyasz Pielaszkowic, Pielaszkiewic;#59, #64, #100, #172;1680–1684;4
 213;Studziński;Sebastian;Kraśnik;"Mieszczanin składający protestacje o zastaw, lichwę i pobicie; Mieszczanin protestujący przeciwko Kmiedze i Boczkowicowi (1682); Strona bójki z Kmiegą i tumultów z Różyckimi (1680, 1682)";[Studzik?], Studzicki;#60, #61, #62, #63, #67, #125, #128, #129, #130, #145, #146, #148;1680–1684;12
 214;Chaim Żyd;Marek;Kraśnik;"Lichwiarz pozwany o zatrzymanie zastawu i pobicie; Wierzyciel Magierowskiego i pozwany przez Adama Rządkowskiego (1680, 1682)";[Chai?], Staszewski, Chaia;#60, #61, #62, #63, #67, #131, #132, #149;1680–1684;8
 215;Żyd;Mendel;Kraśnik;Zastawnik zbiegły z Kraśnika z żoną;;#60, #62, #67;1684;3
@@ -264,7 +264,7 @@
 263;Żyd;Abraham;Kraśnik;Poszkodowany (obdukcja ran w 1674 r.);;#77;1674;1
 264;Dabiński;Maciej;Kraśnik;Ławnik przysięgły kraśnicki (1674);[Dabkowski?];#77;1674;1
 265;Rzepka;Piotr;Kraśnik / Wólka [?];Karczmarz oskarżony o pobicie Abrahama Żyda (1674);;#77;1674;1
-266;Kostka;Wojciech;Kraśnik;Poszkodowany (obdukcja ran zadanych przez brata Marcina, 1674);;#77, #78;1674;2
+266;Kostka;Wojciech;Kraśnik;"Poszkodowany (obdukcja ran zadanych przez brata Marcina, 1674); Pozwany przez Jana Kiechanka o szkodę w grochu (1680)";;#77, #78, #154;1674–1680;3
 267;Dulikowic;Michał;Kraśnik;Ławnik przysięgły kraśnicki (1674);;#77, #78;1674;2
 268;Kostka;Marcin;Kraśnik;Brat Wojciecha Kostki, oskarżony o jego pobicie (1674);;#78;1674;1
 269;Biernatek;Maciej;Kraśnik (Przedmieście);Przedmieszczanin poddany obdukcji ran (1674);;#78;1674;1
@@ -304,7 +304,7 @@
 303;Kempkówna;Zofia;Kraśnik;Córka Macieja Kempki, poszkodowana (1681);;#85;1681;1
 304;Kempka;Maciej;Kraśnik;Ojciec Zofii, strona licznych sporów z Janem Piaseckim (1681);;#85, #86, #87, #90;1681;4
 305;Szymański;Jan;Kraśnik;Ławnik przysięgły kraśnicki (1681);[Szymowic?];#85, #86;1681;2
-306;Pański;Tomasz;Kraśnik;"Ławnik przysięgły kraśnicki (1681); Ławnik przysięgły kraśnicki (1682); Ławnik kraśnicki (1680, 1682)";[Paśki?], Paźkiewicz;#85, #89, #90, #109, #113, #114, #117, #118, #132, #141;1680–1682;10
+306;Pański;Tomasz;Kraśnik;"Ławnik przysięgły kraśnicki (1681); Ławnik przysięgły kraśnicki (1682); Ławnik kraśnicki (1680, 1682); Ławnik, opiekun Reginy Blechowej i nabywca 6 zagonów od Foxa (1680)";[Paśki?], Paźkiewicz, [Jagiełka?];#85, #89, #90, #109, #113, #114, #117, #118, #132, #141, #162, #164, #165, #166, #167;1680–1682;15
 307;Gawłowski;Jędrzej;Kraśnik;Oskarżony o pobicie Zofii Kempkówny (1681);[Zawadzkiego?];#85;1681;1
 308;Biegaj;Grzegorz;Kraśnik;Niestanny z instancji Stanisława Nawrockiego (1681);;#85;1681;1
 309;Puka;Adam;Kraśnik;"Woźny wójtowski (sługa miejski) (1681–1682); Woźny składający relację w sprawie Magierowskiego (1682)";;#85, #92, #95, #131;1681–1682;4
@@ -354,16 +354,16 @@
 353;Pająk;Wincenty;Kraśnik (Przedmieście);Zmarły przedmieszczanin, poprzedni właściciel niwki (przed 1682);alias Ślusarz;#101;1682;1
 354;Żyd;Andzel;Kraśnik;Obywatel kraśnicki manifestujący w sprawie zakupu konia (1682);;#102;1682;1
 355;Tkaczek;Jan;Kraśnik (Przedmieście);Przedmieszczanin, sprzedawca konia Żydowi Andzelowi (1682);;#102;1682;1
-356;Chobelewski;Jan;Kraśnik;"Organista kościelny kraśnicki (1682); Ławnik kraśnicki dokonujący wizji sadu (1682)";;#102, #107, #110, #111, #129;1682;5
+356;Chobelewski;Jan;Kraśnik;"Organista kościelny kraśnicki (1682); Ławnik kraśnicki dokonujący wizji sadu (1682); Podwojski i ławnik kraśnicki (1680)";;#102, #107, #110, #111, #129, #157, #158, #160, #164, #167, #174;1680–1682;11
 357;Przybyszowski;Grzegorz;Kraśnik;Mieszczanin w sporze o obelgi z organistą Janem Chobelewskim (1682);;#102, #107, #110;1682;3
 358;Bartoszek;Wojciech;Kraśnik (Piaski);Mieszczanin zamieniający ćwierć roli na Piaskach za Grzebieniowską (1682);;#102, #104, #105, #108;1682;4
 359;Szadzik;Grzegorz;Kraśnik;Mieszczanin w sporach o długi i sukcesję po Koszelach (1682);;#102, #105, #106, #107, #115, #116, #117, #119, #122, #123;1682;10
 360;Starobrat;Tomasz;Kraśnik;Powód przeciwko Łyżce i świadek (1682);;#102, #103, #105;1682;3
 361;Łyżka;Tomasz;Kraśnik;Pozwany skazany na 6 złp i 7 dni wieży (1682);[Łysik?];#102, #103, #107;1682;3
 362;Maburski;Tomasz;Kraśnik;Powód przeciwko Pionikowi o podatek czynszowy (1682);[Maburski?];#103;1682;1
-363;Ragan;Jan;Kraśnik;Mieszczanin zamieniający ćwierć roli Grzebieniowej na Piaski (1682);Ragana;#104, #105, #108;1682;3
-364;Blechowa;Regina;Kraśnik;Pozwana przez Grzegorza Szadzika (1682);[Błochowa?];#105, #107;1682;2
-365;Kiechanek;Wawrzyniec;Kraśnik;Mąż Katarzyny, uczestnik sporów o sukcesję po Koszelach i dług 50 złp (1682);[Kichanek?];#105, #106, #117, #119, #122, #123;1682;6
+363;Ragan;Jan;Kraśnik;"Mieszczanin zamieniający ćwierć roli Grzebieniowej na Piaski (1682); Nabywca ćwierci roli na Piaskach od Blechowej za 60 złp (1680)";Ragana;#104, #105, #108, #160, #161, #162, #165, #173;1680–1682;8
+364;Blechowa;Regina;Kraśnik;"Pozwana przez Grzegorza Szadzika (1682); Sprzedawczyni ćwierci ról na Piaskach Raganowi (60 złp) i Bartoszkowi (70 złp) (1680)";[Błochowa?];#105, #107, #160, #161, #162, #164, #165;1680–1682;7
+365;Kiechanek;Wawrzyniec;Kraśnik;"Mąż Katarzyny, uczestnik sporów o sukcesję po Koszelach i dług 50 złp (1682); Brat Sebastiana, pozwany przez Sitarskiego i strona sporów (1680)";[Kichanek?];#105, #106, #117, #119, #122, #123, #155, #156, #157, #159;1680–1682;10
 366;Żyd;Lejzor;Kraśnik;Oskarżony o pobicie Wawrzyńca Kiechanka (1682);[Izaak?];#105;1682;1
 367;Magierowski;Stanisław;Kraśnik;"Pozwany przez Szadzików o sukcesję po Koszelach (1682); Niestanny z instancji Żyda Marka Staszewskiego (1682)";;#106, #107, #115, #116, #131;1682;5
 368;Młynarski;Paweł;Kraśnik;Powód o 50 złp z kontraktu przeciwko Kiechankowi (1682);[Młynarczyk?];#106;1682;1
@@ -374,7 +374,7 @@
 373;Koszel;Wincenty;Kraśnik;Zmarły ojciec żon Szadzika i Kiechanka (przed 1682);;#107, #115, #123;1682;3
 374;Baszkowski;Kazimierz;Kraśnik;"Współmanifestujący z Marcinem Sitarskim (1682); Powód przeciwko Dubajowi i pozwany przez Dubaja (1681)";[Paczkowski?];#107, #134, #137, #138;1681–1682;4
 375;Tokarzówna;Maryna;Kraśnik;"Żona Jana Ragana, uczestniczka zamiany ról (1682); Córka Piotra Tokarza w sprawie o wianek przeciwko Pawłowi Kłopotkowi (1680)";;#108, #142, #143;1680–1682;3
-376;Szadzikówna;Dorota;Kraśnik;Żona Wojciecha Bartoszka, uczestniczka zamiany ról (1682);[Szadzikówna?];#108;1682;1
+376;Szadzikówna;Dorota;Kraśnik;"Żona Wojciecha Bartoszka, uczestniczka zamiany ról (1682); Żona Wojciecha Bartoszka, poszkodowana przez Jana Smolskiego (1680)";[Szadzikówna?], Bartoszkowa;#108, #171, #173;1680–1682;3
 377;Smolski;Jan;Kraśnik;Sąsiad roli Grzebieniowskiej (1682);;#108;1682;1
 378;Rosyński;Kazimierz;Kraśnik;"Tkacz oskarżony o pobicie wdowy Pankowej i zniszczenie kramu Dubilowej (1682); Tkacz w sporze o ogród Krubewicowej (1682)";;#109, #126, #127;1682;3
 379;Dubilowa;Anna;Kraśnik;Wdowa i kramarka poszkodowana przez Kazimierza Rosyńskiego (1682);;#109;1682;1
@@ -397,12 +397,12 @@
 396;Przewoźnikówna;Agnieszka;Kraśnik;Żona Piotra Kempki, współnabywczyni niwki (1682);[Przewoźnikówna?];#113;1682;1
 397;Gundek;Piotr;Kraśnik;Stolarz protestujący przeciwko Okuniowi i Pesikowi o pobicie (1682);[Gondek?];#114;1682;1
 398;Okuń;Jan;Kraśnik;Pozwany przez stolarza Piotra Gundka o pobicie (1682);;#114;1682;1
-399;Pesik;Tomasz;Kraśnik;Współsprawca pobicia stolarza Piotra Gundka (1682);[Pesik?];#114;1682;1
+399;Pesik;Tomasz;Kraśnik;"Współsprawca pobicia stolarza Piotra Gundka (1682); Pozwany przez Krzysztofa Przystaka o zaoranie miedzy szpitalnej (1680)";[Pesik?], [Rebik?];#114, #166, #169;1680–1682;3
 400;Świerszczowa;Zofia;Kraśnik;Powódka o 20 złp i 20 snopów trawy (1682);;#114;1682;1
 401;Słonkowski;Paweł;Kraśnik;Dłużnik Zofii Świerszczowej na 20 złp (1682);[Słomkowski?];#114;1682;1
 402;Grzymek;Wojciech;Kraśnik (Góry);"Pozwany przez dziesiętnika Jakuba Liska o wyoranie wygonu pospolitego (1682); Skazany na 10 grzywien za wyoranie wygonu (1682)";;#117, #119, #120, #121, #124, #125, #126;1682;7
-403;Wardeszka;Wojciech;Kraśnik (Piaski);Brat rodzony Jakuba Wardeszki, strona podziału majątku (1682);[Wardaszka?];#117, #119, #121, #122;1682;4
-404;Wardeszka;Jakub;Kraśnik (Piaski);Brat rodzony Wojciecha Wardeszki, strona podziału majątku (1682);[Wardaszka?];#117, #119, #121, #122;1682;4
+403;Wardeszka;Wojciech;Kraśnik (Piaski);"Brat rodzony Jakuba Wardeszki, strona podziału majątku (1682); Pozwany w sprawie grochu i zeznania o ostatniej woli ojca Andrzeja (1680)";[Wardaszka?];#117, #119, #121, #122, #154, #174, #175;1680–1682;7
+404;Wardeszka;Jakub;Kraśnik (Piaski);"Brat rodzony Wojciecha Wardeszki, strona podziału majątku (1682); Skazany na tydzień wieży i świadek Blechowej (1680)";[Wardaszka?], Wardęga;#117, #119, #121, #122, #160, #162;1680–1682;6
 405;Żyd;Ajzyk;Kraśnik;Ojciec pobitego chłopca poddanego obdukcji (1682);[Ayszyk?];#117;1682;1
 406;Wolak;Grzegorz;Kraśnik;Właściciel gęsi i świń, które zniszczyły kapustę Jaworskiego (1682);[Wolak?];#118;1682;1
 407;Kuźmicowa;Elżbieta;Kraśnik;Żona Wojciecha Kuźmica sprzedająca chałupkę przy Bramie Lubelskiej (1682);;#118;1682;1
@@ -410,10 +410,10 @@
 409;Boczkowicowa;Ewa;Kraśnik;Żona Wojciecha Boczkowica, współnabywczyni chałupki (1682);;#118;1682;1
 410;Żyd;Edelman;Kraśnik;Właściciel domu obok Bramy Lubelskiej (1682);;#118;1682;1
 411;Biernatek;Marcin;Kraśnik;Powód przeciwko ławnikowi Wojciechowi Janaszkowicowi (1682);;#119;1682;1
-412;Koza;Wojciech;Kraśnik;Strona kontraktu bydła za 24 złp (1682);[Koca?];#121;1682;1
+412;Koza;Wojciech;Kraśnik;"Strona kontraktu bydła za 24 złp (1682); Dłużnik na 100 złp wobec Wojciecha Kominkowica (1680)";[Koca?];#121, #154;1680–1682;2
 413;Kiechankowa;Katarzyna;Kraśnik;Żona Wawrzyńca Kiechanka, siostra w sporze spadkowym po Koszelu (1682);;#123;1682;1
 414;Przystak;Krzysztof;Kraśnik;"Protestujący przeciwko Grzegorzowi Rebiszowi o pobicie na pańszczyźnie (1682); Oskarżony przez Rebisza i protestujący o szkodę w kapuście (1682)";[Przystek?];#123, #131, #132;1682;3
-415;Rebisz;Grzegorz;Kraśnik;"Oskarżony o pobicie Krzysztofa Przystaka (1682); Ojciec pobitego chłopca i pozwany przez Przystaka (1682)";[Rebik?];#123, #131, #132;1682;3
+415;Rebisz;Grzegorz;Kraśnik;"Oskarżony o pobicie Krzysztofa Przystaka (1682); Ojciec pobitego chłopca i pozwany przez Przystaka (1682); Pozwany przez Jana Kiechanka o 10 złp (1680)";[Rebik?];#123, #131, #132, #155;1680–1682;4
 416;Skarżyński;Tomasz;Kraśnik;Powód przeciwko Kasikowi (1682);[Skarszewski?];#124;1682;1
 417;(nieznany z imienia);Kasik;Kraśnik;Pozwany przez Tomasza Skarżyńskiego (1682);[Kamyk?];#124;1682;1
 418;Ryczkowski;Stanisław;Kraśnik;Mąż aktorki skarżącej Jana Jasiewicza o czary (1682);[Ryczkowski?];#124;1682;1
@@ -434,7 +434,7 @@
 433;Wójcikiewicz;Szymon;Kraśnik;Drugi świadek Sebastiana Kmiegi (1682);[Wąsikiewicz?];#130;1682;1
 434;Skrzypkowa;Zofia;Kraśnik;Żona Macieja Skrzypka, poszkodowana przez Marcina Sitarskiego (1682);;#130, #131;1682;2
 435;Skrzypek;Maciej;Kraśnik;Mąż Zofii Skrzypkowej (1682);;#130;1682;1
-436;Grzymek;Jan;Kraśnik;Ławnik i asystujący przy protestacjach (1682);[Grzymek?];#131, #139;1682;2
+436;Grzymek;Jan;Kraśnik;"Ławnik i asystujący przy protestacjach (1682); Ławnik i sąsiad na Podlesiu (1680)";[Grzymek?];#131, #139, #153, #156, #167;1680–1682;5
 437;Przystak;Szymon;Kraśnik;Syn Krzysztofa Przystaka, współsprawca pobicia syna Rebisza (1682);;#131;1682;1
 438;Paluchowic;Sebastian;Kraśnik;Świadek o jarmarku w Szczebrzeszynie (1682);[Paluchowicz?];#132;1682;1
 439;Strzyżowski;Grzegorz;Kraśnik;Szewc kraśnicki, mąż Agnieszki Rogalewskiej (1680–1681);[Strzyżewski?];#133, #134, #135, #136, #138, #144;1680–1681;6
@@ -463,11 +463,11 @@
 462;Foxówna;Anna;Kraśnik;Córka Grzegorza Foxa, oskarżona o pobicie Agnieszki Strzyżowskiej (1680);;#144;1680;1
 463;Fox;Grzegorz;Kraśnik;Ojciec Anny Foxówny (1680);;#144;1680;1
 464;Fox;Adam;Kraśnik;Syn Grzegorza Foxa (1680);;#144;1680;1
-465;Różycki;Stanisław;Kraśnik;Oskarżony o tumult i pobicia w izbie radzieckiej (1680);;#145, #146, #147;1680;3
+465;Różycki;Stanisław;Kraśnik;"Oskarżony o tumult i pobicia w izbie radzieckiej (1680); Skazany na 3 dni więzienia na Bramie Kraśnickiej za pobicie Grudniewicza (1680)";;#145, #146, #147, #151, #152;1680;5
 466;Gąsiorowski;Jan;Kraśnik;Protestujący przeciwko Stanisławowi Różyckiemu o pobicie (1680);;#145;1680;1
 467;Pesik;Grzegorz;Kraśnik;Pozwany przez Proboszcza o wycięcie grabiny w lesie (1680);;#145, #146, #147;1680;3
 468;Pieron;Wojciech;Kraśnik;Współpozwany przez Proboszcza o wycięcie grabiny w lesie (1680);[Piosek?];#145;1680;1
-469;Różycki;Paweł;Kraśnik;Protestujący przeciwko Grudniewiczowi i Studzickiemu (1680);;#146;1680;1
+469;Różycki;Paweł;Kraśnik;"Protestujący przeciwko Grudniewiczowi i Studzickiemu (1680); Sprzedawca placu przy ul. Lubelskiej za 70 złp (1680)";;#146, #151, #152;1680;3
 470;Łasina;Ewa;Kraśnik;Oskarżona o publiczne lżenie Krystyny Ćwikliny na rynku (1680);[Łaszkowa?];#146;1680;1
 471;Łaskoroński;Aleksander;Kraśnik;Sługa i plenipotent Proboszcza w sprawach leśnych (1680);;#146, #147;1680;2
 472;Chaniorek;Wojciech;Kraśnik;Asystent przy submisji Wojciecha Kozy (1680);[Kaniorek?];#148;1680;1
@@ -481,3 +481,54 @@
 480;Wojcik Kowalczyk;Stanisław;Kraśnik;Oskarżony o włamanie do klasztoru i kradzież alembika, zatrzymany w więzieniu (1680);;#149, #150;1680;2
 481;(nieznany z imienia);Perdziak;Kraśnik;Zbiegły z więzienia wspólnik Stanisława Kowalczyka (1680);[Perdziak?];#150;1680;1
 482;Kowal;Jan;Kraśnik;Nabywca skradzionego żelaza od kół (1680);;#150;1680;1
+483;Krubewic;Wojciech;Kraśnik;Rajca stary kraśnicki, świadek Różyckiego i sprzedawca ogrodu na Podlesiu (1680);[Krubewicz?];#151, #157, #158, #161, #163, #164;1680;6
+484;Jakubowski;Jakub;Kraśnik;Drugi świadek Jana Grudniewicza (1680);[Jakóbowski?];#151;1680;1
+485;Raciborkowic;Stanisław;Kraśnik;Trzeci świadek Jana Grudniewicza (1680);[Raciborski?];#152;1680;1
+486;Moszkowic Żyd;Smul;Kraśnik;Nabywca pustego placu przy ul. Lubelskiej za 70 złp (1680);[Smulkowic?];#152, #155;1680;2
+487;Kaczal;Andrzej;Kraśnik;Właściciel placu przy ul. Lubelskiej (1680);;#152;1680;1
+488;Dabińska;Michałowa;Kraśnik;Wdowa, właścicielka domu przy ul. Lubelskiej (1680);[Dabkowska?];#152;1680;1
+489;Tomaszewski;Jan;Kraśnik;Woźny przysięgły (sługa miejski) i świadek (1680);;#153, #155, #170;1680;3
+490;Smodzanowski;Jakub;Kraśnik;Rajca kraśnicki protestujący przeciwko Marcinowi Sitarskiemu (1680);;#153;1680;1
+491;Pochwała;Stanisław;Kraśnik;Nabywca domku na Podlesiu za 50 złp (1680);;#153, #154;1680;2
+492;Pionowa;Krystyna;Kraśnik (Podlesie);Wdowa sprzedająca domek na Podlesiu za 50 złp (1680);alias Bełżecka;#153, #154;1680;2
+493;Grzymek;Stanisław;Kraśnik;Ławnik i opiekun Krystyny Pionowej oraz Reginy Blechowej (1680);;#153, #160;1680;2
+494;Nowakowicz;Bernard;Kraśnik;Opiekun Krystyny Pionowej przy sprzedaży domku (1680);;#153;1680;1
+495;Paryszek;Stanisław;Kraśnik (Podlesie);Sąsiad domku na Podlesiu (1680);;#153;1680;1
+496;Babiarz;Stanisław;Kraśnik;Wierzyciel na 10 złp z ceny sprzedaży domku Pionowej (1680);[Babiarczyk?];#154;1680;1
+497;Kiechanek;Jan;Kraśnik;Powód o szkodę w grochu i 10 złp długu (1680);;#154, #155;1680;2
+498;Janaszkowic;Marcin;Kraśnik;Pozwany przez Jana Kiechanka o szkodę w grochu (1680);[Margina?];#154;1680;1
+499;Mazur;Józef;Kraśnik;Pozwany przez Jana Kiechanka o szkodę w grochu (1680);;#154;1680;1
+500;Kiechanek;Sebastian;Kraśnik;Zmarły brat Wawrzyńca Kiechanka (przed 1680);;#155, #157;1680;2
+501;Paweł;Błażej;Kraśnik;Protestujący przeciwko Żydowi Smulowi (1680);;#155;1680;1
+502;Chudzikowa;Katarzyna;Kraśnik;Protestująca przeciwko Kłopotowej i w ugodzie z Zofią Pionową (1680);;#156, #157;1680;2
+503;Pionowa;Zofia;Kraśnik;Powódka w sprawie o obelgi z Katarzyną Chudzikową (1680);;#157;1680;1
+504;Błażejowa;Maryna;Kraśnik;Kładąca areszt na 10 złp w sprawie Krubewica (1680);[Blazewiczowa?];#157;1680;1
+505;Kudrelski;Jan;Kraśnik (Podlesie);Nabywca ogrodu na Podlesiu od Wojciecha Krubewica za 50 złp (1680);[Kudelski?];#158;1680;1
+506;Kudrelska;Katarzyna;Kraśnik (Podlesie);Żona Jana Kudrelskiego, współnabywczyni ogrodu (1680);[Kudelska?];#158;1680;1
+507;Koza;Grzegorz;Kraśnik (Podlesie);Sąsiad ogrodu na Podlesiu (1680);;#158;1680;1
+508;Parsa;Maciej;Kraśnik;Zmarły rajca kraśnicki, mąż Katarzyny Parsiny (przed 1680);;#158;1680;1
+509;Tłuczek;Tomasz;Kraśnik;Nabywca ogrodu przy kościółku szpitalnym za 50 złp (1680);[Tłuczka?];#158, #159;1680;2
+510;Tłuczkowa;Marianna;Kraśnik;Żona Tomasza Tłuczka, współnabywczyni ogrodu (1680);[Tłuczkowa?];#158;1680;1
+511;Żyd;Felix;Kraśnik;Powód przeciwko Jakubowi Liskowi o ćwierć roli (1680);;#159, #163;1680;2
+512;Łasa;Wojciech;Kraśnik;Mieszczanin w sporach z Sitarskim, Kominkiem, Chaimem Rzeźnikiem i Piaseckim (1680);;#160, #167, #168, #169, #172, #173, #174;1680;7
+513;Mrożek;Jan;Kraśnik;Powód przeciwko Jakubowi Wardeszce o zniewagę słowną (1680);[Mrotek?];#160;1680;1
+514;Raganowa;Maryna;Kraśnik (Piaski);Żona Jana Ragana, współnabywczyni ćwierci roli (1680);;#160, #161;1680;2
+515;Błażejówna;Marianna;Kraśnik;Panna kładąca areszt na gruncie Wojciecha Krubewica (1680);[Błazejówna?];#161;1680;1
+516;Chudzik;Jan;Kraśnik;Protestujący przeciwko Wawrzyńcowi Dadkowi o ogród (1680);;#161;1680;1
+517;Szadzik;Jakub;Kraśnik;Brat Grzegorza Szadzika (1680);;#162;1680;1
+518;Kiechan;Wojciech;Kraśnik;Drugi świadek w sprawie Jakuba Liska (1680);;#163;1680;1
+519;Długi;Marcin;Kraśnik;Czwarty świadek w sprawie Jakuba Liska (1680);[Długi?];#163;1680;1
+520;Kempka;Bartosz;Kraśnik;Piąty świadek w sprawie Jakuba Liska i Kiechanka (1680);;#163;1680;1
+521;Łysko;Wojciech;Kraśnik;Nabywca ćwierci Szadzikowskiej za 45 złp od Kacpra Świetka (1680);;#164, #165, #173;1680;3
+522;Pesik;Wojciech;Stróża;Poszkodowany poddany obdukcji ran (1680);;#165;1680;1
+523;Poddaniecki;Sebastian;Stróża [?];Oskarżony o pobicie Wojciecha Pesika ze Stróży (1680);[Poddaniecki?];#165;1680;1
+524;Foxowa;Anna;Kraśnik;Żona rajcy Grzegorza Foxa, współsprzedająca 6 zagonów za 50 złp (1680);;#166, #167;1680;2
+525;Skibicki;Maciej;Kraśnik;Powód przeciwko Kazimierzowi Rosyńskiemu o pobicie (1680);[Skibicki?];#167;1680;1
+526;Kominek;Wojciech;Kraśnik;Powód przeciwko Wojciechowi Łasie o 100 złp (1680);;#167, #172;1680;2
+527;Rzeźnik Żyd;Chaim;Kraśnik;Powód przeciwko Wojciechowi Łasie o 5 złp 15 gr za mięso (1680);Chaia;#168;1680;1
+528;Prokopowicz;Piotr;Kraśnik;Protestujący przeciwko Kazimierzowi Rosyńskiemu o złamanie drzwi (1680);[Prokopowicz?];#169;1680;1
+529;Madejczyk;Józef;Kraśnik (Przedmieście);Protestujący przeciwko żonie Marcina Starobrata i świadek ostatniej woli Andrzeja Wardeszki (1680);[Madejczyk?];#169, #170, #174, #175;1680;4
+530;Starobrat;Marcin;Kraśnik;Mąż pozwanej w sprawie Józefa Madejczyka (1680);;#169, #170;1680;2
+531;(parobek Ragana);Bartosz;Kraśnik;Parobek Jana Ragana, drugi świadek Jana Smolskiego (1680);;#173;1680;1
+532;Łyskowa;Agnieszka;Kraśnik;Żona Wojciecha Łyski, świadek Wojciecha Bartoszka (1680);;#173;1680;1
+533;Wardeszka;Andrzej;Kraśnik;Zmarły ojciec Wojciecha i Jakuba Wardeszków (przed 1680);[Wardęga?];#174, #175;1680;2
