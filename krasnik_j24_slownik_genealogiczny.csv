@@ -101,9 +101,9 @@
 100;Sosnowy;;Matyjasz;Kraśnik;Uczestnik rozmowy na Podwalu o krowie i siodle (1682);#28;1682;1
 101;Sowicki;Sowiński?;Sebastian;Kraśnik;Powód przeciw Stanisławowi Paryce (1682);#28;1682;1
 102;Paryka;Pacyka?;Stanisław;Kraśnik;Pozwany przez Sebastiana Sowickiego (1682);#28;1682;1
-103;Szubartowski;;Jan;Kraśnik;"Mieszczanin i ławnik kraśnicki (1757, 1776); Pozwany o kopce graniczne i ławnik na wizji domów (1757)";#29, #49, #51, #59, #60, #74;1757–1776;6
+103;Szubartowski;;Jan;Kraśnik;"Mieszczanin i ławnik kraśnicki (1757, 1776); Pozwany o kopce graniczne i ławnik na wizji domów (1757); Ławnik kraśnicki i świadek w sprawach Zdybła, Krzeszowskiego oraz winiarni (1755–1759)";#29, #49, #51, #59, #60, #74, #102, #103, #104, #112, #117;1755–1776;11
 104;Cudykiewicz;;Aron;Kraśnik;Żyd kraśnicki zeznający w inkwizycji propinacyjnej o 15 korczykach słodu (1776);#29, #30;1776;2
-105;Boguta;;Antoni;Kraśnik;Parobek zeznający w inkwizycji propinacyjnej przeciw Szubartowskiemu (1776);#29, #30;1776;2
+105;Boguta;;Antoni;Kraśnik;"Parobek zeznający w inkwizycji propinacyjnej przeciw Szubartowskiemu (1776); Młodzian sprzedający domek z ogrodem na Podlesiu wraz z bratem Janem za 130 złp (1758–1759)";#29, #30, #102, #103, #104;1758–1776;5
 106;Winiarz;;Jura;Kraśnik;Żyd kraśnicki zeznający w inkwizycji propinacyjnej o zaginionym worze słodu (1776);#29, #30;1776;2
 107;Biedkowski;Białkowski?;Szymon;Kraśnik;Młynarczyk u Jana Szubartowskiego, świadek w inkwizycji (1776);#29;1776;1
 108;Bogdanowski;Bogdański?;Stanisław;Kraśnik;Komornik u Jana Szubartowskiego, świadek w inkwizycji (1776);#29;1776;1
@@ -120,7 +120,7 @@
 119;Szafrański;;Walenty;Kraśnik;Uczciwy mieszczanin w sporze z Szymonem Nowackim (1757);#39, #40;1757;2
 120;Przybyszowski;Przybyłowski?, Przybyłowicz?;Stanisław;Kraśnik;Burmistrz i ławnik kraśnicki (1757);#39, #40, #45, #49;1757;4
 121;Kańciarz;Kanciarz?;Szymon;Kraśnik;Sławetny mieszczanin i ławnik kraśnicki (1757);#40, #49;1757;2
-122;Pilaszkiewicz;Relaszkiewicz?;Grzegorz;Kraśnik;"Sławetny rajca i ławnik pobity i związany przez własnych synów (1757–1758); Świadek zapisu Marianny Zdunikowej (1757)";#41, #49, #97;1757–1758;3
+122;Pilaszkiewicz;Relaszkiewicz?;Grzegorz;Kraśnik;"Sławetny rajca i ławnik pobity i związany przez własnych synów (1757–1758); Świadek zapisu Marianny Zdunikowej (1757); Sławetny świadek potwierdzający wolę Chmarowiczowej dla Marcina Morela (1756)";#41, #49, #97, #122, #125;1756–1758;5
 123;Pilaszkiewicz;;Tomasz;Kraśnik;Najstarszy syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
 124;Pilaszkiewicz;;Stanisław;Kraśnik;Syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
 125;Pilaszkiewicz;;Wawrzyniec;Kraśnik;Syn Grzegorza Pilaszkiewicza oskarżony o pobicie ojca (1758);#41;1758;1
@@ -135,7 +135,7 @@
 134;Owczarek;;Andrzej;Kraśnik;Przedmieszczanin czyniący areszt na braci Wawrzyńca i Marcina (1757);#43;1757;1
 135;Owczarek;;Wawrzyniec;Kraśnik;Brat Andrzeja Owczarka objęty aresztem (1757);#43;1757;1
 136;Owczarek;;Marcin;Kraśnik;Brat Andrzeja Owczarka objęty aresztem (1757);#43;1757;1
-137;Morel;;Marcin;Kraśnik;"Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757); Mieszczanin w sporze ze szwagrem Walentym Kacharem oraz z Janem Lubartowskim o mięso (1757)";#44, #82, #94;1757;3
+137;Morel;;Marcin;Kraśnik;"Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757); Mieszczanin w sporze ze szwagrem Walentym Kacharem oraz z Janem Lubartowskim o mięso (1757); Deputat kraśnicki w sporach z Młynarskim, Potokowiczem, wójtem Marszałkowskim i spadkobierca Chmarowiczowej (1756–1759)";#44, #82, #94, #104, #108, #111, #119, #120, #121, #122, #125;1756–1759;11
 138;Jorgiel;Gorgiel?;Walenty;Kraśnik;"Mieszczanin skazany kondemnatą w sprawie Samuela Koseckiego (1757); Niepiśmienny mieszczanin (znak O) w sprawach o rękojmię i komin (1757); Powód w sprawie przeciw Krzysztofowi Pilaszkiewiczowi (1757)";#44, #53, #54, #73, #81, #82;1757;6
 139;Kosecki;Kostecki?;Samuel;Kraśnik (okolice);Urodzony powód w sprawie o pobicie przeciw Morelowi i Jorgielowi (1757);#44;1757;1
 140;Posuniak;;Michał;Kraśnik;Magister kunsztu szewskiego skazany za nieposłuszeństwo prawu (1757);#44;1757;1
@@ -144,8 +144,8 @@
 143;Szukański;;Łukasz;Kraśnik;Prezydent i ławnik kraśnicki (1757);#45, #49;1757;2
 144;Kielianek;;Piotr;Kraśnik;Przedmieszczanin kraśnicki poszkodowany w obdukcji ran (1757);#45;1757;1
 145;Królikiewicz;Królik;Wawrzyniec;Józefów;Sitarz i posesor z miasta Józefowa pobity przez Franciszka Barankiewicza (1757);#46, #47, #48, #49;1757;4
-146;Barankiewicz;;Franciszek;Kraśnik;"Ławnik kraśnicki skazany za pobicie sitarza z Józefowa, apelujący do Trybunału Zamojskiego (1757); Ławnik w sporze z Szymonem Kruszowskim i Trybunałem Zamojskim (1757); Ławnik i mieszczanin oskarżony o pchnięcie Krutkiewicza, pobicie Litara i ugodę (1757)";#46, #47, #48, #49, #50, #52, #53, #61, #90, #91;1757;10
-147;Potokowicz;Potokowicki?;Wojciech;Kraśnik;"Sławetny mieszczanin wymuszający zakup przetaka od sitarza z Józefowa (1757); Mieszczanin manifestujący przeciw Barankiewiczowi i świadek cechu szewskiego (1757); Sławetny świadek w sprawach Krutkiewicza (o sito) oraz Pilaszkiewicza vs Młynarski (1757)";#46, #47, #48, #53, #67, #90, #94;1757;7
+146;Barankiewicz;;Franciszek;Kraśnik;"Ławnik kraśnicki skazany za pobicie sitarza z Józefowa, apelujący do Trybunału Zamojskiego (1757); Ławnik w sporze z Szymonem Kruszowskim i Trybunałem Zamojskim (1757); Ławnik i mieszczanin oskarżony o pchnięcie Krutkiewicza, pobicie Litara i ugodę (1757); Ławnik kraśnicki obecny przy donacji i intromisji Zdybła (1758–1759)";#46, #47, #48, #49, #50, #52, #53, #61, #90, #91, #102, #103, #104;1757–1759;13
+147;Potokowicz;Potokowicki?;Wojciech;Kraśnik;"Sławetny mieszczanin wymuszający zakup przetaka od sitarza z Józefowa (1757); Mieszczanin manifestujący przeciw Barankiewiczowi i świadek cechu szewskiego (1757); Sławetny świadek w sprawach Krutkiewicza (o sito) oraz Pilaszkiewicza vs Młynarski (1757); Dawny rajca kraśnicki w sporze z deputatem Marcinem Morelem i Piotrową Potokowiczową (1759)";#46, #47, #48, #53, #67, #90, #94, #104, #108, #111;1757–1759;10
 148;Kruszowski;Kruczkowski?;Szymon;Kraśnik;"Ławnik kraśnicki zapraszający sitarza Królikiewicza na obiad (1757); Ławnik kraśnicki w sporach z Barankiewiczem, Suleżyńskim i Młynarskim (1757); Ławnik kraśnicki w sprawach przeciw Dudkowi, Grymuzie i o Litara (1757)";#47, #52, #53, #61, #71, #72, #73, #83, #91;1757;9
 149;Pilaszkiewicz;;Antoni;Kraśnik;"Ławnik kraśnicki zasiadający w sprawie sitarza z Józefowa (1757); Uczestnik sprawy Młynarskiego oraz ławnik na wizji domków (1757); Ławnik kraśnicki delegowany na wizję Kilianka oraz świadek ugody (1757)";#49, #61, #74, #93, #97;1757;5
 150;Baś;Bąk?;Wojciech;Kraśnik;Powód przeciw Mikołajowi Kańce o bezprawne zaoranie pola (1757);#50;1757;1
@@ -153,12 +153,12 @@
 152;Karwocki;Karwecki?;Antoni;Kraśnik (okolice);"Urodzony powód w sprawie kopców granicznych (1757); Urodzony w sprawie o kopce graniczne z Janem Piestawskim (1757)";#51, #81;1757;2
 153;Kruszowski;;Łukasz;Kraśnik;"Prezydent i ławnik kraśnicki w sporze z cechem bednarskim (1757); Burmistrz, prezydent i ławnik kraśnicki (1757)";#51, #52, #56, #57, #77;1757;5
 154;Bednarz;;Tomasz;Kraśnik;"Brat cechowy bednarski w sporze z prezydentem Kruszowskim (1757); Mieszczanin ciągnący Litara do miasta wraz z Franciszkiem Barankiewiczem (1757)";#51, #91;1757;2
-155;Petrykowski;Strykowski?;Antoni;Kraśnik;Radca starszy i cechmistrz bednarski (1757);#51, #52;1757;2
+155;Petrykowski;Strykowski?;Antoni;Kraśnik;"Radca starszy i cechmistrz bednarski (1757); Rajca kraśnicki zeznający w inkwizycji Marcina Morela przeciw wójtowi Marszałkowskiemu (1756)";#51, #52, #119, #120;1756–1757;4
 156;Marcinkiewicz;;Jędrzej;Kraśnik;Brat cechowy bednarski (1757);#51;1757;1
-157;Szankiewicz;Stankiewicz?;Szymon;Kraśnik;Burmistrz kraśnicki zeznający w inkwizycji (1757);#52;1757;1
+157;Szankiewicz;Stankiewicz?, Kańkiewicz?;Szymon;Kraśnik;"Burmistrz kraśnicki zeznający w inkwizycji (1757); Burmistrz kraśnicki obecny przy donacji Sebastyana Zdybła (1758)";#52, #102, #103;1757–1758;3
 158;Postawski;Piłostawski?;Jan;Kraśnik;Mieszczanin manifestujący przeciw Franciszkowi Barankiewiczowi (1757);#53;1757;1
-159;Młynarski;;Kazimierz;Kraśnik;"Cechmistrz szewski w sporach z Szymonem Kruszowskim i Antonim Okoniem (1757); Pozwany w inkwizycji Kazimierza Pilaszkiewicza o sprzeczkę o grunta Jacentego (1757)";#53, #56, #57, #61, #67, #68, #71, #72, #73, #93, #94;1757;11
-160;Fruga;;Matyjasz;Kraśnik;Niepiśmienny mieszczanin (znak +) składający rękojmię (1757);#53, #54, #61;1757;3
+159;Młynarski;;Kazimierz;Kraśnik;"Cechmistrz szewski w sporach z Szymonem Kruszowskim i Antonim Okoniem (1757); Pozwany w inkwizycji Kazimierza Pilaszkiewicza o sprzeczkę o grunta Jacentego (1757); Mistrz cechu szewskiego w sprawie z Morelem i Brzesławskim (1755–1759)";#53, #56, #57, #61, #67, #68, #71, #72, #73, #93, #94, #104, #124;1755–1759;13
+160;Fruga;Frudze?;Matyjasz;Kraśnik;"Niepiśmienny mieszczanin (znak +) składający rękojmię (1757); Mieszczanin oskarżony przez Andrzeja Flisa oraz pozywający syna Pawła Frugę o pobicie (1759)";#53, #54, #61, #107, #108, #110;1757–1759;6
 161;Kańka;;Tomasz;Kraśnik;Zmarły ojciec Mikołaja Kańki (wzm. 1757);#54;1757;1
 162;Kruczak;Kuyczak?;Wojciech;Kraśnik;Pozwany o niwkę wartości 24 złp (1757);#54;1757;1
 163;Posuniak;;Wawrzyniec;Kraśnik;Skazany na karę chłosty miejskiej za zuchwałą kontumację (1757);#54, #55;1757;2
@@ -179,9 +179,9 @@
 178;Kozak;;Sebastian;Kraśnik;Wzmiankowany w zeznaniu o kradzieży wołów i 300 złp (1757);#60;1757;1
 179;Fruga;;Maryja;Kraśnik;Wzmiankowana w inkwizycji w sprawie Młynarskiego (1757);#61;1757;1
 180;Pawłowski;;Antoni;Kraśnik;Mularz, syn Krzysztofa Pawłowskiego, w sporze rodzinnym o ogród (1757);#61, #62;1757;2
-181;Pawłowski;;Krzysztof;Kraśnik;Ojciec mularza Antoniego Pawłowskiego (1757);#61, #62;1757;2
+181;Pawłowski;;Krzysztof;Kraśnik;"Ojciec mularza Antoniego Pawłowskiego (1757); Mieszczanin rozwadzający bójkę żony z Michałową Mazurkową w winiarni (1755)";#61, #62, #118;1755–1757;3
 182;Czapliński;;Józef;Kraśnik;Świadek zeznający przed krucyfiksem w sprawie rodziny Pawłowskich (1757);#61, #62, #63;1757;3
-183;Pawłowska;;Krzysztofowa;Kraśnik;Teściowa w sporze z synową Antoniową Pawłowską o ogród i marchew (1757);#61, #62, #63;1757;3
+183;Pawłowska;;Krzysztofowa;Kraśnik;"Teściowa w sporze z synową Antoniową Pawłowską o ogród i marchew (1757); Żona Krzysztofa Pawłowskiego uczestnicząca w bójce w winiarni z Michałową Mazurkową (1755)";#61, #62, #63, #118;1755–1757;4
 184;Pawłowska;;Antoniowa;Kraśnik;Synowa w sporze z Krzysztofową Pawłowską o ogród i marchew (1757);#62, #63;1757;2
 185;Kwiatkowska;;Apolonia;Kraśnik;Świadek w sprawie rodziny Pawłowskich (1757);#63;1757;1
 186;Czaplińska;;Katarzyna;Kraśnik;Świadek w sprawie rodziny Pawłowskich (1757);#63;1757;1
@@ -191,16 +191,16 @@
 190;Chaponowicz;Chaskowicz?;Majer;Kraśnik;Żyd kraśnicki oskarżony o przechowywanie skradzionych dukatów i obrazę w kahale (1757);#64, #65;1757;2
 191;Pyszka;Gyszka?;Józef;Kraśnik;"Powód przeciw Antoniemu Wilczyńskiemu o dwa roje pszczół, apelujący do Trybunału (1757); Przedmieszczanin kraśnicki w sporach o pszczoły, choinę i bójkę chłopów w Rzeczycy (1757)";#65, #66, #67, #68, #69, #70, #80, #81, #85, #87;1757;10
 192;Wilczyński;;Antoni;Kraśnik;"Pozwany przez Józefa Pyszkę o zatrzymanie dwóch rojów pszczół (1757); Mieszczanin w sporze z Józefem Pyszką [Gyszką?] o roje pszczół (1757)";#66, #67, #68, #69, #70, #80, #85;1757;7
-193;Okoń;Okoński?;Antoni;Kraśnik;Cechmistrz szewski w sporze z Kazimierzem Młynarskim i oskarżający Jakuba Wróbla (1757);#67, #68, #71, #72;1757;4
+193;Okoń;Okoński?;Antoni;Kraśnik;"Cechmistrz szewski w sporze z Kazimierzem Młynarskim i oskarżający Jakuba Wróbla (1757); Sławetny wzywający ludzi dworskich oraz skazany na 7 grzywien, 2 dni wieży i sprawienie żupana za pobicie Skowrońskiego (1759)";#67, #68, #71, #72, #107, #109, #110;1757–1759;7
 194;Kociatkiewicz;Rosiatkowicz?;Stanisław;Kraśnik;Czeladnik lub brat szewski zwołany przez Młynarskiego (1757);#68;1757;1
 195;Troyczak;;Antoni;Kraśnik;Skazany na kondemnatę w sprawie Krzysztofa Kulaka (1757);#68;1757;1
 196;Kulak;;Krzysztof;Kraśnik;Powód przeciw Antoniemu Troyczakowi (1757);#68;1757;1
 197;Wróbel;;Jakub;Kraśnik;Oskarżony o pobicie kijem małoletniego syna Antoniego Okonia (1757);#71, #72;1757;2
-198;Boguta;;Jan;Kraśnik;Zmarły właściciel zdezelowanego domku oglądanego podczas wizji (wzm. 1757);#74;1757;1
+198;Boguta;;Jan;Kraśnik;"Zmarły właściciel zdezelowanego domku oglądanego podczas wizji (wzm. 1757); Brat Antoniego Boguty współsprzedający domek na Podlesiu Sebastyanowi Zdybłowi (1759)";#74, #104;1757–1759;2
 199;Bogucka;Bogucina;Janowa;Kraśnik;Wdowa po Janie Bogucie odpowiedzialna za zły stan domku (1757);#74;1757;1
 200;Horic;Korycki?;Józef;Kraśnik;Mieszkaniec domku po Janie Bogucie odpowiedzialny za zagrożenie pożarowe (1757);#74;1757;1
 201;Bujarski;Szujarski?;Aleksander;Kraśnik;Właściciel zdezelowanego domku grożącego pożarem (1757);#74;1757;1
-202;Krzywicki;Korycki?, Michał Ignacy;Michał;Kraśnik;"Wójt kraśnicki manifestujący przeciw burmistrzowi Szymonowi Kańkiewiczowi o oszczerstwo (1757); Wójt kraśnicki i pisarz przysięgły (1757)";#74, #75, #76, #77, #78, #97;1757;6
+202;Krzywicki;Korycki?, Michał Ignacy;Michał;Kraśnik;"Wójt kraśnicki manifestujący przeciw burmistrzowi Szymonowi Kańkiewiczowi o oszczerstwo (1757); Wójt kraśnicki i pisarz przysięgły (1757); Wójt i pisarz kraśnicki (1756–1759)";#74, #75, #76, #77, #78, #97, #102, #103, #104, #106, #120;1756–1759;11
 203;Kańkiewicz;Stankiewicz?;Szymon;Kraśnik;"Burmistrz kraśnicki oskarżony przez wójta o oszczerstwo przed Chrzanowskim (1757); Burmistrz kraśnicki (1757)";#75, #76;1757;2
 204;Chrzanowski;;[NN];Kraśnik;Szlachcic / posesor w zatargu z wójtem kraśnickim i w sprawie o Litara (1757);#76, #91;1757;2
 205;[Starszy Kahalny];;Berek;Kraśnik (kahał);Starszy kahalny kraśnicki powstrzymujący P. Chrzanowskiego przed pobiciem wójta (1757);#76;1757;1
@@ -231,12 +231,12 @@
 230;Chomentowska;;Rozalia;Kraśnik (przechodnia);Żona Matusza Chomentowskiego pobita przez Antoniego Dutkowskiego (1757);#85, #86;1757;2
 231;Dutkowski;;Antoni;Kraśnik;Oskarżony o pobicie i podeptanie Rozalii Chomentowskiej (1757);#86;1757;1
 232;Kottong;Kotton?;Antoni;Kraśnik;Mieszkaniec Kraśnika pozwany przez Józefa Gyszkę w inkwizycji z Rzeczycy (1757);#87;1757;1
-233;Zdybł;Zdybeł?;Antoni;Kraśnik;Mieszkaniec Kraśnika pozwany przez Józefa Gyszkę w inkwizycji z Rzeczycy (1757);#87;1757;1
+233;Zdybł;Zdybeł?;Antoni;Kraśnik;"Mieszkaniec Kraśnika pozwany przez Józefa Gyszkę w inkwizycji z Rzeczycy (1757); Mieszczanin sąsiadujący z domkiem na Podlesiu (1759)";#87, #104;1757–1759;2
 234;Kot;;Antoni;Dobra Opata Koprzywnickiego;Pracowity poddany Opata Koprzywnickiego zeznający w Rzeczycy o zapłacie 1 zł 20 gr i bójce chłopów (1757);#87;1757;1
 235;Dawidowicz;;Herszek;Kraśnik (kahał);Żyd kraśnicki zakładający areszt na rzeczy swoje i żony (1757);#87;1757;1
 236;[Starozakonny];;Leyzor;Kraśnik (kahał);Żyd kraśnicki, u którego złożono część aresztowanych rzeczy Herszka Dawidowicza (1757);#87;1757;1
 237;Pilaszkiewicz;;Franciszek;Kraśnik;Mieszczanin manifestujący przeciw Adamowi Zadce o pobicie jego i żony (1757);#88;1757;1
-238;Zadka;Zadet?, Mar...?;Adam;Kraśnik;Mieszczanin oskarżony przez Franciszka Pilaszkiewicza o pobicie oraz świadek ugody (1757);#88, #97;1757;2
+238;Zadka;Zadet?, Mar...?;Adam;Kraśnik;"Mieszczanin oskarżony przez Franciszka Pilaszkiewicza o pobicie oraz świadek ugody (1757); Ławnik kraśnicki obecny przy donacji i intromisji Zdybła (1758–1759)";#88, #97, #102, #103, #104;1757–1759;5
 239;Fathas;Falhas?;Łukasz;Kraśnik;Mieszczanin odkładający sprawę z Wojciechem Ćwiekiem do Nawrócenia św. Pawła (1757);#88;1757;1
 240;Ćwiek;;Wojciech;Kraśnik;Mieszczanin w sprawach z Łukaszem Fathasem oraz o pobicie Bartłomieja Kilianka (1757);#88, #93;1757;2
 241;Jardak;;Grzegorz;Kraśnik (przedmieście);Przedmieszczanin w sporze z Matyaszem Deikiem (o uderzenie o kramnicę), świadek w sprawie Kilianka i oskarżony przez Matyasza Tokarczyka (1757);#89, #93, #97, #98, #100;1757;5
@@ -251,7 +251,7 @@
 250;Leszowski;Lesowski?;Szymon;Kraśnik;Sławetny świadek w sprawie o Litara na targu (1757);#90, #91;1757;2
 251;Aydarski;;Jan;Kraśnik;Wspomniany w zeznaniu Szymona Leszowskiego na targu (1757);#90;1757;1
 252;Litar;;[NN];Kraśnik (okolice);Pobity przed P. Chrzanowskim i zaciągnięty do miasta o podatek (1757);#91;1757;1
-253;Posuniak;;Adam;Kraśnik (okolice);Powód w inkwizycji przeciw najściu Łopaty z Rzeczycy (1757);#91, #92;1757;2
+253;Posuniak;;Adam;Kraśnik (okolice);"Powód w inkwizycji przeciw najściu Łopaty z Rzeczycy (1757); Mieszczanin zastawiający niwkę na Podlesiu Szymonowi Krzeszowskiemu za 32 złp (1758)";#91, #92, #101;1757–1758;3
 254;Czubakowa;;Marianna;Żółkiewka [Zolbenia?];Pracowita zeznająca w sprawie Adama Posuniaka i poddanego Łopaty z Rzeczycy (1757);#91, #92;1757;2
 255;Łopata;;[NN];Rzeczyca;Poddany Skarbnika Suchodolskiego z Rzeczycy grożący Matuszowi Porombacie (1757);#91, #92;1757;2
 256;Suchodolski;;[NN];Rzeczyca;Skarbnik, pan poddanego Łopaty z Rzeczycy (1757);#91;1757;1
@@ -259,25 +259,80 @@
 258;Augustynowa;;[NN];Kraśnik;Mieszczka okazująca rany na głowie, twarzy i ciele po pobiciu przez Stanisława Wajucha (1757);#92;1757;1
 259;Wajuch;Wajucki?;Stanisław;Kraśnik;Oskarżony o pobicie Augustynowej (1757);#92;1757;1
 260;Kilianek;;Bartłomiej;Kraśnik;Mieszczanin poddany wizji lekarsko-sądowej po pobiciu przez Jasiona i Ćwieka (1757);#93;1757;1
-261;Bryszkiewicz;;Stanisław;Kraśnik;Pisarz miejski i burmistrz kraśnicki delegowany na wizję oraz świadek ugody (1757);#93, #97;1757;2
+261;Bryszkiewicz;;Stanisław;Kraśnik;"Pisarz miejski i burmistrz kraśnicki delegowany na wizję oraz świadek ugody (1757); Burmistrz kraśnicki podpisujący asekurację dla Suchodolskiego (1758)";#93, #97, #106;1757–1758;3
 262;Jasion;Jesion?;Jędrzej;Kraśnik;Oskarżony wspólnie z Wojciechem Ćwiekiem o pobicie Bartłomieja Kilianka (1757);#93;1757;1
 263;Rymarczyk;;Matusz;Kraśnik;Świadek w sprawie pobicia Bartłomieja Kilianka (1757);#93;1757;1
 264;Łapka;Łapko?;Matyasz;Kraśnik;Świadek na plebanii w sprawie pobicia Bartłomieja Kilianka (1757);#93;1757;1
 265;Dodatek;Dodałek?;Jan;Kraśnik;Świadek widzący Bartłomieja Kilianka na drodze (1757);#93;1757;1
 266;Pilaszkiewicz;;Kazimierz;Kraśnik;Powód w inkwizycji przeciw Kazimierzowi Młynarskiemu (1757);#93, #94;1757;2
 267;Młynarski;Piniarski?, Domaszewski?;Wojciech;Kraśnik;Świadek zeznający w sprawie Kazimierza Pilaszkiewicza przeciw Kazimierzowi Młynarskiemu (1757);#94;1757;1
-268;Lubartowski;;Jan;Kraśnik;Powód w sprawie przeciw Marcinowi Morelowi o zepsute mięso w komorze oraz świadek ugody (1757);#94, #97;1757;2
+268;Lubartowski;;Jan;Kraśnik;"Powód w sprawie przeciw Marcinowi Morelowi o zepsute mięso w komorze oraz świadek ugody (1757); Sławetny świadek w inkwizycji Marcina Morela przeciw wójtowi Marszałkowskiemu (1756)";#94, #97, #120;1756–1757;3
 269;Kiszka;Kuszka?;Józef;Kraśnik;Świadek zeznający o zepsutym mięsie w komorze Jana Lubartowskiego (1757);#94;1757;1
 270;Chrzanowska;;[NN];Kraśnik;Komornica Jana Lubartowskiego wymieniona w sprawie o zepsute mięso (1757);#94;1757;1
 271;Lubowicki;;Maciej;Kraśnik;Powód w sprawie przeciw Mateuszowi o kradzież rzepy i marchwi za 22 gr (1757);#95;1757;1
 272;Lubartowska;;Zofia;Kraśnik;Panna zeznająca jako świadek w sprawie Macieja Lubowickiego (1757);#95;1757;1
 273;Ogonkowicz;;Antoni;Dobra Skarbnika Wybranowskiego;Pracowity poddany Skarbnika Lubelskiego Wybranowskiego zawierający ugodę na 30 złp z Szymonem Krzeszowskim (1756);#96;1756;1
 274;Wybranowski;;[NN];Ziemia Lubelska;Skarbnik Lubelski, pan poddanego Antoniego Ogonkowicza (1756);#96;1756;1
-275;Krzeszowski;;Szymon;Kraśnik;Ławnik kraśnicki zobowiązujący się w ugodzie oddać 30 złp Antoniemu Ogonkowiczowi (1756);#96;1756;1
+275;Krzeszowski;;Szymon;Kraśnik;"Ławnik kraśnicki zobowiązujący się w ugodzie oddać 30 złp Antoniemu Ogonkowiczowi (1756); Ławnik kraśnicki biorący w zastaw niwkę na Podlesiu i pozywający Węgrzyna (1758–1759)";#96, #101, #109;1756–1759;3
 276;Pawski;;Jan;Kraśnik;Obecny przy zawarciu ugody Ogonkowicza z Krzeszowskim (1756);#96;1756;1
 277;Zdunikowa;;Marianna;Kraśnik;Mieszczka podpisująca zapis znakiem krzyża z imieniem syna swego (1757);#97;1757;1
 278;Roszkiewicz;Nowicki?;Szymon;Kraśnik;Sławetny świadek zapisu Marianny Zdunikowej (1757);#97;1757;1
 279;Maniesporzek;Niewiesporzek?;Łukasz;Kraśnik;Mieszczanin wymieniony w dopisku z 4 XI 1757 r. (1757);#99;1757;1
 280;Tokarczyk;;Matyasz;Kraśnik;Młodzian manifestujący przeciw Grzegorzowi Jardakowi o pobicie jego i jego matki (1757);#100;1757;1
 281;Siedlecki Siradowski;Sieradowski?;[NN];Kraśnik (okolice);Odbierający w Urzędzie Wójtowskim 122 złp należności za skóry (1757);#100;1757;1
-282;Pilinski;;Antoni;Kraśnik;Ławnik kraśnicki asystujący przy odbiorze 122 złp za skóry (1757);#100;1757;1
+282;Pilinski;;Antoni;Kraśnik;"Ławnik kraśnicki asystujący przy odbiorze 122 złp za skóry (1757); Ławnik kraśnicki obecny przy donacji i intromisji Zdybła (1758–1759)";#100, #102, #103, #104;1757–1759;4
+283;Zdybł;Zdybeł?;Sebastyan;Kraśnik (Podlesie);Młodzian otrzymujący donację 50 złp z ogrodem i kupujący domek na Podlesiu za 130 złp (1758–1759);#102, #103, #104;1758–1759;3
+284;Tokarz;;Antoni;Kraśnik;Dawny rajca i opiekun młodzianów Bogutów przy donacji 50 złp (1758);#102, #103;1758;2
+285;Pilinski;;Grzegorz;Kraśnik;Prezydent i rajca kraśnicki obecny przy donacji i intromisji Zdybła oraz świadek w sprawie o niwkę (1758–1759);#102, #103, #104, #111;1758–1759;4
+286;Krzeszowski;;Łukasz;Kraśnik;Burmistrz i rajca kraśnicki przy donacji Zdybła oraz powód w sprawie niwki (1758–1759);#102, #103, #104, #111, #112;1758–1759;5
+287;Macal;;Łukasz;Kraśnik (Podlesie);Mieszczanin sąsiadujący z domem Bogutów na Podlesiu oraz powód w sprawie przeciw Żydom (1755–1759);#104, #124;1755–1759;2
+288;Sekurczyński;Sekuczyński?;Józef;Kraśnik;Mieszczanin manifestujący przeciw Mikołajowi Kauce o napaść u Frankiewicza (1759);#105;1759;1
+289;Kauka;Kanka?;Mikołaj;Kraśnik;Mieszkaniec Kraśnika oskarżony o napaść na Józefa Sekurczyńskiego (1759);#105;1759;1
+290;Frankiewicz;;Franciszek;Kraśnik;Gospodarz domu, w którym doszło do zajścia z udziałem Sekurczyńskiego i Kauki (1759);#105;1759;1
+291;Suchodolski;;Józef;Ziemia Owrucka / Kraśnik;Wielmożny podstoli owrucki odbierający asekurację na 100 złp w sprawie Łukasza i naprawy strzelby (1758–1759);#105, #106;1758–1759;2
+292;Husarz;;Łukasz;Kraśnik (okolice);Rzemieślnik/aresztant wzięty na porękę za 100 złp wadium wobec Józefa Suchodolskiego (1758–1759);#105, #106;1758–1759;2
+293;Flis;;Andrzej;Stróża (wieś);Pracowity ze wsi Stróży manifestujący przeciw Matyaszowi Frudze o pobicie córki i synowej (1759);#106, #107, #108;1759;3
+294;Kurdkowski;Krutkowski?;Marcin;Kraśnik;Mieszczanin pobity niemal na śmierć w zajściu z Matyaszem Frugą (1759);#107;1759;1
+295;Białogłowski;Białogorski?;Mikołaj;Kraśnik;Uczciwy rzucony na ziemię w gospodzie podczas zajścia z udziałem Wojciecha Potokowicza (1759);#108;1759;1
+296;Węgrzyn;Weryk?, Wężyk?;Stanisław;Kraśnik (przedmieście);Przedmieszczanin skazany na 7 grzywien i 3 dni wieży za uderzenie ławnika Szymona Krzeszowskiego (1759);#109;1759;1
+297;Skowroński;Makowski?, Markowski?;Marcin;Kraśnik;Mieszczanin ciężko pobity przez Antoniego Okonia, któremu sąd przyznał odszkodowanie i żupan (1759);#109, #110;1759;2
+298;Fruga;Fruński?;Paweł;Kraśnik;Syn Matyasza Frugi pozwany przez ojca o pobicie jego i macochy (1759);#110;1759;1
+299;Potokowiczowa;Susanna Potokowiczowa;Piotrowa;Kraśnik;Siostra nieboszczki Zofii pozwana przez Łukasza Krzeszowskiego w sprawie sprzedaży niwki (1759);#111, #112;1759;2
+300;[Zmarła z fol. 53r];Zoska?;Zofia;Kraśnik;Nieboszczka, siostra Piotrowej Potokowiczowej, sprzedająca niwkę za 40–50 złp (1759);#111, #112;1759;2
+301;Łebowski;;Jakub Michał;Kraśnik (zamek);Urodzony administrator dóbr kraśnickich przewodniczący procesowi o podpalenie Budzynia (1689);#113, #114, #115, #116;1689;4
+302;Janaszkowic;;Maciej;Kraśnik;Wójt i sędzia ordynaryjny kraśnicki zasiadający w sądzie zamkowym i miejskim w 1689 r. (1689);#113, #115;1689;2
+303;Kosiński;;Szymon;Kraśnik;Rajca kraśnicki zasiadający w procesie o podpalenie Budzynia (1689);#113, #115;1689;2
+304;Szymański;;Stanisław;Kraśnik;Prokonsul kraśnicki zasiadający w sądzie w sprawie podpalenia Budzynia (1689);#115;1689;1
+305;Opalski;;Franciszek Maran;Kraśnik;Pisarz przysięgły kraśnicki protokołujący proces o podpalenie Budzynia (1689);#113, #114, #115, #116;1689;4
+306;Gajowczyk;;Wojciech;Budzyń;Pracowity poddany z Budzynia oskarżający Marynę Mazurową o podpalenie zabudowań (1689);#113, #114, #115, #116;1689;4
+307;Bartoszek;;Szymon;Budzyń;Pracowity poddany z Budzynia współoskarżający Marynę Mazurową o podpalenie (1689);#113, #114, #115;1689;3
+308;Mazur;Mazurowa, Tokarczykowa;Maryna;Budzyń;Wdowa po Stanisławie Mazurze i żona Wojciecha Tokarczyka skazana na tortury w procesie o podpalenie Budzynia (1689);#113, #114, #115, #116;1689;4
+309;Mazur;;Stanisław;Budzyń;Zmarły pierwszy mąż Maryny Mazurowej, wydany wcześniej dworowi za kradzież (1689);#113, #115;1689;2
+310;Tokarczyk;;Wojciech;Budzyń;Drugi mąż Maryny Mazurowej broniący jej przed sądem zamkowym (1689);#113, #115;1689;2
+311;[Mistrz malarski];;Józef;Kraśnik;Urodzony mistrz malarski pozywający żonę Stanisława Bryszkiewicza (1755);#117;1755;1
+312;Bryszkiewicz;Bryszkiewiczowa;Stanisławowa;Kraśnik;Żona Stanisława Bryszkiewicza pozwana przez malarza Józefa i w zatargu z Michałową Mazurkową (1755);#117, #118, #119;1755–1756;3
+313;Mazur;Mazurkowa;Michałowa;Kraśnik;Mieszczka w gwałtownej kłótni ze Stanisławową Bryszkiewiczową i bójce w winiarni (1755);#117, #118, #119;1755–1756;3
+314;Jardzik;;Jan;Kraśnik;Młodzian, parobek Jana Szubartowskiego zeznający w sprawie Bryszkiewiczowej (1755);#117;1755;1
+315;Łukasik;;Tomasz;Kraśnik;Winiarz kraśnicki zeznający o bójce kobiet w winiarni i wyzwiskach Bryszkiewiczowej (1755);#118, #119;1755–1756;2
+316;Marszałkowski;;Szymon;Kraśnik;Wójt kraśnicki pozwany przez Marcina Morela w inkwizycji z 28 VII 1756 r. (1756);#119, #120;1756;2
+317;Zawadzki;Sawicki?, Pawlicki?;[NN];Kraśnik;Szewc będący powodem sporu między Marcinem Morelem a wójtem Marszałkowskim (1756);#119, #120;1756;2
+318;Ćwiek;;Kazimierz;Kraśnik;Uczciwy świadek w inkwizycji Marcina Morela przeciw wójtowi Marszałkowskiemu (1756);#120;1756;1
+319;Małyszewicz;Matyszewicz?;Michał;Kraśnik;Pozwany przez Marcina Morela w sprawie spadkowej po Kazimierzu Chmarowiczu (1756);#121;1756;1
+320;Jardzyk;;Wawrzyniec;Kraśnik;Pierwszy świadek w sprawie spadkowej po Kazimierzu Chmarowiczu (1756);#121;1756;1
+321;Chmarowicz;;Kazimierz;Kraśnik;Zmarły właściciel sadu i chałupy po ojcu, mąż Marianny Chmarowiczowej (1756);#121, #122;1756;2
+322;Chmarowiczowa;;Marianna;Kraśnik;Zmarła wdowa po Kazimierzu Chmarowiczu przekazująca dożywotnią posesję Marcinowi Morelowi (1756);#121, #122, #125;1756;3
+323;Kępa;;[NN];Kraśnik;Uczciwy świadek zeznający o zapisie dóbr Chmarowiczowej (1756);#121;1756;1
+324;Bączyk;;Mikołaj;Kraśnik;Sławetny świadek woli przedśmiertnej Chmarowiczowej na rzecz Marcina Morela (1756);#122;1756;1
+325;Rozmarynowski;;Jakub;Kraśnik;Świadek zeznający o zgonie Chmarowiczowej, roszczeniach brata Stanisława i podróży do Urzędowa (1756);#125;1756;1
+326;[Brat Chmarowiczowej];;Stanisław;Dobrocin [?];Brat Marianny Chmarowiczowej upominający się o spadek (1756);#125;1756;1
+327;Siedlecki;;Jakub;Kraśnik (młyn grobelny);Młynarz grobelny uczestniczący w zajściu w karczmie u Dawida Majerowicza (1755);#123, #124;1755;2
+328;Wojtak;Woycik?, Sobieski?;Wojciech;Kraśnik;Świadek pożyczający młynarzowi 6 groszy na piwo w karczmie Dawida Majerowicza (1755);#123, #124;1755;2
+329;Rak;;Jan;Budzyń;Sprawca wywrócenia garnka z wrzącym ukropem na karczmarza Dawida Majerowicza (1755);#123, #124;1755;2
+330;Majerowicz;;Dawid;Kraśnik (kahał);Karczmarz żydowski poparzony wrzątkiem podczas awantury z udziałem Jana Raka i młynarza Siedleckiego (1755);#123, #124;1755;2
+331;Mazur;;Tomasz;Kraśnik;Pracowity świadek zeznający o wypchnięciu Łukasza Macala przez Żydów (1755);#124;1755;1
+332;Czubrowski;;Franciszek;Kraśnik;Powód w sprawie przeciw Jakubowi Noszło [Noszto?] po 4 XII 1755 r. (1755);#124;1755;1
+333;Noszło;Noszto?;Jakub;Kraśnik;Pozwany przez Franciszka Czubrowskiego w grudniu 1755 r. (1755);#124;1755;1
+334;Ożar;Ożóg?;Wawrzyniec;Kraśnik;Świadek w sprawie Franciszka Czubrowskiego zeznający o zabraniu rzeczy (1755);#124;1755;1
+335;Brzesławski;Piestawski?;Jan;Kraśnik;Pozwany w inkwizycji Kazimierza Młynarskiego (1755);#124;1755;1
+336;Piecha;;Wojciech;Kraśnik;Uczciwy świadek zeznający w inkwizycji Dawida Majerowicza o oparzeniu ukropem (1755);#124;1755;1
+337;Młody Nowak;;[NN];Kraśnik;Obecny w karczmie Dawida Majerowicza podczas awantury z ukropem (1755);#124;1755;1
