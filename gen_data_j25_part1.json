@@ -1,0 +1,3224 @@
+[
+  {
+    "lp": 1,
+    "nazwisko": "Janaszkiewicz",
+    "imie": "Walenty Florian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wójt i sędzia ordynaryjny kraśnicki (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5,
+      6,
+      13
+    ],
+    "skany_roboczo": "#5, #6, #13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": 1689,
+        "nazwa": "Spectabilis ac Famatus Dnus Valentinus Florianus Janaszkiewicz Aduocatus et Iudex Ordinarius",
+        "rola": "Wójt / Sędzia",
+        "kontekst": "Karta tytułowa księgi"
+      },
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Famatus Dnus Valentinus Florianus Janaszkiewicz Aduocatus & Iudex Ordinarius",
+        "rola": "Wójt / Sędzia",
+        "kontekst": "Otwarcie roku sądowego 1689"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Spectabilis ac Famatus Valentinus Janaszkiewicz Iudex Ordinarius",
+        "rola": "Wójt (potwierdzony)",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Walenty Florian Janaszkiewicz (Kraśnik) — Wójt i sędzia ordynaryjny kraśnicki (1689). Występuje w księdze w latach 1689 (Wójt / Sędzia, Wójt (potwierdzony)) na skanach #5, #6, #13."
+  },
+  {
+    "lp": 2,
+    "nazwisko": "Słomkowski",
+    "imie": "Paweł",
+    "miejsce": "Kraśnik",
+    "funkcja": "Senior ławników przysięgłych, cechmistrz kowali, kompromisarz i egzekutor testamentu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5,
+      6,
+      7,
+      8,
+      13,
+      14,
+      15,
+      25
+    ],
+    "skany_roboczo": "#5, #6, #7, #8, #13, #14, #15, #25",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 8,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": 1689,
+        "nazwa": "Famatus Paulus Słomkowski Senior Scabinus",
+        "rola": "Senior ławników",
+        "kontekst": "Karta tytułowa księgi"
+      },
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Famatus Paulus Słomkowski Senior Scabinus",
+        "rola": "Senior ławników",
+        "kontekst": "Sesja z 10 I 1689"
+      },
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Paweł Słomkowski",
+        "rola": "Kompromisarz",
+        "kontekst": "Dekret kompromisarski Paszkowska vs Lis"
+      },
+      {
+        "skan": 8,
+        "rok": 1689,
+        "nazwa": "Paweł Słomkowski",
+        "rola": "Kompromisarz",
+        "kontekst": "Dublet karty fol. 1v"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "F. Paulus Słomkowski Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      },
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "F. Paulus Słomkowski Scabinus",
+        "rola": "Cechmistrz kowali (Fabrorum)",
+        "kontekst": "Elekcja cechmistrzów 7 II 1689"
+      },
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Paweł Słomkowski przysięgły",
+        "rola": "Ławnik (wizja ran)",
+        "kontekst": "Obdukcja Tomasza Dudkowicza"
+      },
+      {
+        "skan": 25,
+        "rok": 1689,
+        "nazwa": "Famatus Paulus Słomkowski Scabinus",
+        "rola": "Ławnik / Egzekutor testamentu",
+        "kontekst": "Sprawa legatu Macieja Turzyńskiego"
+      }
+    ],
+    "notatka_biograficzna": "Paweł Słomkowski (Kraśnik) — Senior ławników przysięgłych, cechmistrz kowali, kompromisarz i egzekutor testamentu (1689). Występuje w księdze w latach 1689 (Senior ławników, Kompromisarz, Ławnik, Cechmistrz kowali (Fabrorum), Ławnik (wizja ran), Ławnik / Egzekutor testamentu) na skanach #5, #6, #7, #8, #13, #14, #15, #25."
+  },
+  {
+    "lp": 3,
+    "nazwisko": "Solecki",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik przysięgły i cechmistrz szewców (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      5,
+      6,
+      13,
+      14,
+      16,
+      20
+    ],
+    "skany_roboczo": "#5, #6, #13, #14, #16, #20",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 6,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": 1689,
+        "nazwa": "Stanislaus Solecki Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Karta tytułowa księgi"
+      },
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Stanislaus Solecki Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Sesja z 10 I 1689"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Solecki Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      },
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Solecki Scabinus",
+        "rola": "Cechmistrz szewców (Sutorum)",
+        "kontekst": "Elekcja cechmistrzów 7 II 1689"
+      },
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Solecki",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Wojciechem Janaszkiewiczem"
+      },
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "Stanislaus Solecki",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Janaszkiewiczem"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Solecki (Kraśnik) — Ławnik przysięgły i cechmistrz szewców (1689). Występuje w księdze w latach 1689 (Ławnik, Cechmistrz szewców (Sutorum), Powód) na skanach #5, #6, #13, #14, #16, #20."
+  },
+  {
+    "lp": 4,
+    "nazwisko": "Skurzkiewicz",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik przysięgły i cechmistrz tkaczy (1689)",
+    "wariant_nazwiska": "Skurkiewicz?",
+    "skany_list": [
+      5,
+      6,
+      9,
+      13,
+      14,
+      15,
+      19
+    ],
+    "skany_roboczo": "#5, #6, #9, #13, #14, #15, #19",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 7,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": 1689,
+        "nazwa": "Stanislaus Skurzkiewicz [Skurkiewicz?] Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Karta tytułowa księgi"
+      },
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Stanislaus Skurzkiewicz Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Sesja z 10 I 1689"
+      },
+      {
+        "skan": 9,
+        "rok": 1689,
+        "nazwa": "Famatus Stanislaus Skurzkiewicz",
+        "rola": "Pozwany",
+        "kontekst": "Dług 16 zł wobec Majera Lejbowicza"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Skurzkiewicz Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      },
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Skurzkiewicz",
+        "rola": "Cechmistrz tkaczy (Textorum)",
+        "kontekst": "Elekcja cechmistrzów 7 II 1689"
+      },
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Stanisław Skurzkiewicz przysięgły",
+        "rola": "Ławnik (wizja ran)",
+        "kontekst": "Obdukcja Tomasza Dudkowicza"
+      },
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Skurzkiewicz",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z Adamem Pilaszkiewiczem o 13 zł"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Skurzkiewicz (Kraśnik) — Ławnik przysięgły i cechmistrz tkaczy (1689). Występuje w księdze w latach 1689 (Ławnik, Pozwany, Cechmistrz tkaczy (Textorum), Ławnik (wizja ran)) na skanach #5, #6, #9, #13, #14, #15, #19."
+  },
+  {
+    "lp": 5,
+    "nazwisko": "Paszkowicz",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik przysięgły i cechmistrz kuśnierzy/sukienników (1689)",
+    "wariant_nazwiska": "Paszkovic?",
+    "skany_list": [
+      5,
+      13,
+      14
+    ],
+    "skany_roboczo": "#5, #13, #14",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": 1689,
+        "nazwa": "Thomas Paszkowicz [Paszkovic?] Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Karta tytułowa księgi"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Thomas Paszkowicz",
+        "rola": "Ławnik (nowo wybrany)",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      },
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "F. Thomas Paszkowicz Scabinus",
+        "rola": "Cechmistrz kuśnierzy (Pellionum)",
+        "kontekst": "Elekcja cechmistrzów 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Paszkowicz (Kraśnik) — Ławnik przysięgły i cechmistrz kuśnierzy/sukienników (1689). Występuje w księdze w latach 1689 (Ławnik, Ławnik (nowo wybrany), Cechmistrz kuśnierzy (Pellionum)) na skanach #5, #13, #14."
+  },
+  {
+    "lp": 6,
+    "nazwisko": "Grymuza",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik, następnie rajca, burmistrz i skarbnik miejski (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      7,
+      8,
+      13,
+      14
+    ],
+    "skany_roboczo": "#6, #7, #8, #13, #14",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 5,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Famatus Stanislaus Grymuza Scabinus",
+        "rola": "Ławnik",
+        "kontekst": "Sesja z 10 I 1689"
+      },
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Stanisław Grymuza",
+        "rola": "Kompromisarz",
+        "kontekst": "Dekret kompromisarski Paszkowska vs Lis"
+      },
+      {
+        "skan": 8,
+        "rok": 1689,
+        "nazwa": "Stanisław Grymuza",
+        "rola": "Kompromisarz",
+        "kontekst": "Dublet karty fol. 1v"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Famatus Stanislaus Grymuza Consul",
+        "rola": "Rajca wybrany",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      },
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "Famatus Stanislaus Grymuza",
+        "rola": "Burmistrz i skarbnik (klucze skarbu)",
+        "kontekst": "Elekcja 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Grymuza (Kraśnik) — Ławnik, następnie rajca, burmistrz i skarbnik miejski (1689). Występuje w księdze w latach 1689 (Ławnik, Kompromisarz, Rajca wybrany, Burmistrz i skarbnik (klucze skarbu)) na skanach #6, #7, #8, #13, #14."
+  },
+  {
+    "lp": 7,
+    "nazwisko": "Kosiński",
+    "imie": "Szymon",
+    "miejsce": "Kraśnik",
+    "funkcja": "Rajca rezydent kraśnicki (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      13
+    ],
+    "skany_roboczo": "#6, #13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Simon Kosiński Consul",
+        "rola": "Rajca rezydent",
+        "kontekst": "Sesja z 10 I 1689"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Famatus Simon Kosiński Consul Residens",
+        "rola": "Rajca rezydent",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Kosiński (Kraśnik) — Rajca rezydent kraśnicki (1689). Występuje w księdze w latach 1689 (Rajca rezydent) na skanach #6, #13."
+  },
+  {
+    "lp": 8,
+    "nazwisko": "Barankiewicz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Rajca rezydent kraśnicki i egzekutor testamentu Macieja Turzyńskiego (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      13,
+      25
+    ],
+    "skany_roboczo": "#6, #13, #25",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Ioannes Barankiewicz Consul",
+        "rola": "Rajca rezydent",
+        "kontekst": "Sesja z 10 I 1689"
+      },
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Ioannes Barankiewicz Consul Residens",
+        "rola": "Rajca rezydent",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      },
+      {
+        "skan": 25,
+        "rok": 1689,
+        "nazwa": "Famatus Ioannes Barankiewicz",
+        "rola": "Rajca / Egzekutor testamentu",
+        "kontekst": "Sprawa legatu Macieja Turzyńskiego"
+      }
+    ],
+    "notatka_biograficzna": "Jan Barankiewicz (Kraśnik) — Rajca rezydent kraśnicki i egzekutor testamentu Macieja Turzyńskiego (1689). Występuje w księdze w latach 1689 (Rajca rezydent, Rajca / Egzekutor testamentu) na skanach #6, #13, #25."
+  },
+  {
+    "lp": 9,
+    "nazwisko": "Paszkowska",
+    "imie": "[N.N.]",
+    "miejsce": "Kraśnik / Budzyń",
+    "funkcja": "Córka Kazimierza Paszkowskiego, w sporze sukcesyjnym z Janem Lisem i Sado o rolę w Budzyniu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      7,
+      8
+    ],
+    "skany_roboczo": "#6, #7, #8",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "P. Paszkowska",
+        "rola": "Powódka",
+        "kontekst": "Wpis wstępny"
+      },
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Sławetna Pani Paszkowska córka Kazimierza",
+        "rola": "Powódka",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      },
+      {
+        "skan": 8,
+        "rok": 1689,
+        "nazwa": "P. Paszkowska",
+        "rola": "Powódka",
+        "kontekst": "Dublet karty fol. 1v"
+      }
+    ],
+    "notatka_biograficzna": "[N.N.] Paszkowska (Kraśnik / Budzyń) — Córka Kazimierza Paszkowskiego, w sporze sukcesyjnym z Janem Lisem i Sado o rolę w Budzyniu (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #6, #7, #8."
+  },
+  {
+    "lp": 10,
+    "nazwisko": "Lis",
+    "imie": "Jan",
+    "miejsce": "Budzyń",
+    "funkcja": "Mieszkaniec Budzynia w sporze sukcesyjnym z Paszkowską o rolę po Świdnikach (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      7,
+      8
+    ],
+    "skany_roboczo": "#6, #7, #8",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Ioannes Lis",
+        "rola": "Pozwany",
+        "kontekst": "Wpis wstępny"
+      },
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "H. Ioannes Lis de Villa Budzyń",
+        "rola": "Pozwany / Strona ugody",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      },
+      {
+        "skan": 8,
+        "rok": 1689,
+        "nazwa": "Ioannes Lis",
+        "rola": "Pozwany / Strona ugody",
+        "kontekst": "Dublet karty fol. 1v"
+      }
+    ],
+    "notatka_biograficzna": "Jan Lis (Budzyń) — Mieszkaniec Budzynia w sporze sukcesyjnym z Paszkowską o rolę po Świdnikach (1689). Występuje w księdze w latach 1689 (Pozwany, Pozwany / Strona ugody) na skanach #6, #7, #8."
+  },
+  {
+    "lp": 11,
+    "nazwisko": "Świdnik",
+    "imie": "Sado",
+    "miejsce": "Budzyń",
+    "funkcja": "Współposiadacz roli w Budzyniu w sporze z Paszkowską (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      6,
+      7,
+      8
+    ],
+    "skany_roboczo": "#6, #7, #8",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": 1689,
+        "nazwa": "Sado",
+        "rola": "Pozwany",
+        "kontekst": "Wpis wstępny"
+      },
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Sado Świdnik",
+        "rola": "Pozwany / Strona ugody",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      },
+      {
+        "skan": 8,
+        "rok": 1689,
+        "nazwa": "Sado",
+        "rola": "Pozwany / Strona ugody",
+        "kontekst": "Dublet karty fol. 1v"
+      }
+    ],
+    "notatka_biograficzna": "Sado Świdnik (Budzyń) — Współposiadacz roli w Budzyniu w sporze z Paszkowską (1689). Występuje w księdze w latach 1689 (Pozwany, Pozwany / Strona ugody) na skanach #6, #7, #8."
+  },
+  {
+    "lp": 12,
+    "nazwisko": "Świdnik",
+    "imie": "Tomasz",
+    "miejsce": "Budzyń",
+    "funkcja": "Zmarły dawny właściciel ćwierci roli w Budzyniu (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7
+    ],
+    "skany_roboczo": "#7",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "niegdyś Tomasz Świdnik",
+        "rola": "Poprzedni właściciel (zm.)",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Świdnik (Budzyń) — Zmarły dawny właściciel ćwierci roli w Budzyniu (wzm. 1689). Występuje w księdze w latach 1689 (Poprzedni właściciel (zm.)) na skanach #7."
+  },
+  {
+    "lp": 13,
+    "nazwisko": "Świdnikowa",
+    "imie": "Serafina",
+    "miejsce": "Budzyń",
+    "funkcja": "Zmarła żona Tomasza Świdnika (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7
+    ],
+    "skany_roboczo": "#7",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "niegdyś Serafina Świdnikowa",
+        "rola": "Poprzednia właścicielka (zm.)",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Serafina Świdnikowa (Budzyń) — Zmarła żona Tomasza Świdnika (wzm. 1689). Występuje w księdze w latach 1689 (Poprzednia właścicielka (zm.)) na skanach #7."
+  },
+  {
+    "lp": 14,
+    "nazwisko": "Paszkowski",
+    "imie": "Kazimierz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Zmarły ojciec Pani Paszkowskiej (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7
+    ],
+    "skany_roboczo": "#7",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "niegdyś Sławetny Kazimierz Paszkowski",
+        "rola": "Ojciec powódki (zm.)",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Kazimierz Paszkowski (Kraśnik) — Zmarły ojciec Pani Paszkowskiej (wzm. 1689). Występuje w księdze w latach 1689 (Ojciec powódki (zm.)) na skanach #7."
+  },
+  {
+    "lp": 15,
+    "nazwisko": "Kępa",
+    "imie": "Stanisław",
+    "miejsce": "Budzyń",
+    "funkcja": "Zmarły brat Tomasza Świdnika, mąż Zofii (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7
+    ],
+    "skany_roboczo": "#7",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Stanisław Kępa",
+        "rola": "Krewny (zm.)",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Kępa (Budzyń) — Zmarły brat Tomasza Świdnika, mąż Zofii (wzm. 1689). Występuje w księdze w latach 1689 (Krewny (zm.)) na skanach #7."
+  },
+  {
+    "lp": 16,
+    "nazwisko": "Kępina",
+    "imie": "Zofia",
+    "miejsce": "Budzyń",
+    "funkcja": "Zmarła żona Stanisława Kępy (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7
+    ],
+    "skany_roboczo": "#7",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Zofia Kępowa",
+        "rola": "Krewna (zm.)",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Zofia Kępina (Budzyń) — Zmarła żona Stanisława Kępy (wzm. 1689). Występuje w księdze w latach 1689 (Krewna (zm.)) na skanach #7."
+  },
+  {
+    "lp": 17,
+    "nazwisko": "Opalski",
+    "imie": "Franciszek Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pisarz przysięgły miejski kraśnicki i pełnomocnik Zofii Charzewskiej (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      7,
+      8,
+      22
+    ],
+    "skany_roboczo": "#7, #8, #22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": 1689,
+        "nazwa": "Franciszek Marcin Opalski Pisarz Kraśnicki",
+        "rola": "Pisarz / Świadek ugody",
+        "kontekst": "Dekret kompromisarski 21 I 1689"
+      },
+      {
+        "skan": 8,
+        "rok": 1689,
+        "nazwa": "Franciszek Marcin Opalski Pisarz",
+        "rola": "Pisarz",
+        "kontekst": "Dublet karty fol. 1v"
+      },
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "F. Franciscus Opalski Notarius Iuratus",
+        "rola": "Pisarz / Pełnomocnik",
+        "kontekst": "Sprawa Zofii Charzewskiej z Janem Świniarzem"
+      }
+    ],
+    "notatka_biograficzna": "Franciszek Marcin Opalski (Kraśnik) — Pisarz przysięgły miejski kraśnicki i pełnomocnik Zofii Charzewskiej (1689). Występuje w księdze w latach 1689 (Pisarz / Świadek ugody, Pisarz, Pisarz / Pełnomocnik) na skanach #7, #8, #22."
+  },
+  {
+    "lp": 18,
+    "nazwisko": "Lejbowicz",
+    "imie": "Majer",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzyciel żydowski w sporze ze Stanisławem Skurzkiewiczem o 16 zł długu z karty (1689)",
+    "wariant_nazwiska": "Wydor Lejbowicz?",
+    "skany_list": [
+      9
+    ],
+    "skany_roboczo": "#9",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": 1689,
+        "nazwa": "Infidus Wydor Lejbowicz [Majer Lejbowicz?]",
+        "rola": "Powód",
+        "kontekst": "Dekret z 12 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Majer Lejbowicz (Kraśnik) — Wierzyciel żydowski w sporze ze Stanisławem Skurzkiewiczem o 16 zł długu z karty (1689). Występuje w księdze w latach 1689 (Powód) na skanach #9."
+  },
+  {
+    "lp": 19,
+    "nazwisko": "Lis",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik / Budzyń",
+    "funkcja": "Mieszkaniec w sprawach o spadek po Kieliance i zabrane dwie świnie (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      9,
+      11
+    ],
+    "skany_roboczo": "#9, #11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": 1689,
+        "nazwa": "H. Iacobus Lis",
+        "rola": "Powód",
+        "kontekst": "Sprawy z Ewą Moszczyńską i Wojciechem Łapczyńskim"
+      },
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "Iacobus Lis",
+        "rola": "Strona sporu",
+        "kontekst": "Sprawa z Łabęckimi"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Lis (Kraśnik / Budzyń) — Mieszkaniec w sprawach o spadek po Kieliance i zabrane dwie świnie (1689). Występuje w księdze w latach 1689 (Powód, Strona sporu) na skanach #9, #11."
+  },
+  {
+    "lp": 20,
+    "nazwisko": "Moszczyńska",
+    "imie": "Ewa",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwana przez Jakuba Lisa w sprawie po śp. Kieliance (1689)",
+    "wariant_nazwiska": "Moszczykówna?",
+    "skany_list": [
+      9
+    ],
+    "skany_roboczo": "#9",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": 1689,
+        "nazwa": "H. Eua Moszczykówna [Moszczyńska?]",
+        "rola": "Pozwana",
+        "kontekst": "Dylacja z 12 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Ewa Moszczyńska (Kraśnik) — Pozwana przez Jakuba Lisa w sprawie po śp. Kieliance (1689). Występuje w księdze w latach 1689 (Pozwana) na skanach #9."
+  },
+  {
+    "lp": 21,
+    "nazwisko": "Łapczyński",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Jakuba Lisa o zabranie dwóch świń ze szkody w pszenicy (1689)",
+    "wariant_nazwiska": "Łęcki?",
+    "skany_list": [
+      9
+    ],
+    "skany_roboczo": "#9",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": 1689,
+        "nazwa": "H. Albertus Łapczyński [Łęcki?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 14 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Łapczyński (Kraśnik) — Pozwany przez Jakuba Lisa o zabranie dwóch świń ze szkody w pszenicy (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #9."
+  },
+  {
+    "lp": 22,
+    "nazwisko": "Malaczewski",
+    "imie": "Walenty",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ksiądz dochodzący zaległych czynszów rocznych od mieszczan kraśnickich (1689)",
+    "wariant_nazwiska": "Malarz?",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "Ad. Rnd. Malaczewski [Malarz?] Dnus Praesbiter",
+        "rola": "Powód (duchowny)",
+        "kontekst": "Pozwy czynszowe"
+      }
+    ],
+    "notatka_biograficzna": "Walenty Malaczewski (Kraśnik) — Ksiądz dochodzący zaległych czynszów rocznych od mieszczan kraśnickich (1689). Występuje w księdze w latach 1689 (Powód (duchowny)) na skanach #10."
+  },
+  {
+    "lp": 23,
+    "nazwisko": "Łakowski",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec pozwany o zaległy czynsz roczny przez ks. Malaczewskiego (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Stanislaus Łakowski",
+        "rola": "Pozwany",
+        "kontekst": "Kontumacja czynszowa"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Łakowski (Kraśnik) — Mieszkaniec pozwany o zaległy czynsz roczny przez ks. Malaczewskiego (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #10."
+  },
+  {
+    "lp": 24,
+    "nazwisko": "Bęzik",
+    "imie": "Adam",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec pozwany o zaległy czynsz roczny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "Adamus Bęzik",
+        "rola": "Pozwany",
+        "kontekst": "Kontumacja czynszowa"
+      }
+    ],
+    "notatka_biograficzna": "Adam Bęzik (Kraśnik) — Mieszkaniec pozwany o zaległy czynsz roczny (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #10."
+  },
+  {
+    "lp": 25,
+    "nazwisko": "Wardęga",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec pozwany o zaległy czynsz roczny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "Albertus Wardęga",
+        "rola": "Pozwany",
+        "kontekst": "Kontumacja czynszowa"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Wardęga (Kraśnik) — Mieszkaniec pozwany o zaległy czynsz roczny (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #10."
+  },
+  {
+    "lp": 26,
+    "nazwisko": "Tokarzowa",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkanka pozwana o czynsz roczny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "Anna Tokarzowa",
+        "rola": "Pozwana",
+        "kontekst": "Kontumacja czynszowa"
+      }
+    ],
+    "notatka_biograficzna": "Anna Tokarzowa (Kraśnik) — Mieszkanka pozwana o czynsz roczny (1689). Występuje w księdze w latach 1689 (Pozwana) na skanach #10."
+  },
+  {
+    "lp": 27,
+    "nazwisko": "Zarzecka",
+    "imie": "Agnieszka",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkanka pozwana o czynsz roczny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "Agnes Zarzecka",
+        "rola": "Pozwana",
+        "kontekst": "Kontumacja czynszowa"
+      }
+    ],
+    "notatka_biograficzna": "Agnieszka Zarzecka (Kraśnik) — Mieszkanka pozwana o czynsz roczny (1689). Występuje w księdze w latach 1689 (Pozwana) na skanach #10."
+  },
+  {
+    "lp": 28,
+    "nazwisko": "Siennicki",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec pozwany o czynsz roczny oraz o 13 zł długu przez Marynę Jankową (1689)",
+    "wariant_nazwiska": "Siewnicki?",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "Marcinus Siennicki [Siewnicki?]",
+        "rola": "Pozwany",
+        "kontekst": "Pozwy czynszowe i dług 13 zł"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Siennicki (Kraśnik) — Mieszkaniec pozwany o czynsz roczny oraz o 13 zł długu przez Marynę Jankową (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #10."
+  },
+  {
+    "lp": 29,
+    "nazwisko": "Tokarczyk",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Zięć śp. Jakuba Smosnowskiego, w sporach z Paluchową, Bednarkiem i Janem Nowaczkiem (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10,
+      23,
+      24
+    ],
+    "skany_roboczo": "#10, #23, #24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Albertus Tokarczyk",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Paluchową z 20 I 1689"
+      },
+      {
+        "skan": 23,
+        "rok": 1689,
+        "nazwa": "H. Albertus Tokarczyk",
+        "rola": "Pozwany",
+        "kontekst": "Dekret z Bednarkiem o czynsz dworski"
+      },
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "F. Albertus Tokarczyk",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Janem Nowaczkiem 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Tokarczyk (Kraśnik) — Zięć śp. Jakuba Smosnowskiego, w sporach z Paluchową, Bednarkiem i Janem Nowaczkiem (1689). Występuje w księdze w latach 1689 (Powód, Pozwany) na skanach #10, #23, #24."
+  },
+  {
+    "lp": 30,
+    "nazwisko": "Smosnowski",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Zmarły teść Wojciecha Tokarczyka (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "nieboszczyk sławetny Jakub Smosnowski",
+        "rola": "Teść powoda (zm.)",
+        "kontekst": "Sprawa z Paluchową"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Smosnowski (Kraśnik) — Zmarły teść Wojciecha Tokarczyka (wzm. 1689). Występuje w księdze w latach 1689 (Teść powoda (zm.)) na skanach #10."
+  },
+  {
+    "lp": 31,
+    "nazwisko": "Paluchowa",
+    "imie": "[N.N.]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkanka pozwana przez Wojciecha Tokarczyka o dwie ćwierci żyta (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Paluchowa",
+        "rola": "Pozwana",
+        "kontekst": "Sprawa z 20 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "[N.N.] Paluchowa (Kraśnik) — Mieszkanka pozwana przez Wojciecha Tokarczyka o dwie ćwierci żyta (1689). Występuje w księdze w latach 1689 (Pozwana) na skanach #10."
+  },
+  {
+    "lp": 32,
+    "nazwisko": "Łożeński",
+    "imie": "Paweł",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pełnomocnik Maryny Jankowej alias Kraśnickiej przeciw Marcinowi Siennickiemu (1689)",
+    "wariant_nazwiska": "Łosieński?",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Paulus Łosieński [Łożeński?]",
+        "rola": "Pełnomocnik",
+        "kontekst": "Sprawa o 13 zł"
+      }
+    ],
+    "notatka_biograficzna": "Paweł Łożeński (Kraśnik) — Pełnomocnik Maryny Jankowej alias Kraśnickiej przeciw Marcinowi Siennickiemu (1689). Występuje w księdze w latach 1689 (Pełnomocnik) na skanach #10."
+  },
+  {
+    "lp": 33,
+    "nazwisko": "Jankowa",
+    "imie": "Maryna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzycielka dochodząca 13 zł od Marcina Siennickiego (1689)",
+    "wariant_nazwiska": "Kraśnicka",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Maryna Jankowa als Kraśnicka",
+        "rola": "Powódka",
+        "kontekst": "Sprawa o 13 zł"
+      }
+    ],
+    "notatka_biograficzna": "Maryna Jankowa (Kraśnik) — Wierzycielka dochodząca 13 zł od Marcina Siennickiego (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #10."
+  },
+  {
+    "lp": 34,
+    "nazwisko": "Pieniążek",
+    "imie": "Andrzej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec w sprawie z instancji Więczeszyna (1689)",
+    "wariant_nazwiska": "Pieniżek?",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Andreas Pieniżek [Pieniążek?]",
+        "rola": "Pozwany",
+        "kontekst": "Wpis z 20 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Andrzej Pieniążek (Kraśnik) — Mieszkaniec w sprawie z instancji Więczeszyna (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #10."
+  },
+  {
+    "lp": 35,
+    "nazwisko": "Więczeszyn",
+    "imie": "[N.N.]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wnioskodawca w sprawie przeciw Andrzejowi Pieniążkowi (1689)",
+    "wariant_nazwiska": "Wierzeszyn?",
+    "skany_list": [
+      10
+    ],
+    "skany_roboczo": "#10",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": 1689,
+        "nazwa": "H. Więczeszyn [Wierzeszyn?]",
+        "rola": "Powód",
+        "kontekst": "Wpis z 20 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "[N.N.] Więczeszyn (Kraśnik) — Wnioskodawca w sprawie przeciw Andrzejowi Pieniążkowi (1689). Występuje w księdze w latach 1689 (Powód) na skanach #10."
+  },
+  {
+    "lp": 36,
+    "nazwisko": "Łuszczyńska",
+    "imie": "Ewa",
+    "miejsce": "Kraśnik",
+    "funkcja": "Współpowódka z Jakubem Lisem przeciw Łabęckim (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Eua Łuszczyńska",
+        "rola": "Powódka",
+        "kontekst": "Sprawa z Łabęckimi"
+      }
+    ],
+    "notatka_biograficzna": "Ewa Łuszczyńska (Kraśnik) — Współpowódka z Jakubem Lisem przeciw Łabęckim (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #11."
+  },
+  {
+    "lp": 37,
+    "nazwisko": "Łabęcki",
+    "imie": "[N.N.]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Ewę Łuszczyńską i Jakuba Lisa (1689)",
+    "wariant_nazwiska": "Łabędka?",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "Łabęcki [Łabędka?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 1689 r."
+      }
+    ],
+    "notatka_biograficzna": "[N.N.] Łabęcki (Kraśnik) — Pozwany przez Ewę Łuszczyńską i Jakuba Lisa (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #11."
+  },
+  {
+    "lp": 38,
+    "nazwisko": "Wolak",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec pozwany z instancji Maryny Dziewiątczyny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Gregorius Wolak",
+        "rola": "Pozwany",
+        "kontekst": "Kontumacja 1689"
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Wolak (Kraśnik) — Mieszkaniec pozwany z instancji Maryny Dziewiątczyny (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #11."
+  },
+  {
+    "lp": 39,
+    "nazwisko": "Dziewiątczyna",
+    "imie": "Maryna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powódka przeciw Grzegorzowi Wolakowi (1689)",
+    "wariant_nazwiska": "Dziewiątkówna?",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Maryna Dziewiątczyna [Dziewiątkówna?]",
+        "rola": "Powódka",
+        "kontekst": "Kontumacja Grzegorza Wolaka"
+      }
+    ],
+    "notatka_biograficzna": "Maryna Dziewiątczyna (Kraśnik) — Powódka przeciw Grzegorzowi Wolakowi (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #11."
+  },
+  {
+    "lp": 40,
+    "nazwisko": "Piekarska",
+    "imie": "Jadwiga",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkanka występująca przeciw Wojciechowi Cudakowi o pobicie (1689)",
+    "wariant_nazwiska": "Pietrzak?",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Jadwiga Piekarska [Pietrzak?]",
+        "rola": "Powódka",
+        "kontekst": "Sprawa o pobicie"
+      }
+    ],
+    "notatka_biograficzna": "Jadwiga Piekarska (Kraśnik) — Mieszkanka występująca przeciw Wojciechowi Cudakowi o pobicie (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #11."
+  },
+  {
+    "lp": 41,
+    "nazwisko": "Cudak",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany o pobicie w domu (1689)",
+    "wariant_nazwiska": "Dudek?",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Albertus Cudak [Dudek?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa o pobicie"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Cudak (Kraśnik) — Pozwany o pobicie w domu (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #11."
+  },
+  {
+    "lp": 42,
+    "nazwisko": "Rączkowa",
+    "imie": "Ewa Katarzyna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Jana Rączki, pobita kijem dębowym przez Bartłomieja Dudka (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "Ewa Katarzyna uczciwego Jana Rączki żona",
+        "rola": "Poszkodowana",
+        "kontekst": "Protestacja z 29 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Ewa Katarzyna Rączkowa (Kraśnik) — Żona Jana Rączki, pobita kijem dębowym przez Bartłomieja Dudka (1689). Występuje w księdze w latach 1689 (Poszkodowana) na skanach #11."
+  },
+  {
+    "lp": 43,
+    "nazwisko": "Rączka",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mąż Ewy Katarzyny obecny przy jej protestacji (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "uczciwy Jan Rączka",
+        "rola": "Mąż poszkodowanej",
+        "kontekst": "Protestacja z 29 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Rączka (Kraśnik) — Mąż Ewy Katarzyny obecny przy jej protestacji (1689). Występuje w księdze w latach 1689 (Mąż poszkodowanej) na skanach #11."
+  },
+  {
+    "lp": 44,
+    "nazwisko": "Dudek",
+    "imie": "Bartłomiej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Obwiniony o pobicie Ewy Katarzyny Rączkowej kijem dębowym (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11
+    ],
+    "skany_roboczo": "#11",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "Bartłomiej Dudek",
+        "rola": "Obwiniony",
+        "kontekst": "Protestacja z 29 I 1689"
+      }
+    ],
+    "notatka_biograficzna": "Bartłomiej Dudek (Kraśnik) — Obwiniony o pobicie Ewy Katarzyny Rączkowej kijem dębowym (1689). Występuje w księdze w latach 1689 (Obwiniony) na skanach #11."
+  },
+  {
+    "lp": 45,
+    "nazwisko": "Bieliński",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec skarżący Bartłomieja Rodzonka o pobicie żony w polu (1689)",
+    "wariant_nazwiska": "Reliński?",
+    "skany_list": [
+      11,
+      12
+    ],
+    "skany_roboczo": "#11, #12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Laurentius Bieliński [Reliński?]",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 4 II 1689"
+      },
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "Wawrzyniec Bieliński",
+        "rola": "Powód",
+        "kontekst": "Dokończenie sprawy 4 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Bieliński (Kraśnik) — Mieszkaniec skarżący Bartłomieja Rodzonka o pobicie żony w polu (1689). Występuje w księdze w latach 1689 (Powód) na skanach #11, #12."
+  },
+  {
+    "lp": 46,
+    "nazwisko": "Rodzonek",
+    "imie": "Bartłomiej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Wawrzyńca Bielińskiego o pobicie żony w polu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      11,
+      12
+    ],
+    "skany_roboczo": "#11, #12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": 1689,
+        "nazwa": "H. Bartholomaeus Rodzonek",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 4 II 1689"
+      },
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "Bartłomiej Rodzonek",
+        "rola": "Pozwany",
+        "kontekst": "Dokończenie sprawy 4 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Bartłomiej Rodzonek (Kraśnik) — Pozwany przez Wawrzyńca Bielińskiego o pobicie żony w polu (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #11, #12."
+  },
+  {
+    "lp": 47,
+    "nazwisko": "Soból",
+    "imie": "Józef",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszkaniec w sporze z Tomaszem Feleyczykiem o szkodę w bydle i siekierę (1689)",
+    "wariant_nazwiska": "Kobylski?",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "H. Iosephus Soból [Kobylski?]",
+        "rola": "Powód",
+        "kontekst": "Sprawa i dekret z 4–5 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Józef Soból (Kraśnik) — Mieszkaniec w sporze z Tomaszem Feleyczykiem o szkodę w bydle i siekierę (1689). Występuje w księdze w latach 1689 (Powód) na skanach #12."
+  },
+  {
+    "lp": 48,
+    "nazwisko": "Sobólowa",
+    "imie": "Agnieszka",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Jana Sobóla stająca do przysięgi w sprawie przeciw Tomasza Feleyczykowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "Agnieszka Sobólowa",
+        "rola": "Przysięgająca",
+        "kontekst": "Dekret z 5 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Agnieszka Sobólowa (Kraśnik) — Żona Jana Sobóla stająca do przysięgi w sprawie przeciw Tomasza Feleyczykowi (1689). Występuje w księdze w latach 1689 (Przysięgająca) na skanach #12."
+  },
+  {
+    "lp": 49,
+    "nazwisko": "Soból",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mąż Agnieszki Sobólowej obecny przy dekrecie z Tomaszem Feleyczykiem (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "Jan Soból",
+        "rola": "Strona sporu",
+        "kontekst": "Dekret z 5 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Soból (Kraśnik) — Mąż Agnieszki Sobólowej obecny przy dekrecie z Tomaszem Feleyczykiem (1689). Występuje w księdze w latach 1689 (Strona sporu) na skanach #12."
+  },
+  {
+    "lp": 50,
+    "nazwisko": "Feleyczyk",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Sobólów o siekierę i szkodę w bydle (1689)",
+    "wariant_nazwiska": "Felenko?",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "H. Thomas Feleyczyk [Felenko?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa i dekret z 4–5 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Feleyczyk (Kraśnik) — Pozwany przez Sobólów o siekierę i szkodę w bydle (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #12."
+  },
+  {
+    "lp": 51,
+    "nazwisko": "Feley",
+    "imie": "Łukasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzyciel 9 zł od Sobóla (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      12
+    ],
+    "skany_roboczo": "#12",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": 1689,
+        "nazwa": "Łukasz Feley",
+        "rola": "Wierzyciel",
+        "kontekst": "Dekret z 5 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Łukasz Feley (Kraśnik) — Wierzyciel 9 zł od Sobóla (1689). Występuje w księdze w latach 1689 (Wierzyciel) na skanach #12."
+  },
+  {
+    "lp": 52,
+    "nazwisko": "Pilaszkiewicz",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Starszy burmistrz kraśnicki, w którego domu odbyła się uroczysta elekcja 1689 r.",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Famatus Mathias Pilaszkiewicz Consul Antiquus",
+        "rola": "Starszy burmistrz",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Pilaszkiewicz (Kraśnik) — Starszy burmistrz kraśnicki, w którego domu odbyła się uroczysta elekcja 1689 r.. Występuje w księdze w latach 1689 (Starszy burmistrz) na skanach #13."
+  },
+  {
+    "lp": 53,
+    "nazwisko": "Zamoyski",
+    "imie": "Marcin",
+    "miejsce": "Zamość / Kraśnik",
+    "funkcja": "Ordynat zamoyski i kasztelan lwowski, z ramienia którego komisarze przeprowadzili elekcję (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Illmus et Magnficus Dnus Martinus de Zamoście Zamoyski Castellanus Leopoliensis",
+        "rola": "Ordynat / Zwierzchnik miasta",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Zamoyski (Zamość / Kraśnik) — Ordynat zamoyski i kasztelan lwowski, z ramienia którego komisarze przeprowadzili elekcję (1689). Występuje w księdze w latach 1689 (Ordynat / Zwierzchnik miasta) na skanach #13."
+  },
+  {
+    "lp": 54,
+    "nazwisko": "Łętowski",
+    "imie": "Jakub Michał",
+    "miejsce": "Kraśnik (komisarz)",
+    "funkcja": "Komisarz ordynata Marcina Zamoyskiego przewodniczący elekcji magistratu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Gnosus Dnus Iacobus Michael Łętowski",
+        "rola": "Komisarz ordynata",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Michał Łętowski (Kraśnik (komisarz)) — Komisarz ordynata Marcina Zamoyskiego przewodniczący elekcji magistratu (1689). Występuje w księdze w latach 1689 (Komisarz ordynata) na skanach #13."
+  },
+  {
+    "lp": 55,
+    "nazwisko": "Zaborowski",
+    "imie": "Franciszek",
+    "miejsce": "Kraśnik (komisarz)",
+    "funkcja": "Komisarz ordynata Marcina Zamoyskiego przewodniczący elekcji magistratu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Gnosus Dnus Franciscus Zaborowski",
+        "rola": "Komisarz ordynata",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Franciszek Zaborowski (Kraśnik (komisarz)) — Komisarz ordynata Marcina Zamoyskiego przewodniczący elekcji magistratu (1689). Występuje w księdze w latach 1689 (Komisarz ordynata) na skanach #13."
+  },
+  {
+    "lp": 56,
+    "nazwisko": "Gucki",
+    "imie": "Grzegorz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Rajca rezydent wybrany podczas elekcji 1689 r.",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Famatus Gregorius Gucki Consul Residens",
+        "rola": "Rajca rezydent",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Grzegorz Gucki (Kraśnik) — Rajca rezydent wybrany podczas elekcji 1689 r.. Występuje w księdze w latach 1689 (Rajca rezydent) na skanach #13."
+  },
+  {
+    "lp": 57,
+    "nazwisko": "Węgrzynowicz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Przysięgły poborca/egzekutor miejski zatwierdzony na elekcji 1689 r.",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "F. Ioannes Węgrzynowicz",
+        "rola": "Egzekutor / Urzędnik",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Węgrzynowicz (Kraśnik) — Przysięgły poborca/egzekutor miejski zatwierdzony na elekcji 1689 r.. Występuje w księdze w latach 1689 (Egzekutor / Urzędnik) na skanach #13."
+  },
+  {
+    "lp": 58,
+    "nazwisko": "Dębicki",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Przysięgły poborca/egzekutor miejski zatwierdzony na elekcji 1689 r.",
+    "wariant_nazwiska": "Żebikowicz?",
+    "skany_list": [
+      13
+    ],
+    "skany_roboczo": "#13",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": 1689,
+        "nazwa": "Thomas Dębicki [Żebikowicz?]",
+        "rola": "Egzekutor / Urzędnik",
+        "kontekst": "Elekcja magistratu 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Dębicki (Kraśnik) — Przysięgły poborca/egzekutor miejski zatwierdzony na elekcji 1689 r.. Występuje w księdze w latach 1689 (Egzekutor / Urzędnik) na skanach #13."
+  },
+  {
+    "lp": 59,
+    "nazwisko": "Różański",
+    "imie": "Szymon",
+    "miejsce": "Kraśnik",
+    "funkcja": "Asesor sądów publicznych zatwierdzony na elekcji 1689 r.",
+    "wariant_nazwiska": "Kosiński?",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "S. Simon Różański [Kosiński?]",
+        "rola": "Asesor",
+        "kontekst": "Elekcja 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Różański (Kraśnik) — Asesor sądów publicznych zatwierdzony na elekcji 1689 r.. Występuje w księdze w latach 1689 (Asesor) na skanach #14."
+  },
+  {
+    "lp": 60,
+    "nazwisko": "Skubiewicz",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Cechmistrz krawców (Sartorum) wybrany na elekcji 1689 r.",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      14
+    ],
+    "skany_roboczo": "#14",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 14,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Skubiewicz",
+        "rola": "Cechmistrz krawców (Sartorum)",
+        "kontekst": "Elekcja cechmistrzów 7 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Skubiewicz (Kraśnik) — Cechmistrz krawców (Sartorum) wybrany na elekcji 1689 r.. Występuje w księdze w latach 1689 (Cechmistrz krawców (Sartorum)) na skanach #14."
+  },
+  {
+    "lp": 61,
+    "nazwisko": "Krawczyk",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Sławetny mieszczanin skarżący o napaść na żonę Annę w kościele (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Sławetny Wojciech Krawczyk",
+        "rola": "Powód",
+        "kontekst": "Protestacja z 22 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Krawczyk (Kraśnik) — Sławetny mieszczanin skarżący o napaść na żonę Annę w kościele (1689). Występuje w księdze w latach 1689 (Powód) na skanach #15."
+  },
+  {
+    "lp": 62,
+    "nazwisko": "Krawczykowa",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Wojciecha Krawczyka napadnięta w kościele (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Anna małżonka Wojciecha Krawczyka",
+        "rola": "Poszkodowana",
+        "kontekst": "Protestacja z 22 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Anna Krawczykowa (Kraśnik) — Żona Wojciecha Krawczyka napadnięta w kościele (1689). Występuje w księdze w latach 1689 (Poszkodowana) na skanach #15."
+  },
+  {
+    "lp": 63,
+    "nazwisko": "Kłopota",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Obwiniony o napaść w kościele oraz prowadzący inkwizycję przeciw Tomaszowi Dudkowi (1689)",
+    "wariant_nazwiska": "Kłopot?",
+    "skany_list": [
+      15,
+      16
+    ],
+    "skany_roboczo": "#15, #16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Stanisław Kłopota [Kłopot?]",
+        "rola": "Obwiniony",
+        "kontekst": "Protestacja z 22 II 1689"
+      },
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "Kłopota",
+        "rola": "Wnioskodawca inkwizycji",
+        "kontekst": "Inkwizycja 25 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Kłopota (Kraśnik) — Obwiniony o napaść w kościele oraz prowadzący inkwizycję przeciw Tomaszowi Dudkowi (1689). Występuje w księdze w latach 1689 (Obwiniony, Wnioskodawca inkwizycji) na skanach #15, #16."
+  },
+  {
+    "lp": 64,
+    "nazwisko": "Adamiakowa",
+    "imie": "Regina",
+    "miejsce": "Kraśnik",
+    "funkcja": "Obwiniona wraz ze Stanisławem Kłopotą o napaść w kościele (1689)",
+    "wariant_nazwiska": "Adamowska?",
+    "skany_list": [
+      15
+    ],
+    "skany_roboczo": "#15",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Regina sławetnego Adamowskiego [Adamiakowej?] żona",
+        "rola": "Obwiniona",
+        "kontekst": "Protestacja z 22 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Regina Adamiakowa (Kraśnik) — Obwiniona wraz ze Stanisławem Kłopotą o napaść w kościele (1689). Występuje w księdze w latach 1689 (Obwiniona) na skanach #15."
+  },
+  {
+    "lp": 65,
+    "nazwisko": "Dudkowicz",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Szewc kraśnicki pobity w łaźni przez Annę Łakowską (1689)",
+    "wariant_nazwiska": "Dudek?",
+    "skany_list": [
+      15,
+      16
+    ],
+    "skany_roboczo": "#15, #16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "uczciwy Tomasz Dudkowicz Szewc",
+        "rola": "Poszkodowany (szewc)",
+        "kontekst": "Obdukcja z 25 II 1689"
+      },
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "H. Thomas Dudek [Dudkowicz?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z Kłopotą i Krawczykiem"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Dudkowicz (Kraśnik) — Szewc kraśnicki pobity w łaźni przez Annę Łakowską (1689). Występuje w księdze w latach 1689 (Poszkodowany (szewc), Pozwany) na skanach #15, #16."
+  },
+  {
+    "lp": 66,
+    "nazwisko": "Łakowska",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Obwiniona o pobicie Tomasza Dudkowicza w łaźni oraz świadek w sprawie Kukliny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      15,
+      18
+    ],
+    "skany_roboczo": "#15, #18",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 15,
+        "rok": 1689,
+        "nazwa": "Anna Łakowska",
+        "rola": "Obwiniona",
+        "kontekst": "Obdukcja z 25 II 1689"
+      },
+      {
+        "skan": 18,
+        "rok": 1689,
+        "nazwa": "H. Anna Łakowska",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Jakubowej Kukliny"
+      }
+    ],
+    "notatka_biograficzna": "Anna Łakowska (Kraśnik) — Obwiniona o pobicie Tomasza Dudkowicza w łaźni oraz świadek w sprawie Kukliny (1689). Występuje w księdze w latach 1689 (Obwiniona, Świadek) na skanach #15, #18."
+  },
+  {
+    "lp": 67,
+    "nazwisko": "Piekła",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek zeznający na rzecz Kłopoty przeciw Tomaszowi Dudkowi (1689)",
+    "wariant_nazwiska": "Pukła?",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "H. Marcinus Piekła [Pukła?]",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kłopoty 25 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Piekła (Kraśnik) — Świadek zeznający na rzecz Kłopoty przeciw Tomaszowi Dudkowi (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #16."
+  },
+  {
+    "lp": 68,
+    "nazwisko": "Kucharski",
+    "imie": "Jędrzej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Drugi świadek na rzecz Kłopoty przeciw Tomaszowi Dudkowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "H. Andreas Kucharski",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kłopoty 25 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jędrzej Kucharski (Kraśnik) — Drugi świadek na rzecz Kłopoty przeciw Tomaszowi Dudkowi (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #16."
+  },
+  {
+    "lp": 69,
+    "nazwisko": "Krawczyk",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Janowi Charchale i Piotrowi Stanisławczykowi o pobicie i 3 zł 15 gr (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "F. Stanislaus Krawczyk",
+        "rola": "Powód",
+        "kontekst": "Sprawy z 25 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Krawczyk (Kraśnik) — Powód przeciw Janowi Charchale i Piotrowi Stanisławczykowi o pobicie i 3 zł 15 gr (1689). Występuje w księdze w latach 1689 (Powód) na skanach #16."
+  },
+  {
+    "lp": 70,
+    "nazwisko": "Charchała",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Stanisława Krawczyka o pobicie (1689)",
+    "wariant_nazwiska": "Charchut?",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "H. Ioannes Charchała [Charchut?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 25 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Charchała (Kraśnik) — Pozwany przez Stanisława Krawczyka o pobicie (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #16."
+  },
+  {
+    "lp": 71,
+    "nazwisko": "Stanisławczyk",
+    "imie": "Piotr",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Stanisława Krawczyka o 3 zł 15 gr długu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16
+    ],
+    "skany_roboczo": "#16",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "H. Petrus Stanisławczyk",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 25 II 1689"
+      }
+    ],
+    "notatka_biograficzna": "Piotr Stanisławczyk (Kraśnik) — Pozwany przez Stanisława Krawczyka o 3 zł 15 gr długu (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #16."
+  },
+  {
+    "lp": 72,
+    "nazwisko": "Janaszkiewicz",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszczanin w procesach ze Stanisławem Soleckim i Jakubową Kukliną o bójkę na ulicy (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "skany_roboczo": "#16, #17, #18, #19, #20",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 5,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": 1689,
+        "nazwa": "F. Albertus Janaszkiewicz",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa ze Stanisławem Soleckim"
+      },
+      {
+        "skan": 17,
+        "rok": 1689,
+        "nazwa": "F. Albertus Janaszkiewicz",
+        "rola": "Powód / Pozwany",
+        "kontekst": "Sprawa z Dudkiem i inkwizycja Kukliny"
+      },
+      {
+        "skan": 18,
+        "rok": 1689,
+        "nazwa": "Janaszkiewicz",
+        "rola": "Strona sporu",
+        "kontekst": "Inkwizycja Kukliny"
+      },
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "F. Albertus Janaszkiewicz",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Kukliną i Sobólem 7 III 1689"
+      },
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "F. Janaszkiewicz",
+        "rola": "Strona dekretu",
+        "kontekst": "Dekret z Kukliną 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Janaszkiewicz (Kraśnik) — Mieszczanin w procesach ze Stanisławem Soleckim i Jakubową Kukliną o bójkę na ulicy (1689). Występuje w księdze w latach 1689 (Pozwany, Powód / Pozwany, Strona sporu, Powód, Strona dekretu) na skanach #16, #17, #18, #19, #20."
+  },
+  {
+    "lp": 73,
+    "nazwisko": "Kuklina",
+    "imie": "Jakubowa",
+    "miejsce": "Kraśnik",
+    "funkcja": "Mieszczanka w głośnym sporze i bójce ulicznej z Wojciechem Janaszkiewiczem (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "skany_roboczo": "#17, #18, #19, #20",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": 1689,
+        "nazwa": "H. Kuklina",
+        "rola": "Wnioskodawczyni inkwizycji",
+        "kontekst": "Inkwizycja z 2 III 1689"
+      },
+      {
+        "skan": 18,
+        "rok": 1689,
+        "nazwa": "H. Kuklina",
+        "rola": "Wnioskodawczyni",
+        "kontekst": "Dalszy ciąg inkwizycji"
+      },
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "H. Kuklina",
+        "rola": "Pozwana",
+        "kontekst": "Sprawa z 7 III 1689"
+      },
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "H. Kuklina",
+        "rola": "Strona dekretu",
+        "kontekst": "Dekret z 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jakubowa Kuklina (Kraśnik) — Mieszczanka w głośnym sporze i bójce ulicznej z Wojciechem Janaszkiewiczem (1689). Występuje w księdze w latach 1689 (Wnioskodawczyni inkwizycji, Wnioskodawczyni, Pozwana, Strona dekretu) na skanach #17, #18, #19, #20."
+  },
+  {
+    "lp": 74,
+    "nazwisko": "Łakowski",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pierwszy świadek w sprawie Jakubowej Kukliny przeciw Janaszkiewiczowi (1689)",
+    "wariant_nazwiska": "Lisiecki?",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": 1689,
+        "nazwa": "H. Albertus Łakowski [Lisiecki?]",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kukliny 2 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Łakowski (Kraśnik) — Pierwszy świadek w sprawie Jakubowej Kukliny przeciw Janaszkiewiczowi (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #17."
+  },
+  {
+    "lp": 75,
+    "nazwisko": "Skubisz",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Drugi świadek w sprawie Jakubowej Kukliny przeciw Janaszkiewiczowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      17
+    ],
+    "skany_roboczo": "#17",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": 1689,
+        "nazwa": "Stanislaus Skubisz",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kukliny 2 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Skubisz (Kraśnik) — Drugi świadek w sprawie Jakubowej Kukliny przeciw Janaszkiewiczowi (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #17."
+  },
+  {
+    "lp": 76,
+    "nazwisko": "Żurowska",
+    "imie": "Zofia",
+    "miejsce": "Kraśnik",
+    "funkcja": "Czwarty świadek w sprawie Jakubowej Kukliny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": 1689,
+        "nazwa": "H. Zofia Żurowska",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kukliny 2 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Zofia Żurowska (Kraśnik) — Czwarty świadek w sprawie Jakubowej Kukliny (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #18."
+  },
+  {
+    "lp": 77,
+    "nazwisko": "Rożkowa",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Stanisława Rożka, piąty świadek w sprawie Jakubowej Kukliny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": 1689,
+        "nazwa": "H. Anna Stanislai Rożkowa",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kukliny 2 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Anna Rożkowa (Kraśnik) — Żona Stanisława Rożka, piąty świadek w sprawie Jakubowej Kukliny (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #18."
+  },
+  {
+    "lp": 78,
+    "nazwisko": "Słotwiński",
+    "imie": "Franciszek",
+    "miejsce": "Kraśnik",
+    "funkcja": "Szósty świadek w sprawie Jakubowej Kukliny (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      18
+    ],
+    "skany_roboczo": "#18",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": 1689,
+        "nazwa": "H. Franciscus Słotwiński",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Kukliny 2 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Franciszek Słotwiński (Kraśnik) — Szósty świadek w sprawie Jakubowej Kukliny (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #18."
+  },
+  {
+    "lp": 79,
+    "nazwisko": "Rzeźnik",
+    "imie": "Szymon",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Tomaszowi Laskowiczowi o zniewagę (1689)",
+    "wariant_nazwiska": "Kuchta?",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "H. Rzeźnik [Kuchta?]",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Laskowiczem"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Rzeźnik (Kraśnik) — Powód przeciw Tomaszowi Laskowiczowi o zniewagę (1689). Występuje w księdze w latach 1689 (Powód) na skanach #19."
+  },
+  {
+    "lp": 80,
+    "nazwisko": "Laskowicz",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Szymona Rzeźnika i Stanisława Paszykę o pobicie żony i zniewagę (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "H. Thomas Laskowicz",
+        "rola": "Pozwany",
+        "kontekst": "Sprawy z 2–7 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Laskowicz (Kraśnik) — Pozwany przez Szymona Rzeźnika i Stanisława Paszykę o pobicie żony i zniewagę (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #19."
+  },
+  {
+    "lp": 81,
+    "nazwisko": "Pliszka",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Stanisławowi Babiarczykowi o napaść (1689)",
+    "wariant_nazwiska": "Plinga?",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "H. Mathias Plinga [Pliszka?]",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 7 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Pliszka (Kraśnik) — Powód przeciw Stanisławowi Babiarczykowi o napaść (1689). Występuje w księdze w latach 1689 (Powód) na skanach #19."
+  },
+  {
+    "lp": 82,
+    "nazwisko": "Babiarczyk",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Macieja Pliszkę oraz skazany na 2 grzywny i areszt za zniewagę Marcina Kępy i jego córki (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19,
+      20,
+      21
+    ],
+    "skany_roboczo": "#19, #20, #21",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "H. Stanislaus Babiarczyk",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 7 III 1689"
+      },
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "Stanisław Babiarczyk",
+        "rola": "Pozwany",
+        "kontekst": "Inkwizycja Marcina Kępy"
+      },
+      {
+        "skan": 21,
+        "rok": 1689,
+        "nazwa": "Stanislaus Babiarczyk",
+        "rola": "Skazany",
+        "kontekst": "Dekret z 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Babiarczyk (Kraśnik) — Pozwany przez Macieja Pliszkę oraz skazany na 2 grzywny i areszt za zniewagę Marcina Kępy i jego córki (1689). Występuje w księdze w latach 1689 (Pozwany, Skazany) na skanach #19, #20, #21."
+  },
+  {
+    "lp": 83,
+    "nazwisko": "Paszyka",
+    "imie": "Stanisław",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Tomaszowi Laskowiczowi i ławnikowi Tomaszowi Pieńkowiczowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19,
+      22
+    ],
+    "skany_roboczo": "#19, #22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "H. Stanislaus Paszyka",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 7 III 1689"
+      },
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "H. Paszyka",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Tomaszem Pieńkowiczem"
+      }
+    ],
+    "notatka_biograficzna": "Stanisław Paszyka (Kraśnik) — Powód przeciw Tomaszowi Laskowiczowi i ławnikowi Tomaszowi Pieńkowiczowi (1689). Występuje w księdze w latach 1689 (Powód) na skanach #19, #22."
+  },
+  {
+    "lp": 84,
+    "nazwisko": "Pilaszkiewicz",
+    "imie": "Adam",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Stanisławowi Skurzkiewiczowi o 13 zł z karty (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      19
+    ],
+    "skany_roboczo": "#19",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": 1689,
+        "nazwa": "F. Adamus Pilaszkiewicz",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 7 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Adam Pilaszkiewicz (Kraśnik) — Powód przeciw Stanisławowi Skurzkiewiczowi o 13 zł z karty (1689). Występuje w księdze w latach 1689 (Powód) na skanach #19."
+  },
+  {
+    "lp": 85,
+    "nazwisko": "Olesiowa",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Jakubowej Kukliny i Sobóla przeciw Janaszkiewiczowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "Anna Olesiowa",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja z 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Anna Olesiowa (Kraśnik) — Świadek w sprawie Jakubowej Kukliny i Sobóla przeciw Janaszkiewiczowi (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #20."
+  },
+  {
+    "lp": 86,
+    "nazwisko": "Kępa",
+    "imie": "Marcin",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód wraz z córką Anną przeciw Stanisławowi Babiarczykowi oraz przeciw Sebastianowi Maziarczykowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      20,
+      21,
+      22
+    ],
+    "skany_roboczo": "#20, #21, #22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "Martinus Kępa",
+        "rola": "Wnioskodawca inkwizycji",
+        "kontekst": "Inkwizycja z 9 III 1689"
+      },
+      {
+        "skan": 21,
+        "rok": 1689,
+        "nazwa": "H. Martinus Kępa",
+        "rola": "Powód",
+        "kontekst": "Dekret z 9 III 1689"
+      },
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "Kępa",
+        "rola": "Powód",
+        "kontekst": "Sprawa z Sebastianem Maziarczykiem"
+      }
+    ],
+    "notatka_biograficzna": "Marcin Kępa (Kraśnik) — Powód wraz z córką Anną przeciw Stanisławowi Babiarczykowi oraz przeciw Sebastianowi Maziarczykowi (1689). Występuje w księdze w latach 1689 (Wnioskodawca inkwizycji, Powód) na skanach #20, #21, #22."
+  },
+  {
+    "lp": 87,
+    "nazwisko": "Mejko",
+    "imie": "Kazimierz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek zeznający na rzecz Marcina Kępy o zajściu w kościele (1689)",
+    "wariant_nazwiska": "Meyka?",
+    "skany_list": [
+      20
+    ],
+    "skany_roboczo": "#20",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": 1689,
+        "nazwa": "H. Casimirus Mejka [Meyka?]",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja z 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Kazimierz Mejko (Kraśnik) — Świadek zeznający na rzecz Marcina Kępy o zajściu w kościele (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #20."
+  },
+  {
+    "lp": 88,
+    "nazwisko": "Kępianka",
+    "imie": "Anna",
+    "miejsce": "Kraśnik",
+    "funkcja": "Córka Marcina Kępy, współpowódka przeciw Stanisławowi Babiarczykowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      21
+    ],
+    "skany_roboczo": "#21",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": 1689,
+        "nazwa": "Anna Filia Martini Kępa",
+        "rola": "Powódka",
+        "kontekst": "Dekret z 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Anna Kępianka (Kraśnik) — Córka Marcina Kępy, współpowódka przeciw Stanisławowi Babiarczykowi (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #21."
+  },
+  {
+    "lp": 89,
+    "nazwisko": "Kwaśnik",
+    "imie": "Franciszek",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Marcina Kępy przeciw Stanisławowi Babiarczykowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      21
+    ],
+    "skany_roboczo": "#21",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": 1689,
+        "nazwa": "H. Franciscus Kwaśnik",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Marcina Kępy"
+      }
+    ],
+    "notatka_biograficzna": "Franciszek Kwaśnik (Kraśnik) — Świadek w sprawie Marcina Kępy przeciw Stanisławowi Babiarczykowi (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #21."
+  },
+  {
+    "lp": 90,
+    "nazwisko": "Półchłopkowa",
+    "imie": "Agnieszka",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żona Adama Półchłopka, świadek w sprawie Marcina Kępy (1689)",
+    "wariant_nazwiska": "Babiarczykowa?",
+    "skany_list": [
+      21
+    ],
+    "skany_roboczo": "#21",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": 1689,
+        "nazwa": "H. Agnes H. Adami Półchłopek [Babiarczyk?] consors",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Marcina Kępy"
+      }
+    ],
+    "notatka_biograficzna": "Agnieszka Półchłopkowa (Kraśnik) — Żona Adama Półchłopka, świadek w sprawie Marcina Kępy (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #21."
+  },
+  {
+    "lp": 91,
+    "nazwisko": "Pasiecki",
+    "imie": "Wojciech",
+    "miejsce": "Kraśnik",
+    "funkcja": "Świadek w sprawie Marcina Kępy (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      21
+    ],
+    "skany_roboczo": "#21",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": 1689,
+        "nazwa": "H. Albertus Pasiecki",
+        "rola": "Świadek",
+        "kontekst": "Inkwizycja Marcina Kępy"
+      }
+    ],
+    "notatka_biograficzna": "Wojciech Pasiecki (Kraśnik) — Świadek w sprawie Marcina Kępy (1689). Występuje w księdze w latach 1689 (Świadek) na skanach #21."
+  },
+  {
+    "lp": 92,
+    "nazwisko": "Maziarczyk",
+    "imie": "Sebastian",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Marcina Kępę o 1 zł 24 gr długu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "Sebastianus Maziarczyk",
+        "rola": "Pozwany",
+        "kontekst": "Dekret z 9 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Sebastian Maziarczyk (Kraśnik) — Pozwany przez Marcina Kępę o 1 zł 24 gr długu (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #22."
+  },
+  {
+    "lp": 93,
+    "nazwisko": "Pieńkowicz",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Ławnik pozwany przez Stanisława Paszykę (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "F. Thomas Pieńkowicz Scabinus",
+        "rola": "Pozwany (ławnik)",
+        "kontekst": "Sprawa z 11 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Pieńkowicz (Kraśnik) — Ławnik pozwany przez Stanisława Paszykę (1689). Występuje w księdze w latach 1689 (Pozwany (ławnik)) na skanach #22."
+  },
+  {
+    "lp": 94,
+    "nazwisko": "Gołobek",
+    "imie": "Majer",
+    "miejsce": "Kraśnik",
+    "funkcja": "Żyd kraśnicki skarżący Tomasza Pezyka o buty (1689)",
+    "wariant_nazwiska": "Półchłopek?",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "Infidus Majer Gołobek [Półchłopek?]",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 11 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Majer Gołobek (Kraśnik) — Żyd kraśnicki skarżący Tomasza Pezyka o buty (1689). Występuje w księdze w latach 1689 (Powód) na skanach #22."
+  },
+  {
+    "lp": 95,
+    "nazwisko": "Pezyk",
+    "imie": "Tomasz",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Majera Gołobka o buty za szwagrem (1689)",
+    "wariant_nazwiska": "Perzyk?",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "H. Thomas Pezyk [Perzyk?]",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 11 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Tomasz Pezyk (Kraśnik) — Pozwany przez Majera Gołobka o buty za szwagrem (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #22."
+  },
+  {
+    "lp": 96,
+    "nazwisko": "Charzewska",
+    "imie": "Zofia",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzycielka dochodząca przez pisarza Opalskiego 12 zł od Jana Świniarza (1689)",
+    "wariant_nazwiska": "Chmarowiczowa?",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "H. Zophia Charzewska [Chmarowiczowa?]",
+        "rola": "Powódka",
+        "kontekst": "Sprawa z 11 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Zofia Charzewska (Kraśnik) — Wierzycielka dochodząca przez pisarza Opalskiego 12 zł od Jana Świniarza (1689). Występuje w księdze w latach 1689 (Powódka) na skanach #22."
+  },
+  {
+    "lp": 97,
+    "nazwisko": "Świniarz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Dłużnik zobowiązany do zwrotu 12 zł Zofii Charzewskiej (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      22
+    ],
+    "skany_roboczo": "#22",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "H. Ioannes Świniarz",
+        "rola": "Pozwany",
+        "kontekst": "Dekret z 11 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Świniarz (Kraśnik) — Dłużnik zobowiązany do zwrotu 12 zł Zofii Charzewskiej (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #22."
+  },
+  {
+    "lp": 98,
+    "nazwisko": "Winiarz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Jakubowi Smole o 28 gr i 2 zł 10 gr dopłaty (1689)",
+    "wariant_nazwiska": "Wirius?",
+    "skany_list": [
+      22,
+      24
+    ],
+    "skany_roboczo": "#22, #24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "H. Ioannes Winiarz",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 11 III 1689"
+      },
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "H. Ioannes Winiarz [Wirius?]",
+        "rola": "Powód",
+        "kontekst": "Dekret z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Winiarz (Kraśnik) — Powód przeciw Jakubowi Smole o 28 gr i 2 zł 10 gr dopłaty (1689). Występuje w księdze w latach 1689 (Powód) na skanach #22, #24."
+  },
+  {
+    "lp": 99,
+    "nazwisko": "Smoła",
+    "imie": "Jakub",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Jana Winiarza o 28 gr i dopłatę 2 zł 10 gr (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      22,
+      24
+    ],
+    "skany_roboczo": "#22, #24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": 1689,
+        "nazwa": "H. Iacobus Smoła",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 11 III 1689"
+      },
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "H. Iacobus Smoła",
+        "rola": "Pozwany",
+        "kontekst": "Dekret z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jakub Smoła (Kraśnik) — Pozwany przez Jana Winiarza o 28 gr i dopłatę 2 zł 10 gr (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #22, #24."
+  },
+  {
+    "lp": 100,
+    "nazwisko": "Bednarek",
+    "imie": "[N.N.]",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Wojciechowi Tokarczykowi o 1 zł 24 gr czynszu dworskiego (1689)",
+    "wariant_nazwiska": "Bednarz?",
+    "skany_list": [
+      23
+    ],
+    "skany_roboczo": "#23",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": 1689,
+        "nazwa": "H. Bednarek [Bednarz?]",
+        "rola": "Powód",
+        "kontekst": "Dekret z 11 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "[N.N.] Bednarek (Kraśnik) — Powód przeciw Wojciechowi Tokarczykowi o 1 zł 24 gr czynszu dworskiego (1689). Występuje w księdze w latach 1689 (Powód) na skanach #23."
+  },
+  {
+    "lp": 101,
+    "nazwisko": "Nowaczek",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Wojciecha Tokarczyka (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "Ioannes Nowaczek",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Nowaczek (Kraśnik) — Pozwany przez Wojciecha Tokarczyka (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #24."
+  },
+  {
+    "lp": 102,
+    "nazwisko": "Putoń",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany z instancji Jana Złotnika (1689)",
+    "wariant_nazwiska": "Puk?",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "H. Mathias Putoń [Puk?]",
+        "rola": "Pozwany",
+        "kontekst": "Kontumacja z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Putoń (Kraśnik) — Pozwany z instancji Jana Złotnika (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #24."
+  },
+  {
+    "lp": 103,
+    "nazwisko": "Złotnik",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzyciel z instancji przeciw Maciejowi Putoniowi (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "Infidus Ioannes Złotnik",
+        "rola": "Powód",
+        "kontekst": "Kontumacja z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Złotnik (Kraśnik) — Wierzyciel z instancji przeciw Maciejowi Putoniowi (1689). Występuje w księdze w latach 1689 (Powód) na skanach #24."
+  },
+  {
+    "lp": 104,
+    "nazwisko": "Rycerz",
+    "imie": "Jan",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany z instancji Piotra Sulczaka (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "H. Ioannes Rycerz",
+        "rola": "Pozwany",
+        "kontekst": "Kontumacja z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Jan Rycerz (Kraśnik) — Pozwany z instancji Piotra Sulczaka (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #24."
+  },
+  {
+    "lp": 105,
+    "nazwisko": "Sulczak",
+    "imie": "Piotr",
+    "miejsce": "Kraśnik",
+    "funkcja": "Wierzyciel z instancji przeciw Janowi Rycerzowi (1689)",
+    "wariant_nazwiska": "Łupczak?",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "Infidus Sulczak [Łupczak?]",
+        "rola": "Powód",
+        "kontekst": "Kontumacja z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Piotr Sulczak (Kraśnik) — Wierzyciel z instancji przeciw Janowi Rycerzowi (1689). Występuje w księdze w latach 1689 (Powód) na skanach #24."
+  },
+  {
+    "lp": 106,
+    "nazwisko": "Półtorak",
+    "imie": "Adam",
+    "miejsce": "Kraśnik",
+    "funkcja": "Powód przeciw Wawrzyńcowi Krupskiemu (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "H. Adamus Półtorak",
+        "rola": "Powód",
+        "kontekst": "Sprawa z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Adam Półtorak (Kraśnik) — Powód przeciw Wawrzyńcowi Krupskiemu (1689). Występuje w księdze w latach 1689 (Powód) na skanach #24."
+  },
+  {
+    "lp": 107,
+    "nazwisko": "Krupski",
+    "imie": "Wawrzyniec",
+    "miejsce": "Kraśnik",
+    "funkcja": "Pozwany przez Adama Półtoraka (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      24
+    ],
+    "skany_roboczo": "#24",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": 1689,
+        "nazwa": "H. Laurentius Krupski",
+        "rola": "Pozwany",
+        "kontekst": "Sprawa z 14 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Wawrzyniec Krupski (Kraśnik) — Pozwany przez Adama Półtoraka (1689). Występuje w księdze w latach 1689 (Pozwany) na skanach #24."
+  },
+  {
+    "lp": 108,
+    "nazwisko": "Turzyński",
+    "imie": "Maciej",
+    "miejsce": "Kraśnik",
+    "funkcja": "Zmarły testator zapisujący legat 40 zł na bracką skrzynkę kościoła kraśnickiego (wzm. 1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      25
+    ],
+    "skany_roboczo": "#25",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": 1689,
+        "nazwa": "olim Mathias Turzyński",
+        "rola": "Testator (zm.)",
+        "kontekst": "Sprawa legatu 16 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Maciej Turzyński (Kraśnik) — Zmarły testator zapisujący legat 40 zł na bracką skrzynkę kościoła kraśnickiego (wzm. 1689). Występuje w księdze w latach 1689 (Testator (zm.)) na skanach #25."
+  },
+  {
+    "lp": 109,
+    "nazwisko": "Olędzki",
+    "imie": "Szymon",
+    "miejsce": "Olbięcin",
+    "funkcja": "Mieszkaniec Olbięcina spłacający legat 40 zł po śp. Macieju Turzyńskim (1689)",
+    "wariant_nazwiska": "Bielski?",
+    "skany_list": [
+      25
+    ],
+    "skany_roboczo": "#25",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": 1689,
+        "nazwa": "H. Simon Olędzki [Bielski?] de Villa Olbięcin",
+        "rola": "Spłacający legat",
+        "kontekst": "Rezygnacja z 16 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Szymon Olędzki (Olbięcin) — Mieszkaniec Olbięcina spłacający legat 40 zł po śp. Macieju Turzyńskim (1689). Występuje w księdze w latach 1689 (Spłacający legat) na skanach #25."
+  },
+  {
+    "lp": 110,
+    "nazwisko": "Olędzka",
+    "imie": "Katarzyna",
+    "miejsce": "Olbięcin",
+    "funkcja": "Żona Szymona Olędzkiego z Olbięcina, współstrona rezygnacji legatu 40 zł (1689)",
+    "wariant_nazwiska": "",
+    "skany_list": [
+      25
+    ],
+    "skany_roboczo": "#25",
+    "min_rok": 1689,
+    "zakres_lat": "1689",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": 1689,
+        "nazwa": "Catharina Consors Simonis Olędzki",
+        "rola": "Współstrona rezygnacji",
+        "kontekst": "Rezygnacja z 16 III 1689"
+      }
+    ],
+    "notatka_biograficzna": "Katarzyna Olędzka (Olbięcin) — Żona Szymona Olędzkiego z Olbięcina, współstrona rezygnacji legatu 40 zł (1689). Występuje w księdze w latach 1689 (Współstrona rezygnacji) na skanach #25."
+  }
+]
