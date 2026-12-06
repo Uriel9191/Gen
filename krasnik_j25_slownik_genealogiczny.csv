@@ -1,10 +1,10 @@
 ﻿Lp.;Nazwisko;Imię;Wariant nazwiska;Miejsce zamieszkania;Funkcja / Rola / Kontekst;Nr skanów;Zakres lat;Liczba wystąpień
-1;Janaszkiewicz;Walenty Florian;;Kraśnik;Wójt i sędzia ordynaryjny kraśnicki (1689);#5, #6, #13;1689;3
-2;Słomkowski;Paweł;;Kraśnik;"Senior ławników przysięgłych, cechmistrz kowali, kompromisarz i egzekutor testamentu (1689); Ławnik obecny przy dziale spadkowym Smosnowskich (1689); Ławnik przeprowadzający obdukcje ran w lipcu–październiku 1689 r.";#5, #6, #7, #8, #13, #14, #15, #25, #29, #61, #66, #72, #74;1689;13
-3;Solecki;Stanisław;;Kraśnik;"Ławnik przysięgły i cechmistrz szewców (1689); Ławnik przeprowadzający obdukcję Maryny Pietruszki (1689); Ławnik dochodzący 18 zł długu od Agnieszki Skarbeckiej (1689)";#5, #6, #13, #14, #16, #20, #68, #87;1689;8
+1;Janaszkiewicz;Walenty Florian;;Kraśnik;"Wójt i sędzia ordynaryjny kraśnicki (1689); Wójt i sędzia ordynaryjny kraśnicki (1690)";#5, #6, #13, #116;1689–1690;4
+2;Słomkowski;Paweł;;Kraśnik;"Senior ławników przysięgłych, cechmistrz kowali, kompromisarz i egzekutor testamentu (1689); Ławnik obecny przy dziale spadkowym Smosnowskich (1689); Ławnik przeprowadzający obdukcje ran w lipcu–październiku 1689 r.; Ławnik, następnie rajca kraśnicki wybrany na elekcji 1690 r. (1689–1690)";#5, #6, #7, #8, #13, #14, #15, #25, #29, #61, #66, #72, #74, #109, #115, #116;1689–1690;16
+3;Solecki;Stanisław;;Kraśnik;"Ławnik przysięgły i cechmistrz szewców (1689); Ławnik przeprowadzający obdukcję Maryny Pietruszki (1689); Ławnik dochodzący 18 zł długu od Agnieszki Skarbeckiej (1689); Ławnik dawny potwierdzony na 1690 r., kupujący ogród od Mautenberka (1690)";#5, #6, #13, #14, #16, #20, #68, #87, #116, #118, #119;1689–1690;11
 4;Skurzkiewicz;Stanisław;Skurkiewicz?;Kraśnik;"Ławnik przysięgły i cechmistrz tkaczy (1689); Ławnik składający relację w sprawie Moraza oraz zapisujący 25 zł wyderkafu dla Konwentu (1689); Ławnik przeprowadzający obdukcję Szymona Paszyki (1689); Ławnik przeprowadzający obdukcję Jana Grymużka i w sporze z burmistrzem Grymuzą o podatek (1689)";#5, #6, #9, #13, #14, #15, #19, #36, #39, #61, #78, #82, #85, #93, #95;1689;15
 5;Paszkowicz;Tomasz;Paszkovic?;Kraśnik;"Ławnik przysięgły i cechmistrz kuśnierzy/sukienników (1689); Ławnik i kuśnierz w sporze z Łukaszem Morazem z Dzierzkowic oraz obecny przy dziale Smosnowskich (1689); Ławnik i poręczyciel (fideiussor) w sprawie Grymużka z Zamoyskim (1689)";#5, #13, #14, #29, #33, #36, #37, #38, #85;1689;9
-6;Grymuza;Stanisław;;Kraśnik;"Ławnik, następnie rajca, burmistrz i skarbnik miejski (1689); Burmistrz w sporze podatkowym z ławnikiem Skurzkiewiczem i nabywca zagrody Lubiechowskiej za 150 zł (1689)";#6, #7, #8, #13, #14, #82, #83, #84;1689;8
+6;Grymuza;Stanisław;;Kraśnik;"Ławnik, następnie rajca, burmistrz i skarbnik miejski (1689); Burmistrz w sporze podatkowym z ławnikiem Skurzkiewiczem i nabywca zagrody Lubiechowskiej za 150 zł (1689); Rajca kraśnicki wybrany na elekcji 1690 r. (1689–1690)";#6, #7, #8, #13, #14, #82, #83, #84, #115, #116;1689–1690;10
 7;Kosiński;Szymon;;Kraśnik;"Rajca rezydent kraśnicki (1689); Burmistrz, rajca i skarbnik bractwa NMP Różańcowej dochodzący zaległych wyderkafów (1689)";#6, #13, #35, #37, #39, #43, #46, #50;1689;8
 8;Barankiewicz;Jan;;Kraśnik;Rajca rezydent kraśnicki i egzekutor testamentu Macieja Turzyńskiego (1689);#6, #13, #25;1689;3
 9;Paszkowska;[N.N.];;Kraśnik / Budzyń;Córka Kazimierza Paszkowskiego, w sporze sukcesyjnym z Janem Lisem i Sado o rolę w Budzyniu (1689);#6, #7, #8;1689;3
@@ -54,7 +54,7 @@
 53;Zamoyski;Marcin;;Zamość / Kraśnik;Ordynat zamoyski i kasztelan lwowski, z ramienia którego komisarze przeprowadzili elekcję (1689);#13;1689;1
 54;Łętowski;Jakub Michał;;Kraśnik (komisarz);Komisarz ordynata Marcina Zamoyskiego przewodniczący elekcji magistratu (1689);#13;1689;1
 55;Zaborowski;Franciszek;;Kraśnik (komisarz);Komisarz ordynata Marcina Zamoyskiego przewodniczący elekcji magistratu (1689);#13;1689;1
-56;Gucki;Grzegorz;Jan Gucki?;Kraśnik;"Rajca rezydent wybrany podczas elekcji 1689 r.; Rajca współpowód z Krzysztofem Orzechowskim przeciw Marcinowi Kłopotowi (1689); Rajca kraśnicki ciężko pobity na ulicy przez szlachcica Jana Błędowskiego (1689); Rajca dochodzący pobicia małego chłopca przez Jana Tkaczyka i jego syna (1689)";#13, #41, #42, #75, #81;1689;5
+56;Gucki;Grzegorz;Jan Gucki?;Kraśnik;"Rajca rezydent wybrany podczas elekcji 1689 r.; Rajca współpowód z Krzysztofem Orzechowskim przeciw Marcinowi Kłopotowi (1689); Rajca kraśnicki ciężko pobity na ulicy przez szlachcica Jana Błędowskiego (1689); Rajca dochodzący pobicia małego chłopca przez Jana Tkaczyka i jego syna (1689); Rajca rezydujący kraśnicki wybrany na 1690 r. (1690)";#13, #41, #42, #75, #81, #116;1689–1690;6
 57;Węgrzynowicz;Jan;;Kraśnik;Przysięgły poborca/egzekutor miejski zatwierdzony na elekcji 1689 r.;#13;1689;1
 58;Dębicki;Tomasz;Żebikowicz?, Żebik?;Kraśnik;"Przysięgły poborca/egzekutor miejski zatwierdzony na elekcji 1689 r.; Sąsiad pozwany przez Jakuba Lisa o zaoranie miedzy (1689)";#13, #49;1689;2
 59;Różański;Szymon;Kosiński?;Kraśnik;Asesor sądów publicznych zatwierdzony na elekcji 1689 r.;#14;1689;1
@@ -102,7 +102,7 @@
 101;Nowaczek;Jan;;Kraśnik;"Pozwany przez Wojciecha Tokarczyka (1689); Wzmiankowany w dziale Smosnowskich oraz pozwany przez Tomasza Wójcika (1689); Przyrodni brat Tomasza Wójcika i brat Jakuba Nowaczka kwitowany ze spadku po matce (1689); Pozwany przez Marcina Kiermaszka o woły (1689)";#24, #29, #48, #50, #55, #56, #96;1689;7
 102;Putoń;Maciej;Puk?;Kraśnik;Pozwany z instancji Jana Złotnika (1689);#24;1689;1
 103;Złotnik;Jan;;Kraśnik;Wierzyciel z instancji przeciw Maciejowi Putoniowi (1689);#24;1689;1
-104;Rycerz;Jan;;Kraśnik;Pozwany z instancji Piotra Sulczaka (1689);#24;1689;1
+104;Rycerz;Jan;;Kraśnik;"Pozwany z instancji Piotra Sulczaka (1689); Mieszczanin skazany na zapłatę 10 zł Annie Kochanowej (1689)";#24, #108, #109;1689;3
 105;Sulczak;Piotr;Łupczak?;Kraśnik;Wierzyciel z instancji przeciw Janowi Rycerzowi (1689);#24;1689;1
 106;Półtorak;Adam;;Kraśnik;Powód przeciw Wawrzyńcowi Krupskiemu (1689);#24;1689;1
 107;Krupski;Wawrzyniec;;Kraśnik;Pozwany przez Adama Półtoraka (1689);#24;1689;1
@@ -114,7 +114,7 @@
 113;Kowal;Józef;;Kraśnik;Powód przeciw Wojciechowi Biegajowi o 24 gr należności młynarskiej (1689);#26;1689;1
 114;Biegaj;Wojciech;Biegay;Kraśnik;"Pozwany przez Józefa Kowala o 24 gr (1689); Powód przeciw Janowi Piennikowi o wygon bydła (1689); Świadek bójki przy miodzie w gospodzie na rzecz Tomasza Bębika (1689)";#26, #52, #91;1689;3
 115;Badzik;Marcin;Badziak?;Kraśnik;Powód przeciw Tomaszowi Bębikowi o niedokonanie zlecenia do Lublina (1689);#26;1689;1
-116;Bębik;Tomasz;Bebik?;Kraśnik;"Pozwany przez Marcina Badzika o 1 zł za sprawę lubelską (1689); Powód przeciw Andrzejowi Pankowi, Wojciechowi Skrypkowi i Wojciechowi Wróblowi (1689); Mieszczanin w sporach z Maciejem Łyspiakiem, Wojciechem Grymkiem i Wojciechem Skatką (1689)";#26, #60, #61, #62, #65, #80, #82, #87, #88, #89, #90, #91, #92;1689;13
+116;Bębik;Tomasz;Bebik?;Kraśnik;"Pozwany przez Marcina Badzika o 1 zł za sprawę lubelską (1689); Powód przeciw Andrzejowi Pankowi, Wojciechowi Skrypkowi i Wojciechowi Wróblowi (1689); Mieszczanin w sporach z Maciejem Łyspiakiem, Wojciechem Grymkiem i Wojciechem Skatką (1689); Mieszczanin kraśnicki (1689–1690)";#26, #60, #61, #62, #65, #80, #82, #87, #88, #89, #90, #91, #92, #102, #117;1689–1690;15
 117;Łożeński;Stanisław;Łosieński?;Kraśnik;Powód przeciw Wojciechowi Janaszkiewiczowi o pobicie i zniewagę (1689);#26, #27;1689;2
 118;Tuszkowa;Jadwiga;Tuszków?;Kraśnik;Żona Tomasza, świadek w sprawie Łożeńskiego przeciw Janaszkiewiczowi (1689);#26, #27;1689;2
 119;Piotrowski;Michał;Piotrowczyk?;Kraśnik;"Powód przeciw Marcinowi Skrzypkowi o kamień wosku (1689); Pozwany przez Żyda Joachyma o 17 zł oraz powód przeciw Agnieszce Skarbeckiej (1689)";#27, #94, #99;1689;3
@@ -174,9 +174,9 @@
 173;Lagunowa;[N.N.];;Kraśnik;"Pozwana przez Dereszkową przy warzeniu piwa i słodów (1689); Pozwana przez Adama Złotnika (1689)";#36, #52;1689;2
 174;Moraz;Łukasz;;Dzierzkowice;Kuśnierz ze wsi Dzierzkowic w głośnym sporze z ławnikiem Tomaszem Paszkowiczem o bójkę na jarmarku (1689);#36, #37, #38;1689;3
 175;Szczepanowski;Jakub;Szczepański?;Kraśnik;Świadek w sprawie Łukasza Moraza z Tomaszem Paszkowiczem (1689);#37;1689;1
-176;Nogaj;Wojciech;Nogay;Kraśnik;"Mieszczanin w sporze z bractwem różańcowym i Szymonem Kosińskim o czynsze wyderkafowe (1689); Pozwany kontumacyjnie z instancji Żyda Wydora (1689); Pozwany przez Aleksandra Jaszyńskiego o płaszcz błękitny (1689)";#37, #43, #44, #69, #70, #77;1689;6
+176;Nogaj;Wojciech;Nogay;Kraśnik;"Mieszczanin w sporze z bractwem różańcowym i Szymonem Kosińskim o czynsze wyderkafowe (1689); Pozwany kontumacyjnie z instancji Żyda Wydora (1689); Pozwany przez Aleksandra Jaszyńskiego o płaszcz błękitny (1689); Pracowity w sporze i wzajemnej obdukcji z Sebastianem Szynkarzem (1689)";#37, #43, #44, #69, #70, #77, #109, #111;1689;8
 177;Pilaszkiewicz;Grzegorz;;Kraśnik;Ławnik zeznający w sprawie Łukasza Moraza z Tomaszem Paszkowiczem (1689);#37;1689;1
-178;Wardęga;Jakub;;Kraśnik;"Posiadacz czwartej części roli Wardężyńskiej, kwitowany z 25 zł wyderkafu (1689); Pozwany przez Marynę Wardężankę i Wojciecha Wardęgę oraz wnioskodawca zeznań (1689); Pozwany przez Jana Malowskiego o 9 zł długu (1689)";#38, #53, #57, #62, #66, #97, #99;1689;7
+178;Wardęga;Jakub;;Kraśnik;"Posiadacz czwartej części roli Wardężyńskiej, kwitowany z 25 zł wyderkafu (1689); Pozwany przez Marynę Wardężankę i Wojciecha Wardęgę oraz wnioskodawca zeznań (1689); Pozwany przez Jana Malowskiego o 9 zł długu (1689); Mieszczanin dochodzący 4 zł od Jana Oksiowskiego (1689)";#38, #53, #57, #62, #66, #97, #99, #103;1689;8
 179;Lis;Wojciech;;Kraśnik;Pozwany przez Sobóla (1689);#39;1689;1
 180;Łyżwa;Marcin;Łyżwik?;Kraśnik;Mieszczanin odnotowany w rejestrze sądowym z 11 V 1689 r.;#39;1689;1
 181;Skurzkiewiczowa;Maryna;;Kraśnik;Żona Stanisława Skurzkiewicza obciążająca dobra wyderkafem 25 zł dla Konwentu (1689);#39;1689;1
@@ -198,7 +198,7 @@
 197;Kępka;Józef;;Kraśnik;Świadek w sprawie Adama Łabędzia przeciw Jadwidze Batczynie (1689);#41, #42;1689;2
 198;Maziarzyk;Sebastian;Małyszewicz?;Kraśnik;"Pozwany przez Marcina Kępę o niedosyćuczynienie (1689); Pozwany z instancji Żyda Wydora o 3 zł długu (1689)";#41, #42, #69;1689;3
 199;Kałaczyńska;[N.N.];Bałaczyńska?;Kraśnik;Pozwana w inkwizycji Pankowej (1689);#41;1689;1
-200;Drągowa;Anna;;Kraśnik;Żona Macieja Drąga, świadek w sprawie Dziewiątczyny przeciw Pankowej (1689);#44;1689;1
+200;Drągowa;Anna;Drąg;Kraśnik;"Żona Macieja Drąga, świadek w sprawie Dziewiątczyny przeciw Pankowej (1689); Pozwana przez Marynę Skarbniczkę o zniewagę (1689)";#44, #101;1689;2
 201;Nawrocki;Stanisław;;Kraśnik;"Były rajca kraśnicki sprzedający dwie zagrody (Kaczmarską za 160 zł i Kraczkowską za 500 zł) Maciejowi i Piotrowi Kępom (1689); Były rajca dochodzący 25 zł od Wojciecha Szymańskiego i Wojciecha Kuby (1689)";#44, #45, #75;1689;3
 202;Kępa;Maciej;Kępka?;Kraśnik;"Przedmieszczanin kraśnicki nabywający wraz z Piotrem Kępą dwie zagrody od Stanisława Nawrockiego za łącznie 660 zł (1689); Manifestant przeciw Adamowi Pezykowi i powód o zagrodę ojcowską (1689); Mieszczanin w sporach z Adamem Pezykiem i w ugodzie z Adamem Bębikiem (1689)";#44, #45, #58, #59, #61, #62, #76, #77, #78, #82, #87, #93, #96;1689;13
 203;Kępa;Piotr;Kępka?;Kraśnik;"Przedmieszczanin kraśnicki współnabywca dwóch zagród od Stanisława Nawrockiego za łącznie 660 zł (1689); Ojciec terminującego ucznia dochodzący 18 zł od majstra Jana Szymanowicza (1689)";#44, #45, #100;1689;3
@@ -266,7 +266,7 @@
 265;Lionikowa;Maryna;Liorikowa?;Kraśnik;Powódka przeciw Wojciechowi Wawrzkowi i Marcinowi Lionikowi o 12 zł spadku (1689);#58, #59;1689;2
 266;Wawrzko;Wojciech;Wawrzek?;Kraśnik;Sukcesor po Tomaszu Lioniku pozwany przez Marynę Lionikową i w sporze z Marcinem Lionikiem (1689);#58, #59, #63, #64;1689;4
 267;Lionik;Marcin;;Kraśnik;Sukcesor Tomasza Lionika w sporach majątkowych (1689);#58, #59, #63, #64;1689;4
-268;Sado;Jan;;Budzyń;Mieszkaniec Budzynia zgłaszający zaginięcie pieniędzy na drodze do Kraśnika (1689);#60;1689;1
+268;Sado;Jan;;Budzyń;"Mieszkaniec Budzynia zgłaszający zaginięcie pieniędzy na drodze do Kraśnika (1689); Mieszczanin skazany zaocznie z instancji Jana Knotka (1689)";#60, #102;1689;2
 269;Sado;Krzysztof;;Budzyń;Świadek z Budzynia w sprawie zagubionych pieniędzy Jana Sado (1689);#60;1689;1
 270;Skubik;Stanisław;;Budzyń / Kraśnik;Świadek w sprawie zagubionych pieniędzy Jana Sado (1689);#60;1689;1
 271;Aftyka;[N.N.];;Kraśnik;Żydówka zeznająca na rzecz Tomasza Bębika przeciw Andrzejowi Pankowi (1689);#60;1689;1
@@ -321,7 +321,7 @@
 320;Maciej;Andrzej;Małysz?;Kraśnik;Pozwany przez Żyda Wydora o 2 zł (1689);#70;1689;1
 321;Dubayczykowa;[N.N.];;Kraśnik;Matka Jakuba Dubayczyka pozwana z synem przez Żyda Jakuba Koptoma o 30 zł 15 gr (1689);#71;1689;1
 322;Sroka;Szymon;Szczepanowicz?;Kraśnik;Pozwany przez Żyda Abla o obelgi i zaczepki (1689);#71;1689;1
-323;Derak;Stanisław;Dera?;Kraśnik;"Mieszczanin w sprawach o pobicie na jarmarku, z Żydem Juchimem i Andrzejem Jaskowiczem (1689); Mieszczanin w sporze z Andrzejem Jaskowiczem i Andrzejem Jesionkiem (skazany na 5 grzywien kary, 1689)";#71, #74, #75, #76, #79, #80, #81, #88, #90, #92;1689;10
+323;Derak;Stanisław;Dera?;Kraśnik;"Mieszczanin w sprawach o pobicie na jarmarku, z Żydem Juchimem i Andrzejem Jaskowiczem (1689); Mieszczanin w sporze z Andrzejem Jaskowiczem i Andrzejem Jesionkiem (skazany na 5 grzywien kary, 1689); Pozwany przez Wawrzyńca Łukaszowa (1689)";#71, #74, #75, #76, #79, #80, #81, #88, #90, #92, #102;1689;11
 324;Kępianka;Zofia;;Kraśnik;Córka Macieja Kępy, żona Sebastiana Turka, pozwana przez Adama Pezyka (1689);#71;1689;1
 325;Turek;Sebastian;Kudyk?;Kraśnik;Mąż Zofii Kępianki wzmiankowany w pozwie Adama Pezyka (1689);#71;1689;1
 326;Madeyek;Szymon;Madeyczyk?;Kraśnik;"Powód przeciw Adamowi Złotnikowi (1689); Świadek na rzecz Jana Tkaczyka (1689)";#72, #73, #79;1689;3
@@ -339,10 +339,10 @@
 338;Szymański;Wojciech;;Kraśnik;Pozwany wraz z Wojciechem Kubą przez Stanisława Nawrockiego o 25 zł (1689);#75;1689;1
 339;Kuba;Wojciech;Kubicki?;Kraśnik;Współpozwany z Wojciechem Szymańskim o 25 zł przez Stanisława Nawrockiego (1689);#75;1689;1
 340;Jaskowicz;Andrzej;;Kraśnik;Pozwany przez Stanisława Deraka o pobicie na przedmieściu (1689);#75, #76;1689;2
-341;Łyspiak;Maciej;Łyspik?;Kraśnik;Mieszczanin w sporach z Tomaszem Pezykiem i Tomaszem Bębikiem (1689);#76, #78, #80, #82;1689;4
+341;Łyspiak;Maciej;Łyspik?;Kraśnik;"Mieszczanin w sporach z Tomaszem Pezykiem i Tomaszem Bębikiem (1689); Mieszczanin w sporze z Tomaszem Bębikiem (1689)";#76, #78, #80, #82, #102;1689;5
 342;Rafalski;Stanisław;;Kraśnik;Świadek na rzecz Macieja Kępy i Tomasza Bębika (1689);#76, #80;1689;2
-343;Tkaczyk;Jan;;Kraśnik;Powód przeciw Andrzejowi Jesionkowi i Grzegorzowi Biegajowi oraz pozwany przez rajcę Grzegorza Guckiego (1689);#76, #78, #79, #81;1689;4
-344;Jesionek;Andrzej;Jasieniec?;Kraśnik;Mieszczanin w procesach z Janem Tkaczykiem i Stanisławem Derakiem (1689);#76, #79, #80, #81, #90, #92;1689;6
+343;Tkaczyk;Jan;Tkacz;Kraśnik;"Powód przeciw Andrzejowi Jesionkowi i Grzegorzowi Biegajowi oraz pozwany przez rajcę Grzegorza Guckiego (1689); Mieszczanin kraśnicki w sporze o świnię oraz bójkę na weselu (1689–1690)";#76, #78, #79, #81, #101, #103, #104, #105, #107, #108, #113, #117, #120, #121, #122, #123;1689–1690;16
+344;Jesionek;Andrzej;Jasieniec?, Jasionek;Kraśnik;"Mieszczanin w procesach z Janem Tkaczykiem i Stanisławem Derakiem (1689); Świadek na instancję Macieja Rymarczyka o bójce na weselu (1690)";#76, #79, #80, #81, #90, #92, #121;1689–1690;7
 345;Bączek;Jan;Bączkowicz?;Kraśnik;Współpozwany w sprawie Jana Tkaczyka (1689);#76;1689;1
 346;Nogaj;Andrzej;Nogay;Kraśnik;Współpozwany w sprawie Jana Tkaczyka (1689);#76;1689;1
 347;Wiatrkówna;Agnieszka;Wiatrzanka?;Kraśnik;Współpozwana w sprawie Jana Tkaczyka (1689);#76;1689;1
@@ -387,7 +387,7 @@
 386;Kałanka;[N.N.];Kałaczyńska?;Kraśnik;Pozwana przez Jadwigę Buśkową/Butczynę o zniewagę słowną (1689);#89, #90, #91, #92;1689;4
 387;Tokarczyk;Wawrzyniec;;Kraśnik;Powód przeciw Maciejowi Zbawielowi o 44 zł za konia (1689);#89, #90;1689;2
 388;Zbawiel;Maciej;Zbawiciel?;Kraśnik;Pozwany przez Wawrzyńca Tokarczyka o 44 zł za konia (1689);#89, #90;1689;2
-389;Kudrelik;Wojciech;Kudrel?;Kraśnik;Mieszczanin pozwany kontumacyjnie z instancji Żyda Ryzyka i w sporze z Mużykiem (1689);#89, #93, #95;1689;3
+389;Kudrelik;Wojciech;Kudrel?;Kraśnik;"Mieszczanin pozwany kontumacyjnie z instancji Żyda Ryzyka i w sporze z Mużykiem (1689); Powód przeciw Andrzejowi Dunajowi o 2 miary żyta (1690)";#89, #93, #95, #123;1689–1690;4
 390;Ryzyk;[N.N.];Ryzko?;Kraśnik;Żyd kraśnicki dochodzący długów od Wojciecha Kudrelika i Sebastiana Dudkowicza (1689);#89, #90, #95;1689;3
 391;Smoczek;Jan;;Kraśnik;Powód przeciw Janowi Wójcikowi o dwie gęsi oraz przeciw Tomaszowi Bębikowi i Janowi Wardędze (1689);#92, #97;1689;2
 392;Wójcik;Jan;;Kraśnik;Pozwany przez Jana Smoczka o dwie gęsi (1689);#92;1689;1
@@ -397,7 +397,7 @@
 396;Chłopek;Bartek;;Batorz / Kraśnik;Obwiniony o pobicie Piotra Łakowskiego na gościńcu (1689);#93;1689;1
 397;Kłociński;Paweł;Kłoczewski?;Kraśnik;Składający przysięgę na krucyfiks przeciw Żydowi Lejbie na 23 zł (1689);#93;1689;1
 398;Joachym;[N.N.];;Kraśnik;Żyd kraśnicki pozywający Michała Piotrowskiego o 17 zł z targu (1689);#94;1689;1
-399;Starobrat;Tomasz;;Kraśnik;Syn pozwany kontumacyjnie z instancji Zofii Butczyny (1689);#94;1689;1
+399;Starobrat;Tomasz;;Kraśnik;"Syn pozwany kontumacyjnie z instancji Zofii Butczyny (1689); Pozwany przez Żyda Joachyma (1689)";#94, #104, #105;1689;3
 400;Butczyna;Zofia;;Kraśnik;Powódka w kontumacji przeciw Tomaszowi Starobratowi (1689);#94;1689;1
 401;Jakubowicz;Moszek;;Kraśnik;Żyd zeznający jako świadek na rzecz Jana Puchatka (1689);#94;1689;1
 402;Sobolek;Wolf;;Kraśnik;Żyd zeznający jako świadek na rzecz Jana Puchatka (1689);#94;1689;1
@@ -422,7 +422,7 @@
 421;Karbcowa;Agnieszka;Karbowska?;Kraśnik;Dłużniczka 18 zł wobec wdowy Reginy Dąbrowskiej (1689);#97;1689;1
 422;Wardęga;Jan;;Kraśnik;Współpozwany z Tomaszem Bębikiem przez Jana Smoczka (1689);#97;1689;1
 423;Feliks;[N.N.];;Kraśnik;Żyd pozywający Jana Bębika o napaść nocną i wybicie okien kamieniami (1689);#97;1689;1
-424;Latas;Stanisław;;Wilkołaz;Mieszkaniec Wilkołaza dochodzący 285 zł skradzionych ze skrzyni od byłego parobka Jana Sernika (1689);#98;1689;1
+424;Latas;Stanisław;;Wilkołaz;"Mieszkaniec Wilkołaza dochodzący 285 zł skradzionych ze skrzyni od byłego parobka Jana Sernika (1689); Gospodarz z Wilkołaza w sporze z Janem Serminkiem (1689)";#98, #102, #106;1689;3
 425;Sernik;Jan;Serwinek?;Wilkołaz;Były parobek z Wilkołaza oskarżony o kradzież 285 zł ze skrzyni i dopuszczony do przysięgi oczyszczającej (1689);#98;1689;1
 426;Baranowski;Stanisław Kazimierz;;Wilkołaz;Administrator dóbr wilkołaskich przekazujący sprawę kradzieży 285 zł do sądu w Kraśniku (1689);#98;1689;1
 427;Kuleczka;Wojciech;Kulka?;Kraśnik;Pozwany przez Żyda Abraama o 3 zł i 1 zł 10 gr (1689);#99, #100;1689;2
@@ -432,4 +432,120 @@
 431;Kraszyński;Tomasz;;Kraśnik;Zmarły mąż Maryny Krzcińskiej (wzm. 1689);#100;1689;1
 432;Szymanowicz;Jan;;Kraśnik;Majster rzemieślniczy skazany na zwrot 18 zł za naukę syna Piotra Kępki (1689);#100;1689;1
 433;Sitarski;Franciszek;;Kraśnik;Rajca kraśnicki (CRC) pozywający Jakuba Młynarczyka o zniewagę słowną (1689);#100;1689;1
-434;Młynarczyk;Jakub;;Kraśnik;Pozwany przez rajcę Franciszka Sitarskiego o zniewagę (1689);#100;1689;1
+434;Młynarczyk;Jakub;;Kraśnik;"Pozwany przez rajcę Franciszka Sitarskiego o zniewagę (1689); Świadek zeznający w sprawie Szymona Sado z Tomaszem Jaszkiem (1689)";#100, #108;1689;2
+435;Knotek;Jan;;Kraśnik;Mieszczanin kraśnicki pozywający o spasienie siana i długi (1689);#101, #102, #104, #110;1689;4
+436;Kłoda;Jan;;Kraśnik;Pozwany o spasienie kopy siana (1689);#101, #104;1689;2
+437;Jagiełek;Tomasz;;Kraśnik;Pozwany o spasienie kopy siana (1689);#101, #104;1689;2
+438;Bakalarczyk;Stanisław;;Kraśnik;Mieszczanin kraśnicki w sporze z Janem Tkaczykiem o świnię (1689);#101, #103, #104, #105, #107, #108;1689;6
+439;Baranowicz;Jan;;Kraśnik;Mieszczanin pozywający Wojciecha Jarząbka o spasienie siana (1689);#101;1689;1
+440;Jarząbek;Wojciech;;Kraśnik;Pozwany przez Jana Baranowicza o spasienie siana (1689);#101;1689;1
+441;Skarbniczka;Maryna;Skarbnikowa?;Kraśnik;Mieszczanka w sporze z Anną Drągową o zniewagę słowną (1689);#101;1689;1
+442;Łukaszów;Wawrzyniec;Łukasik?;Kraśnik;Powód przeciw Stanisławowi Derakowi o szkodę (1689);#102;1689;1
+443;Serminek;Jan;Serwinek?;Wilkołaz;Parobek z Wilkołaza składający relacje pilności w sprawie z Latasem (1689);#102, #103, #106;1689;3
+444;Sawarz;Maciej;;Wilkołaz;Świadek z Wilkołaza przy pilności Jana Serminka (1689);#102;1689;1
+445;Serwinek;Jakub;;Wilkołaz;Świadek z Wilkołaza przy pilności Jana Serminka (1689);#102;1689;1
+446;Serwinek;Stanisław;;Wilkołaz;Świadek z Wilkołaza przy pilności Jana Serminka (1689);#102;1689;1
+447;Karabał;Jan;Karaban?;Wilkołaz;Świadek z Wilkołaza przy pilności Jana Serminka (1689);#102;1689;1
+448;Oksiowski;Jan;Okszewski?;Kraśnik;Pozwany przez Jakuba Wardęgę o 4 zł długu (1689);#103;1689;1
+449;Nowaczka;Beata;Nowaczek;Kraśnik;Sąsiadka wzmiankowana w sporze o świnię (1689);#103;1689;1
+450;Urząd;Szymon;Urzędzik?;Kraśnik;Świadek zeznający na instancję Jana Tkaczyka o psie Madejczyka (1689);#104;1689;1
+451;Nowaczek;Paweł;;Kraśnik;Świadek w sprawie Tkaczyka z Bakalarczykiem (1689);#104;1689;1
+452;Jasionek;Jan;Jesionek;Kraśnik;Mieszczanin w sporach z Dąbcową, Sławnikową i Pławikową (1689);#104, #106, #113;1689;3
+453;Dąbcowa;Zuzanna;Dąbec;Kraśnik;Mieszczanka pozwana przez Jana Jasionka (1689);#104, #113;1689;2
+454;Dąbec;Jakub;Dąbcowa;Kraśnik;Syn Zuzanny Dąbcowej pozwany przez Jana Jasionka (1689);#113;1689;1
+455;Sławnikowa;Katarzyna;Słomnikowa?;Kraśnik;Powódka przeciw Janowi Jasionkowi o obmowę i pobicie (1689);#104;1689;1
+456;(Żyd);Joachym;;Kraśnik;Żyd kraśnicki pozywający Tomasza Starobrata (1689);#104, #105;1689;2
+457;Wilczek;Bartłomiej;;Głębocznica;Pracowity młynarz z Głębocznicy zgłaszający obdukcję ran syna Józefa (1689);#105;1689;1
+458;Wilczek;Józef;;Głębocznica;Małoletni syn młynarza Bartłomieja Wilczka pobity na drodze (1689);#105;1689;1
+459;Soból;Adam;;Kraśnik;Ławnik przysięgły kraśnicki dokonujący obdukcji ran (1689);#105;1689;1
+460;Szymanowczyk;Jan;;Kraśnik;Powód przeciw Janowi Grottowi o 2 zł 10 gr (1689);#106;1689;1
+461;Grott;Jan;Grot;Kraśnik;Pozwany przez Jana Szymanowczyka o 2 zł 10 gr (1689);#106;1689;1
+462;Mroźny;Stefan;Mrocha?;Kraśnik;Pozwany przez Prowizorów Szpitala Św. Ducha o zaległe czynsze (1689);#106;1689;1
+463;Mroźny;Stanisław;Mrocha?;Kraśnik;Nieboszczyk wzmiankowany w procesie o zaległe czynsze Szpitala Św. Ducha (1689);#106;1689;1
+464;Żyto;Sebastian;Żyta;Kraśnik;Mieszczanin kraśnicki w sprawie bójki przed chałupą Młynarza (1689);#107;1689;1
+465;Świętek;Jan;;Kraśnik;Świadek zeznający na instancję Łukasza Dudka / Żyty (1689);#107;1689;1
+466;Dudek;Łukasz;;Kraśnik;Strona w sprawie bójki z Janem Żytą (1689);#107;1689;1
+467;Żyto;Jan;Żyta;Kraśnik;Uczestnik bójki przed chałupą Młynarza (1689);#107;1689;1
+468;Lutyk;Maciej;Luty?;Kraśnik;Świadek w sprawie Sebastiana Żyty (1689);#107;1689;1
+469;Kmieć;Jakub;Kmieciak?;Kraśnik;Młodzian zeznający jako świadek w sprawie bójki Żyty (1689);#107;1689;1
+470;Sado;Szymon;;Kraśnik;Powód przeciw Tomaszowi Jaszkowi o szkodę w ziarnie i snopach (1689);#108;1689;1
+471;Jaszek;Tomasz;Jaszczyk?;Kraśnik;Pozwany przez Szymona Sado, skazany na 15 gr kosztów (1689);#108;1689;1
+472;Wilk;Bartłomiej;;Kraśnik;Powód przeciw Józefowi Żabie (1689);#108;1689;1
+473;Żaba;Józef;;Kraśnik;Pozwany przez Bartłomieja Wilka (1689);#108;1689;1
+474;Kochanowa;Anna;Kochan;Kraśnik;Mieszczanka dochodząca 10 zł od Jana Rycerza (1689);#108, #109;1689;2
+475;Szynkarz;Sebastian;Świętek?, Różycki?;Kraśnik;Mieszczanin w sporze z Wojciechem Nogajem i Wojciechem Wilkiem (1689);#109, #111;1689;2
+476;Tworek;Andrzej;Twardoszek?;Kraśnik;Powód przeciw Janowi Knotkowi o obligację (1689);#110;1689;1
+477;Wróbel;Bartłomiej;Witek?;Kraśnik;Współpowód z Janem Żabą przeciw Wojciechowi Żabie (1689);#110;1689;1
+478;Żaba;Jan;;Kraśnik;Współpowód przeciw Wojciechowi Żabie (1689);#110;1689;1
+479;Żaba;Wojciech;;Kraśnik;Pozwany przez Bartłomieja Wróbla i Jana Żabę (1689);#110;1689;1
+480;Łatka;Maciej;;Kraśnik;Pozwany przez Derakową o 40 zł czynszu i komornego (1689);#110;1689;1
+481;Maślanek;Sebastian;Maślanka;Kraśnik;Świadek składający relację o bójce w szynku Sebastiana Szpilli (1689);#110;1689;1
+482;Szpilla;Sebastian;Szpilka;Kraśnik;Gospodarz szynku, w którym doszło do bójki z Mikołajem Żytą (1689);#110;1689;1
+483;Żyto;Mikołaj;;Kraśnik;Uczestnik bójki w szynku Sebastiana Szpilli (1689);#110;1689;1
+484;Wilk;Wojciech;;Kraśnik;Pozwany skazany zaocznie z instancji Sebastiana Szynkarza (1689);#111;1689;1
+485;Loreński;Stanisław;Lorek?;Kraśnik;Pozwany skazany zaocznie z instancji Drozdowej (1689);#111;1689;1
+486;Biernatek;Maciej;;Kraśnik;Powód przeciw Janowi Kowalczykowi o 2 zł 24 gr ze spadku (1689);#111;1689;1
+487;Kowalczyk;Jan;;Kraśnik;Pozwany przez Macieja Biernatka o dług spadkowy (1689);#111;1689;1
+488;Kopłowicz;Jakub;Kapłowicz?;Kraśnik;Żyd kraśnicki dochodzący 4 zł i 5 zł 10 gr za żyto od Wojciecha Pabiańczyka (1689);#111;1689;1
+489;Pabiańczyk;Wojciech;Babiańczyk?;Kraśnik;Pozwany przez Żyda Jakuba Kopłowicza o pożyczkę na żyto (1689);#111;1689;1
+490;Łopatka;Sebastian;;Kraśnik;Syn śp. Stefana Łopatki procesujący się z Wojciechem Zasą o dawny dług 120 zł (1689);#112, #113;1689;2
+491;Łopatka;Stefan;;Kraśnik;Zmarły ojciec Sebastiana Łopatki, dawny wierzyciel (zm. przed 1689);#112;1689;1
+492;Zasa;Wojciech;Zając?;Kraśnik;Pozwany przez Sebastiana Łopatkę o dawny dług 120 zł (1689);#112, #113;1689;2
+493;Maćkowczyk;Sebastian;;Kraśnik;Mieszczanin wzmiankowany w dekrecie Łopatki z Zasą (1689);#113;1689;1
+494;Madejczyk;Szymon;;Kraśnik;Powód w nagłówku sprawy przeciw Janowi Tkaczykowi i jego synowi (1689);#113;1689;1
+495;Tkaczyk;Wojciech;Tkacz;Kraśnik;Syn Jana Tkaczyka pozwany przez Szymona Madejczyka (1689);#113;1689;1
+496;Łapilla;Marcin;Szpilla?;Janów;Cechmistrz cechu szewskiego miasta Janowa (1689);#114;1689;1
+497;Srok;Paweł;Sroka;Kraśnik;Cechmistrz cechu szewskiego kraśnickiego (1689);#114;1689;1
+498;Błech;Stanisław;Błachy?;Kraśnik;Cechmistrz cechu szewskiego kraśnickiego (1689);#114;1689;1
+499;Siennicki;Wojciech;;Janów;Reprezentant cechu szewskiego janowskiego przy ugodzie (1689);#114;1689;1
+500;Zamak;Paweł;;Kraśnik;Świadek / uczestnik ugody cechów szewskich (1689);#115;1689;1
+501;Łoś;Wojciech;;Kraśnik;Świadek / uczestnik ugody cechów szewskich (1689);#115;1689;1
+502;Łapilla;Wojciech;;Janów;Przedstawiciel cechu przy ugodzie cechów szewskich (1689);#115;1689;1
+503;Szydłowski;Andrzej;;Kraśnik;Świadek / uczestnik ugody cechów szewskich (1689);#115;1689;1
+504;Krzyżewski;Marcin;;Kraśnik;Starszy cechu szewskiego kraśnickiego (1689);#115;1689;1
+505;Szawiec;Jan;Szwiec;Kraśnik;Sygnatariusz ugody cechów szewskich (1689);#115;1689;1
+506;Słomka;Marcin;;Kraśnik;Sygnatariusz ugody cechów szewskich (1689);#115;1689;1
+507;Grymuza;Jan;;Janów;Cechmistrz janowski podpisujący ugodę z Kraśnikiem (1689);#115;1689;1
+508;Zamoyska;Dorota z Leszkowa;;Kraśnik / Zamość;Kasztelanowa kijowska, wdowa po Stefanie Zamoyskim, pani dóbr kraśnickich (1690);#116;1690;1
+509;Zamoyski;Stefan;;Kraśnik / Zamość;Zmarły kasztelan kijowski, mąż Doroty z Leszkowa (zm. przed 1690);#116;1690;1
+510;Koszkowski;Stanisław;Roszkowski?;Kraśnik;Szlachetny komisarz do elekcji magistratu kraśnickiego (1690);#116;1690;1
+511;Łobowski;Jakub Michał;;Kraśnik;Szlachetny administrator dóbr kraśnickich (1690);#116;1690;1
+512;Wawrzykiewicz;Michał;Hawryłkiewicz?;Kraśnik;Pisarz / urzędnik obecny przy elekcji magistratu (1690);#116;1690;1
+513;Rosiński;Szymon;;Kraśnik;Rajca rezydujący kraśnicki, w którego domu odbyła się elekcja 1690 r. (1690);#116;1690;1
+514;Szyrkiewicz;Stanisław;Szwedzic?;Kraśnik;Ławnik dawny potwierdzony na 1690 r. (1690);#116, #118;1690;2
+515;Łukomski;Tomasz;Jaskowicz?;Kraśnik;Ławnik dawny potwierdzony na 1690 r. (1690);#116;1690;1
+516;Potocki;Adam;;Kraśnik;Ławnik dawny potwierdzony na 1690 r. (1690);#116;1690;1
+517;Bzmielak;Błażej;Czmielak?;Kraśnik;Powód przeciw Wojciechowi Bębikowi o pobicie i obelgi (1690);#117;1690;1
+518;Bębik;Wojciech;;Kraśnik;Pozwany przez Błażeja Bzmielaka o pobicie (1690);#117;1690;1
+519;Danko;Andrzej;Danek;Kraśnik;Pozwany przez Tomasza Bębika o dawny dług (1690);#117;1690;1
+520;Rymarczyk;Maciej;;Kraśnik;Mieszczanin kraśnicki w sporze i ugodzie z Janem Tkaczem o bójkę na weselu Siwca (1690);#117, #120, #121, #122, #123;1690;5
+521;Siwiec;Maciej;Staszek?;Kraśnik;Mieszczanin, na którego syna weselu doszło do bójki Tkacza z Rymarczykiem (1690);#117, #120, #121;1690;3
+522;Mrokomier;Jan;Mrokomierza?;Kraśnik;Mieszczanin kraśnicki pobity przez Tomasza Maślonkę (1690);#118;1690;1
+523;Maślonka;Tomasz;;Kraśnik;Sprawca pobicia Jana Mrokomiera (1690);#118;1690;1
+524;Mautenberk;Aleksander;Mautenberger?;Kraśnik;Sprzedający ogród Stanisławowi Soleckiemu za 100 zł (1690);#119;1690;1
+525;Hanfowiczowa;Anna;Stankowiczowa?;Kraśnik;Żona Wawrzyńca pozywająca Michała Piotrowczyka o zniewagę (1690);#120;1690;1
+526;Hanfowicz;Wawrzyniec;Stankowicz?;Kraśnik;Mąż Anny Hanfowiczowej (1690);#120;1690;1
+527;Piotrowczyk;Michał;;Kraśnik;Pozwany przez Annę Hanfowiczową o zniewagę słowną (1690);#120;1690;1
+528;Madej;Paweł;;Kraśnik;Świadek zeznający o bójce na weselu Siwca (1690);#120;1690;1
+529;Nowak;Szymon;;Kraśnik;Świadek zeznający o bójce na weselu Siwca (1690);#120;1690;1
+530;Wójcik;Jakub;;Kraśnik;Świadek zeznający o bójce na weselu Siwca (1690);#120, #121;1690;2
+531;Żelejski;Andrzej;Zieliński?;Kraśnik;Świadek na instancję Jana Tkacza w sprawie weselnej (1690);#121;1690;1
+532;Skarżyk;Wojciech;Skarżyński?;Kraśnik;Świadek na instancję Jana Tkacza w sprawie weselnej (1690);#121;1690;1
+533;Staszkówna;Regina;Siwcówna?;Kraśnik;Żona Tomasza Staszka zeznająca jako świadek o bójce na weselu (1690);#122;1690;1
+534;Staszek;Tomasz;;Kraśnik;Mąż Reginy Staszkówny (1690);#122;1690;1
+535;Lechwarzyk;Michał;;Kraśnik;Mieszczanin powołujący świadków w sprawie obmowy (1690);#122;1690;1
+536;Kilianowa;Anna;Kilian;Kraśnik;Żona Wojciecha Kiliana zeznająca na instancję Michała Lechwarzyka (1690);#122;1690;1
+537;Kilian;Wojciech;;Kraśnik;Mąż Anny Kilianowej (1690);#122;1690;1
+538;Liniwnica;Katarzyna;Lisówna?;Kraśnik;Świadek na instancję Michała Lechwarzyka (1690);#122;1690;1
+539;Tarnowska;Anna;;Kraśnik;Żona Szymona Tarnowskiego pozywająca Michała Bohowskiego (1690);#122, #123;1690;2
+540;Tarnowski;Szymon;;Kraśnik;Mąż Anny Tarnowskiej (1690);#122;1690;1
+541;Bohowski;Michał;Dobrowolski?;Kraśnik;Pozwany przez Annę Tarnowską o krzywdę i dług (1690);#122, #123;1690;2
+542;Różyk;Tomasz;Różycki?;Kraśnik;Mieszczanin zeznający w sprawie Rymarczyka oraz kupujący rolę od Dukietki za 70 zł (1690);#123, #125;1690;2
+543;Dunaj;Andrzej;Danek?;Kraśnik;Pozwany przez Wojciecha Kudrelika o 2 miary żyta (1690);#123;1690;1
+544;(Żyd);Wigdor;Wydor;Kraśnik;Kupiec żydowski dochodzący długów od Tomasza Rzędkowskiego i Wojciecha Grąbkowskiego (1690);#124;1690;1
+545;Rzędkowski;Tomasz;Dąbkowski?, Jakubowicz?;Kraśnik;Mieszczanin pozwany przez Żydów Wigdora i Judkę Szłomowicza o długi (1690);#124;1690;1
+546;Szłomowicz;Judka;Satmowicz?;Kraśnik;Kupiec żydowski dochodzący długów 14 zł 6 gr i 6 zł (1690);#124;1690;1
+547;Malczewczyk;Stefan;Malarczyk?;Kraśnik;Skazany zaocznie z instancji Żyda Judki Szłomowicza o 6 zł (1690);#124;1690;1
+548;Grąbkowski;Wojciech;Grąbka?;Kraśnik;Skazany zaocznie z instancji Żyda Wigdora o 27 zł (1690);#124;1690;1
+549;Dukietka;Wawrzyniec;Dudiatka?;Kraśnik (Przedmieście);Przedmieszczanin sprzedający część roli Tomaszowi Różykowi za 70 zł (1690);#125;1690;1
+550;Dukietkowa;Barbara;Marianna?, Dukietka;Kraśnik (Przedmieście);Żona Wawrzyńca Dukietki współsprzedająca część roli (w nagłówku: Marianna?) (1690);#125;1690;1
