@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Jednostka 26 – Akta Miasta Kraśnika (1698–1737) | Cyfrowe Kompendium Źródłowe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --bg-tertiary: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --gold-primary: #f59e0b;
+      --gold-glow: rgba(245, 158, 11, 0.25);
+      --purple-accent: #8b5cf6;
+      --accent-cyan: #06b6d4;
+      --border: #334155;
+      --card-bg: rgba(30, 41, 59, 0.85);
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.5rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .portal-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--gold-primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      transition: all 0.2s;
+    }
+    .portal-back-link:hover {
+      background: rgba(245, 158, 11, 0.2);
+      transform: translateY(-1px);
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* NAV TABS */
+    .tabs-nav {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      color: #fff;
+      background: var(--bg-tertiary);
+      border-color: var(--border);
+    }
+
+    .tab-btn.gold-tab.active {
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold-primary);
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.15rem 0.45rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* KONTENER GŁÓWNY I ZAKŁADKI */
+    .container {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* KARTY KPI */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card.gold { border-top: 3px solid var(--gold-primary); }
+    .stat-card.purple { border-top: 3px solid var(--purple-accent); }
+    .stat-card.cyan { border-top: 3px solid var(--accent-cyan); }
+    .stat-card.success { border-top: 3px solid var(--success); }
+
+    .stat-title {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      font-weight: 500;
+    }
+    .stat-value {
+      font-size: 1.8rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .stat-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .info-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* KONTROLKI, WYSZUKIWARKA, PRZYCISKI */
+    .controls-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+      min-width: 200px;
+    }
+    .control-group.wide {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    input[type="text"], input[type="number"], select {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 0.6rem 0.85rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+      border-color: var(--gold-primary);
+    }
+
+    /* UNIFIED PAGINATION BAR STYLES */
+    .pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .pagination-info { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }
+    .pagination-controls { display: flex; align-items: center; gap: 0.4rem; }
+    .page-indicator { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 600; padding: 0 0.5rem; color: #fff; }
+    .page-jump { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem; }
+    .page-jump input { width: 65px; padding: 0.35rem 0.5rem; background: var(--bg-primary); border: 1px solid var(--border); color: #fff; border-radius: 4px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+    .page-btn { background: var(--bg-tertiary); border: 1px solid var(--border); color: #fff; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }
+    .page-btn:hover:not(:disabled) { background: #475569; border-color: var(--gold-primary); color: var(--gold-primary); }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* TABELA I KONTENER TABLE-WRAPPER */
+    .table-wrapper {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    thead th:hover { color: #fff; }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+      transition: background 0.15s;
+      cursor: pointer;
+    }
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    tbody td {
+      padding: 0.85rem 1rem;
+      vertical-align: middle;
+    }
+
+    .badge-scan {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--gold-primary);
+      background: rgba(245, 158, 11, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      display: inline-block;
+    }
+
+    .badge-district {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: rgba(139, 92, 246, 0.15);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      margin: 0.1rem;
+    }
+
+    .badge-variant {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      margin-top: 2px;
+      display: inline-block;
+      padding: 1px 5px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 3px;
+      border: 1px solid #334155;
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-content {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 85vh;
+      margin: 5vh auto;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.5);
+    }
+
+    .modal-header h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-close:hover { color: #fff; }
+
+    .modal-tabs-bar {
+      display: flex;
+      background: rgba(15, 23, 42, 0.75);
+      border-bottom: 1px solid var(--border);
+      padding: 0 1rem;
+    }
+
+    .modal-tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .modal-tab-btn:hover { color: #fff; }
+    .modal-tab-btn.active {
+      color: var(--gold-primary);
+      border-bottom-color: var(--gold-primary);
+    }
+
+    .modal-body {
+      padding: 1.5rem;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .transcription-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    .swa-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .swa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold-primary);
+      color: #000;
+      font-weight: 700;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.2s;
+    }
+    .swa-btn:hover {
+      background: #d97706;
+      transform: translateY(-1px);
+    }
+
+    .occs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    .occs-table th, .occs-table td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .occs-table th {
+      background: rgba(15, 23, 42, 0.5);
+      color: var(--text-muted);
+      text-align: left;
+    }
+
+    /* MONOGRAFIA I KARTY */
+    .monograph-content, .analytics-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .monograph-chapter, .analytic-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .analytic-card {
+      border-left: 4px solid var(--gold-primary);
+    }
+
+    .chapter-title, .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: var(--gold-primary);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding-bottom: 0.5rem;
+    }
+
+    .chapter-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    .monograph-content p, .analytics-content p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 1.6rem; }
+      .container { padding: 0.75rem; }
+      .tabs-nav { padding: 0.5rem; }
+      .tab-btn { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+      .controls-panel { flex-direction: column; }
+      .control-group { width: 100%; }
+      .pagination-bar { flex-direction: column; align-items: stretch; }
+    }
+  
+    /* UNIFIED MODAL SECTION & BUTTON STYLES */
+    .modal-section {
+      margin-bottom: 1.25rem;
+    }
+    .modal-section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-primary);
+      margin-bottom: 0.4rem;
+    }
+    .btn-copy-trans {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--gold-primary);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-copy-trans:hover {
+      background: var(--gold-primary);
+      color: #0f172a;
+    }
+
+
+    .btn {
+      background: var(--bg-tertiary);
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn:hover { background: #475569; }
+    .btn-gold {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(245, 158, 11, 0.4);
+      color: var(--gold-primary);
+    }
+    .btn-gold:hover { background: rgba(245, 158, 11, 0.25); }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      width: 100%;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+    <a href="index.html" class="portal-back-link">← Powrót do Portalu Głównego Kompendiów</a>
+    <div style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:#94a3b8;">
+      AP Lublin • Zespół 35/40/0 • Sygn. 35/40/0/1/26 (dawna sygn. 13 / mikr. 110405) [1698–1737]
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <h1>Akta Miasta Kraśnika – Księga Różnych Czynności Cywilnych (J26)</h1>
+    <div class="subtitle">Księga wójtowsko-ławnicza, radziecka i sądu łączonego. Rejestry podatkowe (1698–1737) • Partia 1 (skany 1–25 z 835) • Sygn. 35/40/0/1/26</div>
+  </header>
+
+  <!-- PŁASKI PASEK GŁÓWNYCH ZAKŁADEK (DOKŁADNIE 4 ZAKŁADKI) -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('main-tab', this)">
+      <span>📊 Tabela Indeksowa Skanów</span>
+      <span class="tab-badge" id="mainTabBadge">25</span>
+    </button>
+    <button class="tab-btn gold-tab" onclick="switchTab('genealogy-tab', this)">
+      <span>👥 Słownik Genealogiczny Mieszkańców</span>
+      <span class="tab-badge" id="genTabBadge">133</span>
+    </button>
+    <button class="tab-btn cyan-tab" onclick="switchTab('monograph-tab', this)">
+      <span>📜 Monografia Historyczna i Kancelaria</span>
+      <span class="tab-badge">Rozdziały I–IV</span>
+    </button>
+    <button class="tab-btn purple-tab" onclick="switchTab('analytics-tab', this)">
+      <span>💡 Karty Analityczne i Odkrycia</span>
+      <span class="tab-badge">Karty 1–4</span>
+    </button>
+  </nav>
+
+  <main class="container">
+
+    <!-- SEKCJA 1: TABELA GŁÓWNA SKANÓW -->
+    <section id="main-tab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card primary">
+          <div class="stat-title">Postęp Indeksacji Jednostki 26</div>
+          <div class="stat-value" id="kpiMainCount">25</div>
+          <div class="stat-desc">Partia 1: skany 1–25 z 835 (metryki, okładka, fol. 1r–11r) • AP Lublin</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-title">Zindeksowani Mieszkańcy</div>
+          <div class="stat-value" id="kpiGenCount">133</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Transkrypcje In Extenso</div>
+          <div class="stat-value">100% PASS</div>
+          <div class="stat-desc">Pełny odczyt całych kart, dublety mikrofilmowe, warianty [?]</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Ramy Chronologiczne Jednostki</div>
+          <div class="stat-value">1698–1737 r.</div>
+          <div class="stat-desc">4 karty analityczne • 4 rozdziały syntezy</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="mainSearchInput">Szukaj w rejestrze czynności sądowych:</label>
+          <input type="text" id="mainSearchInput" placeholder="Szukaj osoby, paginy, kategorii, opisu sprawy, kwoty lub fragmentu transkrypcji..." oninput="filterMainData()">
+        </div>
+        <div class="control-group">
+          <label for="mainCategoryFilter">Kategoria:</label>
+          <select id="mainCategoryFilter" onchange="filterMainData()">
+            <option value="">Wszystkie kategorie akt</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="mainCenturyFilter">Okres / Rok:</label>
+          <select id="mainCenturyFilter" onchange="filterMainData()">
+            <option value="">Wszystkie lata / okresy</option>
+            <option value="1701">Rok 1701</option>
+            <option value="1703">Rok 1703</option>
+            <option value="1719">Rok 1719</option>
+            <option value="1959">Metryki 1959</option>
+            
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetMainFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportMainCSV()" style="white-space:nowrap;">📥 Eksportuj Indeks CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA REJESTRU -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="mainPaginationInfo">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtn" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicator">1 / 1</span>
+          <button class="page-btn" id="mainNextBtn" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInput" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GŁÓWNA (DOKŁADNIE 7 KOLUMN KANONU J40) -->
+      <div class="table-wrapper">
+        <table id="mainTable">
+          <thead>
+            <tr>
+              <th onclick="sortMainTable('nr_skanu')" style="width: 7%;">Skan ↕</th>
+              <th onclick="sortMainTable('strona_pagina')" style="width: 13%;">Pagina ↕</th>
+              <th onclick="sortMainTable('data_rok')" style="width: 10%;">Rok ↕</th>
+              <th style="width: 24%;">Osoby i Podmioty</th>
+              <th onclick="sortMainTable('kategoria')" style="width: 14%;">Kategoria ↕</th>
+              <th style="width: 22%;">Opis Sprawy / Treść Aktu</th>
+              <th style="width: 10%;">Kwoty / Podatki</th>
+            </tr>
+          </thead>
+          <tbody id="mainTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA REJESTRU -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="mainPaginationInfoBot">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtnBot" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="mainNextBtnBot" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInputBot" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: SŁOWNIK GENEALOGICZNY -->
+    <section id="genealogy-tab" class="tab-content">
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-title">Mieszkańcy Kraśnika (unikalne profile)</div>
+          <div class="stat-value" id="genStatCount">133</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Łączna Liczba Wzmianek</div>
+          <div class="stat-value" id="genMentionsCount">176</div>
+          <div class="stat-desc">Zeznania, dekrety, transakcje, asysty</div>
+        </div>
+        <div class="stat-card cyan">
+          <div class="stat-title">De-duplikacja Tożsamości</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-desc">1 osoba fizyczna = 1 rekord</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Format Danych</div>
+          <div class="stat-value">CSV + HTML</div>
+          <div class="stat-desc">Eksport UTF-8-SIG • 9 kolumn relacyjnych</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="genSearchInput">Szukaj mieszkańca (nazwisko, imię, wariant, przedmieście, rola):</label>
+          <input type="text" id="genSearchInput" placeholder="Szukaj po nazwisku, imieniu, roli, wariancie, numerze skanu..." oninput="filterGenData()">
+        </div>
+        <div class="control-group">
+          <label for="genRoleFilter">Funkcja / Rola:</label>
+          <select id="genRoleFilter" onchange="filterGenData()">
+            <option value="">Wszystkie role i urzędy</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="genDistrictFilter">Miejsce:</label>
+          <select id="genDistrictFilter" onchange="filterGenData()">
+            <option value="">Wszystkie dzielnice / przedmieścia</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetGenFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportGenCSV()" style="white-space:nowrap;">📥 Eksportuj Słownik CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA GENEALOGII -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="genPaginationInfo">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtn" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicator">1 / 1</span>
+          <button class="page-btn" id="genNextBtn" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInput" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GENEALOGICZNA (DOKŁADNIE 7 KOLUMN) -->
+      <div class="table-wrapper">
+        <table id="genTable">
+          <thead>
+            <tr>
+              <th onclick="sortGenTable('lp')" style="width: 5%;">Lp. ↕</th>
+              <th onclick="sortGenTable('nazwisko')" style="width: 18%;">Nazwisko ↕</th>
+              <th onclick="sortGenTable('imie')" style="width: 15%;">Imię ↕</th>
+              <th onclick="sortGenTable('miejsce')" style="width: 18%;">Miejsce zamieszkania ↕</th>
+              <th onclick="sortGenTable('funkcja')" style="width: 16%;">Funkcja społeczna ↕</th>
+              <th style="width: 16%;">Roboczo: Nr skanów ↕</th>
+              <th onclick="sortGenTable('zakres_lat')" style="width: 12%;">Zakres lat ↕</th>
+            </tr>
+          </thead>
+          <tbody id="genTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA GENEALOGII -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="genPaginationInfoBot">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtnBot" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="genNextBtnBot" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInputBot" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: PEŁNA SYNTEZA MONOGRAFICZNA -->
+    <section id="monograph-tab" class="tab-content">
+      <div class="monograph-content">
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział I: Kodykologia Księgi Nr 13, metryki mikrofilmu 110405 i protokoły z 1701 r. (skany 1–8)</h2>
+          <div class="chapter-content">
+            <p>Jednostka archiwalna <strong>35/40/0/1/26</strong> (dawna sygnatura <strong>Nr 13</strong>, mikrofilm AP Lublin nr <code>110405</code> z <code>1 XI 1959 r.</code>, przygotowana do mikrofilmowania <code>13 IV 1959 r.</code>, wymiary <code>22,5 × 20 cm</code>, <code>835</code> skanów w paczce cyfrowej wobec <code>815</code> zadeklarowanych na metryczce) nosi na przedniej okładce tytuł <em>Książka różnych czynności gruntnych miasta Kraśnika</em> z wykazem lat <code>1701–1737 (1791)</code>, liczbą <code>410</code> kart oraz rosyjską adnotacją inwentarzową <code>По описи № 465</code> (#1–#5; skan #2 jest dubletem metryki początkowej). Karta informacyjna (#4) odnotowuje strony puste niefilmowane (<code>2v, 31v, 118v, 385v, 408v, 409v, 411</code>). Otwierające księgę protokoły z <strong>3–10 I 1701 r.</strong> dokumentują protestację <strong>Jakuba Golca</strong> z Zakrzowa w sprawie kradzionego konia wartości <code>60 zł</code> (#6), obdukcje ran <strong>Macieja Pietrowczyka</strong> pobitego w karczmie <strong>Barucha</strong> i Żyda <strong>Jakuba</strong> obrabowanego na drodze z jarmarku (#7) oraz skargę starozakonnego <strong>Arona Mojżeszowicza</strong> przeciw <strong>Antoniemu Grymuzie</strong> i <strong>Janowi Barankiewiczowi</strong> (#8).</p>
+          </div>
+        </article>
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział II: Przeskok do roku 1719, karta z 1703 r. na Piaskach i taksa zbożowa (skany 9–15)</h2>
+          <div class="chapter-content">
+            <p>Po pustym odwrociu <code>fol. 2v</code> księga przechodzi zgodnie z wykazem okładki do roku <strong>1719</strong> (<code>fol. 3r–6r</code>), przy czym między kartami z 1719 r. wszyto oryginalną kartę z <strong>30 IV 1703 r.</strong> (#13) zawierającą sprzedaż roli na Przedmieściu Piaski przez <strong>Wojciecha</strong> i <strong>Mateusza Kosteckich</strong> na rzecz <strong>Bartłomieja Kosteckiego</strong> i <strong>Agnieszki Tokarzówny</strong> za <code>237 zł</code> (za burmistrza <strong>Stanisława Soleckiego</strong> i wójta <strong>Tomasza Janiewicza</strong>). W aktach z marca <strong>1719 r.</strong> odnotowano proces burmistrza <strong>Kazimierza Soleckiego</strong> z <strong>Janem Bielą</strong> o zasianie pola (plon wartości <code>85 zł</code>, #11), ugodę <strong>Kazimierza Barankiewicza</strong> z <strong>Janem Bielą</strong> na <code>36 zł</code> (#12), intromisję w długu ks. <strong>Michała Żmijewskiego</strong> (#15) oraz niezwykle cenną urzędową <strong>taksę zboża</strong> z 19 III <strong>1719 r.</strong> na korcu lubelskim (żyto <code>5 zł 15 gr</code>, pszenica <code>9 zł 15 gr</code>, jęczmień <code>4 zł 20 gr</code>, tatarka <code>4 zł</code>, owies <code>2 zł 9 gr</code>, groch <code>11 zł</code>, #15).</p>
+          </div>
+        </article>
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział III: Proces o pasamany Icka Jarosławskiego i mandat ordynata Zamoyskiego (skany 16–20)</h2>
+          <div class="chapter-content">
+            <p>Sesje z 20 III – 28 IV <strong>1719 r.</strong> (<code>fol. 6v–8v</code>) przynoszą wyrok karny przeciw <strong>Stanisławowi Bębikowi</strong> za kradzieże zboża, w którym sąd łaskawie zamienił szubienicę i pręgierz na rózgi lub wygnanie ze względu na młody wiek i dzieci skazanego (#16). Centralnym procesem jest sprawa kupca żydowskiego <strong>Icka Jarosławskiego</strong> przeciw <strong>Stanisławowi Biegajowi</strong> o kradzież <code>14</code> sztuk pasamanów aksamitnych i jedwabnych oraz koronek wartości <code>142 zł</code> na jarmarku św. Franciszka (#17, #19), powiązana z oblatowanym mandatem ordynata <strong>Tomasza Józefa Zamoyskiego</strong> z 24 III <strong>1719 r.</strong> (#18). Ponadto kantor kościoła kraśnickiego <strong>Jakub Zieliński</strong> sprzedał ogród po śp. <strong>Adamie</strong> i <strong>Zofii Zalewskich</strong> za <code>12 zł</code> (#17), a wdowa <strong>Katarzyna Lisowa</strong> z synem <strong>Jakubem</strong> sprzedali pół roli na Górach <strong>Rozalii</strong> za <code>100 zł</code> (#19–#20).</p>
+          </div>
+        </article>
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział IV: Trybunał Zamoyski, składka 300 zł i spór o dom za 1700 zł (skany 21–25)</h2>
+          <div class="chapter-content">
+            <p>Końcowe karty Partii 1 (<code>fol. 9r–11r</code>, 3–16 V <strong>1719 r.</strong>) dokumentują skazanie <strong>Jana Sardzika</strong> na grzywny i tydzień więzienia za pobicie syna <strong>Michała Kępy</strong> przy orce (#20–#21), obdukcję Żyda <strong>Gyda Moszkowicza</strong> (#21), obwieszczenie sesji <strong>Trybunału Zamoyskiego</strong> i komisji przy łaźni żydowskiej z 9 V <strong>1719 r.</strong> (#22) oraz głośny spór żydowskich kupców <strong>Eliasza Moszkowicza</strong> i <strong>Ofsi Moszkowicza</strong> o kupno domu w Kraśniku za <code>1700 zł</code> (#23–#24). Na karcie <code>fol. 10v</code> (#24) wpisano uchwaloną 12 V <strong>1719 r.</strong> składkę podatkową <code>300 zł</code> na rezydencję J.P. <strong>Michała Żmigrodzkiego</strong> (Miasto i Góry/Podlesie <code>95 zł</code>, Piaski <code>108 zł 17 gr</code>, Zarzyce <code>95 zł 9 gr</code>), a partię zamyka proces spadkowy <strong>Wojciecha Wąsowika</strong> z <strong>Adamem Głowackim</strong> o sukcesję po <strong>Wawrzyńcu Wiatrze</strong> (#25).</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEKCJA 4: KLUCZOWE ODKRYCIA I PRZEŁOMY -->
+    <section id="analytics-tab" class="tab-content">
+      <div class="analytics-content">
+        <article class="analytic-card">
+          <h2 class="card-title">📖 1. Metryki mikrofilmu 110405, rosyjski opis i akta z 1701 r. (#1–#8)</h2>
+          <div class="card-content">
+            <p>Księga <strong>35/40/0/1/26</strong> (<code>Nr 13</code>, <code>22,5 × 20 cm</code>) otwiera się metrykami z <strong>1959 r.</strong> (dublet na #1–#2), okładką z XIX-wieczną adnotacją <em>По описи № 465</em> (#5) oraz protokołami ze stycznia <strong>1701 r.</strong> (#6–#8).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <h2 class="card-title">🌾 2. Taksa zbożowa z 19 marca 1719 r. i wszyta karta z 1703 r. (#13, #15)</h2>
+          <div class="card-content">
+            <p>Między protokoły z <strong>1719 r.</strong> wszyto sprzedaż roli na Piaskach z <strong>1703 r.</strong> za <code>237 zł</code> (#13), a pod datą 19 III <strong>1719 r.</strong> zapisano pełną taksę cen zbóż na korcu lubelskim (#15).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <h2 class="card-title">🧵 3. Kradzież pasamanów za 142 zł i mandat ordynata Zamoyskiego (#17–#19)</h2>
+          <div class="card-content">
+            <p>Kupiec <strong>Icek Jarosławski</strong> dochodził przed sądem miejskim skradzionych na jarmarku pasamanów wartości <code>142 zł</code> (#17, #19), a w aktach oblatowano mandat ordynata <strong>Tomasza Józefa Zamoyskiego</strong> (#18).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <h2 class="card-title">🏘️ 4. Spór o dom za 1700 zł i składka podatkowa 300 zł (#23–#24)</h2>
+          <div class="card-content">
+            <p>Żydzi <strong>Eliasz</strong> i <strong>Ofsia Moszkowiczowie</strong> procesowali się o dom wartości <code>1700 zł</code> (#23–#24), a 12 V <strong>1719 r.</strong> miasto uchwaliło składkę <code>300 zł</code> na rezydencję <strong>Michała Żmigrodzkiego</strong> z podziałem na dzielnice (#24).</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL SZCZEGÓŁÓW (3 ZAKŁADKI KANONU J40 DLA SKANU / MODAL DLA GENEALOGII) -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">SZCZEGÓŁY</h3>
+        <button class="modal-close" onclick="closeModal()">×</button>
+      </div>
+
+      <!-- Pasek 3 zakładek modalu skanu (ukrywany w modalu osoby) -->
+      <div id="modalTabsBar" class="modal-tabs-bar" style="display: none;">
+        <button class="modal-tab-btn active" id="tabBtnMeta" onclick="switchModalTab('meta')">📋 Opis i metadane</button>
+        <button class="modal-tab-btn" id="tabBtnTrans" onclick="switchModalTab('trans')">📜 Transkrypcja</button>
+        <button class="modal-tab-btn" id="tabBtnLink" onclick="switchModalTab('link')">🔗 Link do oryginału</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Zawartość wstrzykiwana przez JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DANE ŹRÓDŁOWE J19
+    const mainData = [{"nr_skanu": 1, "sygnatura_arch": "35/40/0/1/26", "pagina": "Metryka początkowa mikrofilmu", "data_rok": "1959", "data_szczegolowa": "1 XI 1959 (metryka mikrofilmu)", "kategoria": "Metryka archiwalna", "osoby_i_podmioty": "Wojewódzkie Archiwum Państwowe w Lublinie (metryka mikrofilmu nr 110405)", "kwoty_podatki": "—", "opis_pozycji": "Metryka początkowa mikrofilmu nr 110405 wykonana w Laboratorium Mikrofilmowym Archiwum Dokumentacji Mechanicznej dnia 1 XI 1959 r. dla Akta Miasta Kraśnika, Nr tomu 13.", "transkrypcja": "WOJEWÓDZKIE ARCHIWUM PAŃSTWOWE LUBLIN\nAKTA MIASTA: KRAŚNIKA\nNR TOMU 13\nNR MIKROFILMU 110405\nLAB. MIKROFILM. ARCH. DOKUM. MECHANICZNEJ\nPoczątek\nDN. 1 M-C 11 ROK 1959 r.", "uwagi": "Pierwsza klatka mikrofilmu nr 110405 (powtórzona jako dublet na skanie #2).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 2, "sygnatura_arch": "35/40/0/1/26", "pagina": "Metryka początkowa (dublet)", "data_rok": "1959", "data_szczegolowa": "1 XI 1959 (dublet skanu #1)", "kategoria": "Dublet mikrofilmowy", "osoby_i_podmioty": "Brak nowych osób (dublet techniczny skanu #1)", "kwoty_podatki": "—", "opis_pozycji": "Druga klatka fotograficzna metryki początkowej mikrofilmu nr 110405 (dublet techniczny skanu #1).", "transkrypcja": "[Dublet fotograficzny metryki początkowej ze skanu #1: AKTA MIASTA KRAŚNIKA, NR TOMU 13, NR MIKROFILMU 110405, DN. 1 M-C 11 ROK 1959 r.]", "uwagi": "Dublet klatki tytułowej mikrofilmu.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 3, "sygnatura_arch": "35/40/0/1/26", "pagina": "Metryczka akt (Wzór Nr 1)", "data_rok": "1959", "data_szczegolowa": "13 IV 1959 (data przygotowania do mikrofilmowania)", "kategoria": "Metryka archiwalna", "osoby_i_podmioty": "Wojewódzkie Archiwum Państwowe w Lublinie", "kwoty_podatki": "—", "opis_pozycji": "Metryczka akt (Wzór Nr 1) z 13 IV 1959 r.: Księga m. Kraśnika różnych czynności cywilnych, sygn. arch. 13, ilość zdjęć 815, nr książki kontrolnej 110.405.", "transkrypcja": "Wojewódzkie Archiwum Państwowe w Lublinie, ul. Narutowicza 10, tel. 37-18. Wzór Nr 1.\nMETRYCZKA AKT\nWypełnia archiwum:\n1. Nazwa Archiwum: [stempel WAP Lublin]\n2. Nazwa zespołu lub zbioru: Księga m. Kraśnika różnych czynności cywiln.\n3. Sygnatura archiwalna: 13\n4. Data przygotowania akt do mikrofilmowania: 13. IV. 1959 r.\n5. Ilość zdjęć: 815\n6. Nr książki kontrolnej: 110.405", "uwagi": "W paczce cyfrowej znajduje się 835 skanów (na metryczce archiwalnej z 1959 r. wpisano 815 zdjęć).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 4, "sygnatura_arch": "35/40/0/1/26", "pagina": "Karta informacyjna", "data_rok": "1959", "data_szczegolowa": "1959 (karta informacyjna)", "kategoria": "Metryka archiwalna", "osoby_i_podmioty": "Wojewódzkie Archiwum Państwowe w Lublinie", "kwoty_podatki": "—", "opis_pozycji": "Karta informacyjna dla Kraśnik 13: łączna ilość zdjęć 815, wykaz stron pustych niefilmowanych (2v, 31v, 118v, 385v, 408v, 409v, 411) oraz wymiary woluminu 22,5 x 20 cm.", "transkrypcja": "Kraśnik 13\nKARTA INFORMACYJNA\nŁączna ilość zdjęć: 815\nWykaz stron pustych niefilmowanych:\n2v, 31v, 118v, 385v, 408v, 409v, 411.\nWymiary dokumentu, wymiar jednostki archiwalnej w cm. wysokość x szerokość: 22,5 x 20.", "uwagi": "Kluczowa lista stron pustych pominiętych przy mikrofilmowaniu.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 5, "sygnatura_arch": "35/40/0/1/26", "pagina": "Okładka przednia", "data_rok": "1701", "data_szczegolowa": "1701–1737 (1791)", "kategoria": "Okładka i inwentaryzacja", "osoby_i_podmioty": "Brak osób (okładka księgi Nr 13)", "kwoty_podatki": "—", "opis_pozycji": "Przednia okładka księgi: Nr 13, Książka różnych czynności gruntnych miasta Kraśnika z lat 1701–1737 (z dopiskiem 1791), wykazem 410 kart oraz dziewiętnastowieczną adnotacją inwentarzową cyrylicą (По описи № 465).", "transkrypcja": "Nr 13.\nKsiążka różnych czynności gruntnych miasta Kraśnika\nz lat\n[dopisek cyrylicą:] По описи № 465\n1701–1719–1723–1724–1726–1727–1728–1730–1731–1732–1733–1734–1736–1737–1791.\nKart 410.", "uwagi": "Okładka wyjaśnia chronologiczny skok w księdze między 1701 r. a 1719 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 6, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 1r", "data_rok": "1701", "data_szczegolowa": "3 I 1701 (Feria Secunda post Circumcisionis)", "kategoria": "Protestacje i kradzieże", "osoby_i_podmioty": "Jakub Golec z Zakrzowa, Jakub Soliński [Goliński?], Wojciech Oleśko [Błesik?], Lejb [Moszko?] (Żyd arendarz)", "kwoty_podatki": "60 zł, 10 zł", "opis_pozycji": "Sesja 3 I 1701 r.: uroczysta protestacja Jakuba Golca z Zakrzowa (w obecności Jakuba Solińskiego i Wojciecha Oleśki) w sprawie gniadego konia ukradzionego w karczmie na Popówku i odkupionego za 60 zł od Żyda arendarza, a zatrzymanego przez furmanów jadących z Żydami sandomierskimi.", "transkrypcja": "Actum Coram Officio Advocatali et Scabinali Crasniciensi Feria Secunda post Festum Circumcisionis Christi Domini proxima Anno 1701 [3 I 1701].\nDo Urzędu i Akt niniejszych w osobie swojej przyszedłszy uczciwy Jakub Golec z Zakrzowa w przytomności Jakuba Solińskiego [Goliński?] y Wojciecha Oleśki [Błesik?] także z Zakrzowa sąsiadów solennie protestował się, iż on konia gniadego w roku dziesiątym będącego w tydzień przed świętem Narodzenia Pańskiego roku niedawno przeszłego u furmanów jadących z Żydami sandomierskimi ukradzionego odebranego, którego konia jako za prawdziwym dowodem kupionego za złotych sześćdziesiąt (fl. 60) od Żyda Lejba [Moszko?] arendarza, u pomienionego Jakuba Golca z Zakrzowa lat dwie i pół roku; ponieważ furman powiedział się, iż fl. 10 i gonił z Lublina do Kraśnika... manifestuje się.", "uwagi": "Pierwszy wpis protokołów z 1701 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 7, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 1v", "data_rok": "1701", "data_szczegolowa": "3 I – 10 I 1701", "kategoria": "Obdukcje i protestacje", "osoby_i_podmioty": "Maciej Pietrowczyk, Szymon Tokarczyk, Baruch (Żyd karczmarz), Jakub (Żyd), Kasper Baran", "kwoty_podatki": "1 talar bity, 8 szóstaków, 24 gr, 3 zł", "opis_pozycji": "1) Protestacja i obdukcja ran Macieja Pietrowczyka pobitego w nocy przez Szymona Tokarczyka w domu karczmarza Barucha. 2) Sesja 10 I 1701 r. (poniedziałek po Trzech Królach): obdukcja ran Żyda Jakuba pobitego i obrabowanego na drodze z jarmarku przez pracowitego Kaspra syna Barana (utrata talara bitego, 8 szóstaków, orłówki, 24 gr i 3 zł).", "transkrypcja": "Sub Eodem Actu.\nVideatur protestatio facta H. Mathiae Pietrowczyk z przedmieścia przeciwko Simonowi Tokarczykowi za krzywdy, iż on w nocy przyszedłszy do domu Barucha karczmarza okazyjnie znieważył i pobił; z weryfikacją okazał rany pod okiem prawym siny, na palcu i wytarganie za włosy...\n\nAnno 1701 Feria Secunda post Festum Trium Regum [10 I 1701].\nPrzed Urzędem stawił się Jakub Żyd obywatel kraśnicki i okazał rany na łopatce prawej, pod ramieniem i na boku, które mu zadał na drodze jadącemu z jarmarku pracowity Kasper syn Barana, zabrawszy mu w woreczku talar bity, ośm szóstaków, orłówkę, szelągów gr 24 i fl. 3.\n\nActum coram Officio Feria Secunda post Festum SS. Trium Regum proxima Die 10 Januarii A. 1701.", "uwagi": "Kontynuacja sesji z 10 I 1701 r. na skanie #8.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 8, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 2r (pag. 2)", "data_rok": "1701", "data_szczegolowa": "10 I 1701", "kategoria": "Protestacje i najścia", "osoby_i_podmioty": "Aron Mojżeszowicz (Żyd), Antoni Grymuza [Jan?], Jan Barankiewicz", "kwoty_podatki": "—", "opis_pozycji": "Skarga starozakonnego Arona Mojżeszowicza obywatela kraśnickiego przeciw Antoniemu Grymuzie i młodzianowi Janowi Barankiewiczowi o nocne najście na dom z gołymi szablami, wyłamanie drzwi oraz zabranie wódki i rzeczy z komory.", "transkrypcja": "Do Urzędu niniejszego w osobie swojej przyszedłszy Starozakonny Aron Mojżeszowicz Obywatel Kraśnicki protestował się przeciwko Antoniemu [Janowi?] Grymuzie i Janowi Barankiewiczowi młodzianowi, oto iż oni z innemi przytomnemi w nocy gwałtem naszli na dom, wyłamali drzwi, ludzi rozegnali, gospodarzowi wódki wzięli, szablami gołemi po izbie naśladowali aż do komory wpadli i rzeczy domowe zabierali. Prout latius in copia.", "uwagi": "Według Karty Informacyjnej (#4) odwrocie fol. 2v było puste i niefilmowane.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 9, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 3r (pag. 3)", "data_rok": "1719", "data_szczegolowa": "1719 (1 II – 24 VI 1719)", "kategoria": "Długi i zeznania", "osoby_i_podmioty": "Tomasz Pękalski [Kędzierski?] (kowal), Stanisław Bałata [Bołata?], Łukasz Dziewiński, Tomasz Bębik (rajca), Wojciech Łukman, Stanisław Królik, Stanisław Biegaj, Maciej Kępa", "kwoty_podatki": "4 zł", "opis_pozycji": "Początek akt z 1719 r. (brzeg karty uszkodzony): 1) Zeznanie kowala Tomasza Pękalskiego w sprawie Stanisława Bałaty (wzmiankowani Łukasz Dziewiński i rajca Tomasz Bębik). 2) Wyrok w sprawie Wojciecha Łukmana przeciw Stanisławowi Królikowi o 4 zł długu. 3) Zeznanie Macieja Kępy w inkwizycji Stanisława Biegaja.", "transkrypcja": "[1719 — prawy górny brzeg karty uszkodzony]\nSub Eodem Actu\nStanąwszy osobiście uczciwy Tomasz Pękalski [Kędzierski?] kowal zeznaje względem Stanisława Bałaty [Bołata?]... Łukasz Dziewiński i rajca Tomasz Bębik...\n\nActum coram Officio Advocatali Feria Sexta ipso die Festi S. Joannis Baptistae [24 VI 1719?]\nW sprawie między Wojciechem Łukmanem aktorem a pozwanym Stanisławem Królikiem o dług fl. 4... Sąd nakazuje pozwanemu oddać w dwóch niedzielach.\n\nSub Eodem Feria Sexta in Vigilia Purificationis B.V.M. [1 II 1719?]\nInquisitio H. Stanislai Biegaj: pierwszy świadek Maciej Kępa pod przysięgą zeznał, iż Wojtek na Brodzie siedział...", "uwagi": "Przeskok chronologiczny z 1701 na 1719 r. potwierdzony na okładce (#5).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 10, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 3v", "data_rok": "1719", "data_szczegolowa": "1719", "kategoria": "Kontumacje i spory cywilne", "osoby_i_podmioty": "Jan Chudzyński [Chudzicki?], Stanisław Bała, Jan Grymuza, Adam Głowacki [Słomkowski?], Sebastian Biegaj, Łukasz Kurkowski [Kowalczyk?], Jan Żydowski, Górniakowa, Szymon Skowron, Stanisław Biegaj", "kwoty_podatki": "14 zł", "opis_pozycji": "Seria wpisów z 1719 r.: 1) Dylacja w sprawie Jana Chudzyńskiego ze Stanisławem Bałą o 14 zł i Jana Grymuzy. 2) Kontumacje z powództwa Adama Głowackiego i Sebastiana Biegaja. 3) Sprawa Łukasza Kurkowskiego przeciw Janowi Żydowskiemu o zabitą świnię (zeznanie Górniakowej o służącym Szymona Skowrona). 4) Protestacja Stanisława Biegaja.", "transkrypcja": "Sub Eodem Actu\nMiędzy Janem Chudzyńskim [Chudzicki?] a Stanisławem Bałą o fl. 14 i Janem Grymuzą — dylacja do złożenia dokumentów.\nSub Eodem Actu: Między Adamem Głowackim [Słomkowski?] a Józefem... kontumacja.\nSub Eodem Actu: Między Sebastianem Biegajem a Janem... kontumacja.\nSub Eodem Actu: Między Łukaszem Kurkowskim [Kowalczyk?] a Janem Żydowskim o zabitą świnię — dylacja do piątku na świadectwo.\nSub Eodem Actu: Górniakowa zeznała o służącym Szymona Skowrona, który pognał i zabił świnię.\nSub Eodem Actu: Protestatio H. Stanislai Biegaj contra H. Stanislaum...", "uwagi": "Dolny i lewy brzeg karty lekko postrzępiony.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 11, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 4r (pag. 4)", "data_rok": "1719", "data_szczegolowa": "13 III / 20 III 1719", "kategoria": "Spory rolne i wyroki", "osoby_i_podmioty": "Kazimierz Solecki (burmistrz), Jan Biela, Marjanka Moszkowa (Żydówka), Andrzej Krygał [Szczygieł?]", "kwoty_podatki": "85 zł (zboże), 27 zł (koszty), 10 zł", "opis_pozycji": "1) Proces burmistrza Kazimierza Soleckiego przeciw Janowi Bieli o bezprawne zasianie pola i zbiór zboża (rozliczenie plonów wartości 85 zł i kosztów 27 zł, nakaz zapłaty 10 zł i zwrotu roli na jarmarku świętokrzyskim). 2) Sprawa Żydówki Marjanki Moszkowej przeciw Andrzejowi Krygałowi o sprzedaż żyta dworskiego.", "transkrypcja": "Actum Coram Officio Consulari Crasniciensi die Sabathi... 1719.\nW sprawie między Sławetnym Panem Kazimierzem Soleckim Burmistrzem aktorem a pozwanym uczciwym Janem Bielą ratione zasiania pola aktorowego... wyliczono plon: pszenicy kop 4 facit fl. 24 gr 15, jarej fl. 3, tatarki kop 10 facit fl. 50, owsa fl. 7 gr 15, facit Summa fl. 85; na uprawę i sprzątanie fl. 27; sąd nakazuje aby pozwany dał aktorowi fl. 10 i oddał rolę na jarmarku świętokrzyskim.\n\nActum Coram Officio Composito Crasniciensi Feria 2da ante Dominicam Laetare [13 III / 20 III 1719]\nW sprawie między niewierną Marjanką Moszkową aktorką a pozwanym Andrzejem Krygałem [Szczygieł?] ratione przedania żyta dworskiego...", "uwagi": "Szczegółowa wycena plonów pszenicy, tatarki i owsa z 1719 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 12, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 4v", "data_rok": "1719", "data_szczegolowa": "13 III 1719", "kategoria": "Ugody i spory cywilne", "osoby_i_podmioty": "Marjanka Moszkowiczowa (Żydówka), Andrzej Krygał, Łukasz Kowalczyk, Stanisław Zielonka [Zięba?], Szymon Szostkowski, Jan Grymuza, Jan Kępa [Knap?], Jan Zielonek, Kazimierz Żywak [Rybak?], Józef Wilk, Franciszek Łomnicki, Kazimierz Barankiewicz, Jan Biela, Łukasz Szaja", "kwoty_podatki": "36 zł (20 zł + 16 zł)", "opis_pozycji": "1) Dokończenie sprawy Marjanki Moszkowej z Andrzejem Krygałem. 2) Dylacje: Łukasz Kowalczyk vs Stanisław Zielonka, Szymon Szostkowski vs Jan Grymuza, Marjanka Moszkowiczowa vs Jan Kępa, Jan Zielonek vs Kazimierz Żywak. 3) Ugoda (complanatio) między Kazimierzem Barankiewiczem a Janem Bielą o tatarkę i dług 36 zł (spłata 20 zł na św. Bartłomieja), zawarta przez Józefa Wilka, Franciszka Łomnickiego i Łukasza Szaję.", "transkrypcja": "...zakaz na dni 3...\nSub Eodem Actu: Dilatio protestationis H. Lucae Kowalczyk contra H. Stanislaum Zielonka [Zięba?] ratione uderzenia obuchem.\nSub Eodem Actu: Między Szymonem Szostkowskim a Janem Grymuzą dylacja.\nSub Eodem Actu: Między niewierną Marjanką Moszkowiczową a Janem Kępą [Knap?] dylacja.\nSub Eodem Actu: Między Janem Zielonkiem a Kazimierzem Żywakiem [Rybak?] dylacja.\nSub Eodem Actu: Józef Wilk i Franciszek Łomnicki jako pełnomocnicy Kazimierza Barankiewicza, Jana Bieli i Łukasza Szai zawarli ugodę o dług fl. 36 (fl. 20 na św. Bartłomieja, reszta na św. Michała).", "uwagi": "Liczne dylacje sądu łączonego (Officium Compositum).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 13, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 5r (pag. 5)", "data_rok": "1703", "data_szczegolowa": "30 IV 1703 / 17 III 1719", "kategoria": "Transakcje majątkowe i spłaty", "osoby_i_podmioty": "Wojciech Kostecki (syn), Mateusz Kostecki, Wojciech Kostecki (zm.), Jan Zamoyski (burmistrz), Jan Kostecki (burmistrz), Bartłomiej Kostecki, Agnieszka Tokarzówna, Agnieszka Barankiewiczówna, Józef Wilk, Marjanna Moszkowiczowa, Kostecka (wdowa), Sobocina, Kraszkiewiczowa, Piotrowa Dawidowiczowa, Stanisław Solecki (burmistrz), Stefan Pietraszko, Tomasz Dębicki, Tomasz Żabka, Tomasz Janiewicz (wójt), Bartłomiej Kołysz [Stopa?]", "kwoty_podatki": "237 zł (100+10+30+30+9+10+22+7 zł)", "opis_pozycji": "1) Akt sprzedaży roli na Przedmieściu Piaski z 30 IV 1703 r. (karta wszyta do księgi): Wojciech i Mateusz Kosteccy (w asystencji burmistrza Jana Zamoyskiego) sprzedają rolę Bartłomiejowi Kosteckiemu i Agnieszce Tokarzównie za 237 zł z wyliczeniem spłat dla 8 wierzycieli i krewnych (w obecności burmistrza Stanisława Soleckiego i wójta Tomasza Janiewicza). 2) Dopisek z 17 III 1719 r.: protestacja Bartłomieja Kołysza z Piasków o kradzież zboża.", "transkrypcja": "Actum Coram Officio Advocatali Crasniciensi Feria 2da post Festum S. Adalberti Episcopi et Martyris [30 IV] Anno 1703.\nPrzed Urzędem stanęli Wojciech i Mateusz Kosteccy synowie nieboszczyka Wojciecha Kosteckiego z pomocą burmistrza Jana Zamoyskiego: sprzedali rolę na Przedmieściu Piaski między miedzami burmistrza Jana Kosteckiego i Jana Żabki Bartłomiejowi Kosteckiemu i Agnieszce Tokarzównie małżonkom za sumę fl. 237 (do rąk Agnieszki Barankiewiczówny fl. 100, Janowi Zamoyskiemu fl. 10, Józefowi Wilkowi fl. 30, Marjannie Moszkowiczowej fl. 30, Kosteckiej wdowie fl. 9, Sobocinie fl. 10, Kraszkiewiczowej fl. 22, Piotrowej Dawidowiczowej fl. 7). Podpisy: Stanisław Solecki burmistrz, Stefan Pietraszko, Tomasz Dębicki, Tomasz Żabka, Tomasz Janiewicz wójt.\n\nActum Feria Sexta ante Dominicam Laetare [17 III] Anno 1719.\nDilatio protestationis laboriosi Bartholomaei Kołysz [Stopa?] z Piasków ratione pokradzionego zboża.", "uwagi": "Karta z 1703 r. wszyta między akta z 1719 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 14, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 5v", "data_rok": "1719", "data_szczegolowa": "15 III 1719 (Feria Quarta ante Laetare)", "kategoria": "Długi i spory cywilne", "osoby_i_podmioty": "Jan Zielonek, Kazimierz Żywak, Marjanna Żywakowa, Bartłomiej Zielonek (zm.), Marjanka (Żydówka), Józef Gołąb [Grzela?], Katarzyna Grzelkowa [Gołębiowa?], Szymon Truszkowski, Błażej Stachoń [Stachowicz?], Kazimierz Barankiewicz, Stanisław Sokołowski, Lejbko Markowicz (Żyd), Chaim (Żyd), Paweł Sokół, Jakub Lejbowicz (Żyd)", "kwoty_podatki": "23 zł, 5 zł 15 gr", "opis_pozycji": "Sesja 15 III 1719 r.: 1) Wyrok w sprawie Jana Zielonka przeciw Kazimierzowi i Marjannie Żywakom o 23 zł długu po śp. Bartłomieju Zielonku i ustąpienie z chałupy pod Gajorami. 2) Sprawy Żydówki Marjanki przeciw Józefowi Gołębiowi i Błażejowi Stachoniowi o po 5 zł 15 gr. 3) Dylacje Katarzyny Grzelkowej z Szymonem Truszkowskim oraz Kazimierza Barankiewicza ze Stanisławem Sokołowskim. 4) Oświadczenie Żydów Lejbka Markowicza i Chaima przeciw Pawłowi Sokołowi i Jakubowi Lejbowiczowi.", "transkrypcja": "Actum Coram Officio Advocatali Crasniciensi Feria Quarta ante Dominicam Laetare [15 III 1719].\nMiędzy Janem Zielonkiem a Kazimierzem Żywakiem i Marjanną małżonkami ratione długu fl. 23 po śp. Bartłomieju Zielonku — sąd nakazuje wypłatę fl. 23 i ustąpienie z chałupy pod Gajorami.\nSub Eodem Actu: Między niewierną Marjanką a Józefem Gołębiem [Grzela?] o fl. 5 gr 15 — nakaz zapłaty.\nSub Eodem Actu: Między Katarzyną Grzelkową [Gołębiowa?] a Szymonem Truszkowskim — dylacja.\nSub Eodem Actu: Między niewierną Marjanką a Błażejem Stachoniem [Stachowicz?] o fl. 5 gr 15 — nakaz zapłaty.\nSub Eodem Actu: Między Kazimierzem Barankiewiczem a Stanisławem Sokołowskim — dylacja.\nSub Eodem Actu: Niewierni Lejbko Markowicz i Chaim oświadczają się przeciw Pawłowi Sokołowi i Jakubowi Lejbowiczowi.", "uwagi": "Intensywna sesja dłużna sądu wójtowskiego.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 15, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 6r (pag. 6)", "data_rok": "1719", "data_szczegolowa": "17 III – 24 III 1719", "kategoria": "Taksa zbożowa, przyjęcia i spory", "osoby_i_podmioty": "Stanisław Bębik, Biegajowa, Stanisław Biegaj, Augustyn Piotrowski, Kazimierz Żywak, Jakub Zieliński, Wawrzyniec Kożuchowski, Lachman Eliaszowicz (Żyd), Maciej Mrożewski, Józef Szymek [Szymczyk?], ks. Michał Żmijewski, Grzegorz Tomaszewski, Jan Barankiewicz (burmistrz), Kasper Stankiewicz (pisarz), Szymon Tarnowski (wójt), Łukasz Biegaj", "kwoty_podatki": "Taksa: żyto 5 zł 15 gr, pszenica 9 zł 15 gr / 9 zł, jęczmień 4 zł 20 gr, tatarka 4 zł, owies 2 zł 9 gr, groch 11 zł", "opis_pozycji": "1) Zeznanie obwinionego Stanisława Bębika o kradzieży 6 garncy pszenicy Biegajowej. 2) Przyjęcie do prawa na Piaskach Stanisława Biegaja i Augustyna Piotrowskiego (poręka Kazimierza Żywaka). 3) Sesja 17 III 1719 r.: sprawy Jakuba Zielińskiego, kontumacja Macieja Mrożewskiego z instancji Żyda Lachmana Eliaszowicza, intromisja w długu ks. Michała Żmijewskiego (burmistrz Jan Barankiewicz, pisarz Kasper Stankiewicz, wójt Szymon Tarnowski). 4) Taksa zboża z 19 III 1719 r. (Niedziela Laetare).", "transkrypcja": "Actum Coram Officio Composito Crasniciensi Feria Sexta post Dominicam Laetare [24 III 1719].\nObwiniony Stanisław Bębik dobrowolnie zeznał, iż wziął 6 garncy pszenicy Biegajowej.\nSub Eodem Actu: Nowo obrani Stanisław Biegaj i Augustyn Piotrowski z rękojemcą Kazimierzem Żywakiem na Przedmieściu Piaski osiadają.\nActum Feria Sexta ante Dominicam Laetare [17 III] 1719: dylacja Jakuba Zielińskiego z Wawrzyńcem Kożuchowskim; kontumacja Macieja Mrożewskiego z instancji Lachmana Eliaszowicza; dylacja Józefa Szymka [Szymczyk?]; intromisja ks. Michała Żmijewskiego przez Grzegorza Tomaszewskiego, burmistrza Jana Barankiewicza, pisarza Kaspra Stankiewicza, wójta Szymona Tarnowskiego i Łukasza Biegaja.\nActum Dominicam Laetare proxima [19 III] 1719. Taksa zboża różnego rodzaju:\nŻyto ozime korzec lubelski po fl. 5 gr 15; Pszenica ozima piękna po fl. 9 gr 15; Pszenica obiata po fl. 9; Jęczmień po fl. 4 gr 20; Tatarka po fl. 4; Owies po fl. 2 gr 9; Groch piękny po fl. 11.", "uwagi": "Cenny wykaz cen urzędowych zbóż na korcu lubelskim z marca 1719 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 16, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 6v", "data_rok": "1719", "data_szczegolowa": "20 III 1719 (Feria 2da post Laetare)", "kategoria": "Spory, kradzieże i wyroki", "osoby_i_podmioty": "Katarzyna Gołąbkowa, Józef Gołąbek, Jan Gołąbek (zm.), Tomasz Lach, Mateusz Zielonek, Stanisław Biegaj, Szymon Witek, Józef Rymarczyk, Stanisław Bębik, Jakub Szczęch, Jan Witek", "kwoty_podatki": "2 zł 10 gr, 1 zł 10 gr, 3 zł, 2 zł, 1 zł 15 gr", "opis_pozycji": "Sesja 20 III 1719 r.: 1) Dylacja Katarzyny Gołąbkowej przeciw Józefowi Gołąbkowi o sukcesję po Janie Gołąbku. 2) Wyrok w sprawie Tomasza Lacha przeciw Mateuszowi Zielonkowi (redukcja długu z 2 zł 10 gr do 1 zł 10 gr). 3) Wyrok karny przeciw Stanisławowi Bębikowi za kradzieże zboża u Stanisława Biegaja, Szymona Witka, Józefa Rymarczyka, Jakuba Szczęcha i Jana Witka (zamiana pręgierza na rózgi lub wygnanie przez wzgląd na młodość i dzieci).", "transkrypcja": "Actum Coram Officio Composito Crasniciensi Feria 2da post Dominicam Laetare [20 III 1719].\nMiędzy Katarzyną Gołąbkową wdową a Józefem Gołąbkiem ratione sukcesji po śp. Janie Gołąbku — dylacja do piątku.\nSub Eodem Actu: Między Tomaszem Lachem a Mateuszem Zielonkiem — redukcja długu z fl. 2 gr 10 na fl. 1 gr 10.\nSub Eodem Actu: Między Stanisławem Biegajem, Szymonem Witkiem, Józefem Rymarczykiem, Jakubem Szczęchem i Janem Witkiem a obwinionym Stanisławem Bębikiem ratione pokradzionego zboża (fl. 3, fl. 2, fl. 1 gr 15, fl. 2, fl. 2) — sąd łaskawie daruje szubienicę i pręgierz przez wzgląd na młodość i dziatki, skazując na rózgi lub wygnanie.", "uwagi": "Przykład miarkowania kary kryminalnej (łagodzenie wyroku ze względu na wiek i rodzinę).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 17, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 7r (pag. 7)", "data_rok": "1719", "data_szczegolowa": "24 III 1719 (Feria Sexta post Laetare)", "kategoria": "Kradzieże, zeznania i transakcje", "osoby_i_podmioty": "Icek Jarosławski (Żyd), Jakub Łazkiewicz [Łaszewski?], Stanisław Biegaj, Jakub Zieliński (kantor), Adam Zalewski (zm.), Zofia Zalewska (zm.), Moszko (Żyd), Łazar [Lajzer] (Żyd), Marcin Mrożek, Józef Goziński, Szymon Wiatr", "kwoty_podatki": "142 zł, 12 zł, 10 zł 15 gr", "opis_pozycji": "Sesja 24 III 1719 r.: 1) Zgłoszenie przez Żyda Icka Jarosławskiego kradzieży 14 sztuk pasamanów aksamitnych i jedwabnych oraz koronek wartości 142 zł z jarmarku św. Franciszka w 1718 r., wraz z zeznaniem Jakuba Łazkiewicza o wykupieniu części pasamanów od Stanisława Biegaja za 10 zł 15 gr. 2) Sprzedaż części ogrodu po śp. Adamie i Zofii Zalewskich przez kantora Jakuba Zielińskiego Żydom Moszkowi i Łazarowi za 12 zł. 3) Oświadczenie Marcina Mrożka przeciw Józefowi Gozińskiemu i Szymonowi Wiatrowi.", "transkrypcja": "Actum Feria Sexta post Dominicam Laetare proxima [24 III] 1719.\nNiewierny Icek Jarosławski Żyd przedłożył spis rzeczy skradzionych w r. 1718 w dzień św. Franciszka na jarmarku kraśnickim: sztuk 14 pasamanów czarnych aksamitnych, jedwabnych i złoconych, pasów dwa i koronek par 4 za fl. 6, facit Summa fl. 142.\n1mus Testis: niewierny Jakub Łazkiewicz [Łaszewski?] zeznał o wykupieniu pasamanów od Stanisława Biegaja za fl. 10 gr 15.\n\nSub Eodem Actu: Sławetny Jakub Zieliński kantor kościoła kraśnickiego jako opiekun nieletnich po śp. Adamie Zalewskim i Zofii sprzedał część ogrodu kupieckiego za fl. 12 gotowych niewiernym Moszkowi i Łazarowi małżonkom.\nSub Eodem Actu: Marcin Mrożek oświadcza się przeciw Józefowi Gozińskiemu i Szymonowi Wiatrowi.", "uwagi": "Wzmianka o kantorze kościoła kraśnickiego Jakubie Zielińskim oraz procesie o pasamany za 142 zł.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 18, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 7v", "data_rok": "1719", "data_szczegolowa": "24 III – 28 IV 1719", "kategoria": "Mandaty ordynackie i spory", "osoby_i_podmioty": "Tomasz Józef Zamoyski (ordynat), Jan Barankiewicz, Icek Jarosławski (Żyd), Wojciech Wąsowik, Adam Głowacki, Szymon Baroń, Stanisław Biegaj", "kwoty_podatki": "50 zł", "opis_pozycji": "1) Mandat/pozew ordynata Tomasza Józefa Zamoyskiego (24/28 III 1719 r.) do mieszczan i urzędu kraśnickiego w sprawie Jana Barankiewicza przeciw Ickowi Jarosławskiemu o stawienie się przed sądami komisarskimi zamojskimi. 2) Sesja 28 IV 1719 r.: sprawa Wojciecha Wąsowika przeciw Adamowi Głowackiemu o spłatę 50 zł dla Szymona Baronia oraz początek wyroku w sprawie Icka Jarosławskiego ze Stanisławem Biegajem.", "transkrypcja": "Actum Feria 3tia post Dominicam Judica Quadragesimalis [28 III] 1719.\nTomasz Józef na Zamościu Zamoyski Ordynat Dziedzic Kraśnicki... rozkazuje urzędowi i mieszczanom kraśnickim w sprawie Jana Barankiewicza przeciwko Ickowi Jarosławskiemu stawić się z dokumentami w Kancelarii Sądów Komisarskich Zamoyskich (z 24 III 1719).\n\nActum Coram Officio Advocatali Crasniciensi Feria Sexta ante Festum SS. Philippi et Jacobi Apostolorum [28 IV] 1719.\nMiędzy Wojciechem Wąsowikiem a Adamem Głowackim o dług fl. 50 dla Szymona Baronia...\nSub Eodem Actu: Między niewiernym Ickiem Jarosławskim a Stanisławem Biegajem ratione pasamanów...", "uwagi": "Wpis oblaty mandatu ordynata Tomasza Józefa Zamoyskiego.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 19, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 8r (pag. 8)", "data_rok": "1719", "data_szczegolowa": "25 IV – 28 IV 1719", "kategoria": "Wyroki i transakcje majątkowe", "osoby_i_podmioty": "Icek Jarosławski (Żyd), Stanisław Biegaj, Katarzyna Lisowa, Jakub Lis (zm.), Jakub Lis (syn), Zofia Lisówna, Borowski, Jan Tusz, Rozalia [Walentyna?]", "kwoty_podatki": "142 zł, 100 zł", "opis_pozycji": "1) Dokończenie wyroku w sprawie Icka Jarosławskiego przeciw Stanisławowi Biegajowi o pasamany wartości 142 zł (nakaz przysięgi oczyszczającej dla Biegaja z żoną i synem oraz nagana dla Żyda za niezgłoszenie wykupu; apelacja aktora). 2) Sesja 25 IV 1719 r.: sprzedaż pół roli pustej na Górach przez wdowę Katarzynę Lisową i jej syna Jakuba Lisa na rzecz Rozalii za 100 zł.", "transkrypcja": "...facit Summa fl. 142... Sąd nakazuje Stanisławowi Biegajowi z żoną i synem starszym wykonać przysięgę oczyszczającą w piątek bliski, a Ickowi Jarosławskiemu gani, iż wykupu nie oznajmił urzędowi (Actor appellavit).\n\nActum Feria 3tia post Festum S. Adalberti Episcopi et Martyris [25 IV 1719].\nKatarzyna Lisowa wdowa po śp. Jakubie Lisie wraz z synem Jakubem Lisem i córką Zofią sprzedali i zrezygnowali pół roli pustej na Przedmieściu Góry (między miedzami Borowskiego a Jana Tusza) za sumę złotych 100 (fl. 100) uczciwej Rozalii [Walentyna?]...", "uwagi": "Apelacja w sprawie kradzieży pasamanów i transakcja na Przedmieściu Góry.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 20, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 8v", "data_rok": "1719", "data_szczegolowa": "25 IV 1719", "kategoria": "Transakcje, inkwizycje i bójki", "osoby_i_podmioty": "Katarzyna Lisowa, Rozalia [Walentyna?], Jan Barankiewicz (wójt), Mateusz Zagórski (ławnik), Szymon Frankiewicz, Kasper Stankiewicz (pisarz), Szymon Mrożewski, Michał Kępa, Jan Sardzik [Sordzik?], Wojciech Sardzik [Sordzik?], Bartłomiej Rymarczyk, Wiktor", "kwoty_podatki": "100 zł", "opis_pozycji": "1) Dokończenie sprzedaży pół roli na Górach (intromisja dokonana przez wójta Jana Barankiewicza, ławnika Mateusza Zagórskiego, Szymona Frankiewicza i pisarza Kaspra Stankiewicza). 2) Inkwizycja w procesie Michała Kępy przeciw Janowi i Wojciechowi Sardzikom o zaoranie roli po panu Wiktorze i pobicie małoletniego syna (zeznanie Bartłomieja Rymarczyka).", "transkrypcja": "...intromisja przez wójta Jana Barankiewicza, ławnika Mateusza Zagórskiego, Szymona Frankiewicza i pisarza Kaspra Stankiewicza...\n\nActum Coram Officio Consulari Crasniciensi die Sabbathi 1719.\nInquisitio H. Michaelis Kępa contra H. Joannem Sardzik [Sordzik?]\n1mus Testis Bartłomiej Rymarczyk tacto pectore recognovit: gdy stał z chłopcem Michała Kępy na polu, przyszedł Jan Sardzik z bratem i bił chłopca biczem i kijem za oranie roli po panu Wiktorze.\n\nW sprawie między Michałem Kępą a Wojciechem i Janem Sardzikami ratione zaorania roli i pobicia syna małoletniego...", "uwagi": "Kontynuacja wyroku w sprawie Sardzików na skanie #21.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 21, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 9r (pag. 9)", "data_rok": "1719", "data_szczegolowa": "3 V 1719 (die Inventionis S. Crucis)", "kategoria": "Wyroki karne i obdukcje", "osoby_i_podmioty": "Michał Kępa, Jan Sardzik, Wojciech Sardzik, Stanisław Kielianek, Jakub Świętek, Bartłomiej Rymarczyk, Gydo Moszkowicz (Żyd)", "kwoty_podatki": "6 grzywien, 4 grzywny, 10 zł (vadium)", "opis_pozycji": "1) Wyrok w sprawie Michała Kępy: skazanie Jana Sardzika na 6 grzywien dla miasta, 4 grzywny dla sądu i tydzień więzienia za pobicie chłopca, oraz uwolnienie Wojciecha Sardzika z zakładem pokoju 10 zł. 2) Protestacja Michała Kępy o groźby ze strony Sardzików oraz rękojmie (Stanisław Kielianek, Jakub Świętek, Bartłomiej Rymarczyk). 3) Sesja 3 V 1719 r.: obdukcja ran Żyda Gyda Moszkowicza.", "transkrypcja": "...Sąd skazuje Jana Sardzika na grzywien 6 miastu, 4 sądowi i tydzień więzienia za pobicie chłopca, a Wojciecha Sardzika uwalnia pod vadium fl. 10.\nSub Eodem Actu: Michał Kępa protestuje się przeciw Sardzikom o groźby zabójstwa; rękojemcy Stanisław Kielianek, Jakub Świętek i Bartłomiej Rymarczyk.\n\nActum Coram Officio Advocatali Crasniciensi die Inventionis S. Crucis [3 V] 1719. Obductio Vulnerum Infidi Gydo Moszkowicz\nNa prawym oku w powiece rana rozdarta krwawa, na boku i łopatce podarte...", "uwagi": "Surowy wyrok więzienia i grzywien za pobicie małoletniego przy orce.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 22, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 9v", "data_rok": "1719", "data_szczegolowa": "5 V – 9 V 1719", "kategoria": "Zeznania, rękojmie i Trybunał Zamoyski", "osoby_i_podmioty": "Jakub Banach, Wojciech Golecki [Golkowski?], Adam Głowacki, Wawrzyniec Pastuszek, Wawrzyniec Wiatr (zm.), Szymon Bajon, Stanisław Biegaj, Jan Jarosławski", "kwoty_podatki": "10 zł, 14 zł, 12 zł", "opis_pozycji": "1) Poręka Jakuba Banacha za Wojciecha Goleckiego w sprawie pobicia Żyda. 2) Sesja 5 V 1719 r. (piątek przed św. Stanisławem): inkwizycja Adama Głowackiego z zeznaniami Wawrzyńca Pastuszka i Szymona Bajona o długach śp. Wawrzyńca Wiatra (10 zł, 14 zł, 12 zł). 3) Protestacja Stanisława Biegaja przeciw Janowi Jarosławskiemu. 4) Obwieszczenie o sądach Trybunału Zamoyskiego i komisji z 9 V 1719 r. przy łaźni żydowskiej.", "transkrypcja": "Sub Eodem Actu: Pracowity Jakub Banach gumienny ręczył za Wojciecha Goleckiego [Golkowski?] w sprawie pobicia Żyda.\n\nActum Feria 6ta ante Festum S. Stanislai [5 V] 1719. Inquisitio H. Adami Głowacki\n1mus Testis Wawrzyniec Pastuszek zeznał o pożyczonych fl. 10 i oddanych fl. 14 śp. Wawrzyńcowi Wiatrowi.\n2dus Testis Szymon Bajon zeznał o fl. 12 na uprawę roli.\n\nSub Eodem Actu: Stanisław Biegaj manifestował się przeciw Janowi Jarosławskiemu o pobicie żony i syna.\nSprawy Zamoyskie po Wniebowstąpieniu Pańskim sądzić się będą... komisja z dnia 9 maja z Kancelarii Trybunału Zamoyskiego przy łaźni żydowskiej i Kubińskiej.", "uwagi": "Informacja o sesjach Trybunału Zamoyskiego i topografii łaźni żydowskiej.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 23, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 10r (pag. 10)", "data_rok": "1719", "data_szczegolowa": "9 V – 10 V 1719", "kategoria": "Transakcje żydowskie i spory", "osoby_i_podmioty": "Eliasz Moszkowicz (Żyd), Ofsia Moszkowicz (Żyd), Jan Barankiewicz (burmistrz), Jadwiga Bogutynia, Jakub Kazanka, Chaim Eliaszowicz (Żyd), Mosiek (Żyd)", "kwoty_podatki": "1700 zł (700 zł + 400 zł + 200 zł + 1000 zł, prowizja 15 zł)", "opis_pozycji": "1) Sesja 9 V 1719 r. (wtorek po św. Stanisławie): manifestacja Żyda Eliasza Moszkowicza przeciw Ofsi Moszkowiczowi w sprawie kupna domu za 1700 zł (z udziałem burmistrza Jana Barankiewicza i ekonoma). 2) Sesja 10 V 1719 r.: dylacja Jadwigi Bogutyni z Jakubem Kazanką o sukcesję oraz remanifestacja Ofsi Moszkowicza przeciw Eliaszowi Moszkowiczowi w sprawie spłaty 1700 zł.", "transkrypcja": "Actum Feria 3tia post Festum S. Stanislai [9 V 1719].\nVidenda Manifestationis Infidelis Eliasza Moszkowicza contra Infidelem Ofsię Moszkowicz ratione domu kupionego za fl. 1700 (fl. 700, fl. 400, fl. 200, fl. 1000 u ekonoma)...\n\nActum Feria 4ta Composito post Festum S. Stanislai [10 V 1719].\nMiędzy Jadwigą Bogutynią a Jakubem Kazanką o sukcesję — dylacja do piątku.\nSub Eodem Actu: Niewierny Ofsia Moszkowicz złożył remanifestację przeciw Eliaszowi Moszkowiczowi o dom za fl. 1700 (wzmiankowani Chaim Eliaszowicz i Mosiek).", "uwagi": "Wysoka transakcja nieruchomościowa między kupcami żydowskimi (1700 zł).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 24, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 10v", "data_rok": "1719", "data_szczegolowa": "12 V – 16 V 1719", "kategoria": "Podatki miejskie i zeznania", "osoby_i_podmioty": "Ofsia Moszkowicz, Eliasz Moszkowicz, Michał Żmigrodzki, Jadwiga Bogutynia, Jakub Kazanka, Katarzyna Olejowa [Olesiowa?], Stanisław Derak, Marjanna Drożdżowa [Brodzińska?], Stefan Traskowski (zm.), Zofia Szymanczykowa", "kwoty_podatki": "Składka 300 zł: Miasto/Góry/Podlesie 95 zł, Piaski 108 zł 17 gr, Zarzyce 95 zł 9 gr (Latus 299 zł 12 gr)", "opis_pozycji": "1) Dokończenie remanifestacji Ofsi Moszkowicza. 2) Uchwalenie składki podatkowej 300 zł z 12 V 1719 r. na rezydencję J.P. Michała Żmigrodzkiego (Miasto, Góry i Podlesie 95 zł, Piaski 108 zł 17 gr, Zarzyce 95 zł 9 gr). 3) Sesja 12 V 1719 r.: zeznania świadków (Katarzyna Olejowa, Marjanna Drożdżowa, Zofia Szymanczykowa) i dekret w sprawie Jadwigi Bogutyni przeciw Jakubowi Kazance o sukcesję po Deraku.", "transkrypcja": "...nie miał prawa...\nDnia 12 Maia Składka uchwalona na fl. 300 na Rezydencją J.P. Michała Żmigrodzkiego:\nMiasto y Przedmieście Góry y Podlesie: fl. 95\nPiaski: fl. 108 gr 17\nZarzyce: fl. 95 gr 9\nLatus: fl. 299 gr 12 [gr 16?]\n\nActum Feria 6ta post Festum S. Stanislai [12 V] 1719.\nW sprawie Jadwigi Bogutyni z Jakubem Kazanką:\n1mus Testis Katarzyna Olejowa [Olesiowa?] zeznała o sprzedaży gruntu przez Stanisława Deraka.\n2dus Testis Marjanna Drożdżowa [Brodzińska?] zeznała o testamencie Derakowej i śp. Stefanie Traskowskim.\n3tius Testis Zofia Szymanczykowa zeznała o dawnej umowie.\nDekret nakazujący przysięgę na piątek przyszły.", "uwagi": "Kontrola matematyczna składki z 12 V 1719 r.: 95 zł + 108 zł 17 gr + 95 zł 9 gr = 298 zł 26 gr (w źródle wpisano Latus fl. 299 gr 12).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}, {"nr_skanu": 25, "sygnatura_arch": "35/40/0/1/26", "pagina": "fol. 11r (pag. 11)", "data_rok": "1719", "data_szczegolowa": "16 V 1719 (Feria 4ta ante Ascensionis)", "kategoria": "Spory spadkowe i protestacje", "osoby_i_podmioty": "Wojciech Wąsowik, Adam Głowacki, Wawrzyniec Wiatr (zm.), Jędrzej Boguta, Jakub Kazanka", "kwoty_podatki": "15 grzywien (vadium)", "opis_pozycji": "Sesja 16 V 1719 r.: 1) Wyrok w sprawie Wojciecha Wąsowika przeciw Adamowi Głowackiemu o suknie i sukcesję po śp. Wawrzyńcu Wiatrze (nakaz oddania sukni i spłaty komory pod zakładem 15 grzywien). 2) Protestacja Adama Głowackiego przeciw Wojciechowi Wąsowikowi o zniewagę. 3) Wyrok w sprawie Jędrzeja Boguty z żoną przeciw Jakubowi Kazance o ogród po śp. Piotrowej.", "transkrypcja": "Actum Coram Officio Advocatali Crasniciensi Feria 4ta ante Festum Ascensionis D.N.J. Christi [16 V 1719].\nW sprawie między Wojciechem Wąsowikiem aktorem a pozwanym Adamem Głowackim i małżonką jego ratione sukien i sukcesji pozostałej po nieboszczyku Wawrzyńcu Wiatrze bracie małżonki aktorowej — sąd nakazuje oddać suknię we wtorek przyszły i zapłacić za komorę pod vadium grzywien 15.\nSub Eodem Actu: Videnda protestationis H. Adami Głowacki contra H. Albertum Wąsowik o zniewagę.\nSub Eodem Actu: W sprawie między Jędrzejem Bogutą i małżonką a Jakubem Kazanką ratione ogrodu po nieboszczce Piotrowej — sąd przyznaje prawo do ogrodu po wykazaniu działu.", "uwagi": "Ostatni skan Partii 1 (25/835).", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198"}];
+    const genData = [{"lp": 1, "nazwisko": "Golec", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Zakrzów", "funkcja": "Mieszkaniec Zakrzowa protestujący w sprawie skradzionego konia wartości 60 zł (1701)", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Golec (Zakrzów) — Mieszkaniec Zakrzowa protestujący w sprawie skradzionego konia wartości 60 zł (1701). Występuje w księdze w latach 1701 (Protestujący) na skanach #6.", "wystapienia": [{"skan": 6, "rok": 1701, "zapis_zrodlowy": "Jakub Golec z Zakrzowa", "rola": "Protestujący", "kontekst": "Protestacja z 3 I 1701"}]}, {"lp": 2, "nazwisko": "Soliński", "imie": "Jakub", "wariant_nazwiska": "Goliński?", "miejsce": "Zakrzów", "funkcja": "Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701)", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Soliński (Zakrzów) — Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701). Występuje w księdze w latach 1701 (Świadek) na skanach #6.", "wystapienia": [{"skan": 6, "rok": 1701, "zapis_zrodlowy": "Jakub Soliński [Goliński?]", "rola": "Świadek", "kontekst": "Protestacja z 3 I 1701"}]}, {"lp": 3, "nazwisko": "Oleśko", "imie": "Wojciech", "wariant_nazwiska": "Błesik?", "miejsce": "Zakrzów", "funkcja": "Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701)", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Wojciech Oleśko (Zakrzów) — Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701). Występuje w księdze w latach 1701 (Świadek) na skanach #6.", "wystapienia": [{"skan": 6, "rok": 1701, "zapis_zrodlowy": "Wojciech Oleśko [Błesik?]", "rola": "Świadek", "kontekst": "Protestacja z 3 I 1701"}]}, {"lp": 4, "nazwisko": "(Żyd arendarz)", "imie": "Lejb", "wariant_nazwiska": "Moszko?", "miejsce": "Kraśnik (okolice)", "funkcja": "Żyd arendarz, od którego kupiono gniadego konia za 60 zł (1701)", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Lejb (Żyd arendarz) (Kraśnik (okolice)) — Żyd arendarz, od którego kupiono gniadego konia za 60 zł (1701). Występuje w księdze w latach 1701 (Sprzedający konia) na skanach #6.", "wystapienia": [{"skan": 6, "rok": 1701, "zapis_zrodlowy": "Żyd Lejb [Moszko?] arendarz", "rola": "Sprzedający konia", "kontekst": "Protestacja z 3 I 1701"}]}, {"lp": 5, "nazwisko": "Pietrowczyk", "imie": "Maciej", "wariant_nazwiska": "", "miejsce": "Kraśnik (Przedmieście)", "funkcja": "Przedmieszczanin pobity w nocy w karczmie Barucha przez Szymona Tokarczyka (1701)", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Maciej Pietrowczyk (Kraśnik (Przedmieście)) — Przedmieszczanin pobity w nocy w karczmie Barucha przez Szymona Tokarczyka (1701). Występuje w księdze w latach 1701 (Poszkodowany (obdukcja)) na skanach #7.", "wystapienia": [{"skan": 7, "rok": 1701, "zapis_zrodlowy": "H. Mathias Pietrowczyk", "rola": "Poszkodowany (obdukcja)", "kontekst": "Protestacja i obdukcja z 3 I 1701"}]}, {"lp": 6, "nazwisko": "Tokarczyk", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Sprawca pobicia Macieja Pietrowczyka w karczmie Barucha (1701)", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Tokarczyk (Kraśnik) — Sprawca pobicia Macieja Pietrowczyka w karczmie Barucha (1701). Występuje w księdze w latach 1701 (Sprawca pobicia) na skanach #7.", "wystapienia": [{"skan": 7, "rok": 1701, "zapis_zrodlowy": "Simon Tokarczyk", "rola": "Sprawca pobicia", "kontekst": "Protestacja Pietrowczyka"}]}, {"lp": 7, "nazwisko": "(Żyd karczmarz)", "imie": "Baruch", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Karczmarz żydowski, w którego domu doszło do pobicia Macieja Pietrowczyka (1701)", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Baruch (Żyd karczmarz) (Kraśnik) — Karczmarz żydowski, w którego domu doszło do pobicia Macieja Pietrowczyka (1701). Występuje w księdze w latach 1701 (Gospodarz karczmy) na skanach #7.", "wystapienia": [{"skan": 7, "rok": 1701, "zapis_zrodlowy": "Baruch karczmarz", "rola": "Gospodarz karczmy", "kontekst": "Protestacja z 3 I 1701"}]}, {"lp": 8, "nazwisko": "(Żyd)", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Obywatel kraśnicki pobity i obrabowany na drodze z jarmarku przez Kaspra Barana (1701)", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub (Żyd) (Kraśnik) — Obywatel kraśnicki pobity i obrabowany na drodze z jarmarku przez Kaspra Barana (1701). Występuje w księdze w latach 1701 (Poszkodowany (obdukcja)) na skanach #7.", "wystapienia": [{"skan": 7, "rok": 1701, "zapis_zrodlowy": "Jakub Żyd obywatel kraśnicki", "rola": "Poszkodowany (obdukcja)", "kontekst": "Obdukcja z 10 I 1701"}]}, {"lp": 9, "nazwisko": "Baran", "imie": "Kasper", "wariant_nazwiska": "", "miejsce": "Kraśnik (okolice)", "funkcja": "Pracowity oskarżony o pobicie i obrabowanie Żyda Jakuba (1701)", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Kasper Baran (Kraśnik (okolice)) — Pracowity oskarżony o pobicie i obrabowanie Żyda Jakuba (1701). Występuje w księdze w latach 1701 (Sprawca napadu) na skanach #7.", "wystapienia": [{"skan": 7, "rok": 1701, "zapis_zrodlowy": "Pracowity Kasper syn Barana", "rola": "Sprawca napadu", "kontekst": "Obdukcja z 10 I 1701"}]}, {"lp": 10, "nazwisko": "Mojżeszowicz", "imie": "Aron", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Starozakonny obywatel kraśnicki skarżący o nocne najście na dom z szablami (1701)", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Aron Mojżeszowicz (Kraśnik) — Starozakonny obywatel kraśnicki skarżący o nocne najście na dom z szablami (1701). Występuje w księdze w latach 1701 (Protestujący) na skanach #8.", "wystapienia": [{"skan": 8, "rok": 1701, "zapis_zrodlowy": "Starozakonny Aron Mojżeszowicz", "rola": "Protestujący", "kontekst": "Skarga z 10 I 1701"}]}, {"lp": 11, "nazwisko": "Grymuza", "imie": "Antoni", "wariant_nazwiska": "Jan?", "miejsce": "Kraśnik", "funkcja": "Oskarżony przez Arona Mojżeszowicza o najście na dom z szablami (1701)", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1701", "min_rok": 1701, "liczba_wystapien": 1, "notatka_biograficzna": "Antoni Grymuza (Kraśnik) — Oskarżony przez Arona Mojżeszowicza o najście na dom z szablami (1701). Występuje w księdze w latach 1701 (Pozwany) na skanach #8.", "wystapienia": [{"skan": 8, "rok": 1701, "zapis_zrodlowy": "Antoni [Jan?] Grymuza", "rola": "Pozwany", "kontekst": "Skarga z 10 I 1701"}]}, {"lp": 12, "nazwisko": "Barankiewicz", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Młodzian (1701), następnie burmistrz i wójt kraśnicki (1719)", "skany_roboczo": "#8, #15, #18, #20, #23", "skany_list": [8, 15, 18, 20, 23], "zakres_lat": "1701–1719", "min_rok": 1701, "liczba_wystapien": 5, "notatka_biograficzna": "Jan Barankiewicz (Kraśnik) — Młodzian (1701), następnie burmistrz i wójt kraśnicki (1719). Występuje w księdze w latach 1701–1719 (Pozwany, Burmistrz, Strona, Wójt) na skanach #8, #15, #18, #20, #23.", "wystapienia": [{"skan": 8, "rok": 1701, "zapis_zrodlowy": "Jan Barankiewicz młodzian", "rola": "Pozwany", "kontekst": "Skarga Arona Mojżeszowicza"}, {"skan": 15, "rok": 1719, "zapis_zrodlowy": "Jan Barankiewicz burmistrz", "rola": "Burmistrz", "kontekst": "Intromisja ks. Żmijewskiego"}, {"skan": 18, "rok": 1719, "zapis_zrodlowy": "Jan Barankiewicz", "rola": "Strona", "kontekst": "Mandat ordynata Zamoyskiego"}, {"skan": 20, "rok": 1719, "zapis_zrodlowy": "Jan Barankiewicz wójt", "rola": "Wójt", "kontekst": "Intromisja na Górach"}, {"skan": 23, "rok": 1719, "zapis_zrodlowy": "Jan Barankiewicz burmistrz", "rola": "Burmistrz", "kontekst": "Sprawa domu za 1700 zł"}]}, {"lp": 13, "nazwisko": "Kostecki", "imie": "Wojciech", "wariant_nazwiska": "", "miejsce": "Kraśnik (Piaski)", "funkcja": "Syn śp. Wojciecha Kosteckiego sprzedający z bratem Mateuszem rolę na Piaskach za 237 zł (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Wojciech Kostecki (Kraśnik (Piaski)) — Syn śp. Wojciecha Kosteckiego sprzedający z bratem Mateuszem rolę na Piaskach za 237 zł (1703). Występuje w księdze w latach 1703 (Sprzedający) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Wojciech Kostecki", "rola": "Sprzedający", "kontekst": "Sprzedaż roli z 30 IV 1703"}]}, {"lp": 14, "nazwisko": "Kostecki", "imie": "Mateusz", "wariant_nazwiska": "", "miejsce": "Kraśnik (Piaski)", "funkcja": "Syn śp. Wojciecha Kosteckiego współsprzedający rolę na Piaskach za 237 zł (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Mateusz Kostecki (Kraśnik (Piaski)) — Syn śp. Wojciecha Kosteckiego współsprzedający rolę na Piaskach za 237 zł (1703). Występuje w księdze w latach 1703 (Współsprzedający) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Mateusz Kostecki", "rola": "Współsprzedający", "kontekst": "Sprzedaż roli z 30 IV 1703"}]}, {"lp": 15, "nazwisko": "Zamoyski", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Burmistrz kraśnicki i opiekun przy sprzedaży roli Kosteckich (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Zamoyski (Kraśnik) — Burmistrz kraśnicki i opiekun przy sprzedaży roli Kosteckich (1703). Występuje w księdze w latach 1703 (Burmistrz / Opiekun / Wierzyciel) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Jan Zamoyski burmistrz", "rola": "Burmistrz / Opiekun / Wierzyciel", "kontekst": "Sprzedaż roli za 237 zł"}]}, {"lp": 16, "nazwisko": "Kostecki", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik (Piaski)", "funkcja": "Burmistrz kraśnicki, sąsiad roli Kosteckich na Piaskach (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Kostecki (Kraśnik (Piaski)) — Burmistrz kraśnicki, sąsiad roli Kosteckich na Piaskach (1703). Występuje w księdze w latach 1703 (Sąsiad (burmistrz)) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Jan Kostecki burmistrz", "rola": "Sąsiad (burmistrz)", "kontekst": "Granice roli na Piaskach"}]}, {"lp": 17, "nazwisko": "Kostecki", "imie": "Bartłomiej", "wariant_nazwiska": "", "miejsce": "Kraśnik (Piaski)", "funkcja": "Nabywca roli na Piaskach od Wojciecha i Mateusza Kosteckich za 237 zł (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Bartłomiej Kostecki (Kraśnik (Piaski)) — Nabywca roli na Piaskach od Wojciecha i Mateusza Kosteckich za 237 zł (1703). Występuje w księdze w latach 1703 (Nabywca) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Bartłomiej Kostecki", "rola": "Nabywca", "kontekst": "Kupno roli z 30 IV 1703"}]}, {"lp": 18, "nazwisko": "Tokarzówna", "imie": "Agnieszka", "wariant_nazwiska": "Kostecka", "miejsce": "Kraśnik (Piaski)", "funkcja": "Żona Bartłomieja Kosteckiego współnabywczyni roli na Piaskach (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Agnieszka Tokarzówna (Kraśnik (Piaski)) — Żona Bartłomieja Kosteckiego współnabywczyni roli na Piaskach (1703). Występuje w księdze w latach 1703 (Współnabywczyni) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Agnieszka Tokarzówna", "rola": "Współnabywczyni", "kontekst": "Kupno roli z 30 IV 1703"}]}, {"lp": 19, "nazwisko": "Barankiewiczówna", "imie": "Agnieszka", "wariant_nazwiska": "Kostecka", "miejsce": "Kraśnik (Piaski)", "funkcja": "Wdowa po Wojciechu Kosteckim odbierająca 100 zł ze sprzedaży roli (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Agnieszka Barankiewiczówna (Kraśnik (Piaski)) — Wdowa po Wojciechu Kosteckim odbierająca 100 zł ze sprzedaży roli (1703). Występuje w księdze w latach 1703 (Odbiorczyni spłaty (100 zł)) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Agnieszka Barankiewiczówna", "rola": "Odbiorczyni spłaty (100 zł)", "kontekst": "Sprzedaż roli z 30 IV 1703"}]}, {"lp": 20, "nazwisko": "Wilk", "imie": "Józef", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki, wierzyciel na 30 zł (1703) i pełnomocnik przy ugodzie (1719)", "skany_roboczo": "#12, #13", "skany_list": [12, 13], "zakres_lat": "1703–1719", "min_rok": 1703, "liczba_wystapien": 2, "notatka_biograficzna": "Józef Wilk (Kraśnik) — Mieszczanin kraśnicki, wierzyciel na 30 zł (1703) i pełnomocnik przy ugodzie (1719). Występuje w księdze w latach 1703–1719 (Wierzyciel (30 zł), Pełnomocnik) na skanach #12, #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Józef Wilk", "rola": "Wierzyciel (30 zł)", "kontekst": "Sprzedaż roli Kosteckich"}, {"skan": 12, "rok": 1719, "zapis_zrodlowy": "Józef Wilk", "rola": "Pełnomocnik", "kontekst": "Ugoda Barankiewicza z Bielą"}]}, {"lp": 21, "nazwisko": "Moszkowiczowa", "imie": "Marjanna", "wariant_nazwiska": "Moszkowa", "miejsce": "Kraśnik", "funkcja": "Żydówka kraśnicka odbierająca 30 zł (1703) i dochodząca długów (1719)", "skany_roboczo": "#11, #12, #13, #14", "skany_list": [11, 12, 13, 14], "zakres_lat": "1703–1719", "min_rok": 1703, "liczba_wystapien": 4, "notatka_biograficzna": "Marjanna Moszkowiczowa (Kraśnik) — Żydówka kraśnicka odbierająca 30 zł (1703) i dochodząca długów (1719). Występuje w księdze w latach 1703–1719 (Wierzycielka (30 zł), Powódka) na skanach #11, #12, #13, #14.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Marjanna Moszkowiczowa", "rola": "Wierzycielka (30 zł)", "kontekst": "Sprzedaż roli Kosteckich"}, {"skan": 11, "rok": 1719, "zapis_zrodlowy": "Marjanka Moszkowa", "rola": "Powódka", "kontekst": "Sprawa z Andrzejem Krygałem"}, {"skan": 12, "rok": 1719, "zapis_zrodlowy": "Marjanka Moszkowiczowa", "rola": "Powódka", "kontekst": "Sprawa z Janem Kępą"}, {"skan": 14, "rok": 1719, "zapis_zrodlowy": "Marjanka", "rola": "Powódka", "kontekst": "Sprawy o 5 zł 15 gr"}]}, {"lp": 22, "nazwisko": "Solecki", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Burmistrz kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Solecki (Kraśnik) — Burmistrz kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703). Występuje w księdze w latach 1703 (Burmistrz) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Stanisław Solecki burmistrz", "rola": "Burmistrz", "kontekst": "Podpis pod aktem 30 IV 1703"}]}, {"lp": 23, "nazwisko": "Pietraszko", "imie": "Stefan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Urzędnik miejski podpisujący akt sprzedaży roli (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Stefan Pietraszko (Kraśnik) — Urzędnik miejski podpisujący akt sprzedaży roli (1703). Występuje w księdze w latach 1703 (Urzędnik miejski) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Stefan Pietraszko", "rola": "Urzędnik miejski", "kontekst": "Podpis pod aktem 30 IV 1703"}]}, {"lp": 24, "nazwisko": "Dębicki", "imie": "Tomasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Urzędnik miejski podpisujący akt sprzedaży roli (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Dębicki (Kraśnik) — Urzędnik miejski podpisujący akt sprzedaży roli (1703). Występuje w księdze w latach 1703 (Urzędnik miejski) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Tomasz Dębicki", "rola": "Urzędnik miejski", "kontekst": "Podpis pod aktem 30 IV 1703"}]}, {"lp": 25, "nazwisko": "Żabka", "imie": "Tomasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Urzędnik miejski podpisujący akt sprzedaży roli (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Żabka (Kraśnik) — Urzędnik miejski podpisujący akt sprzedaży roli (1703). Występuje w księdze w latach 1703 (Urzędnik miejski) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Tomasz Żabka", "rola": "Urzędnik miejski", "kontekst": "Podpis pod aktem 30 IV 1703"}]}, {"lp": 26, "nazwisko": "Janiewicz", "imie": "Tomasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Wójt kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1703", "min_rok": 1703, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Janiewicz (Kraśnik) — Wójt kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703). Występuje w księdze w latach 1703 (Wójt) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1703, "zapis_zrodlowy": "Tomasz Janiewicz wójt", "rola": "Wójt", "kontekst": "Podpis pod aktem 30 IV 1703"}]}, {"lp": 27, "nazwisko": "Pękalski", "imie": "Tomasz", "wariant_nazwiska": "Kędzierski?", "miejsce": "Kraśnik", "funkcja": "Kowal zeznający w sprawie Stanisława Bałaty (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Pękalski (Kraśnik) — Kowal zeznający w sprawie Stanisława Bałaty (1719). Występuje w księdze w latach 1719 (Świadek / Kowal) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Tomasz Pękalski [Kędzierski?] kowal", "rola": "Świadek / Kowal", "kontekst": "Zeznanie z 1719 r."}]}, {"lp": 28, "nazwisko": "Bałata", "imie": "Stanisław", "wariant_nazwiska": "Bołata?", "miejsce": "Kraśnik", "funkcja": "Strona w sprawie przed sądem wójtowskim (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Bałata (Kraśnik) — Strona w sprawie przed sądem wójtowskim (1719). Występuje w księdze w latach 1719 (Strona) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Stanisław Bałata", "rola": "Strona", "kontekst": "Wpis z 1719 r."}]}, {"lp": 29, "nazwisko": "Dziewiński", "imie": "Łukasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Mieszczanin wzmiankowany w zeznaniu Tomasza Pękalskiego (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Łukasz Dziewiński (Kraśnik) — Mieszczanin wzmiankowany w zeznaniu Tomasza Pękalskiego (1719). Występuje w księdze w latach 1719 (Osoba wzmiankowana) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Łukasz Dziewiński", "rola": "Osoba wzmiankowana", "kontekst": "Wpis z 1719 r."}]}, {"lp": 30, "nazwisko": "Bębik", "imie": "Tomasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Rajca kraśnicki wzmiankowany w sprawie Bałaty (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Bębik (Kraśnik) — Rajca kraśnicki wzmiankowany w sprawie Bałaty (1719). Występuje w księdze w latach 1719 (Rajca) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Tomasz Bębik rajca", "rola": "Rajca", "kontekst": "Wpis z 1719 r."}]}, {"lp": 31, "nazwisko": "Łukman", "imie": "Wojciech", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Stanisławowi Królikowi o 4 zł długu (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Wojciech Łukman (Kraśnik) — Powód przeciw Stanisławowi Królikowi o 4 zł długu (1719). Występuje w księdze w latach 1719 (Powód) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Wojciech Łukman", "rola": "Powód", "kontekst": "Sprawa z 24 VI 1719"}]}, {"lp": 32, "nazwisko": "Królik", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Wojciecha Łukmana o 4 zł długu (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Królik (Kraśnik) — Pozwany przez Wojciecha Łukmana o 4 zł długu (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Stanisław Królik", "rola": "Pozwany", "kontekst": "Sprawa z 24 VI 1719"}]}, {"lp": 33, "nazwisko": "Biegaj", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik (Piaski)", "funkcja": "Mieszczanin osiadły na Piaskach, w licznych sporach o kradzieże i pasamany (1719)", "skany_roboczo": "#9, #10, #15, #16, #17, #18, #19, #22", "skany_list": [9, 10, 15, 16, 17, 18, 19, 22], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 8, "notatka_biograficzna": "Stanisław Biegaj (Kraśnik (Piaski)) — Mieszczanin osiadły na Piaskach, w licznych sporach o kradzieże i pasamany (1719). Występuje w księdze w latach 1719 (Strona (inkwizycja), Protestujący, Nowo przyjęty na Piaski, Powód, Strona, Pozwany) na skanach #9, #10, #15, #16, #17, #18, #19, #22.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Strona (inkwizycja)", "kontekst": "Inkwizycja z 1 II 1719"}, {"skan": 10, "rok": 1719, "zapis_zrodlowy": "H. Stanislaus Biegaj", "rola": "Protestujący", "kontekst": "Protestacja z 1719 r."}, {"skan": 15, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Nowo przyjęty na Piaski", "kontekst": "Przyjęcie do prawa"}, {"skan": 16, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Powód", "kontekst": "Sprawa przeciw Stanisławowi Bębikowi"}, {"skan": 17, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Strona", "kontekst": "Zeznanie Jakuba Łazkiewicza"}, {"skan": 18, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Pozwany", "kontekst": "Sprawa Icka Jarosławskiego"}, {"skan": 19, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Pozwany", "kontekst": "Wyrok o przysięgę oczyszczającą"}, {"skan": 22, "rok": 1719, "zapis_zrodlowy": "Stanisław Biegaj", "rola": "Protestujący", "kontekst": "Manifestacja przeciw Janowi Jarosławskiemu"}]}, {"lp": 34, "nazwisko": "Kępa", "imie": "Maciej", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek w inkwizycji Stanisława Biegaja (1719)", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Maciej Kępa (Kraśnik) — Świadek w inkwizycji Stanisława Biegaja (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #9.", "wystapienia": [{"skan": 9, "rok": 1719, "zapis_zrodlowy": "Maciej Kępa", "rola": "Świadek", "kontekst": "Inkwizycja z 1 II 1719"}]}, {"lp": 35, "nazwisko": "Chudzyński", "imie": "Jan", "wariant_nazwiska": "Chudzicki?", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Stanisławowi Bale o 14 zł (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Chudzyński (Kraśnik) — Powód przeciw Stanisławowi Bale o 14 zł (1719). Występuje w księdze w latach 1719 (Powód) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Jan Chudzyński", "rola": "Powód", "kontekst": "Sprawa z 1719 r."}]}, {"lp": 36, "nazwisko": "Bała", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Jana Chudzyńskiego o 14 zł (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Bała (Kraśnik) — Pozwany przez Jana Chudzyńskiego o 14 zł (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Stanisław Bała", "rola": "Pozwany", "kontekst": "Sprawa z 1719 r."}]}, {"lp": 37, "nazwisko": "Grymuza", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Mieszczanin w sporach z Chudzyńskim i Szymonem Szostkowskim (1719)", "skany_roboczo": "#10, #12", "skany_list": [10, 12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Jan Grymuza (Kraśnik) — Mieszczanin w sporach z Chudzyńskim i Szymonem Szostkowskim (1719). Występuje w księdze w latach 1719 (Strona, Pozwany) na skanach #10, #12.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Jan Grymuza", "rola": "Strona", "kontekst": "Sprawa o 14 zł"}, {"skan": 12, "rok": 1719, "zapis_zrodlowy": "Jan Grymuza", "rola": "Pozwany", "kontekst": "Sprawa Szymona Szostkowskiego"}]}, {"lp": 38, "nazwisko": "Głowacki", "imie": "Adam", "wariant_nazwiska": "Słomkowski?", "miejsce": "Kraśnik", "funkcja": "Mieszczanin w sporach z Wojciechem Wąsowikiem i sprawach dłużnych (1719)", "skany_roboczo": "#10, #18, #22, #25", "skany_list": [10, 18, 22, 25], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 4, "notatka_biograficzna": "Adam Głowacki (Kraśnik) — Mieszczanin w sporach z Wojciechem Wąsowikiem i sprawach dłużnych (1719). Występuje w księdze w latach 1719 (Powód, Pozwany, Strona (inkwizycja), Pozwany / Protestujący) na skanach #10, #18, #22, #25.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Adam Głowacki", "rola": "Powód", "kontekst": "Kontumacja z 1719 r."}, {"skan": 18, "rok": 1719, "zapis_zrodlowy": "Adam Głowacki", "rola": "Pozwany", "kontekst": "Sprawa z Wojciechem Wąsowikiem o 50 zł"}, {"skan": 22, "rok": 1719, "zapis_zrodlowy": "H. Adamus Głowacki", "rola": "Strona (inkwizycja)", "kontekst": "Inkwizycja o długi Wiatra"}, {"skan": 25, "rok": 1719, "zapis_zrodlowy": "Adam Głowacki", "rola": "Pozwany / Protestujący", "kontekst": "Wyrok o suknię i protestacja"}]}, {"lp": 39, "nazwisko": "Biegaj", "imie": "Sebastian", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód uzyskujący kontumację (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Sebastian Biegaj (Kraśnik) — Powód uzyskujący kontumację (1719). Występuje w księdze w latach 1719 (Powód) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Sebastian Biegaj", "rola": "Powód", "kontekst": "Kontumacja z 1719 r."}]}, {"lp": 40, "nazwisko": "Kurkowski", "imie": "Łukasz", "wariant_nazwiska": "Kowalczyk?", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Janowi Żydowskiemu o zabitą świnię (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Łukasz Kurkowski (Kraśnik) — Powód przeciw Janowi Żydowskiemu o zabitą świnię (1719). Występuje w księdze w latach 1719 (Powód) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Łukasz Kurkowski", "rola": "Powód", "kontekst": "Sprawa z 1719 r."}]}, {"lp": 41, "nazwisko": "Żydowski", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Łukasza Kurkowskiego o zabitą świnię (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Żydowski (Kraśnik) — Pozwany przez Łukasza Kurkowskiego o zabitą świnię (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Jan Żydowski", "rola": "Pozwany", "kontekst": "Sprawa z 1719 r."}]}, {"lp": 42, "nazwisko": "(świadek)", "imie": "Górniakowa", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek zeznająca w sprawie zabitej świni (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Górniakowa (świadek) (Kraśnik) — Świadek zeznająca w sprawie zabitej świni (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Górniakowa", "rola": "Świadek", "kontekst": "Zeznanie z 1719 r."}]}, {"lp": 43, "nazwisko": "Skowron", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Gospodarz, którego służący zabił świnię (1719)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Skowron (Kraśnik) — Gospodarz, którego służący zabił świnię (1719). Występuje w księdze w latach 1719 (Gospodarz) na skanach #10.", "wystapienia": [{"skan": 10, "rok": 1719, "zapis_zrodlowy": "Szymon Skowron", "rola": "Gospodarz", "kontekst": "Zeznanie Górniakowej"}]}, {"lp": 44, "nazwisko": "Solecki", "imie": "Kazimierz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Burmistrz kraśnicki procesujący się z Janem Bielą o zasianie pola (1719)", "skany_roboczo": "#11", "skany_list": [11], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Kazimierz Solecki (Kraśnik) — Burmistrz kraśnicki procesujący się z Janem Bielą o zasianie pola (1719). Występuje w księdze w latach 1719 (Powód (burmistrz)) na skanach #11.", "wystapienia": [{"skan": 11, "rok": 1719, "zapis_zrodlowy": "Sławetny Kazimierz Solecki Burmistrz", "rola": "Powód (burmistrz)", "kontekst": "Wyrok o plony za 85 zł"}]}, {"lp": 45, "nazwisko": "Biela", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Mieszczanin pozwany przez burmistrza Soleckiego i w ugodzie z Kazimierzem Barankiewiczem (1719)", "skany_roboczo": "#11, #12", "skany_list": [11, 12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Jan Biela (Kraśnik) — Mieszczanin pozwany przez burmistrza Soleckiego i w ugodzie z Kazimierzem Barankiewiczem (1719). Występuje w księdze w latach 1719 (Pozwany, Strona ugody) na skanach #11, #12.", "wystapienia": [{"skan": 11, "rok": 1719, "zapis_zrodlowy": "Jan Biela", "rola": "Pozwany", "kontekst": "Sprawa o zasianie pola"}, {"skan": 12, "rok": 1719, "zapis_zrodlowy": "Jan Biela", "rola": "Strona ugody", "kontekst": "Ugoda na 36 zł z Barankiewiczem"}]}, {"lp": 46, "nazwisko": "Krygał", "imie": "Andrzej", "wariant_nazwiska": "Szczygieł?", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Żydówkę Marjankę Moszkową o sprzedaż żyta dworskiego (1719)", "skany_roboczo": "#11, #12", "skany_list": [11, 12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Andrzej Krygał (Kraśnik) — Pozwany przez Żydówkę Marjankę Moszkową o sprzedaż żyta dworskiego (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #11, #12.", "wystapienia": [{"skan": 11, "rok": 1719, "zapis_zrodlowy": "Andrzej Krygał", "rola": "Pozwany", "kontekst": "Sprawa z 1719 r."}, {"skan": 12, "rok": 1719, "zapis_zrodlowy": "Andrzej Krygał", "rola": "Pozwany", "kontekst": "Dokończenie wpisu"}]}, {"lp": 47, "nazwisko": "Kowalczyk", "imie": "Łukasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Protestujący przeciw Stanisławowi Zielonce o uderzenie obuchem (1719)", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Łukasz Kowalczyk (Kraśnik) — Protestujący przeciw Stanisławowi Zielonce o uderzenie obuchem (1719). Występuje w księdze w latach 1719 (Protestujący) na skanach #12.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "H. Lucas Kowalczyk", "rola": "Protestujący", "kontekst": "Dylacja z 13 III 1719"}]}, {"lp": 48, "nazwisko": "Zielonka", "imie": "Stanisław", "wariant_nazwiska": "Zięba?", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Łukasza Kowalczyka (1719)", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Zielonka (Kraśnik) — Pozwany przez Łukasza Kowalczyka (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #12.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "H. Stanislaus Zielonka", "rola": "Pozwany", "kontekst": "Dylacja z 13 III 1719"}]}, {"lp": 49, "nazwisko": "Szostkowski", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Janowi Grymuzie (1719)", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Szostkowski (Kraśnik) — Powód przeciw Janowi Grymuzie (1719). Występuje w księdze w latach 1719 (Powód) na skanach #12.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Szymon Szostkowski", "rola": "Powód", "kontekst": "Dylacja z 13 III 1719"}]}, {"lp": 50, "nazwisko": "Kępa", "imie": "Jan", "wariant_nazwiska": "Knap?", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Żydówkę Marjankę Moszkowiczową (1719)", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Kępa (Kraśnik) — Pozwany przez Żydówkę Marjankę Moszkowiczową (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #12.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Jan Kępa", "rola": "Pozwany", "kontekst": "Dylacja z 13 III 1719"}]}, {"lp": 51, "nazwisko": "Zielonek", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Kazimierzowi Żywakowi o 23 zł długu po bracie Bartłomieju (1719)", "skany_roboczo": "#12, #14", "skany_list": [12, 14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Jan Zielonek (Kraśnik) — Powód przeciw Kazimierzowi Żywakowi o 23 zł długu po bracie Bartłomieju (1719). Występuje w księdze w latach 1719 (Powód) na skanach #12, #14.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Jan Zielonek", "rola": "Powód", "kontekst": "Dylacja z 13 III 1719"}, {"skan": 14, "rok": 1719, "zapis_zrodlowy": "Jan Zielonek", "rola": "Powód", "kontekst": "Wyrok na 23 zł z 15 III 1719"}]}, {"lp": 52, "nazwisko": "Żywak", "imie": "Kazimierz", "wariant_nazwiska": "Rybak?", "miejsce": "Kraśnik (Piaski)", "funkcja": "Pozwany o 23 zł przez Jana Zielonka i rękojemca na Piaskach (1719)", "skany_roboczo": "#12, #14, #15", "skany_list": [12, 14, 15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 3, "notatka_biograficzna": "Kazimierz Żywak (Kraśnik (Piaski)) — Pozwany o 23 zł przez Jana Zielonka i rękojemca na Piaskach (1719). Występuje w księdze w latach 1719 (Pozwany, Rękojemca) na skanach #12, #14, #15.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Kazimierz Żywak", "rola": "Pozwany", "kontekst": "Dylacja z 13 III 1719"}, {"skan": 14, "rok": 1719, "zapis_zrodlowy": "Kazimierz Żywak", "rola": "Pozwany", "kontekst": "Wyrok na 23 zł"}, {"skan": 15, "rok": 1719, "zapis_zrodlowy": "Kazimierz Żywak", "rola": "Rękojemca", "kontekst": "Przyjęcie na Piaski Biegaja i Piotrowskiego"}]}, {"lp": 53, "nazwisko": "Łomnicki", "imie": "Franciszek", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pełnomocnik przy ugodzie Barankiewicza z Bielą (1719)", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Franciszek Łomnicki (Kraśnik) — Pełnomocnik przy ugodzie Barankiewicza z Bielą (1719). Występuje w księdze w latach 1719 (Pełnomocnik) na skanach #12.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Franciszek Łomnicki", "rola": "Pełnomocnik", "kontekst": "Ugoda z 13 III 1719"}]}, {"lp": 54, "nazwisko": "Barankiewicz", "imie": "Kazimierz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Mieszczanin w ugodzie z Janem Bielą o 36 zł i sprawie ze Stanisławem Sokołowskim (1719)", "skany_roboczo": "#12, #14", "skany_list": [12, 14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Kazimierz Barankiewicz (Kraśnik) — Mieszczanin w ugodzie z Janem Bielą o 36 zł i sprawie ze Stanisławem Sokołowskim (1719). Występuje w księdze w latach 1719 (Strona ugody, Powód) na skanach #12, #14.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Kazimierz Barankiewicz", "rola": "Strona ugody", "kontekst": "Ugoda na 36 zł"}, {"skan": 14, "rok": 1719, "zapis_zrodlowy": "Kazimierz Barankiewicz", "rola": "Powód", "kontekst": "Sprawa ze Stanisławem Sokołowskim"}]}, {"lp": 55, "nazwisko": "Szaja", "imie": "Łukasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Uczestnik ugody Barankiewicza z Bielą (1719)", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Łukasz Szaja (Kraśnik) — Uczestnik ugody Barankiewicza z Bielą (1719). Występuje w księdze w latach 1719 (Uczestnik ugody) na skanach #12.", "wystapienia": [{"skan": 12, "rok": 1719, "zapis_zrodlowy": "Łukasz Szaja", "rola": "Uczestnik ugody", "kontekst": "Ugoda z 13 III 1719"}]}, {"lp": 56, "nazwisko": "Kołysz", "imie": "Bartłomiej", "wariant_nazwiska": "Stopa?", "miejsce": "Kraśnik (Piaski)", "funkcja": "Pracowity z Piasków protestujący o kradzież zboża (1719)", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Bartłomiej Kołysz (Kraśnik (Piaski)) — Pracowity z Piasków protestujący o kradzież zboża (1719). Występuje w księdze w latach 1719 (Protestujący) na skanach #13.", "wystapienia": [{"skan": 13, "rok": 1719, "zapis_zrodlowy": "Lab. Bartholomaeus Kołysz", "rola": "Protestujący", "kontekst": "Protestacja z 17 III 1719"}]}, {"lp": 57, "nazwisko": "Żywakowa", "imie": "Marjanna", "wariant_nazwiska": "Żywak", "miejsce": "Kraśnik", "funkcja": "Żona Kazimierza Żywaka współpozwana o 23 zł (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Marjanna Żywakowa (Kraśnik) — Żona Kazimierza Żywaka współpozwana o 23 zł (1719). Występuje w księdze w latach 1719 (Współpozwana) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Marjanna Żywakowa", "rola": "Współpozwana", "kontekst": "Wyrok z 15 III 1719"}]}, {"lp": 58, "nazwisko": "Zielonek", "imie": "Bartłomiej", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Zmarły brat Jana Zielonka (zm. przed 1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Bartłomiej Zielonek (Kraśnik) — Zmarły brat Jana Zielonka (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarły brat powoda) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "olim Bartłomiej Zielonek", "rola": "Zmarły brat powoda", "kontekst": "Sprawa o 23 zł"}]}, {"lp": 59, "nazwisko": "Gołąb", "imie": "Józef", "wariant_nazwiska": "Grzela?", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Józef Gołąb (Kraśnik) — Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Józef Gołąb", "rola": "Pozwany", "kontekst": "Wyrok z 15 III 1719"}]}, {"lp": 60, "nazwisko": "Grzelkowa", "imie": "Katarzyna", "wariant_nazwiska": "Gołębiowa?", "miejsce": "Kraśnik", "funkcja": "Powódka przeciw Szymonowi Truszkowskiemu (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Katarzyna Grzelkowa (Kraśnik) — Powódka przeciw Szymonowi Truszkowskiemu (1719). Występuje w księdze w latach 1719 (Powódka) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Katarzyna Grzelkowa", "rola": "Powódka", "kontekst": "Dylacja z 15 III 1719"}]}, {"lp": 61, "nazwisko": "Truszkowski", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Katarzynę Grzelkową (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Truszkowski (Kraśnik) — Pozwany przez Katarzynę Grzelkową (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Szymon Truszkowski", "rola": "Pozwany", "kontekst": "Dylacja z 15 III 1719"}]}, {"lp": 62, "nazwisko": "Stachoń", "imie": "Błażej", "wariant_nazwiska": "Stachowicz?", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Błażej Stachoń (Kraśnik) — Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Błażej Stachoń", "rola": "Pozwany", "kontekst": "Wyrok z 15 III 1719"}]}, {"lp": 63, "nazwisko": "Sokołowski", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Kazimierza Barankiewicza (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Sokołowski (Kraśnik) — Pozwany przez Kazimierza Barankiewicza (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Stanisław Sokołowski", "rola": "Pozwany", "kontekst": "Dylacja z 15 III 1719"}]}, {"lp": 64, "nazwisko": "Markowicz", "imie": "Lejbko", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd oświadczający się przeciw Pawłowi Sokołowi i Jakubowi Lejbowiczowi (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Lejbko Markowicz (Kraśnik) — Żyd oświadczający się przeciw Pawłowi Sokołowi i Jakubowi Lejbowiczowi (1719). Występuje w księdze w latach 1719 (Oświadczający się) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Lejbko Markowicz", "rola": "Oświadczający się", "kontekst": "Wpis z 15 III 1719"}]}, {"lp": 65, "nazwisko": "(Żyd)", "imie": "Chaim", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd współoświadczający się z Lejbkiem Markowiczem (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Chaim (Żyd) (Kraśnik) — Żyd współoświadczający się z Lejbkiem Markowiczem (1719). Występuje w księdze w latach 1719 (Współpowód) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Chaim", "rola": "Współpowód", "kontekst": "Wpis z 15 III 1719"}]}, {"lp": 66, "nazwisko": "Sokół", "imie": "Paweł", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Żydów Lejbka Markowicza i Chaima (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Paweł Sokół (Kraśnik) — Pozwany przez Żydów Lejbka Markowicza i Chaima (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Paweł Sokół", "rola": "Pozwany", "kontekst": "Wpis z 15 III 1719"}]}, {"lp": 67, "nazwisko": "Lejbowicz", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd pozwany przez Lejbka Markowicza i Chaima (1719)", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Lejbowicz (Kraśnik) — Żyd pozwany przez Lejbka Markowicza i Chaima (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #14.", "wystapienia": [{"skan": 14, "rok": 1719, "zapis_zrodlowy": "Jakub Lejbowicz", "rola": "Pozwany", "kontekst": "Wpis z 15 III 1719"}]}, {"lp": 68, "nazwisko": "Bębik", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Obwiniony o kradzieże zboża, skazany łagodnie na rózgi lub wygnanie (1719)", "skany_roboczo": "#15, #16", "skany_list": [15, 16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Stanisław Bębik (Kraśnik) — Obwiniony o kradzieże zboża, skazany łagodnie na rózgi lub wygnanie (1719). Występuje w księdze w latach 1719 (Obwiniony, Skazany) na skanach #15, #16.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Stanisław Bębik", "rola": "Obwiniony", "kontekst": "Przyznanie do kradzieży pszenicy"}, {"skan": 16, "rok": 1719, "zapis_zrodlowy": "Stanisław Bębik", "rola": "Skazany", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 69, "nazwisko": "Piotrowski", "imie": "Augustyn", "wariant_nazwiska": "", "miejsce": "Kraśnik (Piaski)", "funkcja": "Nowo przyjęty obywatel osiadający na Przedmieściu Piaski (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Augustyn Piotrowski (Kraśnik (Piaski)) — Nowo przyjęty obywatel osiadający na Przedmieściu Piaski (1719). Występuje w księdze w latach 1719 (Nowo przyjęty na Piaski) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Augustyn Piotrowski", "rola": "Nowo przyjęty na Piaski", "kontekst": "Przyjęcie do prawa z poręką"}]}, {"lp": 70, "nazwisko": "Zieliński", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Kantor kościoła kraśnickiego i opiekun sierot po Adamie Zalewskim (1719)", "skany_roboczo": "#15, #17", "skany_list": [15, 17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Jakub Zieliński (Kraśnik) — Kantor kościoła kraśnickiego i opiekun sierot po Adamie Zalewskim (1719). Występuje w księdze w latach 1719 (Powód, Opiekun (kantor)) na skanach #15, #17.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Jakub Zieliński", "rola": "Powód", "kontekst": "Dylacja z Wawrzyńcem Kożuchowskim"}, {"skan": 17, "rok": 1719, "zapis_zrodlowy": "Sławetny Jakub Zieliński kantor", "rola": "Opiekun (kantor)", "kontekst": "Sprzedaż części ogrodu Zalewskich za 12 zł"}]}, {"lp": 71, "nazwisko": "Kożuchowski", "imie": "Wawrzyniec", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Jakuba Zielińskiego (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Wawrzyniec Kożuchowski (Kraśnik) — Pozwany przez Jakuba Zielińskiego (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Wawrzyniec Kożuchowski", "rola": "Pozwany", "kontekst": "Dylacja z 17 III 1719"}]}, {"lp": 72, "nazwisko": "Eliaszowicz", "imie": "Lachman", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd uzyskujący kontumację przeciw Maciejowi Mrożewskiemu (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Lachman Eliaszowicz (Kraśnik) — Żyd uzyskujący kontumację przeciw Maciejowi Mrożewskiemu (1719). Występuje w księdze w latach 1719 (Powód) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Niewierny Lachman Eliaszowicz", "rola": "Powód", "kontekst": "Kontumacja z 17 III 1719"}]}, {"lp": 73, "nazwisko": "Mrożewski", "imie": "Maciej", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Skazany zaocznie z instancji Żyda Lachmana Eliaszowicza (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Maciej Mrożewski (Kraśnik) — Skazany zaocznie z instancji Żyda Lachmana Eliaszowicza (1719). Występuje w księdze w latach 1719 (Skazany zaocznie) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Maciej Mrożewski", "rola": "Skazany zaocznie", "kontekst": "Kontumacja z 17 III 1719"}]}, {"lp": 74, "nazwisko": "Szymek", "imie": "Józef", "wariant_nazwiska": "Szymczyk?", "miejsce": "Kraśnik", "funkcja": "Pozwany przez wdowę Szymonową (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Józef Szymek (Kraśnik) — Pozwany przez wdowę Szymonową (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Józef Szymek", "rola": "Pozwany", "kontekst": "Dylacja z 17 III 1719"}]}, {"lp": 75, "nazwisko": "Żmijewski", "imie": "Michał", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Ksiądz otrzymujący intromisję w długu (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Michał Żmijewski (Kraśnik) — Ksiądz otrzymujący intromisję w długu (1719). Występuje w księdze w latach 1719 (Wierzyciel (intromisja)) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Ksiądz Michał Żmijewski", "rola": "Wierzyciel (intromisja)", "kontekst": "Intromisja z 17 III 1719"}]}, {"lp": 76, "nazwisko": "Tomaszewski", "imie": "Grzegorz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Urzędnik uczestniczący w intromisji ks. Żmijewskiego (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Grzegorz Tomaszewski (Kraśnik) — Urzędnik uczestniczący w intromisji ks. Żmijewskiego (1719). Występuje w księdze w latach 1719 (Urzędnik (intromisja)) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Grzegorz Tomaszewski", "rola": "Urzędnik (intromisja)", "kontekst": "Intromisja z 17 III 1719"}]}, {"lp": 77, "nazwisko": "Stankiewicz", "imie": "Kasper", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pisarz miejski kraśnicki (1719)", "skany_roboczo": "#15, #20", "skany_list": [15, 20], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Kasper Stankiewicz (Kraśnik) — Pisarz miejski kraśnicki (1719). Występuje w księdze w latach 1719 (Pisarz miejski) na skanach #15, #20.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Kasper Stankiewicz pisarz", "rola": "Pisarz miejski", "kontekst": "Intromisja ks. Żmijewskiego"}, {"skan": 20, "rok": 1719, "zapis_zrodlowy": "Kasper Stankiewicz pisarz", "rola": "Pisarz miejski", "kontekst": "Intromisja na Górach"}]}, {"lp": 78, "nazwisko": "Tarnowski", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Wójt kraśnicki (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Tarnowski (Kraśnik) — Wójt kraśnicki (1719). Występuje w księdze w latach 1719 (Wójt) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Szymon Tarnowski wójt", "rola": "Wójt", "kontekst": "Intromisja ks. Żmijewskiego"}]}, {"lp": 79, "nazwisko": "Biegaj", "imie": "Łukasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Uczestnik intromisji ks. Michała Żmijewskiego (1719)", "skany_roboczo": "#15", "skany_list": [15], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Łukasz Biegaj (Kraśnik) — Uczestnik intromisji ks. Michała Żmijewskiego (1719). Występuje w księdze w latach 1719 (Asystent intromisji) na skanach #15.", "wystapienia": [{"skan": 15, "rok": 1719, "zapis_zrodlowy": "Łukasz Biegaj", "rola": "Asystent intromisji", "kontekst": "Intromisja z 17 III 1719"}]}, {"lp": 80, "nazwisko": "Gołąbkowa", "imie": "Katarzyna", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Wdowa po Janie Gołąbku w sporze spadkowym z Józefem Gołąbkiem (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Katarzyna Gołąbkowa (Kraśnik) — Wdowa po Janie Gołąbku w sporze spadkowym z Józefem Gołąbkiem (1719). Występuje w księdze w latach 1719 (Powódka) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Katarzyna Gołąbkowa", "rola": "Powódka", "kontekst": "Dylacja z 20 III 1719"}]}, {"lp": 81, "nazwisko": "Gołąbek", "imie": "Józef", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Katarzynę Gołąbkową o sukcesję (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Józef Gołąbek (Kraśnik) — Pozwany przez Katarzynę Gołąbkową o sukcesję (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Józef Gołąbek", "rola": "Pozwany", "kontekst": "Dylacja z 20 III 1719"}]}, {"lp": 82, "nazwisko": "Gołąbek", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Zmarły mąż Katarzyny Gołąbkowej (zm. przed 1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Gołąbek (Kraśnik) — Zmarły mąż Katarzyny Gołąbkowej (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarły) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "olim Jan Gołąbek", "rola": "Zmarły", "kontekst": "Sprawa spadkowa"}]}, {"lp": 83, "nazwisko": "Lach", "imie": "Tomasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Mateuszowi Zielonkowi (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Lach (Kraśnik) — Powód przeciw Mateuszowi Zielonkowi (1719). Występuje w księdze w latach 1719 (Powód) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Tomasz Lach", "rola": "Powód", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 84, "nazwisko": "Zielonek", "imie": "Mateusz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Tomasza Lacha o 1 zł 10 gr (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Mateusz Zielonek (Kraśnik) — Pozwany przez Tomasza Lacha o 1 zł 10 gr (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Mateusz Zielonek", "rola": "Pozwany", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 85, "nazwisko": "Witek", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Poszkodowany przez kradzież zboża Stanisława Bębika (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Witek (Kraśnik) — Poszkodowany przez kradzież zboża Stanisława Bębika (1719). Występuje w księdze w latach 1719 (Powód) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Szymon Witek", "rola": "Powód", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 86, "nazwisko": "Rymarczyk", "imie": "Józef", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Poszkodowany przez kradzież Stanisława Bębika (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Józef Rymarczyk (Kraśnik) — Poszkodowany przez kradzież Stanisława Bębika (1719). Występuje w księdze w latach 1719 (Powód) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Józef Rymarczyk", "rola": "Powód", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 87, "nazwisko": "Szczęch", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Poszkodowany przez kradzież tatarki (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Szczęch (Kraśnik) — Poszkodowany przez kradzież tatarki (1719). Występuje w księdze w latach 1719 (Powód) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Jakub Szczęch", "rola": "Powód", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 88, "nazwisko": "Witek", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Poszkodowany przez kradzież jęczmienia (1719)", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Witek (Kraśnik) — Poszkodowany przez kradzież jęczmienia (1719). Występuje w księdze w latach 1719 (Powód) na skanach #16.", "wystapienia": [{"skan": 16, "rok": 1719, "zapis_zrodlowy": "Jan Witek", "rola": "Powód", "kontekst": "Wyrok z 20 III 1719"}]}, {"lp": 89, "nazwisko": "Jarosławski", "imie": "Icek", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Kupiec żydowski dochodzący skradzionych pasamanów wartości 142 zł (1719)", "skany_roboczo": "#17, #18, #19", "skany_list": [17, 18, 19], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 3, "notatka_biograficzna": "Icek Jarosławski (Kraśnik) — Kupiec żydowski dochodzący skradzionych pasamanów wartości 142 zł (1719). Występuje w księdze w latach 1719 (Powód, Pozwany / Powód, Powód (apelujący)) na skanach #17, #18, #19.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Niewierny Icek Jarosławski", "rola": "Powód", "kontekst": "Spis skradzionych pasamanów"}, {"skan": 18, "rok": 1719, "zapis_zrodlowy": "Icek Jarosławski", "rola": "Pozwany / Powód", "kontekst": "Mandat ordynata i proces z Biegajem"}, {"skan": 19, "rok": 1719, "zapis_zrodlowy": "Icek Jarosławski", "rola": "Powód (apelujący)", "kontekst": "Wyrok i apelacja z 28 IV 1719"}]}, {"lp": 90, "nazwisko": "Łazkiewicz", "imie": "Jakub", "wariant_nazwiska": "Łaszewski?", "miejsce": "Kraśnik", "funkcja": "Świadek zeznający o wykupieniu pasamanów od Stanisława Biegaja (1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Łazkiewicz (Kraśnik) — Świadek zeznający o wykupieniu pasamanów od Stanisława Biegaja (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Niewierny Jakub Łazkiewicz [Łaszewski?]", "rola": "Świadek", "kontekst": "Zeznanie z 24 III 1719"}]}, {"lp": 91, "nazwisko": "Zalewski", "imie": "Adam", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Zmarły kupiec, po którym sprzedano część ogrodu za 12 zł (zm. przed 1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Adam Zalewski (Kraśnik) — Zmarły kupiec, po którym sprzedano część ogrodu za 12 zł (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarły) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "olim Adam Zalewski", "rola": "Zmarły", "kontekst": "Sprzedaż ogrodu sierot"}]}, {"lp": 92, "nazwisko": "Zalewska", "imie": "Zofia", "wariant_nazwiska": "Zalewski", "miejsce": "Kraśnik", "funkcja": "Zmarła żona Adama Zalewskiego (zm. przed 1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Zofia Zalewska (Kraśnik) — Zmarła żona Adama Zalewskiego (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarła) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "olim Zofia Zalewska", "rola": "Zmarła", "kontekst": "Sprzedaż ogrodu sierot"}]}, {"lp": 93, "nazwisko": "(Żyd)", "imie": "Moszko", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Nabywca części ogrodu po Zalewskich za 12 zł (1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Moszko (Żyd) (Kraśnik) — Nabywca części ogrodu po Zalewskich za 12 zł (1719). Występuje w księdze w latach 1719 (Nabywca) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Niewierny Moszko", "rola": "Nabywca", "kontekst": "Kupno ogrodu za 12 zł"}]}, {"lp": 94, "nazwisko": "(Żyd)", "imie": "Łazar", "wariant_nazwiska": "Lajzer", "miejsce": "Kraśnik", "funkcja": "Współnabywca części ogrodu po Zalewskich za 12 zł (1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Łazar (Żyd) (Kraśnik) — Współnabywca części ogrodu po Zalewskich za 12 zł (1719). Występuje w księdze w latach 1719 (Współnabywca) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Niewierny Łazar [Lajzer]", "rola": "Współnabywca", "kontekst": "Kupno ogrodu za 12 zł"}]}, {"lp": 95, "nazwisko": "Mrożek", "imie": "Marcin", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Oświadczający się przeciw Józefowi Gozińskiemu i Szymonowi Wiatrowi (1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Marcin Mrożek (Kraśnik) — Oświadczający się przeciw Józefowi Gozińskiemu i Szymonowi Wiatrowi (1719). Występuje w księdze w latach 1719 (Oświadczający się) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Marcin Mrożek", "rola": "Oświadczający się", "kontekst": "Wpis z 24 III 1719"}]}, {"lp": 96, "nazwisko": "Goziński", "imie": "Józef", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Marcina Mrożka (1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Józef Goziński (Kraśnik) — Pozwany przez Marcina Mrożka (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Józef Goziński", "rola": "Pozwany", "kontekst": "Wpis z 24 III 1719"}]}, {"lp": 97, "nazwisko": "Wiatr", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany przez Marcina Mrożka (1719)", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Wiatr (Kraśnik) — Pozwany przez Marcina Mrożka (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #17.", "wystapienia": [{"skan": 17, "rok": 1719, "zapis_zrodlowy": "Szymon Wiatr", "rola": "Pozwany", "kontekst": "Wpis z 24 III 1719"}]}, {"lp": 98, "nazwisko": "Zamoyski", "imie": "Tomasz Józef", "wariant_nazwiska": "", "miejsce": "Zamość / Kraśnik", "funkcja": "Ordynat zamoyski, dziedzic kraśnicki wystawiający mandat sądowy (1719)", "skany_roboczo": "#18", "skany_list": [18], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Tomasz Józef Zamoyski (Zamość / Kraśnik) — Ordynat zamoyski, dziedzic kraśnicki wystawiający mandat sądowy (1719). Występuje w księdze w latach 1719 (Ordynat (wystawca mandatu)) na skanach #18.", "wystapienia": [{"skan": 18, "rok": 1719, "zapis_zrodlowy": "Tomasz Józef na Zamościu Zamoyski Ordynat", "rola": "Ordynat (wystawca mandatu)", "kontekst": "Mandat z 24 III 1719"}]}, {"lp": 99, "nazwisko": "Wąsowik", "imie": "Wojciech", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód przeciw Adamowi Głowackiemu o 50 zł oraz sukcesję po szwagrze Wawrzyńcu Wiatrze (1719)", "skany_roboczo": "#18, #25", "skany_list": [18, 25], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Wojciech Wąsowik (Kraśnik) — Powód przeciw Adamowi Głowackiemu o 50 zł oraz sukcesję po szwagrze Wawrzyńcu Wiatrze (1719). Występuje w księdze w latach 1719 (Powód, Powód / Pozwany) na skanach #18, #25.", "wystapienia": [{"skan": 18, "rok": 1719, "zapis_zrodlowy": "Wojciech Wąsowik", "rola": "Powód", "kontekst": "Sprawa o 50 zł z 28 IV 1719"}, {"skan": 25, "rok": 1719, "zapis_zrodlowy": "Wojciech Wąsowik", "rola": "Powód / Pozwany", "kontekst": "Wyrok o suknię i protestacja"}]}, {"lp": 100, "nazwisko": "Baroń", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Odbiorca spłaty 50 zł z podziału spadkowego (1719)", "skany_roboczo": "#18", "skany_list": [18], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Baroń (Kraśnik) — Odbiorca spłaty 50 zł z podziału spadkowego (1719). Występuje w księdze w latach 1719 (Osoba wzmiankowana (50 zł)) na skanach #18.", "wystapienia": [{"skan": 18, "rok": 1719, "zapis_zrodlowy": "Szymon Baroń", "rola": "Osoba wzmiankowana (50 zł)", "kontekst": "Sprawa Wąsowika z Głowackim"}]}, {"lp": 101, "nazwisko": "Lisowa", "imie": "Katarzyna", "wariant_nazwiska": "Lis", "miejsce": "Kraśnik (Góry)", "funkcja": "Wdowa po Jakubie Lisie sprzedająca z synem pół roli pustej na Górach za 100 zł (1719)", "skany_roboczo": "#19, #20", "skany_list": [19, 20], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Katarzyna Lisowa (Kraśnik (Góry)) — Wdowa po Jakubie Lisie sprzedająca z synem pół roli pustej na Górach za 100 zł (1719). Występuje w księdze w latach 1719 (Sprzedająca) na skanach #19, #20.", "wystapienia": [{"skan": 19, "rok": 1719, "zapis_zrodlowy": "Katarzyna Lisowa", "rola": "Sprzedająca", "kontekst": "Sprzedaż roli za 100 zł"}, {"skan": 20, "rok": 1719, "zapis_zrodlowy": "Katarzyna Lisowa", "rola": "Sprzedająca", "kontekst": "Intromisja na Górach"}]}, {"lp": 102, "nazwisko": "Lis", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik (Góry)", "funkcja": "Zmarły mieszczanin, mąż Katarzyny Lisowej (zm. przed 1719)", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Lis (Kraśnik (Góry)) — Zmarły mieszczanin, mąż Katarzyny Lisowej (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarły mąż) na skanach #19.", "wystapienia": [{"skan": 19, "rok": 1719, "zapis_zrodlowy": "olim Jakub Lis", "rola": "Zmarły mąż", "kontekst": "Sprzedaż roli na Górach"}]}, {"lp": 103, "nazwisko": "Lis (syn)", "imie": "Jakub", "wariant_nazwiska": "Lis", "miejsce": "Kraśnik (Góry)", "funkcja": "Syn Katarzyny i śp. Jakuba Lisów współsprzedający rolę na Górach (1719)", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Lis (syn) (Kraśnik (Góry)) — Syn Katarzyny i śp. Jakuba Lisów współsprzedający rolę na Górach (1719). Występuje w księdze w latach 1719 (Współsprzedający) na skanach #19.", "wystapienia": [{"skan": 19, "rok": 1719, "zapis_zrodlowy": "Jakub Lis syn", "rola": "Współsprzedający", "kontekst": "Sprzedaż roli za 100 zł"}]}, {"lp": 104, "nazwisko": "Lisówna", "imie": "Zofia", "wariant_nazwiska": "Lis", "miejsce": "Kraśnik (Góry)", "funkcja": "Córka Lisów obecna przy sprzedaży roli na Górach (1719)", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Zofia Lisówna (Kraśnik (Góry)) — Córka Lisów obecna przy sprzedaży roli na Górach (1719). Występuje w księdze w latach 1719 (Współuczestniczka) na skanach #19.", "wystapienia": [{"skan": 19, "rok": 1719, "zapis_zrodlowy": "Zofia Lisówna", "rola": "Współuczestniczka", "kontekst": "Sprzedaż roli na Górach"}]}, {"lp": 105, "nazwisko": "(nabywczyni)", "imie": "Rozalia", "wariant_nazwiska": "Walentyna?", "miejsce": "Kraśnik (Góry)", "funkcja": "Nabywczyni pół roli pustej na Przedmieściu Góry za 100 zł (1719)", "skany_roboczo": "#19, #20", "skany_list": [19, 20], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Rozalia (nabywczyni) (Kraśnik (Góry)) — Nabywczyni pół roli pustej na Przedmieściu Góry za 100 zł (1719). Występuje w księdze w latach 1719 (Nabywczyni) na skanach #19, #20.", "wystapienia": [{"skan": 19, "rok": 1719, "zapis_zrodlowy": "Uczciwa Rozalia [Walentyna?]", "rola": "Nabywczyni", "kontekst": "Kupno roli za 100 zł"}, {"skan": 20, "rok": 1719, "zapis_zrodlowy": "Rozalia", "rola": "Nabywczyni", "kontekst": "Intromisja na Górach"}]}, {"lp": 106, "nazwisko": "Zagórski", "imie": "Mateusz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Ławnik kraśnicki dokonujący intromisji na Górach (1719)", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Mateusz Zagórski (Kraśnik) — Ławnik kraśnicki dokonujący intromisji na Górach (1719). Występuje w księdze w latach 1719 (Ławnik (intromisja)) na skanach #20.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "Mateusz Zagórski ławnik", "rola": "Ławnik (intromisja)", "kontekst": "Intromisja z 25 IV 1719"}]}, {"lp": 107, "nazwisko": "Frankiewicz", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Uczestnik intromisji roli na Przedmieściu Góry (1719)", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Frankiewicz (Kraśnik) — Uczestnik intromisji roli na Przedmieściu Góry (1719). Występuje w księdze w latach 1719 (Asystent intromisji) na skanach #20.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "Szymon Frankiewicz", "rola": "Asystent intromisji", "kontekst": "Intromisja z 25 IV 1719"}]}, {"lp": 108, "nazwisko": "Mrożewski", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek intromisji na Przedmieściu Góry (1719)", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Mrożewski (Kraśnik) — Świadek intromisji na Przedmieściu Góry (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #20.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "Szymon Mrożewski", "rola": "Świadek", "kontekst": "Intromisja z 25 IV 1719"}]}, {"lp": 109, "nazwisko": "Kępa", "imie": "Michał", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód przeciw braciom Sardzikom o zaoranie roli po panu Wiktorze i pobicie syna (1719)", "skany_roboczo": "#20, #21", "skany_list": [20, 21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Michał Kępa (Kraśnik) — Powód przeciw braciom Sardzikom o zaoranie roli po panu Wiktorze i pobicie syna (1719). Występuje w księdze w latach 1719 (Powód, Powód / Protestujący) na skanach #20, #21.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "H. Michael Kępa", "rola": "Powód", "kontekst": "Inkwizycja z 1719 r."}, {"skan": 21, "rok": 1719, "zapis_zrodlowy": "Michał Kępa", "rola": "Powód / Protestujący", "kontekst": "Wyrok i protestacja o groźby"}]}, {"lp": 110, "nazwisko": "Sardzik", "imie": "Jan", "wariant_nazwiska": "Sordzik?", "miejsce": "Kraśnik", "funkcja": "Skazany na grzywny i tydzień więzienia za pobicie chłopca Michała Kępy (1719)", "skany_roboczo": "#20, #21", "skany_list": [20, 21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Jan Sardzik (Kraśnik) — Skazany na grzywny i tydzień więzienia za pobicie chłopca Michała Kępy (1719). Występuje w księdze w latach 1719 (Pozwany, Skazany) na skanach #20, #21.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "H. Joannes Sardzik", "rola": "Pozwany", "kontekst": "Inkwizycja z 1719 r."}, {"skan": 21, "rok": 1719, "zapis_zrodlowy": "Jan Sardzik", "rola": "Skazany", "kontekst": "Wyrok z 1719 r."}]}, {"lp": 111, "nazwisko": "Sardzik", "imie": "Wojciech", "wariant_nazwiska": "Sordzik?", "miejsce": "Kraśnik", "funkcja": "Brat Jana Sardzika uwolniony w procesie z Michałem Kępą (1719)", "skany_roboczo": "#20, #21", "skany_list": [20, 21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Wojciech Sardzik (Kraśnik) — Brat Jana Sardzika uwolniony w procesie z Michałem Kępą (1719). Występuje w księdze w latach 1719 (Współpozwany, Uwolniony) na skanach #20, #21.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "Wojciech Sardzik", "rola": "Współpozwany", "kontekst": "Inkwizycja z 1719 r."}, {"skan": 21, "rok": 1719, "zapis_zrodlowy": "Wojciech Sardzik", "rola": "Uwolniony", "kontekst": "Wyrok z 1719 r."}]}, {"lp": 112, "nazwisko": "Rymarczyk", "imie": "Bartłomiej", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek pobicia chłopca Kępy oraz rękojemca Jana Sardzika (1719)", "skany_roboczo": "#20, #21", "skany_list": [20, 21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Bartłomiej Rymarczyk (Kraśnik) — Świadek pobicia chłopca Kępy oraz rękojemca Jana Sardzika (1719). Występuje w księdze w latach 1719 (Świadek, Rękojemca) na skanach #20, #21.", "wystapienia": [{"skan": 20, "rok": 1719, "zapis_zrodlowy": "Bartłomiej Rymarczyk", "rola": "Świadek", "kontekst": "Inkwizycja Kępy"}, {"skan": 21, "rok": 1719, "zapis_zrodlowy": "Bartłomiej Rymarczyk", "rola": "Rękojemca", "kontekst": "Rękojmia za Jana Sardzika"}]}, {"lp": 113, "nazwisko": "Kielianek", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Rękojemca za Wojciecha Sardzika (1719)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Kielianek (Kraśnik) — Rękojemca za Wojciecha Sardzika (1719). Występuje w księdze w latach 1719 (Rękojemca) na skanach #21.", "wystapienia": [{"skan": 21, "rok": 1719, "zapis_zrodlowy": "Stanisław Kielianek", "rola": "Rękojemca", "kontekst": "Rękojmia przed radą"}]}, {"lp": 114, "nazwisko": "Świętek", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Rękojemca za Wojciecha Sardzika (1719)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Świętek (Kraśnik) — Rękojemca za Wojciecha Sardzika (1719). Występuje w księdze w latach 1719 (Rękojemca) na skanach #21.", "wystapienia": [{"skan": 21, "rok": 1719, "zapis_zrodlowy": "Jakub Świętek", "rola": "Rękojemca", "kontekst": "Rękojmia przed radą"}]}, {"lp": 115, "nazwisko": "Moszkowicz", "imie": "Gydo", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd kraśnicki składający obdukcję ran głowy, oka i boku (1719)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Gydo Moszkowicz (Kraśnik) — Żyd kraśnicki składający obdukcję ran głowy, oka i boku (1719). Występuje w księdze w latach 1719 (Poszkodowany (obdukcja)) na skanach #21.", "wystapienia": [{"skan": 21, "rok": 1719, "zapis_zrodlowy": "Infid. Gydo Moszkowicz", "rola": "Poszkodowany (obdukcja)", "kontekst": "Obdukcja z 3 V 1719"}]}, {"lp": 116, "nazwisko": "Banach", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pracowity gumienny ręczący za Wojciecha Goleckiego w sprawie pobicia Żyda (1719)", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jakub Banach (Kraśnik) — Pracowity gumienny ręczący za Wojciecha Goleckiego w sprawie pobicia Żyda (1719). Występuje w księdze w latach 1719 (Rękojemca) na skanach #22.", "wystapienia": [{"skan": 22, "rok": 1719, "zapis_zrodlowy": "Pracowity Jakub Banach gumienny", "rola": "Rękojemca", "kontekst": "Poręka z 3–5 V 1719"}]}, {"lp": 117, "nazwisko": "Golecki", "imie": "Wojciech", "wariant_nazwiska": "Golkowski?", "miejsce": "Kraśnik", "funkcja": "Pozwany w sprawie pobicia Żyda, za którego ręczył Jakub Banach (1719)", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Wojciech Golecki (Kraśnik) — Pozwany w sprawie pobicia Żyda, za którego ręczył Jakub Banach (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #22.", "wystapienia": [{"skan": 22, "rok": 1719, "zapis_zrodlowy": "Wojciech Golecki [Golkowski?]", "rola": "Pozwany", "kontekst": "Poręka Banacha"}]}, {"lp": 118, "nazwisko": "Pastuszek", "imie": "Wawrzyniec", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek zeznający w inkwizycji Adama Głowackiego o długach Wiatra (1719)", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Wawrzyniec Pastuszek (Kraśnik) — Świadek zeznający w inkwizycji Adama Głowackiego o długach Wiatra (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #22.", "wystapienia": [{"skan": 22, "rok": 1719, "zapis_zrodlowy": "Pracowity Wawrzyniec Pastuszek", "rola": "Świadek", "kontekst": "Inkwizycja z 5 V 1719"}]}, {"lp": 119, "nazwisko": "Wiatr", "imie": "Wawrzyniec", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Zmarły szwagier Wojciecha Wąsowika, dłużnik (zm. przed 1719)", "skany_roboczo": "#22, #25", "skany_list": [22, 25], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Wawrzyniec Wiatr (Kraśnik) — Zmarły szwagier Wojciecha Wąsowika, dłużnik (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarły dłużnik, Zmarły szwagier) na skanach #22, #25.", "wystapienia": [{"skan": 22, "rok": 1719, "zapis_zrodlowy": "olim Wawrzyniec Wiatr", "rola": "Zmarły dłużnik", "kontekst": "Zeznania o długach 10–14 zł"}, {"skan": 25, "rok": 1719, "zapis_zrodlowy": "olim Wawrzyniec Wiatr", "rola": "Zmarły szwagier", "kontekst": "Sprawa o suknie i sukcesję"}]}, {"lp": 120, "nazwisko": "Bajon", "imie": "Szymon", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek zeznający o pożyczeniu 12 zł Wawrzyńcowi Wiatrowi (1719)", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Szymon Bajon (Kraśnik) — Świadek zeznający o pożyczeniu 12 zł Wawrzyńcowi Wiatrowi (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #22.", "wystapienia": [{"skan": 22, "rok": 1719, "zapis_zrodlowy": "Pracowity Szymon Bajon", "rola": "Świadek", "kontekst": "Inkwizycja z 5 V 1719"}]}, {"lp": 121, "nazwisko": "Jarosławski", "imie": "Jan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany w manifestacji Stanisława Biegaja o pobicie żony i syna (1719)", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jan Jarosławski (Kraśnik) — Pozwany w manifestacji Stanisława Biegaja o pobicie żony i syna (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #22.", "wystapienia": [{"skan": 22, "rok": 1719, "zapis_zrodlowy": "Jan Jarosławski", "rola": "Pozwany", "kontekst": "Manifestacja z 5 V 1719"}]}, {"lp": 122, "nazwisko": "Moszkowicz", "imie": "Eliasz", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd manifestujący się przeciw Ofsi Moszkowiczowi o kupno domu za 1700 zł (1719)", "skany_roboczo": "#23, #24", "skany_list": [23, 24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Eliasz Moszkowicz (Kraśnik) — Żyd manifestujący się przeciw Ofsi Moszkowiczowi o kupno domu za 1700 zł (1719). Występuje w księdze w latach 1719 (Manifestant, Strona) na skanach #23, #24.", "wystapienia": [{"skan": 23, "rok": 1719, "zapis_zrodlowy": "Infid. Eliasz Moszkowicz", "rola": "Manifestant", "kontekst": "Spór o dom 9–10 V 1719"}, {"skan": 24, "rok": 1719, "zapis_zrodlowy": "Eliasz Moszkowicz", "rola": "Strona", "kontekst": "Dokończenie remanifestacji"}]}, {"lp": 123, "nazwisko": "Moszkowicz", "imie": "Ofsia", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd składający remanifestację przeciw Eliaszowi Moszkowiczowi o dom za 1700 zł (1719)", "skany_roboczo": "#23, #24", "skany_list": [23, 24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Ofsia Moszkowicz (Kraśnik) — Żyd składający remanifestację przeciw Eliaszowi Moszkowiczowi o dom za 1700 zł (1719). Występuje w księdze w latach 1719 (Pozwany / Remanifestant, Remanifestant) na skanach #23, #24.", "wystapienia": [{"skan": 23, "rok": 1719, "zapis_zrodlowy": "Infid. Ofsia Moszkowicz", "rola": "Pozwany / Remanifestant", "kontekst": "Spór o dom 9–10 V 1719"}, {"skan": 24, "rok": 1719, "zapis_zrodlowy": "Ofsia Moszkowicz", "rola": "Remanifestant", "kontekst": "Dokończenie remanifestacji"}]}, {"lp": 124, "nazwisko": "Bogutynia", "imie": "Jadwiga", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powódka przeciw Jakubowi Kazance o sukcesję po Deraku (1719)", "skany_roboczo": "#23, #24", "skany_list": [23, 24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 2, "notatka_biograficzna": "Jadwiga Bogutynia (Kraśnik) — Powódka przeciw Jakubowi Kazance o sukcesję po Deraku (1719). Występuje w księdze w latach 1719 (Powódka) na skanach #23, #24.", "wystapienia": [{"skan": 23, "rok": 1719, "zapis_zrodlowy": "Jadwiga Bogutynia", "rola": "Powódka", "kontekst": "Dylacja z 10 V 1719"}, {"skan": 24, "rok": 1719, "zapis_zrodlowy": "Jadwiga Bogutynia", "rola": "Powódka", "kontekst": "Dekret z 12 V 1719"}]}, {"lp": 125, "nazwisko": "Kazanka", "imie": "Jakub", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Pozwany w sprawach spadkowych przez Jadwigę Bogutynię i Jędrzeja Bogutę (1719)", "skany_roboczo": "#23, #24, #25", "skany_list": [23, 24, 25], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 3, "notatka_biograficzna": "Jakub Kazanka (Kraśnik) — Pozwany w sprawach spadkowych przez Jadwigę Bogutynię i Jędrzeja Bogutę (1719). Występuje w księdze w latach 1719 (Pozwany) na skanach #23, #24, #25.", "wystapienia": [{"skan": 23, "rok": 1719, "zapis_zrodlowy": "Jakub Kazanka", "rola": "Pozwany", "kontekst": "Dylacja z 10 V 1719"}, {"skan": 24, "rok": 1719, "zapis_zrodlowy": "Jakub Kazanka", "rola": "Pozwany", "kontekst": "Dekret z 12 V 1719"}, {"skan": 25, "rok": 1719, "zapis_zrodlowy": "Jakub Kazanka", "rola": "Pozwany", "kontekst": "Sprawa Jędrzeja Boguty"}]}, {"lp": 126, "nazwisko": "Eliaszowicz", "imie": "Chaim", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Żyd wzmiankowany w sporze o dom za 1700 zł (1719)", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Chaim Eliaszowicz (Kraśnik) — Żyd wzmiankowany w sporze o dom za 1700 zł (1719). Występuje w księdze w latach 1719 (Osoba wzmiankowana) na skanach #23.", "wystapienia": [{"skan": 23, "rok": 1719, "zapis_zrodlowy": "Chaim Eliaszowicz", "rola": "Osoba wzmiankowana", "kontekst": "Remanifestacja z 10 V 1719"}]}, {"lp": 127, "nazwisko": "Żmigrodzki", "imie": "Michał", "wariant_nazwiska": "", "miejsce": "Kraśnik (okolice)", "funkcja": "Pan, na którego rezydencję uchwalono składkę miejską 300 zł (1719)", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Michał Żmigrodzki (Kraśnik (okolice)) — Pan, na którego rezydencję uchwalono składkę miejską 300 zł (1719). Występuje w księdze w latach 1719 (Beneficjent składki) na skanach #24.", "wystapienia": [{"skan": 24, "rok": 1719, "zapis_zrodlowy": "J.P. Michał Żmigrodzki", "rola": "Beneficjent składki", "kontekst": "Składka 300 zł z 12 V 1719"}]}, {"lp": 128, "nazwisko": "Olejowa", "imie": "Katarzyna", "wariant_nazwiska": "Olesiowa?", "miejsce": "Kraśnik", "funkcja": "Świadek zeznająca w sprawie Bogutyni z Kazanką o gruncie Deraka (1719)", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Katarzyna Olejowa (Kraśnik) — Świadek zeznająca w sprawie Bogutyni z Kazanką o gruncie Deraka (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #24.", "wystapienia": [{"skan": 24, "rok": 1719, "zapis_zrodlowy": "Katarzyna Olejowa [Olesiowa?]", "rola": "Świadek", "kontekst": "Zeznanie z 12 V 1719"}]}, {"lp": 129, "nazwisko": "Derak", "imie": "Stanisław", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Wzmiankowany jako sprzedawca gruntu na przedmieściu (1719)", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stanisław Derak (Kraśnik) — Wzmiankowany jako sprzedawca gruntu na przedmieściu (1719). Występuje w księdze w latach 1719 (Dawny właściciel) na skanach #24.", "wystapienia": [{"skan": 24, "rok": 1719, "zapis_zrodlowy": "Stanisław Derak", "rola": "Dawny właściciel", "kontekst": "Zeznanie Katarzyny Olejowej"}]}, {"lp": 130, "nazwisko": "Drożdżowa", "imie": "Marjanna", "wariant_nazwiska": "Brodzińska?", "miejsce": "Kraśnik", "funkcja": "Świadek zeznająca o testamencie Derakowej i Stefanie Traskowskim (1719)", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Marjanna Drożdżowa (Kraśnik) — Świadek zeznająca o testamencie Derakowej i Stefanie Traskowskim (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #24.", "wystapienia": [{"skan": 24, "rok": 1719, "zapis_zrodlowy": "Marjanna Drożdżowa [Brodzińska?]", "rola": "Świadek", "kontekst": "Zeznanie z 12 V 1719"}]}, {"lp": 131, "nazwisko": "Traskowski", "imie": "Stefan", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Zmarły mieszczanin wzmiankowany w zeznaniu Marjanny Drożdżowej (zm. przed 1719)", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Stefan Traskowski (Kraśnik) — Zmarły mieszczanin wzmiankowany w zeznaniu Marjanny Drożdżowej (zm. przed 1719). Występuje w księdze w latach 1719 (Zmarły) na skanach #24.", "wystapienia": [{"skan": 24, "rok": 1719, "zapis_zrodlowy": "olim Stefan Traskowski", "rola": "Zmarły", "kontekst": "Zeznanie z 12 V 1719"}]}, {"lp": 132, "nazwisko": "Szymanczykowa", "imie": "Zofia", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Świadek zeznająca o dawnej umowie z Jakubem Kazanką (1719)", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Zofia Szymanczykowa (Kraśnik) — Świadek zeznająca o dawnej umowie z Jakubem Kazanką (1719). Występuje w księdze w latach 1719 (Świadek) na skanach #24.", "wystapienia": [{"skan": 24, "rok": 1719, "zapis_zrodlowy": "Zofia Szymanczykowa", "rola": "Świadek", "kontekst": "Zeznanie z 12 V 1719"}]}, {"lp": 133, "nazwisko": "Boguta", "imie": "Jędrzej", "wariant_nazwiska": "", "miejsce": "Kraśnik", "funkcja": "Powód z żoną przeciw Jakubowi Kazance o ogród po śp. Piotrowej (1719)", "skany_roboczo": "#25", "skany_list": [25], "zakres_lat": "1719", "min_rok": 1719, "liczba_wystapien": 1, "notatka_biograficzna": "Jędrzej Boguta (Kraśnik) — Powód z żoną przeciw Jakubowi Kazance o ogród po śp. Piotrowej (1719). Występuje w księdze w latach 1719 (Powód) na skanach #25.", "wystapienia": [{"skan": 25, "rok": 1719, "zapis_zrodlowy": "Jędrzej Boguta", "rola": "Powód", "kontekst": "Wyrok z 16 V 1719"}]}];
+
+    let filteredMain = [...mainData];
+    let filteredGen = [...genData];
+
+    let mainCurrentPage = 1;
+    const mainPageSize = 25;
+    let mainSortCol = 'nr_skanu';
+    let mainSortAsc = true;
+
+    let genCurrentPage = 1;
+    const genPageSize = 25;
+    let genSortCol = 'lp';
+    let genSortAsc = true;
+
+    let currentModalScan = null;
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '';
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'main-tab') renderMainTable();
+      if (tabId === 'genealogy-tab') renderGenTable();
+      if (typeof window.scrollTo === 'function') window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GŁÓWNEJ
+    function filterMainData() {
+      const q = (document.getElementById('mainSearchInput').value || '').toLowerCase().trim();
+      const cat = document.getElementById('mainCategoryFilter').value;
+      const cent = document.getElementById('mainCenturyFilter').value;
+
+      filteredMain = mainData.filter(d => {
+        if (cat && d.kategoria !== cat) return false;
+        if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
+        if (!q) return true;
+        const opis = d.opis_pozycji || d.opis_sprawy || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        return (
+          String(d.nr_skanu).includes(q) ||
+          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
+          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
+          opis.toLowerCase().includes(q) ||
+          kwoty.toLowerCase().includes(q) ||
+          (d.transkrypcja && d.transkrypcja.toLowerCase().includes(q))
+        );
+      });
+
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function resetMainFilters() {
+      document.getElementById('mainSearchInput').value = '';
+      document.getElementById('mainCategoryFilter').value = '';
+      document.getElementById('mainCenturyFilter').value = '';
+      filteredMain = [...mainData];
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function sortMainTable(col) {
+      if (mainSortCol === col) {
+        mainSortAsc = !mainSortAsc;
+      } else {
+        mainSortCol = col;
+        mainSortAsc = true;
+      }
+      filteredMain.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'nr_skanu') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return mainSortAsc ? -1 : 1;
+        if (vA > vB) return mainSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderMainTable();
+    }
+
+    function renderMainTable() {
+      const tbody = document.getElementById('mainTableBody');
+      if (!tbody) return;
+      const total = filteredMain.length;
+      const totalPages = Math.ceil(total / mainPageSize) || 1;
+      if (mainCurrentPage > totalPages) mainCurrentPage = totalPages;
+
+      const start = (mainCurrentPage - 1) * mainPageSize;
+      const end = Math.min(start + mainPageSize, total);
+      const pageData = filteredMain.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} wpisów (Strona ${mainCurrentPage} z ${totalPages})`
+        : 'Brak wyników wyszukiwania';
+      const pageText = `${mainCurrentPage} / ${totalPages}`;
+
+      ['mainPaginationInfo', 'mainPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['mainPageIndicator', 'mainPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['mainJumpInput', 'mainJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = mainCurrentPage; }
+      });
+      ['mainPrevBtn', 'mainPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage <= 1);
+      });
+      ['mainNextBtn', 'mainNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        html += `
+          <tr onclick="openMainModal(${r.nr_skanu})">
+            <td><span class="badge-scan">#${r.nr_skanu}</span></td>
+            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
+            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
+            <td>${escapeHtml(opis)}</td>
+            <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevMainPage() { if (mainCurrentPage > 1) { mainCurrentPage--; renderMainTable(); } }
+    function nextMainPage() { const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1; if (mainCurrentPage < totalPages) { mainCurrentPage++; renderMainTable(); } }
+    function jumpMainPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('mainJumpInput') || document.getElementById('mainJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        mainCurrentPage = p;
+        renderMainTable();
+      }
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GENEALOGICZNEJ
+    function filterGenData() {
+      const q = (document.getElementById('genSearchInput').value || '').toLowerCase().trim();
+      const role = document.getElementById('genRoleFilter').value;
+      const dist = document.getElementById('genDistrictFilter').value;
+
+      filteredGen = genData.filter(d => {
+        if (role && (!d.funkcja || !d.funkcja.includes(role))) return false;
+        if (dist && (!d.miejsce || !d.miejsce.includes(dist))) return false;
+        if (!q) return true;
+        return (
+          (d.nazwisko && d.nazwisko.toLowerCase().includes(q)) ||
+          (d.imie && d.imie.toLowerCase().includes(q)) ||
+          (d.wariant_nazwiska && d.wariant_nazwiska.toLowerCase().includes(q)) ||
+          (d.miejsce && d.miejsce.toLowerCase().includes(q)) ||
+          (d.funkcja && d.funkcja.toLowerCase().includes(q)) ||
+          (d.skany_roboczo && d.skany_roboczo.toLowerCase().includes(q))
+        );
+      });
+
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function resetGenFilters() {
+      document.getElementById('genSearchInput').value = '';
+      document.getElementById('genRoleFilter').value = '';
+      document.getElementById('genDistrictFilter').value = '';
+      filteredGen = [...genData];
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function sortGenTable(col) {
+      if (genSortCol === col) {
+        genSortAsc = !genSortAsc;
+      } else {
+        genSortCol = col;
+        genSortAsc = true;
+      }
+      filteredGen.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'lp') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return genSortAsc ? -1 : 1;
+        if (vA > vB) return genSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderGenTable();
+    }
+
+    function renderGenTable() {
+      const tbody = document.getElementById('genTableBody');
+      if (!tbody) return;
+      const total = filteredGen.length;
+      const totalPages = Math.ceil(total / genPageSize) || 1;
+      if (genCurrentPage > totalPages) genCurrentPage = totalPages;
+
+      const start = (genCurrentPage - 1) * genPageSize;
+      const end = Math.min(start + genPageSize, total);
+      const pageData = filteredGen.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} profili (Strona ${genCurrentPage} z ${totalPages})`
+        : 'Brak wyników w słowniku';
+      const pageText = `${genCurrentPage} / ${totalPages}`;
+
+      ['genPaginationInfo', 'genPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['genPageIndicator', 'genPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['genJumpInput', 'genJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = genCurrentPage; }
+      });
+      ['genPrevBtn', 'genPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage <= 1);
+      });
+      ['genNextBtn', 'genNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(p => {
+        let surnameDisplay = `<strong>${escapeHtml(p.nazwisko)}</strong>`;
+        if (p.wariant_nazwiska) {
+          surnameDisplay += `<br/><span class="badge-variant">wariant: ${escapeHtml(p.wariant_nazwiska)}</span>`;
+        }
+
+        html += `
+          <tr onclick="openGenModal(${p.lp})">
+            <td style="font-family:'JetBrains Mono', monospace; color:var(--text-muted);">${p.lp}</td>
+            <td>${surnameDisplay}</td>
+            <td>${escapeHtml(p.imie || '—')}</td>
+            <td><span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span></td>
+            <td>${escapeHtml(p.funkcja || 'Mieszkaniec')}</td>
+            <td><span class="badge-scan">${escapeHtml(p.skany_roboczo)}</span></td>
+            <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(p.zakres_lat || '')}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevGenPage() { if (genCurrentPage > 1) { genCurrentPage--; renderGenTable(); } }
+    function nextGenPage() { const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1; if (genCurrentPage < totalPages) { genCurrentPage++; renderGenTable(); } }
+    function jumpGenPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('genJumpInput') || document.getElementById('genJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        genCurrentPage = p;
+        renderGenTable();
+      }
+    }
+
+    // MODAL SKANU (3 ZAKŁADKI KANONU J40 — IDENTYCZNY Z J16)
+    function openMainModal(scanNr) {
+      const item = mainData.find(d => parseInt(d.nr_skanu) === parseInt(scanNr));
+      if (!item) return;
+
+      currentModalScan = item;
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'flex';
+
+      const transFormatted = item.transkrypcja
+        ? escapeHtml(item.transkrypcja)
+        : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
+      const opis = item.opis_pozycji || item.opis_sprawy || '—';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div id="modalTabContentMeta" class="modal-tab-content">
+          <div class="modal-section">
+            <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
+            <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Regest i opis historyczno-dyplomatyczny</div>
+            <div style="font-size:0.95rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(opis)}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
+            <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
+              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Wymiary finansowe, taksy i jednostki monetarne</div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.9rem; color:var(--gold-primary);">
+              ${escapeHtml(kwoty)}
+            </div>
+          </div>
+        </div>
+
+        <div id="modalTabContentTrans" class="modal-tab-content" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">Transkrypcja dyplomatyczna in extenso z aparatem krytycznym i kodykologicznym</span>
+            ${item.transkrypcja ? '<button class="btn-copy-trans" onclick="copyTranscription()">📋 Kopiuj transkrypcję</button>' : ''}
+          </div>
+          <div class="transcription-box" id="transcriptionText">${transFormatted}</div>
+        </div>
+
+        <div id="modalTabContentLink" class="modal-tab-content" style="display:none;">
+          <div class="modal-section">
+            <div class="modal-section-title">Dostęp do skanu cyfrowego w zasobie Archiwum Państwowego</div>
+            <p style="color:#cbd5e1; font-size:0.9rem; margin-bottom:1rem;">
+              Oryginalny skan w pełnej rozdzielczości dostępny jest w państwowym portalu <strong>SzukajwArchiwach.gov.pl</strong> w zespole <em>35/40/0 Akta miasta Kraśnika</em>.
+            </p>
+            <div style="background:#0f172a; padding:1rem; border-radius:6px; border:1px solid var(--border); word-break:break-all; font-family:'JetBrains Mono', monospace; font-size:0.85rem; margin-bottom:1rem; font-weight:700; color:#f8fafc;">
+              ${escapeHtml(linkUrl)}
+            </div>
+            <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+              Instrukcja: Aby wyświetlić skan #${item.nr_skanu}, kliknij poniższy przycisk, przejdź do zakładki <strong>„Skany”</strong> w serwisie archiwalnym i wybierz skan numer <strong>${item.nr_skanu}</strong>.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="${escapeHtml(linkUrl)}" target="_blank" rel="noopener" class="btn btn-gold" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.25rem; font-weight:700;">
+                🌐 Otwórz Skan #${item.nr_skanu} w Szukaj w Archiwach
+              </a>
+              <a href="https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/1890" target="_blank" rel="noopener" class="btn" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.1rem; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:#e2e8f0;">
+                📁 Zespół 35/40/0 (Akta m. Kraśnika)
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      switchModalTab('meta');
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    // MODAL GENEALOGICZNY (PROFIL MIESZKAŃCA — IDENTYCZNY Z J16)
+    function openGenModal(lp) {
+      currentModalScan = null;
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'none';
+
+      const p = genData.find(d => parseInt(d.lp) === parseInt(lp));
+      if (!p) return;
+
+      const imieStr = p.imie || '';
+      const funkcjaStr = p.funkcja || 'Mieszkaniec';
+      const isWidow = imieStr.endsWith('owa') || imieStr.includes('Wdowa') || funkcjaStr.toLowerCase().includes('wdowa');
+      const mentions = p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1);
+
+      let occsHtml = '';
+      if (p.wystapienia && p.wystapienia.length > 0) {
+        occsHtml = `
+          <table class="occs-table">
+            <thead>
+              <tr>
+                <th style="width:14%;">Skan</th>
+                <th style="width:16%;">Rok</th>
+                <th style="width:34%;">Zapis w rękopisie</th>
+                <th style="width:36%;">Podatek / Rola / Kontekst</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.wystapienia.map(o => `
+                <tr>
+                  <td style="font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--gold-primary);"><a href="javascript:void(0)" onclick="closeModal(); setTimeout(() => openMainModal(${parseInt(o.skan)}), 150);" class="badge-scan" style="text-decoration:none; cursor:pointer;">#${o.skan}</a></td>
+                  <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(o.rok)}</td>
+                  <td style="font-style:italic;"><strong>${escapeHtml(o.zapis_oryginalny || (imieStr + ' ' + p.nazwisko))}</strong></td>
+                  <td>${escapeHtml(o.kwota_ctx || o.rola || '—')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('modalTitle').innerText = `${imieStr} ${p.nazwisko} (${p.miejsce || 'Kraśnik'})`.toUpperCase();
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-section">
+          <div class="modal-section-title">Dane biograficzne i status społeczno-prawny</div>
+          <div style="font-size:1.05rem; margin-bottom:0.5rem;">
+            <strong>${escapeHtml(imieStr)} ${escapeHtml(p.nazwisko)}</strong>
+            &nbsp;•&nbsp; <span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span>
+            &nbsp;•&nbsp; <span class="badge-role ${isWidow ? 'badge-widow' : ''}">${escapeHtml(funkcjaStr)}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--text-muted);">
+            Zakres poświadczeń w księdze: <strong>${escapeHtml(p.zakres_lat || '—')}</strong> &nbsp;|&nbsp; Łączna liczba wzmianek źródłowych: <strong>${mentions}</strong>
+          </div>
+          ${p.wariant_nazwiska ? `
+            <div style="background:#1e293b; border-left:3px solid var(--gold-primary); padding:0.6rem 0.85rem; border-radius:4px; margin-top:0.75rem; font-size:0.88rem; color:#e2e8f0;">
+              <strong style="color:var(--gold-primary);">💡 Lekcje i warianty zapisu w rękopisie:</strong> ${escapeHtml(p.wariant_nazwiska)}
+              <div style="font-size:0.78rem; color:#94a3b8; margin-top:3px;">Wpisanie dowolnej z tych form w wyszukiwarce natychmiast filtruje ten profil (zasada 1 osoba = 1 rekord).</div>
+            </div>
+          ` : ''}
+        </div>
+
+        ${p.notatka_biograficzna ? `
+          <div class="modal-section">
+            <div class="modal-section-title">Notatka biograficzna i rola historyczna</div>
+            <div style="font-size:0.92rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(p.notatka_biograficzna)}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="modal-section">
+          <div class="modal-section-title">Poświadczenia źródłowe w jednostce (kliknij skan aby otworzyć)</div>
+          ${occsHtml}
+        </div>
+      `;
+
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    function switchModalTab(tabKey) {
+      const tabs = ['meta', 'trans', 'link'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const pane = document.getElementById('modalTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (btn) btn.classList.toggle('active', t === tabKey);
+        if (pane) pane.style.display = (t === tabKey) ? 'block' : 'none';
+      });
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+      currentModalScan = null;
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detailModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+
+    function copyTranscription() {
+      if (!currentModalScan || !currentModalScan.transkrypcja) return;
+      navigator.clipboard.writeText(currentModalScan.transkrypcja).then(() => {
+        const btn = document.querySelector('.btn-copy-trans');
+        if (btn) {
+          const orig = btn.innerText;
+          btn.innerText = '✅ Skopiowano do schowka!';
+          setTimeout(() => { btn.innerText = orig; }, 2000);
+        }
+      }).catch(err => {
+        console.error('Błąd kopiowania:', err);
+      });
+    }
+
+    function downloadBlob(content, filename, contentType) {
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const pom = document.createElement('a');
+      pom.href = url;
+      pom.setAttribute('download', filename);
+      pom.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMainCSV() {
+      const headers = ['Nr skanu', 'Paginacja', 'Datacja', 'Kategoria', 'Opis / Regest', 'Osoby / Podmioty', 'Kwoty / Miary'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredMain.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+          .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_indeks_skanow.csv', 'text/csv;charset=utf-8;');
+    }
+
+    function exportGenCSV() {
+      const headers = ['Lp', 'Nazwisko', 'Imię', 'Miejsce', 'Funkcja społeczna / zawód', 'Skany źródłowe', 'Zakres lat', 'Liczba wzmianek', 'Warianty nazwiska'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredGen.forEach(p => {
+        const row = [
+          p.lp,
+          p.nazwisko,
+          p.imie,
+          p.miejsce,
+          p.funkcja || '',
+          p.skany_roboczo || '',
+          p.zakres_lat,
+          p.liczba_wystapien || 1,
+          p.wariant_nazwiska || ''
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_slownik_genealogiczny.csv', 'text/csv;charset=utf-8;');
+    }
+
+    // DYNAMIC COUNTERS & INITIAL RENDER
+    if (document.getElementById('mainTabBadge')) document.getElementById('mainTabBadge').innerText = mainData.length;
+    if (document.getElementById('kpiMainCount')) document.getElementById('kpiMainCount').innerText = mainData.length;
+    if (document.getElementById('genTabBadge')) document.getElementById('genTabBadge').innerText = genData.length;
+    if (document.getElementById('kpiGenCount')) document.getElementById('kpiGenCount').innerText = genData.length;
+    if (document.getElementById('genStatCount')) document.getElementById('genStatCount').innerText = genData.length;
+    const totalMentionsCalc = genData.reduce((acc, p) => acc + (p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1)), 0);
+    if (document.getElementById('genMentionsCount')) document.getElementById('genMentionsCount').innerText = totalMentionsCalc;
+
+    const catSelect = document.getElementById('mainCategoryFilter');
+    if (catSelect) {
+      const categories = [...new Set(mainData.map(d => d.kategoria))].filter(Boolean).sort();
+      categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.innerText = cat;
+        catSelect.appendChild(opt);
+      });
+    }
+
+    const roleSelect = document.getElementById('genRoleFilter');
+    if (roleSelect) {
+      const roles = [...new Set(genData.map(d => d.funkcja))].filter(Boolean).sort();
+      roles.forEach(role => {
+        const opt = document.createElement('option');
+        opt.value = role;
+        opt.innerText = role;
+        roleSelect.appendChild(opt);
+      });
+    }
+
+    const distSelect = document.getElementById('genDistrictFilter');
+    if (distSelect) {
+      const dists = [...new Set(genData.map(d => d.miejsce))].filter(Boolean).sort();
+      dists.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.innerText = d;
+        distSelect.appendChild(opt);
+      });
+    }
+
+    renderMainTable();
+    renderGenTable();
+  </script>
+</body>
+</html>
