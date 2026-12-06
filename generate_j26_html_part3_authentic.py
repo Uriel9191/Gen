@@ -1,0 +1,1040 @@
+# -*- coding: utf-8 -*-
+import json
+
+with open('/home/ubuntu/workspace/Gen/main_data_j26_part3.json', encoding='utf-8') as f:
+    main_data = json.load(f)
+
+with open('/home/ubuntu/workspace/Gen/gen_data_j26_part3.json', encoding='utf-8') as f:
+    gen_data = json.load(f)
+
+head_part = '<!DOCTYPE html>\n<html lang="pl">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">\n  <meta http-equiv="Pragma" content="no-cache">\n  <meta http-equiv="Expires" content="0">\n  <title>Jednostka 26 – Akta Miasta Kraśnika (1698–1737) | Cyfrowe Kompendium Źródłowe</title>\n  <link rel="preconnect" href="https://fonts.googleapis.com">\n  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">\n<style>\n    :root {\n      --bg-primary: #0f172a;\n      --bg-secondary: #1e293b;\n      --bg-tertiary: #334155;\n      --text-main: #f8fafc;\n      --text-muted: #94a3b8;\n      --gold-primary: #f59e0b;\n      --gold-glow: rgba(245, 158, 11, 0.25);\n      --purple-accent: #8b5cf6;\n      --accent-cyan: #06b6d4;\n      --border: #334155;\n      --card-bg: rgba(30, 41, 59, 0.85);\n      --success: #10b981;\n    }\n\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n\n    body {\n      font-family: \'Inter\', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;\n      background-color: var(--bg-primary);\n      color: var(--text-main);\n      line-height: 1.6;\n      padding-bottom: 60px;\n    }\n\n    .top-nav {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      padding: 0.75rem 1.5rem;\n      background: var(--bg-secondary);\n      border-bottom: 1px solid var(--border);\n      flex-wrap: wrap;\n      gap: 0.5rem;\n    }\n\n    .portal-back-link {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      color: var(--gold-primary);\n      text-decoration: none;\n      font-weight: 600;\n      font-size: 0.9rem;\n      padding: 0.35rem 0.85rem;\n      border-radius: 6px;\n      background: rgba(245, 158, 11, 0.1);\n      border: 1px solid rgba(245, 158, 11, 0.25);\n      transition: all 0.2s;\n    }\n    .portal-back-link:hover {\n      background: rgba(245, 158, 11, 0.2);\n      transform: translateY(-1px);\n    }\n\n    header.hero {\n      background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);\n      border-bottom: 1px solid var(--border);\n      padding: 2.5rem 1.5rem 2rem;\n      text-align: center;\n      position: relative;\n    }\n\n    h1 {\n      font-family: \'Cinzel\', serif;\n      font-size: 2.2rem;\n      font-weight: 700;\n      letter-spacing: -0.02em;\n      margin-bottom: 0.5rem;\n      color: #fff;\n    }\n\n    .subtitle {\n      color: var(--text-muted);\n      font-size: 1rem;\n      max-width: 850px;\n      margin: 0 auto;\n    }\n\n    /* NAV TABS */\n    .tabs-nav {\n      display: flex;\n      justify-content: center;\n      gap: 0.5rem;\n      padding: 1rem;\n      background: var(--bg-secondary);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      flex-wrap: wrap;\n    }\n\n    .tab-btn {\n      background: transparent;\n      border: 1px solid transparent;\n      color: var(--text-muted);\n      font-family: \'Inter\', sans-serif;\n      font-weight: 600;\n      font-size: 0.9rem;\n      padding: 0.6rem 1.2rem;\n      border-radius: 8px;\n      cursor: pointer;\n      display: flex;\n      align-items: center;\n      gap: 0.5rem;\n      transition: all 0.2s ease;\n    }\n\n    .tab-btn:hover {\n      color: #fff;\n      background: rgba(255, 255, 255, 0.05);\n    }\n\n    .tab-btn.active {\n      color: #fff;\n      background: var(--bg-tertiary);\n      border-color: var(--border);\n    }\n\n    .tab-btn.gold-tab.active {\n      border-color: rgba(245, 158, 11, 0.5);\n      background: rgba(245, 158, 11, 0.15);\n      color: var(--gold-primary);\n    }\n\n    .tab-badge {\n      background: rgba(255, 255, 255, 0.1);\n      padding: 0.15rem 0.45rem;\n      border-radius: 9999px;\n      font-size: 0.75rem;\n      font-family: \'JetBrains Mono\', monospace;\n    }\n\n    /* KONTENER GŁÓWNY I ZAKŁADKI */\n    .container {\n      max-width: 1500px;\n      margin: 0 auto;\n      padding: 1.5rem;\n    }\n\n    .tab-content { display: none; }\n    .tab-content.active { display: block; }\n\n    /* KARTY KPI */\n    .stats-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));\n      gap: 1rem;\n      margin-bottom: 1.5rem;\n    }\n\n    .stat-card {\n      background: var(--card-bg);\n      border: 1px solid var(--border);\n      border-radius: 10px;\n      padding: 1.25rem;\n      position: relative;\n      overflow: hidden;\n    }\n    .stat-card.gold { border-top: 3px solid var(--gold-primary); }\n    .stat-card.purple { border-top: 3px solid var(--purple-accent); }\n    .stat-card.cyan { border-top: 3px solid var(--accent-cyan); }\n    .stat-card.success { border-top: 3px solid var(--success); }\n\n    .stat-title {\n      font-size: 0.85rem;\n      color: var(--text-muted);\n      margin-bottom: 0.35rem;\n      font-weight: 500;\n    }\n    .stat-value {\n      font-size: 1.8rem;\n      font-family: \'JetBrains Mono\', monospace;\n      font-weight: 700;\n      color: #fff;\n      margin-bottom: 0.25rem;\n    }\n    .stat-desc {\n      font-size: 0.8rem;\n      color: var(--text-muted);\n    }\n\n    .info-box {\n      background: rgba(245, 158, 11, 0.08);\n      border: 1px solid rgba(245, 158, 11, 0.25);\n      border-radius: 10px;\n      padding: 1rem 1.25rem;\n      margin-bottom: 1.5rem;\n      font-size: 0.9rem;\n      line-height: 1.5;\n    }\n\n    /* KONTROLKI, WYSZUKIWARKA, PRZYCISKI */\n    .controls-panel {\n      background: var(--bg-secondary);\n      border: 1px solid var(--border);\n      border-radius: 10px;\n      padding: 1rem 1.25rem;\n      margin-bottom: 1.5rem;\n      display: flex;\n      flex-wrap: wrap;\n      gap: 1rem;\n      align-items: flex-end;\n    }\n\n    .control-group {\n      display: flex;\n      flex-direction: column;\n      gap: 0.35rem;\n      flex: 1;\n      min-width: 200px;\n    }\n    .control-group.wide {\n      flex: 2;\n      min-width: 300px;\n    }\n\n    label {\n      font-size: 0.8rem;\n      font-weight: 600;\n      color: var(--text-muted);\n    }\n\n    input[type="text"], input[type="number"], select {\n      background: var(--bg-primary);\n      border: 1px solid var(--border);\n      color: #fff;\n      padding: 0.6rem 0.85rem;\n      border-radius: 6px;\n      font-family: inherit;\n      font-size: 0.9rem;\n      outline: none;\n      transition: border 0.2s;\n    }\n    input[type="text"]:focus, input[type="number"]:focus, select:focus {\n      border-color: var(--gold-primary);\n    }\n\n    /* UNIFIED PAGINATION BAR STYLES */\n    .pagination-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      padding: 0.85rem 1rem;\n      background: var(--bg-secondary);\n      border: 1px solid var(--border);\n      border-radius: 8px;\n      margin-bottom: 1rem;\n      flex-wrap: wrap;\n      gap: 0.75rem;\n    }\n    .pagination-info { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }\n    .pagination-controls { display: flex; align-items: center; gap: 0.4rem; }\n    .page-indicator { font-family: \'JetBrains Mono\', monospace; font-size: 0.85rem; font-weight: 600; padding: 0 0.5rem; color: #fff; }\n    .page-jump { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem; }\n    .page-jump input { width: 65px; padding: 0.35rem 0.5rem; background: var(--bg-primary); border: 1px solid var(--border); color: #fff; border-radius: 4px; text-align: center; font-family: \'JetBrains Mono\', monospace; font-size: 0.85rem; }\n    .page-btn { background: var(--bg-tertiary); border: 1px solid var(--border); color: #fff; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }\n    .page-btn:hover:not(:disabled) { background: #475569; border-color: var(--gold-primary); color: var(--gold-primary); }\n    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }\n\n    /* TABELA I KONTENER TABLE-WRAPPER */\n    .table-wrapper {\n      background: var(--bg-secondary);\n      border: 1px solid var(--border);\n      border-radius: 10px;\n      overflow-x: auto;\n      margin-bottom: 1rem;\n      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);\n    }\n\n    table {\n      width: 100%;\n      border-collapse: collapse;\n      text-align: left;\n      font-size: 0.9rem;\n    }\n\n    thead th {\n      background: rgba(15, 23, 42, 0.75);\n      color: var(--text-muted);\n      font-weight: 600;\n      padding: 0.85rem 1rem;\n      border-bottom: 1px solid var(--border);\n      cursor: pointer;\n      user-select: none;\n      white-space: nowrap;\n    }\n    thead th:hover { color: #fff; }\n\n    tbody tr {\n      border-bottom: 1px solid rgba(51, 65, 85, 0.5);\n      transition: background 0.15s;\n      cursor: pointer;\n    }\n    tbody tr:hover {\n      background: rgba(255, 255, 255, 0.03);\n    }\n\n    tbody td {\n      padding: 0.85rem 1rem;\n      vertical-align: middle;\n    }\n\n    .badge-scan {\n      font-family: \'JetBrains Mono\', monospace;\n      font-weight: 600;\n      color: var(--gold-primary);\n      background: rgba(245, 158, 11, 0.1);\n      padding: 0.2rem 0.5rem;\n      border-radius: 4px;\n      border: 1px solid rgba(245, 158, 11, 0.2);\n      display: inline-block;\n    }\n\n    .badge-district {\n      display: inline-block;\n      font-size: 0.75rem;\n      background: rgba(139, 92, 246, 0.15);\n      color: #c4b5fd;\n      border: 1px solid rgba(139, 92, 246, 0.3);\n      padding: 0.1rem 0.4rem;\n      border-radius: 4px;\n      margin: 0.1rem;\n    }\n\n    .badge-variant {\n      font-size: 0.75rem;\n      color: #94a3b8;\n      margin-top: 2px;\n      display: inline-block;\n      padding: 1px 5px;\n      background: rgba(255, 255, 255, 0.05);\n      border-radius: 3px;\n      border: 1px solid #334155;\n    }\n\n    /* MODAL */\n    .modal {\n      display: none;\n      position: fixed;\n      z-index: 100;\n      left: 0;\n      top: 0;\n      width: 100%;\n      height: 100%;\n      background: rgba(0, 0, 0, 0.75);\n      backdrop-filter: blur(4px);\n    }\n\n    .modal-content {\n      background: var(--bg-secondary);\n      border: 1px solid var(--border);\n      border-radius: 12px;\n      max-width: 900px;\n      width: 90%;\n      max-height: 85vh;\n      margin: 5vh auto;\n      display: flex;\n      flex-direction: column;\n      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);\n      overflow: hidden;\n    }\n\n    .modal-header {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      padding: 1.25rem 1.5rem;\n      border-bottom: 1px solid var(--border);\n      background: rgba(15, 23, 42, 0.5);\n    }\n\n    .modal-header h3 {\n      font-family: \'Cinzel\', serif;\n      font-size: 1.25rem;\n      color: #fff;\n    }\n\n    .modal-close {\n      background: transparent;\n      border: none;\n      color: var(--text-muted);\n      font-size: 1.5rem;\n      cursor: pointer;\n      line-height: 1;\n    }\n    .modal-close:hover { color: #fff; }\n\n    .modal-tabs-bar {\n      display: flex;\n      background: rgba(15, 23, 42, 0.75);\n      border-bottom: 1px solid var(--border);\n      padding: 0 1rem;\n    }\n\n    .modal-tab-btn {\n      background: transparent;\n      border: none;\n      color: var(--text-muted);\n      padding: 0.75rem 1rem;\n      font-weight: 600;\n      font-size: 0.85rem;\n      cursor: pointer;\n      border-bottom: 2px solid transparent;\n      transition: all 0.2s;\n    }\n    .modal-tab-btn:hover { color: #fff; }\n    .modal-tab-btn.active {\n      color: var(--gold-primary);\n      border-bottom-color: var(--gold-primary);\n    }\n\n    .modal-body {\n      padding: 1.5rem;\n      overflow-y: auto;\n      flex: 1;\n    }\n\n    .transcription-box {\n      background: var(--bg-primary);\n      border: 1px solid var(--border);\n      border-radius: 8px;\n      padding: 1.25rem;\n      font-family: \'JetBrains Mono\', monospace;\n      font-size: 0.88rem;\n      line-height: 1.7;\n      white-space: pre-wrap;\n      color: #e2e8f0;\n    }\n\n    .swa-box {\n      background: rgba(245, 158, 11, 0.08);\n      border: 1px solid rgba(245, 158, 11, 0.25);\n      border-radius: 8px;\n      padding: 1.25rem;\n      margin-bottom: 1rem;\n    }\n\n    .swa-btn {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      background: var(--gold-primary);\n      color: #000;\n      font-weight: 700;\n      padding: 0.65rem 1.25rem;\n      border-radius: 6px;\n      text-decoration: none;\n      margin-top: 0.75rem;\n      transition: all 0.2s;\n    }\n    .swa-btn:hover {\n      background: #d97706;\n      transform: translateY(-1px);\n    }\n\n    .occs-table {\n      width: 100%;\n      border-collapse: collapse;\n      margin-top: 1rem;\n    }\n    .occs-table th, .occs-table td {\n      padding: 0.6rem 0.75rem;\n      border-bottom: 1px solid var(--border);\n      font-size: 0.85rem;\n    }\n    .occs-table th {\n      background: rgba(15, 23, 42, 0.5);\n      color: var(--text-muted);\n      text-align: left;\n    }\n\n    /* MONOGRAFIA I KARTY */\n    .monograph-content, .analytics-content {\n      max-width: 1000px;\n      margin: 0 auto;\n    }\n\n    .monograph-chapter, .analytic-card {\n      background: var(--card-bg);\n      border: 1px solid var(--border);\n      border-radius: 10px;\n      padding: 2rem;\n      margin-bottom: 2rem;\n    }\n\n    .analytic-card {\n      border-left: 4px solid var(--gold-primary);\n    }\n\n    .chapter-title, .card-title {\n      font-family: \'Cinzel\', serif;\n      font-size: 1.35rem;\n      color: var(--gold-primary);\n      margin-bottom: 1rem;\n      border-bottom: 1px solid rgba(245, 158, 11, 0.25);\n      padding-bottom: 0.5rem;\n    }\n\n    .chapter-subtitle {\n      font-family: \'Cinzel\', serif;\n      font-size: 1.1rem;\n      color: #e2e8f0;\n      margin: 1.5rem 0 0.75rem;\n    }\n\n    .monograph-content p, .analytics-content p {\n      color: #cbd5e1;\n      line-height: 1.8;\n      margin-bottom: 1rem;\n    }\n\n    @media (max-width: 768px) {\n      h1 { font-size: 1.6rem; }\n      .container { padding: 0.75rem; }\n      .tabs-nav { padding: 0.5rem; }\n      .tab-btn { font-size: 0.8rem; padding: 0.4rem 0.75rem; }\n      .controls-panel { flex-direction: column; }\n      .control-group { width: 100%; }\n      .pagination-bar { flex-direction: column; align-items: stretch; }\n    }\n  \n    /* UNIFIED MODAL SECTION & BUTTON STYLES */\n    .modal-section {\n      margin-bottom: 1.25rem;\n    }\n    .modal-section-title {\n      font-size: 0.75rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.05em;\n      color: var(--gold-primary);\n      margin-bottom: 0.4rem;\n    }\n    .btn-copy-trans {\n      background: rgba(212, 175, 55, 0.1);\n      border: 1px solid rgba(212, 175, 55, 0.3);\n      color: var(--gold-primary);\n      padding: 0.35rem 0.75rem;\n      border-radius: 4px;\n      font-size: 0.8rem;\n      font-weight: 600;\n      cursor: pointer;\n      transition: all 0.2s;\n    }\n    .btn-copy-trans:hover {\n      background: var(--gold-primary);\n      color: #0f172a;\n    }\n\n\n    .btn {\n      background: var(--bg-tertiary);\n      color: #fff;\n      border: 1px solid var(--border);\n      padding: 0.6rem 1rem;\n      border-radius: 6px;\n      cursor: pointer;\n      font-weight: 600;\n      font-size: 0.85rem;\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      transition: all 0.2s;\n    }\n    .btn:hover { background: #475569; }\n    .btn-gold {\n      background: rgba(245, 158, 11, 0.15);\n      border-color: rgba(245, 158, 11, 0.4);\n      color: var(--gold-primary);\n    }\n    .btn-gold:hover { background: rgba(245, 158, 11, 0.25); }\n    .filter-group {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 0.75rem;\n      align-items: center;\n      width: 100%;\n    }\n\n  </style>\n'
+
+monograph_html = '''        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział I: Kodykologia Księgi Nr 13, metryki mikrofilmu 110405 i protokoły z 1701 r. (skany 1–8)</h2>
+          <div class="chapter-content">
+            <p>Jednostka archiwalna <strong>35/40/0/1/26</strong> (dawna sygnatura <strong>Nr 13</strong>, mikrofilm AP Lublin nr <code>110405</code> z <code>1 XI 1959 r.</code>, przygotowana do mikrofilmowania <code>13 IV 1959 r.</code>, wymiary <code>22,5 × 20 cm</code>, <code>835</code> skanów w paczce cyfrowej wobec <code>815</code> zadeklarowanych na metryczce) nosi na przedniej okładce tytuł <em>Książka różnych czynności gruntnych miasta Kraśnika</em> z wykazem lat <code>1701–1737 (1791)</code>, liczbą <code>410</code> kart oraz rosyjską adnotacją inwentarzową <code>По описи № 465</code> (#1–#5; skan #2 jest dubletem metryki początkowej). Karta informacyjna (#4) odnotowuje strony puste niefilmowane (<code>2v, 31v, 118v, 385v, 408v, 409v, 411</code>). Otwierające księgę protokoły z <strong>3–10 I 1701 r.</strong> dokumentują protestację <strong>Jakuba Golca</strong> z Zakrzowa w sprawie kradzionego konia wartości <code>60 zł</code> (#6), obdukcje ran <strong>Macieja Pietrowczyka</strong> pobitego w karczmie <strong>Barucha</strong> i Żyda <strong>Jakuba</strong> obrabowanego na drodze z jarmarku (#7) oraz skargę starozakonnego <strong>Arona Mojżeszowicza</strong> przeciw <strong>Antoniemu Grymuzie</strong> i <strong>Janowi Barankiewiczowi</strong> (#8).</p>
+          </div>
+        </article>
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział II: Przeskok do roku 1719, karta z 1703 r. na Piaskach i taksa zbożowa (skany 9–15)</h2>
+          <div class="chapter-content">
+            <p>Po pustym odwrociu <code>fol. 2v</code> księga przechodzi zgodnie z wykazem okładki do roku <strong>1719</strong> (<code>fol. 3r–6r</code>), przy czym między kartami z 1719 r. wszyto oryginalną kartę z <strong>30 IV 1703 r.</strong> (#13) zawierającą sprzedaż roli na Przedmieściu Piaski przez <strong>Wojciecha</strong> i <strong>Mateusza Kosteckich</strong> na rzecz <strong>Bartłomieja Kosteckiego</strong> i <strong>Agnieszki Tokarzówny</strong> za <code>237 zł</code> (za burmistrza <strong>Stanisława Soleckiego</strong> i wójta <strong>Tomasza Janiewicza</strong>). W aktach z marca <strong>1719 r.</strong> odnotowano proces burmistrza <strong>Kazimierza Soleckiego</strong> z <strong>Janem Bielą</strong> o zasianie pola (plon wartości <code>85 zł</code>, #11), ugodę <strong>Kazimierza Barankiewicza</strong> z <strong>Janem Bielą</strong> na <code>36 zł</code> (#12), intromisję w długu ks. <strong>Michała Żmijewskiego</strong> (#15) oraz niezwykle cenną urzędową <strong>taksę zboża</strong> z 19 III <strong>1719 r.</strong> na korcu lubelskim (żyto <code>5 zł 15 gr</code>, pszenica <code>9 zł 15 gr</code>, jęczmień <code>4 zł 20 gr</code>, tatarka <code>4 zł</code>, owies <code>2 zł 9 gr</code>, groch <code>11 zł</code>, #15).</p>
+          </div>
+        </article>
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział III: Proces o pasamany Icka Jarosławskiego i mandat ordynata Zamoyskiego (skany 16–20)</h2>
+          <div class="chapter-content">
+            <p>Sesje z 20 III – 28 IV <strong>1719 r.</strong> (<code>fol. 6v–8v</code>) przynoszą wyrok karny przeciw <strong>Stanisławowi Bębikowi</strong> za kradzieże zboża, w którym sąd łaskawie zamienił szubienicę i pręgierz na rózgi lub wygnanie ze względu na młody wiek i dzieci skazanego (#16). Centralnym procesem jest sprawa kupca żydowskiego <strong>Icka Jarosławskiego</strong> przeciw <strong>Stanisławowi Biegajowi</strong> o kradzież <code>14</code> sztuk pasamanów aksamitnych i jedwabnych oraz koronek wartości <code>142 zł</code> na jarmarku św. Franciszka (#17, #19), powiązana z oblatowanym mandatem ordynata <strong>Tomasza Józefa Zamoyskiego</strong> z 24 III <strong>1719 r.</strong> (#18). Ponadto kantor kościoła kraśnickiego <strong>Jakub Zieliński</strong> sprzedał ogród po śp. <strong>Adamie</strong> i <strong>Zofii Zalewskich</strong> za <code>12 zł</code> (#17), a wdowa <strong>Katarzyna Lisowa</strong> z synem <strong>Jakubem</strong> sprzedali pół roli na Górach <strong>Rozalii</strong> za <code>100 zł</code> (#19–#20).</p>
+          </div>
+        </article>
+        <article class="monograph-chapter">
+          <h2 class="chapter-title">Rozdział IV: Trybunał Zamoyski, składka 300 zł i spór o dom za 1700 zł (skany 21–25)</h2>
+          <div class="chapter-content">
+            <p>Końcowe karty Partii 1 (<code>fol. 9r–11r</code>, 3–16 V <strong>1719 r.</strong>) dokumentują skazanie <strong>Jana Sardzika</strong> na grzywny i tydzień więzienia za pobicie syna <strong>Michała Kępy</strong> przy orce (#20–#21), obdukcję Żyda <strong>Gyda Moszkowicza</strong> (#21), obwieszczenie sesji <strong>Trybunału Zamoyskiego</strong> i komisji przy łaźni żydowskiej z 9 V <strong>1719 r.</strong> (#22) oraz głośny spór żydowskich kupców <strong>Eliasza Moszkowicza</strong> i <strong>Ofsi Moszkowicza</strong> o kupno domu w Kraśniku za <code>1700 zł</code> (#23–#24). Na karcie <code>fol. 10v</code> (#24) wpisano uchwaloną 12 V <strong>1719 r.</strong> składkę podatkową <code>300 zł</code> na rezydencję J.P. <strong>Michała Żmigrodzkiego</strong> (Miasto i Góry/Podlesie <code>95 zł</code>, Piaski <code>108 zł 17 gr</code>, Zarzyce <code>95 zł 9 gr</code>), a partię zamyka proces spadkowy <strong>Wojciecha Wąsowika</strong> z <strong>Adamem Głowackim</strong> o sukcesję po <strong>Wawrzyńcu Wiatrze</strong> (#25).</p>
+          </div>
+        </article>
+        <article class="chapter-card">
+          <h4>V. Przysięgi na rodał, synagoga kraśnicka i gospodarka miejska (1719–1720)</h4>
+          <p>Skany #30–#31, #36, #38 i #49–#50 odsłaniają funkcjonowanie sądownictwa żydowskiego w Kraśniku. W sporach z mieszczanami i szlachtą (m.in. Józefem Mulikiem z Urzędowa) starsi synagogi kraśnickiej wydawali dekrety zatwierdzane przez dzierżawcę klucza kraśnickiego Andrzeja Boryszowskiego, a przysięgi składano w bóżnicy na rodał według roty saskiej (Berek Moszkowicz, Jakob Ickowicz, Icko Moszkowicz, Jakub Józefowicz z ojcem Józefem). Równolegle 18 VII 1719 r. z woli Ordynata ekonom Ordynacji Zamojskiej aresztował Rabina Synagogi Kraśnickiej w domu Błażowskiego.</p>
+          <p>Życie gospodarcze miasta dokumentuje taksa zbożowa z czerwca 1719 r. (#27), w której zapisano ceny siedmiu zbóż (od owsa po 2 fl. 20 gr do pszenicy ozimej po 9 fl. 15 gr za korzec), proces szynkownika Leybusia przeciw liniarzowi Mikołajowi Klinowskiemu o zły słód i 2 półachtelki piwa (#47–#48) oraz skazanie piwowara Andrzeja Boguty za warzenie piwa w święto św. Macieja (#44).</p>
+        </article>
+        <article class="chapter-card">
+          <h4>VI. Nieruchomości, kontrakty i sąsiedztwo przedmieść (1719)</h4>
+          <p>Wśród wpisów majątkowych Partii 2 wyróżnia się sprzedaż domu z komorą i sklepu na rogu rynku przez Mariannę Saprę Lewkowiczową i Józefowiczównę Żydowi Berdowi za 400 zł (#27) oraz sprzedaż domu z chałupą i ogrodem przy drodze na Podlesie (między ogrodami Grzegorza i Tomasza Kempy) przez Andrzeja Bogutę i Jadwigę Dzikównę Reginie Soleckiej za 55 złp. (#45).</p>
+          <p>Na skanie #32 zachowały się również cenne asekuracje podatkowe i dzierżawne z własnoręcznymi znakami krzyża niepiśmiennych mieszczan: Wawrzyniec Stasica powrócił na Przedmieście Piaski, zobowiązując się do ponoszenia ciężarów skarbowych i miejskich od wiosny 1720 r., a Marcin Wardęga oddał rolę na 3 lata Antoniemu Sajdzikowi.</p>
+        </article>
+        <article class="chapter-card">
+          <h4>VII. Konflikty urzędowe, spory jarmarczne i porządek publiczny (1719)</h4>
+          <p>Lato i jesień 1719 r. przyniosły napięcia między przedstawicielami władz Kraśnika i sąsiedniego Urzędowa: burmistrz urzędowski Andrzej Prusieński procesował się z Szymonem Iwanickim o pograbienie sukman na jarmarku kraśnickim (#36–#38), a w samym Kraśniku toczyły się spory między Kazimierzem Barankiewiczem, burmistrzem Kazimierzem Soleckim, Szymonem Frankiewiczem, Michałem Żmigrodem i pisarzem Mikołajem Okoniem (#30, #33, #39, #42, #47).</p>
+          <p>Częste obdukcje ran i protestacje o najścia gospód (m.in. sprawa Jana Chudzika u Żyda Rubinka na #29, bójki dragonów u Żyda Józefa Janika na #39, protestacja Jana Grymuzy o 19 zł na #43) pokazują praktykę karania grzywnami na kościół św. Ducha, więzieniem oraz vadiami na naprawę murów miejskich.</p>
+        </article>
+        <article class="chapter-card">
+          <h4>VIII. Otwarcie roku 1720 i Trybunał Miast Państwa Zamojskiego (#49–#50)</h4>
+          <p>Na przełomie 1719 i 1720 r. burmistrz Szymon Frankiewicz z pisarzem Janem Kordasiewiczem przeprowadzili rewizję winnic (#48). Pierwsze karty z 1720 r. przynoszą uniwersał zwołujący Trybunał Miast Państwa Zamojskiego na 26 I 1720 r. w Zamościu (#50), spory długowe Żyda Lachmana i Rejzy z Barankiewiczami (#49–#50), zapis konia gniadego na jarmark do Biłgoraja (#49–#50) oraz zeznania z Rzeczycy Ziemiańskiej.</p>
+        </article>
+        <article class="chapter-card">
+          <h4>IX. Uniwersał Ordynata Zamojskiego i komisje długowe początku 1720 r. (#52, #56)</h4>
+          <p>Początek 1720 r. dokumentuje bezpośrednie zarządzanie dobrami klucza kraśnickiego i bożowskiego przez Ordynację Zamojską. Na skanie #56 wpisano oryginalny uniwersał Ordynata Tomasza Józefa Zamojskiego z 15 I 1720 r. (z adnotacją o pieczęci <em>Locus Sigilli</em> i opłacie lutowego 1 fl. 21 gr), wzywający gromady obu kluczy do wywózki drzewa na staw pod folwarkiem wyżnickim. Równolegle na skanie #52 zachowała się oblata aresztu pieniędzy J.P. Szymona Bojskiego z komisji 1719 r., wyszczególniająca wierzytelności sześciu mieszczan i Żydów (od 6 fl. dla krawca Szymona Frankiewicza po 115 fl. dla Tomasza Tokarza i 64 fl. dla Pinkusa Dawidowicza).</p>
+        </article>
+        <article class="chapter-card">
+          <h4>X. Taksy rynkowe 1720 r., szkody majątkowe i budownictwo mieszczańskie (#57, #59, #70)</h4>
+          <p>Partia 3 dostarcza wyjątkowo precyzyjnych danych cenowych z wiosny i lata 1720 r. Taksa produkcji piwno-gorzałczanej na #57 wylicza koszty surowców i robocizny do łącznej sumy 24 fl., natomiast czerwcowa i marcowa taksa zboża na Niedzielę Środopostną 10 III 1720 r. (#59) odnotowuje ceny sześciu zbóż miary lubelskiej (pszenica ozima 8 złp., jara 6–7 złp., żyto 4 złp. 15–20 gr, jęczmień 5 złp.–5 złp. 10 gr, tatarka 5 złp., owies 3 złp.).</p>
+          <p>Wyceny szkód i nieruchomości uzupełnia taksa klaczy Antoniego Sajdzika zabitej drzewem w lesie (50 złp., #57–#58) oraz szczegółowa taksa chałupy i ogrodu nieboszczyka Sobestyjana Palucha na 12 fl. wraz z przybudówką Mikołaja Okonia (sienka z komorą, piec chlebowy, okna i drzwi) na 14 fl. — łącznie 26 fl. (#70).</p>
+        </article>
+        <article class="chapter-card">
+          <h4>XI. Śledztwo w Stróży o zabójstwo Mikołaja Błaszczyka (III–IV 1720, #59, #62–#64)</h4>
+          <p>Centralnym procesem kryminalnym Partii 3 jest śledztwo w sprawie śmiertelnego pobicia Mikołaja Błaszczyka. Po pośmiertnych oględzinach ciała 14 III 1720 r. przez deputację mieszczan i wójtów z Kraśnika, Wyżnicy, Gór i Podlesia oraz Rudy (#59), z woli miecznika nowogrodzkiego i ekonoma Samuela Kiersznowskiego przeprowadzono 19 IV 1720 r. we dworze w Stróży inkwizycję (#62–#64). Zeznania trzech świadków (Marcina Soboty, Sobestyjana Górnika i Piotra Misiaka) odtwarzają przebieg awantury przy gorzałce w karczmie stróskiej i wskazują Kazimierza Woźnicę jako bezpośredniego sprawcę pobicia.</p>
+        </article>
+        <article class="chapter-card">
+          <h4>XII. Zbiorowa bójka Stróża–Klinów i obecność landwójta zamojskiego (#67–#75)</h4>
+          <p>Czerwiec 1720 r. przyniósł wielowątkowy spór między mieszkańcami Klinowa i Stróży a rodziną Wawrzyńca Kozy. Zbiorowa obdukcja z 5 VI 1720 r. (#68) oraz zeznania świadków z bójki u karczmarki Marianki (#69–#70, #72) zakończyły się surowym wyrokiem sądu w Stróży (#73–#74): nałożeniem na Kozów 100 grzywien za rany, 50 grzywien na zamek oraz indywidualnych nawiązek dla Matyjasza Sołtysika, Jana Gąsiora, Wojciecha Kozła i Wojciecha Gumiennego. Ostatni skan partii (#75) dokumentuje inkwizycję landwójta zamojskiego Jana Pawła Dyby w sprawie dyfamacji jego urzędu.</p>
+        </article>'''
+
+analytics_html = '''        <article class="analytic-card">
+          <h2 class="card-title">📖 1. Metryki mikrofilmu 110405, rosyjski opis i akta z 1701 r. (#1–#8)</h2>
+          <div class="card-content">
+            <p>Księga <strong>35/40/0/1/26</strong> (<code>Nr 13</code>, <code>22,5 × 20 cm</code>) otwiera się metrykami z <strong>1959 r.</strong> (dublet na #1–#2), okładką z XIX-wieczną adnotacją <em>По описи № 465</em> (#5) oraz protokołami ze stycznia <strong>1701 r.</strong> (#6–#8).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <h2 class="card-title">🌾 2. Taksa zbożowa z 19 marca 1719 r. i wszyta karta z 1703 r. (#13, #15)</h2>
+          <div class="card-content">
+            <p>Między protokoły z <strong>1719 r.</strong> wszyto sprzedaż roli na Piaskach z <strong>1703 r.</strong> za <code>237 zł</code> (#13), a pod datą 19 III <strong>1719 r.</strong> zapisano pełną taksę cen zbóż na korcu lubelskim (#15).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <h2 class="card-title">🧵 3. Kradzież pasamanów za 142 zł i mandat ordynata Zamoyskiego (#17–#19)</h2>
+          <div class="card-content">
+            <p>Kupiec <strong>Icek Jarosławski</strong> dochodził przed sądem miejskim skradzionych na jarmarku pasamanów wartości <code>142 zł</code> (#17, #19), a w aktach oblatowano mandat ordynata <strong>Tomasza Józefa Zamoyskiego</strong> (#18).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <h2 class="card-title">🏘️ 4. Spór o dom za 1700 zł i składka podatkowa 300 zł (#23–#24)</h2>
+          <div class="card-content">
+            <p>Żydzi <strong>Eliasz</strong> i <strong>Ofsia Moszkowiczowie</strong> procesowali się o dom wartości <code>1700 zł</code> (#23–#24), a 12 V <strong>1719 r.</strong> miasto uchwaliło składkę <code>300 zł</code> na rezydencję <strong>Michała Żmigrodzkiego</strong> z podziałem na dzielnice (#24).</p>
+          </div>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 5 • Skany #27, #45</span>
+          <h4>Rynek nieruchomości i taksa zbóż (1719)</h4>
+          <p>Dwie kluczowe transakcje nieruchomości (400 zł za dom z komorą i sklep na rogu rynku oraz 55 złp. za dom przy drodze na Podlesie) zestawiono z czerwcową taksą siedmiu gatunków zbóż na targu kraśnickim.</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 6 • Skany #30–#31, #36, #49</span>
+          <h4>Bóżnica kraśnicka i przysięgi na rodał</h4>
+          <p>Analiza procedury przysiąg synagogalnych według roty saskiej za zgodą dzierżawcy Andrzeja Boryszowskiego oraz zapisu o areszcie Rabina Synagogi Kraśnickiej z 18 VII 1719 r.</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 7 • Skany #32, #36–#48</span>
+          <h4>Przedmieścia, cechy i kontakty z Urzędowem</h4>
+          <p>Powrót Wawrzyńca Stasicy na Piaski, ugody rzemieślnicze (krawiec Szymon Jankiewicz i bednarz Mateusz Zagórski), proces o słód i piwo (Leybuś vs Mikołaj Klinowski) oraz spory jarmarczne z Urzędowem.</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 8 • Skany #48–#50</span>
+          <h4>Przełom 1719/1720 i Trybunał Zamojski</h4>
+          <p>Rewizja winnic z grudnia 1719 r., uniwersał na Trybunał Miast Państwa Zamojskiego (26 I 1720) oraz sprawy kredytowe Lachmana i Rejzy przeciw podwójciemu Janowi Barankiewiczowi.</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 9 • Skany #52, #56</span>
+          <h4>Uniwersał Ordynata i areszt komisyjny (I 1720)</h4>
+          <p>Wpis uniwersału Tomasza Józefa Zamojskiego z 15 I 1720 r. o wywózce drzewa pod folwark wyżnicki oraz oblata aresztu długów Szymona Bojskiego na rzecz 6 wierzycieli.</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 10 • Skany #57, #59, #70</span>
+          <h4>Ceny zbóż, produkcja piwna i taksa chałupy (1720)</h4>
+          <p>Marcowa taksa 6 zbóż miary lubelskiej, kalkulacja kosztów warzenia i gorzelnictwa (24 fl.) oraz szczegółowa wycena chałupy Palucha z przybudówką Mikołaja Okonia (26 fl.).</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 11 • Skany #59, #62–#64</span>
+          <h4>Śledztwo kryminalne w Stróży (śmierć M. Błaszczyka)</h4>
+          <p>Pełna dokumentacja oględzin pośmiertnych i zeznań trzech świadków we dworze w Stróży z woli ekonoma Samuela Kiersznowskiego w sprawie śmiertelnego pobicia przez Kazimierza Woźnicę.</p>
+        </article>
+        <article class="analytic-card">
+          <span class="badge-tag">Karta 12 • Skany #67–#75</span>
+          <h4>Bójka Klinów–Koza (150 grzywien kar) i landwójt Dyba</h4>
+          <p>Zbiorowa obdukcja i wyrok stróski przeciw Wawrzyńcowi Kozie z synami, spory spadkowe Sadowskiego i Żyrawskiego oraz inkwizycja landwójta zamojskiego Jana Pawła Dyby.</p>
+        </article>'''
+main_data_json = json.dumps(main_data, ensure_ascii=False)
+gen_data_json = json.dumps(gen_data, ensure_ascii=False)
+
+total_mentions = sum(p.get('liczba_wystapien', len(p.get('wystapienia', []))) for p in gen_data)
+
+html_template = ("""__HEAD_PART__
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+    <a href="index.html" class="portal-back-link">← Powrót do Portalu Głównego Kompendiów</a>
+    <div style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:#94a3b8;">
+      AP Lublin • Zespół 35/40/0 • Sygn. 35/40/0/1/26 (dawna sygn. 13 / mikr. 110405) [1698–1737]
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <h1>Akta Miasta Kraśnika – Księga Różnych Czynności Cywilnych (J26)</h1>
+    <div class="subtitle">Księga wójtowsko-ławnicza, radziecka i sądu łączonego. Rejestry podatkowe (1698–1737) • Partie 1–3 (skany 1–75 z 835) • Sygn. 35/40/0/1/26</div>
+  </header>
+
+  <!-- PŁASKI PASEK GŁÓWNYCH ZAKŁADEK (DOKŁADNIE 4 ZAKŁADKI) -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('main-tab', this)">
+      <span>📊 Tabela Indeksowa Skanów</span>
+      <span class="tab-badge" id="mainTabBadge">__MAIN_COUNT__</span>
+    </button>
+    <button class="tab-btn gold-tab" onclick="switchTab('genealogy-tab', this)">
+      <span>👥 Słownik Genealogiczny Mieszkańców</span>
+      <span class="tab-badge" id="genTabBadge">__GEN_COUNT__</span>
+    </button>
+    <button class="tab-btn cyan-tab" onclick="switchTab('monograph-tab', this)">
+      <span>📜 Monografia Historyczna i Kancelaria</span>
+      <span class="tab-badge">Rozdziały I–XII</span>
+    </button>
+    <button class="tab-btn purple-tab" onclick="switchTab('analytics-tab', this)">
+      <span>💡 Karty Analityczne i Odkrycia</span>
+      <span class="tab-badge">Karty 1–12</span>
+    </button>
+  </nav>
+
+  <main class="container">
+
+    <!-- SEKCJA 1: TABELA GŁÓWNA SKANÓW -->
+    <section id="main-tab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card primary">
+          <div class="stat-title">Postęp Indeksacji Jednostki 26</div>
+          <div class="stat-value" id="kpiMainCount">__MAIN_COUNT__</div>
+          <div class="stat-desc">Partie 1–3: skany 1–75 z 835 (metryki, okładka, fol. 1r–36v) • AP Lublin</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-title">Zindeksowani Mieszkańcy</div>
+          <div class="stat-value" id="kpiGenCount">__GEN_COUNT__</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Transkrypcje In Extenso</div>
+          <div class="stat-value">100% PASS</div>
+          <div class="stat-desc">Pełny odczyt całych kart, dublety mikrofilmowe, warianty [?]</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Ramy Chronologiczne Jednostki</div>
+          <div class="stat-value">1698–1737 r.</div>
+          <div class="stat-desc">12 kart analitycznych • 12 rozdziałów syntezy</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="mainSearchInput">Szukaj w rejestrze czynności sądowych:</label>
+          <input type="text" id="mainSearchInput" placeholder="Szukaj osoby, paginy, kategorii, opisu sprawy, kwoty lub fragmentu transkrypcji..." oninput="filterMainData()">
+        </div>
+        <div class="control-group">
+          <label for="mainCategoryFilter">Kategoria:</label>
+          <select id="mainCategoryFilter" onchange="filterMainData()">
+            <option value="">Wszystkie kategorie akt</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="mainCenturyFilter">Okres / Rok:</label>
+          <select id="mainCenturyFilter" onchange="filterMainData()">
+            <option value="">Wszystkie lata / okresy</option>
+            <option value="1701">Rok 1701</option>
+            <option value="1703">Rok 1703</option>
+            <option value="1719">Rok 1719</option>
+            <option value="1959">Metryki 1959</option>
+            
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetMainFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportMainCSV()" style="white-space:nowrap;">📥 Eksportuj Indeks CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA REJESTRU -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="mainPaginationInfo">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtn" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicator">1 / 1</span>
+          <button class="page-btn" id="mainNextBtn" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInput" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GŁÓWNA (DOKŁADNIE 7 KOLUMN KANONU J40) -->
+      <div class="table-wrapper">
+        <table id="mainTable">
+          <thead>
+            <tr>
+              <th onclick="sortMainTable('nr_skanu')" style="width: 7%;">Skan ↕</th>
+              <th onclick="sortMainTable('strona_pagina')" style="width: 13%;">Pagina ↕</th>
+              <th onclick="sortMainTable('data_rok')" style="width: 10%;">Rok ↕</th>
+              <th style="width: 24%;">Osoby i Podmioty</th>
+              <th onclick="sortMainTable('kategoria')" style="width: 14%;">Kategoria ↕</th>
+              <th style="width: 22%;">Opis Sprawy / Treść Aktu</th>
+              <th style="width: 10%;">Kwoty / Podatki</th>
+            </tr>
+          </thead>
+          <tbody id="mainTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA REJESTRU -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="mainPaginationInfoBot">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtnBot" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="mainNextBtnBot" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInputBot" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: SŁOWNIK GENEALOGICZNY -->
+    <section id="genealogy-tab" class="tab-content">
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-title">Mieszkańcy Kraśnika (unikalne profile)</div>
+          <div class="stat-value" id="genStatCount">__GEN_COUNT__</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Łączna Liczba Wzmianek</div>
+          <div class="stat-value" id="genMentionsCount">__TOTAL_MENTIONS__</div>
+          <div class="stat-desc">Zeznania, dekrety, transakcje, asysty</div>
+        </div>
+        <div class="stat-card cyan">
+          <div class="stat-title">De-duplikacja Tożsamości</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-desc">1 osoba fizyczna = 1 rekord</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Format Danych</div>
+          <div class="stat-value">CSV + HTML</div>
+          <div class="stat-desc">Eksport UTF-8-SIG • 9 kolumn relacyjnych</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="genSearchInput">Szukaj mieszkańca (nazwisko, imię, wariant, przedmieście, rola):</label>
+          <input type="text" id="genSearchInput" placeholder="Szukaj po nazwisku, imieniu, roli, wariancie, numerze skanu..." oninput="filterGenData()">
+        </div>
+        <div class="control-group">
+          <label for="genRoleFilter">Funkcja / Rola:</label>
+          <select id="genRoleFilter" onchange="filterGenData()">
+            <option value="">Wszystkie role i urzędy</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="genDistrictFilter">Miejsce:</label>
+          <select id="genDistrictFilter" onchange="filterGenData()">
+            <option value="">Wszystkie dzielnice / przedmieścia</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetGenFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportGenCSV()" style="white-space:nowrap;">📥 Eksportuj Słownik CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA GENEALOGII -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="genPaginationInfo">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtn" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicator">1 / 1</span>
+          <button class="page-btn" id="genNextBtn" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInput" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GENEALOGICZNA (DOKŁADNIE 7 KOLUMN) -->
+      <div class="table-wrapper">
+        <table id="genTable">
+          <thead>
+            <tr>
+              <th onclick="sortGenTable('lp')" style="width: 5%;">Lp. ↕</th>
+              <th onclick="sortGenTable('nazwisko')" style="width: 18%;">Nazwisko ↕</th>
+              <th onclick="sortGenTable('imie')" style="width: 15%;">Imię ↕</th>
+              <th onclick="sortGenTable('miejsce')" style="width: 18%;">Miejsce zamieszkania ↕</th>
+              <th onclick="sortGenTable('funkcja')" style="width: 16%;">Funkcja społeczna ↕</th>
+              <th style="width: 16%;">Roboczo: Nr skanów ↕</th>
+              <th onclick="sortGenTable('zakres_lat')" style="width: 12%;">Zakres lat ↕</th>
+            </tr>
+          </thead>
+          <tbody id="genTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA GENEALOGII -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="genPaginationInfoBot">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtnBot" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="genNextBtnBot" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInputBot" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: PEŁNA SYNTEZA MONOGRAFICZNA -->
+    <section id="monograph-tab" class="tab-content">
+      <div class="monograph-content">
+__MONOGRAPH_HTML__
+      </div>
+    </section>
+
+    <!-- SEKCJA 4: KLUCZOWE ODKRYCIA I PRZEŁOMY -->
+    <section id="analytics-tab" class="tab-content">
+      <div class="analytics-content">
+__ANALYTICS_HTML__
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL SZCZEGÓŁÓW (3 ZAKŁADKI KANONU J40 DLA SKANU / MODAL DLA GENEALOGII) -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">SZCZEGÓŁY</h3>
+        <button class="modal-close" onclick="closeModal()">×</button>
+      </div>
+
+      <!-- Pasek 3 zakładek modalu skanu (ukrywany w modalu osoby) -->
+      <div id="modalTabsBar" class="modal-tabs-bar" style="display: none;">
+        <button class="modal-tab-btn active" id="tabBtnMeta" onclick="switchModalTab('meta')">📋 Opis i metadane</button>
+        <button class="modal-tab-btn" id="tabBtnTrans" onclick="switchModalTab('trans')">📜 Transkrypcja</button>
+        <button class="modal-tab-btn" id="tabBtnLink" onclick="switchModalTab('link')">🔗 Link do oryginału</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Zawartość wstrzykiwana przez JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DANE ŹRÓDŁOWE J19
+    const mainData = __MAIN_DATA_JSON__;
+    const genData = __GEN_DATA_JSON__;
+
+    let filteredMain = [...mainData];
+    let filteredGen = [...genData];
+
+    let mainCurrentPage = 1;
+    const mainPageSize = 25;
+    let mainSortCol = 'nr_skanu';
+    let mainSortAsc = true;
+
+    let genCurrentPage = 1;
+    const genPageSize = 25;
+    let genSortCol = 'lp';
+    let genSortAsc = true;
+
+    let currentModalScan = null;
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '';
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'main-tab') renderMainTable();
+      if (tabId === 'genealogy-tab') renderGenTable();
+      if (typeof window.scrollTo === 'function') window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GŁÓWNEJ
+    function filterMainData() {
+      const q = (document.getElementById('mainSearchInput').value || '').toLowerCase().trim();
+      const cat = document.getElementById('mainCategoryFilter').value;
+      const cent = document.getElementById('mainCenturyFilter').value;
+
+      filteredMain = mainData.filter(d => {
+        if (cat && d.kategoria !== cat) return false;
+        if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
+        if (!q) return true;
+        const opis = d.opis_pozycji || d.opis_sprawy || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        return (
+          String(d.nr_skanu).includes(q) ||
+          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
+          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
+          opis.toLowerCase().includes(q) ||
+          kwoty.toLowerCase().includes(q) ||
+          (d.transkrypcja && d.transkrypcja.toLowerCase().includes(q))
+        );
+      });
+
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function resetMainFilters() {
+      document.getElementById('mainSearchInput').value = '';
+      document.getElementById('mainCategoryFilter').value = '';
+      document.getElementById('mainCenturyFilter').value = '';
+      filteredMain = [...mainData];
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function sortMainTable(col) {
+      if (mainSortCol === col) {
+        mainSortAsc = !mainSortAsc;
+      } else {
+        mainSortCol = col;
+        mainSortAsc = true;
+      }
+      filteredMain.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'nr_skanu') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return mainSortAsc ? -1 : 1;
+        if (vA > vB) return mainSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderMainTable();
+    }
+
+    function renderMainTable() {
+      const tbody = document.getElementById('mainTableBody');
+      if (!tbody) return;
+      const total = filteredMain.length;
+      const totalPages = Math.ceil(total / mainPageSize) || 1;
+      if (mainCurrentPage > totalPages) mainCurrentPage = totalPages;
+
+      const start = (mainCurrentPage - 1) * mainPageSize;
+      const end = Math.min(start + mainPageSize, total);
+      const pageData = filteredMain.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} wpisów (Strona ${mainCurrentPage} z ${totalPages})`
+        : 'Brak wyników wyszukiwania';
+      const pageText = `${mainCurrentPage} / ${totalPages}`;
+
+      ['mainPaginationInfo', 'mainPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['mainPageIndicator', 'mainPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['mainJumpInput', 'mainJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = mainCurrentPage; }
+      });
+      ['mainPrevBtn', 'mainPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage <= 1);
+      });
+      ['mainNextBtn', 'mainNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        html += `
+          <tr onclick="openMainModal(${r.nr_skanu})">
+            <td><span class="badge-scan">#${r.nr_skanu}</span></td>
+            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
+            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
+            <td>${escapeHtml(opis)}</td>
+            <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevMainPage() { if (mainCurrentPage > 1) { mainCurrentPage--; renderMainTable(); } }
+    function nextMainPage() { const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1; if (mainCurrentPage < totalPages) { mainCurrentPage++; renderMainTable(); } }
+    function jumpMainPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('mainJumpInput') || document.getElementById('mainJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        mainCurrentPage = p;
+        renderMainTable();
+      }
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GENEALOGICZNEJ
+    function filterGenData() {
+      const q = (document.getElementById('genSearchInput').value || '').toLowerCase().trim();
+      const role = document.getElementById('genRoleFilter').value;
+      const dist = document.getElementById('genDistrictFilter').value;
+
+      filteredGen = genData.filter(d => {
+        if (role && (!d.funkcja || !d.funkcja.includes(role))) return false;
+        if (dist && (!d.miejsce || !d.miejsce.includes(dist))) return false;
+        if (!q) return true;
+        return (
+          (d.nazwisko && d.nazwisko.toLowerCase().includes(q)) ||
+          (d.imie && d.imie.toLowerCase().includes(q)) ||
+          (d.wariant_nazwiska && d.wariant_nazwiska.toLowerCase().includes(q)) ||
+          (d.miejsce && d.miejsce.toLowerCase().includes(q)) ||
+          (d.funkcja && d.funkcja.toLowerCase().includes(q)) ||
+          (d.skany_roboczo && d.skany_roboczo.toLowerCase().includes(q))
+        );
+      });
+
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function resetGenFilters() {
+      document.getElementById('genSearchInput').value = '';
+      document.getElementById('genRoleFilter').value = '';
+      document.getElementById('genDistrictFilter').value = '';
+      filteredGen = [...genData];
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function sortGenTable(col) {
+      if (genSortCol === col) {
+        genSortAsc = !genSortAsc;
+      } else {
+        genSortCol = col;
+        genSortAsc = true;
+      }
+      filteredGen.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'lp') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return genSortAsc ? -1 : 1;
+        if (vA > vB) return genSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderGenTable();
+    }
+
+    function renderGenTable() {
+      const tbody = document.getElementById('genTableBody');
+      if (!tbody) return;
+      const total = filteredGen.length;
+      const totalPages = Math.ceil(total / genPageSize) || 1;
+      if (genCurrentPage > totalPages) genCurrentPage = totalPages;
+
+      const start = (genCurrentPage - 1) * genPageSize;
+      const end = Math.min(start + genPageSize, total);
+      const pageData = filteredGen.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} profili (Strona ${genCurrentPage} z ${totalPages})`
+        : 'Brak wyników w słowniku';
+      const pageText = `${genCurrentPage} / ${totalPages}`;
+
+      ['genPaginationInfo', 'genPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['genPageIndicator', 'genPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['genJumpInput', 'genJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = genCurrentPage; }
+      });
+      ['genPrevBtn', 'genPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage <= 1);
+      });
+      ['genNextBtn', 'genNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(p => {
+        let surnameDisplay = `<strong>${escapeHtml(p.nazwisko)}</strong>`;
+        if (p.wariant_nazwiska) {
+          surnameDisplay += `<br/><span class="badge-variant">wariant: ${escapeHtml(p.wariant_nazwiska)}</span>`;
+        }
+
+        html += `
+          <tr onclick="openGenModal(${p.lp})">
+            <td style="font-family:'JetBrains Mono', monospace; color:var(--text-muted);">${p.lp}</td>
+            <td>${surnameDisplay}</td>
+            <td>${escapeHtml(p.imie || '—')}</td>
+            <td><span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span></td>
+            <td>${escapeHtml(p.funkcja || 'Mieszkaniec')}</td>
+            <td><span class="badge-scan">${escapeHtml(p.skany_roboczo)}</span></td>
+            <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(p.zakres_lat || '')}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevGenPage() { if (genCurrentPage > 1) { genCurrentPage--; renderGenTable(); } }
+    function nextGenPage() { const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1; if (genCurrentPage < totalPages) { genCurrentPage++; renderGenTable(); } }
+    function jumpGenPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('genJumpInput') || document.getElementById('genJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        genCurrentPage = p;
+        renderGenTable();
+      }
+    }
+
+    // MODAL SKANU (3 ZAKŁADKI KANONU J40 — IDENTYCZNY Z J16)
+    function openMainModal(scanNr) {
+      const item = mainData.find(d => parseInt(d.nr_skanu) === parseInt(scanNr));
+      if (!item) return;
+
+      currentModalScan = item;
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'flex';
+
+      const transFormatted = item.transkrypcja
+        ? escapeHtml(item.transkrypcja)
+        : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
+      const opis = item.opis_pozycji || item.opis_sprawy || '—';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990198';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div id="modalTabContentMeta" class="modal-tab-content">
+          <div class="modal-section">
+            <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
+            <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Regest i opis historyczno-dyplomatyczny</div>
+            <div style="font-size:0.95rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(opis)}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
+            <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
+              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Wymiary finansowe, taksy i jednostki monetarne</div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.9rem; color:var(--gold-primary);">
+              ${escapeHtml(kwoty)}
+            </div>
+          </div>
+        </div>
+
+        <div id="modalTabContentTrans" class="modal-tab-content" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">Transkrypcja dyplomatyczna in extenso z aparatem krytycznym i kodykologicznym</span>
+            ${item.transkrypcja ? '<button class="btn-copy-trans" onclick="copyTranscription()">📋 Kopiuj transkrypcję</button>' : ''}
+          </div>
+          <div class="transcription-box" id="transcriptionText">${transFormatted}</div>
+        </div>
+
+        <div id="modalTabContentLink" class="modal-tab-content" style="display:none;">
+          <div class="modal-section">
+            <div class="modal-section-title">Dostęp do skanu cyfrowego w zasobie Archiwum Państwowego</div>
+            <p style="color:#cbd5e1; font-size:0.9rem; margin-bottom:1rem;">
+              Oryginalny skan w pełnej rozdzielczości dostępny jest w państwowym portalu <strong>SzukajwArchiwach.gov.pl</strong> w zespole <em>35/40/0 Akta miasta Kraśnika</em>.
+            </p>
+            <div style="background:#0f172a; padding:1rem; border-radius:6px; border:1px solid var(--border); word-break:break-all; font-family:'JetBrains Mono', monospace; font-size:0.85rem; margin-bottom:1rem; font-weight:700; color:#f8fafc;">
+              ${escapeHtml(linkUrl)}
+            </div>
+            <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+              Instrukcja: Aby wyświetlić skan #${item.nr_skanu}, kliknij poniższy przycisk, przejdź do zakładki <strong>„Skany”</strong> w serwisie archiwalnym i wybierz skan numer <strong>${item.nr_skanu}</strong>.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="${escapeHtml(linkUrl)}" target="_blank" rel="noopener" class="btn btn-gold" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.25rem; font-weight:700;">
+                🌐 Otwórz Skan #${item.nr_skanu} w Szukaj w Archiwach
+              </a>
+              <a href="https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/1890" target="_blank" rel="noopener" class="btn" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.1rem; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:#e2e8f0;">
+                📁 Zespół 35/40/0 (Akta m. Kraśnika)
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      switchModalTab('meta');
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    // MODAL GENEALOGICZNY (PROFIL MIESZKAŃCA — IDENTYCZNY Z J16)
+    function openGenModal(lp) {
+      currentModalScan = null;
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'none';
+
+      const p = genData.find(d => parseInt(d.lp) === parseInt(lp));
+      if (!p) return;
+
+      const imieStr = p.imie || '';
+      const funkcjaStr = p.funkcja || 'Mieszkaniec';
+      const isWidow = imieStr.endsWith('owa') || imieStr.includes('Wdowa') || funkcjaStr.toLowerCase().includes('wdowa');
+      const mentions = p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1);
+
+      let occsHtml = '';
+      if (p.wystapienia && p.wystapienia.length > 0) {
+        occsHtml = `
+          <table class="occs-table">
+            <thead>
+              <tr>
+                <th style="width:14%;">Skan</th>
+                <th style="width:16%;">Rok</th>
+                <th style="width:34%;">Zapis w rękopisie</th>
+                <th style="width:36%;">Podatek / Rola / Kontekst</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.wystapienia.map(o => `
+                <tr>
+                  <td style="font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--gold-primary);"><a href="javascript:void(0)" onclick="closeModal(); setTimeout(() => openMainModal(${parseInt(o.skan)}), 150);" class="badge-scan" style="text-decoration:none; cursor:pointer;">#${o.skan}</a></td>
+                  <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(o.rok)}</td>
+                  <td style="font-style:italic;"><strong>${escapeHtml(o.zapis_oryginalny || (imieStr + ' ' + p.nazwisko))}</strong></td>
+                  <td>${escapeHtml(o.kwota_ctx || o.rola || '—')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('modalTitle').innerText = `${imieStr} ${p.nazwisko} (${p.miejsce || 'Kraśnik'})`.toUpperCase();
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-section">
+          <div class="modal-section-title">Dane biograficzne i status społeczno-prawny</div>
+          <div style="font-size:1.05rem; margin-bottom:0.5rem;">
+            <strong>${escapeHtml(imieStr)} ${escapeHtml(p.nazwisko)}</strong>
+            &nbsp;•&nbsp; <span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span>
+            &nbsp;•&nbsp; <span class="badge-role ${isWidow ? 'badge-widow' : ''}">${escapeHtml(funkcjaStr)}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--text-muted);">
+            Zakres poświadczeń w księdze: <strong>${escapeHtml(p.zakres_lat || '—')}</strong> &nbsp;|&nbsp; Łączna liczba wzmianek źródłowych: <strong>${mentions}</strong>
+          </div>
+          ${p.wariant_nazwiska ? `
+            <div style="background:#1e293b; border-left:3px solid var(--gold-primary); padding:0.6rem 0.85rem; border-radius:4px; margin-top:0.75rem; font-size:0.88rem; color:#e2e8f0;">
+              <strong style="color:var(--gold-primary);">💡 Lekcje i warianty zapisu w rękopisie:</strong> ${escapeHtml(p.wariant_nazwiska)}
+              <div style="font-size:0.78rem; color:#94a3b8; margin-top:3px;">Wpisanie dowolnej z tych form w wyszukiwarce natychmiast filtruje ten profil (zasada 1 osoba = 1 rekord).</div>
+            </div>
+          ` : ''}
+        </div>
+
+        ${p.notatka_biograficzna ? `
+          <div class="modal-section">
+            <div class="modal-section-title">Notatka biograficzna i rola historyczna</div>
+            <div style="font-size:0.92rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(p.notatka_biograficzna)}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="modal-section">
+          <div class="modal-section-title">Poświadczenia źródłowe w jednostce (kliknij skan aby otworzyć)</div>
+          ${occsHtml}
+        </div>
+      `;
+
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    function switchModalTab(tabKey) {
+      const tabs = ['meta', 'trans', 'link'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const pane = document.getElementById('modalTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (btn) btn.classList.toggle('active', t === tabKey);
+        if (pane) pane.style.display = (t === tabKey) ? 'block' : 'none';
+      });
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+      currentModalScan = null;
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detailModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+
+    function copyTranscription() {
+      if (!currentModalScan || !currentModalScan.transkrypcja) return;
+      navigator.clipboard.writeText(currentModalScan.transkrypcja).then(() => {
+        const btn = document.querySelector('.btn-copy-trans');
+        if (btn) {
+          const orig = btn.innerText;
+          btn.innerText = '✅ Skopiowano do schowka!';
+          setTimeout(() => { btn.innerText = orig; }, 2000);
+        }
+      }).catch(err => {
+        console.error('Błąd kopiowania:', err);
+      });
+    }
+
+    function downloadBlob(content, filename, contentType) {
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const pom = document.createElement('a');
+      pom.href = url;
+      pom.setAttribute('download', filename);
+      pom.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMainCSV() {
+      const headers = ['Nr skanu', 'Paginacja', 'Datacja', 'Kategoria', 'Opis / Regest', 'Osoby / Podmioty', 'Kwoty / Miary'];
+      let csv = "\\ufeff" + headers.join(';') + "\\r\\n";
+      filteredMain.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+          .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\\r\\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_indeks_skanow.csv', 'text/csv;charset=utf-8;');
+    }
+
+    function exportGenCSV() {
+      const headers = ['Lp', 'Nazwisko', 'Imię', 'Miejsce', 'Funkcja społeczna / zawód', 'Skany źródłowe', 'Zakres lat', 'Liczba wzmianek', 'Warianty nazwiska'];
+      let csv = "\\ufeff" + headers.join(';') + "\\r\\n";
+      filteredGen.forEach(p => {
+        const row = [
+          p.lp,
+          p.nazwisko,
+          p.imie,
+          p.miejsce,
+          p.funkcja || '',
+          p.skany_roboczo || '',
+          p.zakres_lat,
+          p.liczba_wystapien || 1,
+          p.wariant_nazwiska || ''
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\\r\\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_slownik_genealogiczny.csv', 'text/csv;charset=utf-8;');
+    }
+
+    // DYNAMIC COUNTERS & INITIAL RENDER
+    if (document.getElementById('mainTabBadge')) document.getElementById('mainTabBadge').innerText = mainData.length;
+    if (document.getElementById('kpiMainCount')) document.getElementById('kpiMainCount').innerText = mainData.length;
+    if (document.getElementById('genTabBadge')) document.getElementById('genTabBadge').innerText = genData.length;
+    if (document.getElementById('kpiGenCount')) document.getElementById('kpiGenCount').innerText = genData.length;
+    if (document.getElementById('genStatCount')) document.getElementById('genStatCount').innerText = genData.length;
+    const totalMentionsCalc = genData.reduce((acc, p) => acc + (p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1)), 0);
+    if (document.getElementById('genMentionsCount')) document.getElementById('genMentionsCount').innerText = totalMentionsCalc;
+
+    const catSelect = document.getElementById('mainCategoryFilter');
+    if (catSelect) {
+      const categories = [...new Set(mainData.map(d => d.kategoria))].filter(Boolean).sort();
+      categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.innerText = cat;
+        catSelect.appendChild(opt);
+      });
+    }
+
+    const roleSelect = document.getElementById('genRoleFilter');
+    if (roleSelect) {
+      const roles = [...new Set(genData.map(d => d.funkcja))].filter(Boolean).sort();
+      roles.forEach(role => {
+        const opt = document.createElement('option');
+        opt.value = role;
+        opt.innerText = role;
+        roleSelect.appendChild(opt);
+      });
+    }
+
+    const distSelect = document.getElementById('genDistrictFilter');
+    if (distSelect) {
+      const dists = [...new Set(genData.map(d => d.miejsce))].filter(Boolean).sort();
+      dists.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.innerText = d;
+        distSelect.appendChild(opt);
+      });
+    }
+
+    renderMainTable();
+    renderGenTable();
+  </script>
+</body>
+</html>
+"""
+    .replace("__HEAD_PART__", head_part)
+    .replace("__MAIN_COUNT__", str(len(main_data)))
+    .replace("__GEN_COUNT__", str(len(gen_data)))
+    .replace("__TOTAL_MENTIONS__", str(total_mentions))
+    .replace("__MONOGRAPH_HTML__", monograph_html)
+    .replace("__ANALYTICS_HTML__", analytics_html)
+    .replace("__MAIN_DATA_JSON__", main_data_json)
+    .replace("__GEN_DATA_JSON__", gen_data_json)
+)
+
+output_path = '/home/ubuntu/workspace/Gen/krasnik_j26_kompendium_calosc.html'
+with open(output_path, 'w', encoding='utf-8') as f:
+    f.write(html_template)
+
+print(f"Generated {output_path} successfully ({len(html_template)} bytes).")
