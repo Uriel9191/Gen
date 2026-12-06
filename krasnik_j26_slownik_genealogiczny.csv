@@ -1,134 +1,275 @@
-﻿Lp.;Nazwisko;Imię;Wariant nazwiska;Miejsce zamieszkania;Funkcja / Rola / Kontekst;Nr skanów;Zakres lat;Liczba wystąpień
-1;Golec;Jakub;;Zakrzów;Mieszkaniec Zakrzowa protestujący w sprawie skradzionego konia wartości 60 zł (1701);#6;1701;1
-2;Soliński;Jakub;Goliński?;Zakrzów;Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701);#6;1701;1
-3;Oleśko;Wojciech;Błesik?;Zakrzów;Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701);#6;1701;1
-4;(Żyd arendarz);Lejb;Moszko?;Kraśnik (okolice);Żyd arendarz, od którego kupiono gniadego konia za 60 zł (1701);#6;1701;1
-5;Pietrowczyk;Maciej;;Kraśnik (Przedmieście);Przedmieszczanin pobity w nocy w karczmie Barucha przez Szymona Tokarczyka (1701);#7;1701;1
-6;Tokarczyk;Szymon;;Kraśnik;Sprawca pobicia Macieja Pietrowczyka w karczmie Barucha (1701);#7;1701;1
-7;(Żyd karczmarz);Baruch;;Kraśnik;Karczmarz żydowski, w którego domu doszło do pobicia Macieja Pietrowczyka (1701);#7;1701;1
-8;(Żyd);Jakub;;Kraśnik;Obywatel kraśnicki pobity i obrabowany na drodze z jarmarku przez Kaspra Barana (1701);#7;1701;1
-9;Baran;Kasper;;Kraśnik (okolice);Pracowity oskarżony o pobicie i obrabowanie Żyda Jakuba (1701);#7;1701;1
-10;Mojżeszowicz;Aron;;Kraśnik;Starozakonny obywatel kraśnicki skarżący o nocne najście na dom z szablami (1701);#8;1701;1
-11;Grymuza;Antoni;Jan?;Kraśnik;Oskarżony przez Arona Mojżeszowicza o najście na dom z szablami (1701);#8;1701;1
-12;Barankiewicz;Jan;;Kraśnik;Młodzian (1701), następnie burmistrz i wójt kraśnicki (1719);#8, #15, #18, #20, #23;1701–1719;5
-13;Kostecki;Wojciech;;Kraśnik (Piaski);Syn śp. Wojciecha Kosteckiego sprzedający z bratem Mateuszem rolę na Piaskach za 237 zł (1703);#13;1703;1
-14;Kostecki;Mateusz;;Kraśnik (Piaski);Syn śp. Wojciecha Kosteckiego współsprzedający rolę na Piaskach za 237 zł (1703);#13;1703;1
-15;Zamoyski;Jan;;Kraśnik;Burmistrz kraśnicki i opiekun przy sprzedaży roli Kosteckich (1703);#13;1703;1
-16;Kostecki;Jan;;Kraśnik (Piaski);Burmistrz kraśnicki, sąsiad roli Kosteckich na Piaskach (1703);#13;1703;1
-17;Kostecki;Bartłomiej;;Kraśnik (Piaski);Nabywca roli na Piaskach od Wojciecha i Mateusza Kosteckich za 237 zł (1703);#13;1703;1
-18;Tokarzówna;Agnieszka;Kostecka;Kraśnik (Piaski);Żona Bartłomieja Kosteckiego współnabywczyni roli na Piaskach (1703);#13;1703;1
-19;Barankiewiczówna;Agnieszka;Kostecka;Kraśnik (Piaski);Wdowa po Wojciechu Kosteckim odbierająca 100 zł ze sprzedaży roli (1703);#13;1703;1
-20;Wilk;Józef;;Kraśnik;Mieszczanin kraśnicki, wierzyciel na 30 zł (1703) i pełnomocnik przy ugodzie (1719);#12, #13;1703–1719;2
-21;Moszkowiczowa;Marjanna;Moszkowa;Kraśnik;Żydówka kraśnicka odbierająca 30 zł (1703) i dochodząca długów (1719);#11, #12, #13, #14;1703–1719;4
-22;Solecki;Stanisław;;Kraśnik;Burmistrz kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703);#13;1703;1
-23;Pietraszko;Stefan;;Kraśnik;Urzędnik miejski podpisujący akt sprzedaży roli (1703);#13;1703;1
-24;Dębicki;Tomasz;;Kraśnik;Urzędnik miejski podpisujący akt sprzedaży roli (1703);#13;1703;1
-25;Żabka;Tomasz;;Kraśnik;Urzędnik miejski podpisujący akt sprzedaży roli (1703);#13;1703;1
-26;Janiewicz;Tomasz;;Kraśnik;Wójt kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703);#13;1703;1
-27;Pękalski;Tomasz;Kędzierski?;Kraśnik;Kowal zeznający w sprawie Stanisława Bałaty (1719);#9;1719;1
-28;Bałata;Stanisław;Bołata?;Kraśnik;Strona w sprawie przed sądem wójtowskim (1719);#9;1719;1
-29;Dziewiński;Łukasz;;Kraśnik;Mieszczanin wzmiankowany w zeznaniu Tomasza Pękalskiego (1719);#9;1719;1
-30;Bębik;Tomasz;;Kraśnik;Rajca kraśnicki wzmiankowany w sprawie Bałaty (1719);#9;1719;1
-31;Łukman;Wojciech;;Kraśnik;Powód przeciw Stanisławowi Królikowi o 4 zł długu (1719);#9;1719;1
-32;Królik;Stanisław;;Kraśnik;Pozwany przez Wojciecha Łukmana o 4 zł długu (1719);#9;1719;1
-33;Biegaj;Stanisław;;Kraśnik (Piaski);Mieszczanin osiadły na Piaskach, w licznych sporach o kradzieże i pasamany (1719);#9, #10, #15, #16, #17, #18, #19, #22;1719;8
-34;Kępa;Maciej;;Kraśnik;Świadek w inkwizycji Stanisława Biegaja (1719);#9;1719;1
-35;Chudzyński;Jan;Chudzicki?;Kraśnik;Powód przeciw Stanisławowi Bale o 14 zł (1719);#10;1719;1
-36;Bała;Stanisław;;Kraśnik;Pozwany przez Jana Chudzyńskiego o 14 zł (1719);#10;1719;1
-37;Grymuza;Jan;;Kraśnik;Mieszczanin w sporach z Chudzyńskim i Szymonem Szostkowskim (1719);#10, #12;1719;2
-38;Głowacki;Adam;Słomkowski?;Kraśnik;Mieszczanin w sporach z Wojciechem Wąsowikiem i sprawach dłużnych (1719);#10, #18, #22, #25;1719;4
-39;Biegaj;Sebastian;;Kraśnik;Powód uzyskujący kontumację (1719);#10;1719;1
-40;Kurkowski;Łukasz;Kowalczyk?;Kraśnik;Powód przeciw Janowi Żydowskiemu o zabitą świnię (1719);#10;1719;1
-41;Żydowski;Jan;;Kraśnik;Pozwany przez Łukasza Kurkowskiego o zabitą świnię (1719);#10;1719;1
-42;(świadek);Górniakowa;;Kraśnik;Świadek zeznająca w sprawie zabitej świni (1719);#10;1719;1
-43;Skowron;Szymon;;Kraśnik;Gospodarz, którego służący zabił świnię (1719);#10;1719;1
-44;Solecki;Kazimierz;;Kraśnik;Burmistrz kraśnicki procesujący się z Janem Bielą o zasianie pola (1719);#11;1719;1
-45;Biela;Jan;;Kraśnik;Mieszczanin pozwany przez burmistrza Soleckiego i w ugodzie z Kazimierzem Barankiewiczem (1719);#11, #12;1719;2
-46;Krygał;Andrzej;Szczygieł?;Kraśnik;Pozwany przez Żydówkę Marjankę Moszkową o sprzedaż żyta dworskiego (1719);#11, #12;1719;2
-47;Kowalczyk;Łukasz;;Kraśnik;Protestujący przeciw Stanisławowi Zielonce o uderzenie obuchem (1719);#12;1719;1
-48;Zielonka;Stanisław;Zięba?;Kraśnik;Pozwany przez Łukasza Kowalczyka (1719);#12;1719;1
-49;Szostkowski;Szymon;;Kraśnik;Powód przeciw Janowi Grymuzie (1719);#12;1719;1
-50;Kępa;Jan;Knap?;Kraśnik;Pozwany przez Żydówkę Marjankę Moszkowiczową (1719);#12;1719;1
-51;Zielonek;Jan;;Kraśnik;Powód przeciw Kazimierzowi Żywakowi o 23 zł długu po bracie Bartłomieju (1719);#12, #14;1719;2
-52;Żywak;Kazimierz;Rybak?;Kraśnik (Piaski);Pozwany o 23 zł przez Jana Zielonka i rękojemca na Piaskach (1719);#12, #14, #15;1719;3
-53;Łomnicki;Franciszek;;Kraśnik;Pełnomocnik przy ugodzie Barankiewicza z Bielą (1719);#12;1719;1
-54;Barankiewicz;Kazimierz;;Kraśnik;Mieszczanin w ugodzie z Janem Bielą o 36 zł i sprawie ze Stanisławem Sokołowskim (1719);#12, #14;1719;2
-55;Szaja;Łukasz;;Kraśnik;Uczestnik ugody Barankiewicza z Bielą (1719);#12;1719;1
-56;Kołysz;Bartłomiej;Stopa?;Kraśnik (Piaski);Pracowity z Piasków protestujący o kradzież zboża (1719);#13;1719;1
-57;Żywakowa;Marjanna;Żywak;Kraśnik;Żona Kazimierza Żywaka współpozwana o 23 zł (1719);#14;1719;1
-58;Zielonek;Bartłomiej;;Kraśnik;Zmarły brat Jana Zielonka (zm. przed 1719);#14;1719;1
-59;Gołąb;Józef;Grzela?;Kraśnik;Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719);#14;1719;1
-60;Grzelkowa;Katarzyna;Gołębiowa?;Kraśnik;Powódka przeciw Szymonowi Truszkowskiemu (1719);#14;1719;1
-61;Truszkowski;Szymon;;Kraśnik;Pozwany przez Katarzynę Grzelkową (1719);#14;1719;1
-62;Stachoń;Błażej;Stachowicz?;Kraśnik;Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719);#14;1719;1
-63;Sokołowski;Stanisław;;Kraśnik;Pozwany przez Kazimierza Barankiewicza (1719);#14;1719;1
-64;Markowicz;Lejbko;;Kraśnik;Żyd oświadczający się przeciw Pawłowi Sokołowi i Jakubowi Lejbowiczowi (1719);#14;1719;1
-65;(Żyd);Chaim;;Kraśnik;Żyd współoświadczający się z Lejbkiem Markowiczem (1719);#14;1719;1
-66;Sokół;Paweł;;Kraśnik;Pozwany przez Żydów Lejbka Markowicza i Chaima (1719);#14;1719;1
-67;Lejbowicz;Jakub;;Kraśnik;Żyd pozwany przez Lejbka Markowicza i Chaima (1719);#14;1719;1
-68;Bębik;Stanisław;;Kraśnik;Obwiniony o kradzieże zboża, skazany łagodnie na rózgi lub wygnanie (1719);#15, #16;1719;2
-69;Piotrowski;Augustyn;;Kraśnik (Piaski);Nowo przyjęty obywatel osiadający na Przedmieściu Piaski (1719);#15;1719;1
-70;Zieliński;Jakub;;Kraśnik;Kantor kościoła kraśnickiego i opiekun sierot po Adamie Zalewskim (1719);#15, #17;1719;2
-71;Kożuchowski;Wawrzyniec;;Kraśnik;Pozwany przez Jakuba Zielińskiego (1719);#15;1719;1
-72;Eliaszowicz;Lachman;;Kraśnik;Żyd uzyskujący kontumację przeciw Maciejowi Mrożewskiemu (1719);#15;1719;1
-73;Mrożewski;Maciej;;Kraśnik;Skazany zaocznie z instancji Żyda Lachmana Eliaszowicza (1719);#15;1719;1
-74;Szymek;Józef;Szymczyk?;Kraśnik;Pozwany przez wdowę Szymonową (1719);#15;1719;1
-75;Żmijewski;Michał;;Kraśnik;Ksiądz otrzymujący intromisję w długu (1719);#15;1719;1
-76;Tomaszewski;Grzegorz;;Kraśnik;Urzędnik uczestniczący w intromisji ks. Żmijewskiego (1719);#15;1719;1
-77;Stankiewicz;Kasper;;Kraśnik;Pisarz miejski kraśnicki (1719);#15, #20;1719;2
-78;Tarnowski;Szymon;;Kraśnik;Wójt kraśnicki (1719);#15;1719;1
-79;Biegaj;Łukasz;;Kraśnik;Uczestnik intromisji ks. Michała Żmijewskiego (1719);#15;1719;1
-80;Gołąbkowa;Katarzyna;;Kraśnik;Wdowa po Janie Gołąbku w sporze spadkowym z Józefem Gołąbkiem (1719);#16;1719;1
-81;Gołąbek;Józef;;Kraśnik;Pozwany przez Katarzynę Gołąbkową o sukcesję (1719);#16;1719;1
-82;Gołąbek;Jan;;Kraśnik;Zmarły mąż Katarzyny Gołąbkowej (zm. przed 1719);#16;1719;1
-83;Lach;Tomasz;;Kraśnik;Powód przeciw Mateuszowi Zielonkowi (1719);#16;1719;1
-84;Zielonek;Mateusz;;Kraśnik;Pozwany przez Tomasza Lacha o 1 zł 10 gr (1719);#16;1719;1
-85;Witek;Szymon;;Kraśnik;Poszkodowany przez kradzież zboża Stanisława Bębika (1719);#16;1719;1
-86;Rymarczyk;Józef;;Kraśnik;Poszkodowany przez kradzież Stanisława Bębika (1719);#16;1719;1
-87;Szczęch;Jakub;;Kraśnik;Poszkodowany przez kradzież tatarki (1719);#16;1719;1
-88;Witek;Jan;;Kraśnik;Poszkodowany przez kradzież jęczmienia (1719);#16;1719;1
-89;Jarosławski;Icek;;Kraśnik;Kupiec żydowski dochodzący skradzionych pasamanów wartości 142 zł (1719);#17, #18, #19;1719;3
-90;Łazkiewicz;Jakub;Łaszewski?;Kraśnik;Świadek zeznający o wykupieniu pasamanów od Stanisława Biegaja (1719);#17;1719;1
-91;Zalewski;Adam;;Kraśnik;Zmarły kupiec, po którym sprzedano część ogrodu za 12 zł (zm. przed 1719);#17;1719;1
-92;Zalewska;Zofia;Zalewski;Kraśnik;Zmarła żona Adama Zalewskiego (zm. przed 1719);#17;1719;1
-93;(Żyd);Moszko;;Kraśnik;Nabywca części ogrodu po Zalewskich za 12 zł (1719);#17;1719;1
-94;(Żyd);Łazar;Lajzer;Kraśnik;Współnabywca części ogrodu po Zalewskich za 12 zł (1719);#17;1719;1
-95;Mrożek;Marcin;;Kraśnik;Oświadczający się przeciw Józefowi Gozińskiemu i Szymonowi Wiatrowi (1719);#17;1719;1
-96;Goziński;Józef;;Kraśnik;Pozwany przez Marcina Mrożka (1719);#17;1719;1
-97;Wiatr;Szymon;;Kraśnik;Pozwany przez Marcina Mrożka (1719);#17;1719;1
-98;Zamoyski;Tomasz Józef;;Zamość / Kraśnik;Ordynat zamoyski, dziedzic kraśnicki wystawiający mandat sądowy (1719);#18;1719;1
-99;Wąsowik;Wojciech;;Kraśnik;Powód przeciw Adamowi Głowackiemu o 50 zł oraz sukcesję po szwagrze Wawrzyńcu Wiatrze (1719);#18, #25;1719;2
-100;Baroń;Szymon;;Kraśnik;Odbiorca spłaty 50 zł z podziału spadkowego (1719);#18;1719;1
-101;Lisowa;Katarzyna;Lis;Kraśnik (Góry);Wdowa po Jakubie Lisie sprzedająca z synem pół roli pustej na Górach za 100 zł (1719);#19, #20;1719;2
-102;Lis;Jakub;;Kraśnik (Góry);Zmarły mieszczanin, mąż Katarzyny Lisowej (zm. przed 1719);#19;1719;1
-103;Lis (syn);Jakub;Lis;Kraśnik (Góry);Syn Katarzyny i śp. Jakuba Lisów współsprzedający rolę na Górach (1719);#19;1719;1
-104;Lisówna;Zofia;Lis;Kraśnik (Góry);Córka Lisów obecna przy sprzedaży roli na Górach (1719);#19;1719;1
-105;(nabywczyni);Rozalia;Walentyna?;Kraśnik (Góry);Nabywczyni pół roli pustej na Przedmieściu Góry za 100 zł (1719);#19, #20;1719;2
-106;Zagórski;Mateusz;;Kraśnik;Ławnik kraśnicki dokonujący intromisji na Górach (1719);#20;1719;1
-107;Frankiewicz;Szymon;;Kraśnik;Uczestnik intromisji roli na Przedmieściu Góry (1719);#20;1719;1
-108;Mrożewski;Szymon;;Kraśnik;Świadek intromisji na Przedmieściu Góry (1719);#20;1719;1
-109;Kępa;Michał;;Kraśnik;Powód przeciw braciom Sardzikom o zaoranie roli po panu Wiktorze i pobicie syna (1719);#20, #21;1719;2
-110;Sardzik;Jan;Sordzik?;Kraśnik;Skazany na grzywny i tydzień więzienia za pobicie chłopca Michała Kępy (1719);#20, #21;1719;2
-111;Sardzik;Wojciech;Sordzik?;Kraśnik;Brat Jana Sardzika uwolniony w procesie z Michałem Kępą (1719);#20, #21;1719;2
-112;Rymarczyk;Bartłomiej;;Kraśnik;Świadek pobicia chłopca Kępy oraz rękojemca Jana Sardzika (1719);#20, #21;1719;2
-113;Kielianek;Stanisław;;Kraśnik;Rękojemca za Wojciecha Sardzika (1719);#21;1719;1
-114;Świętek;Jakub;;Kraśnik;Rękojemca za Wojciecha Sardzika (1719);#21;1719;1
-115;Moszkowicz;Gydo;;Kraśnik;Żyd kraśnicki składający obdukcję ran głowy, oka i boku (1719);#21;1719;1
-116;Banach;Jakub;;Kraśnik;Pracowity gumienny ręczący za Wojciecha Goleckiego w sprawie pobicia Żyda (1719);#22;1719;1
-117;Golecki;Wojciech;Golkowski?;Kraśnik;Pozwany w sprawie pobicia Żyda, za którego ręczył Jakub Banach (1719);#22;1719;1
-118;Pastuszek;Wawrzyniec;;Kraśnik;Świadek zeznający w inkwizycji Adama Głowackiego o długach Wiatra (1719);#22;1719;1
-119;Wiatr;Wawrzyniec;;Kraśnik;Zmarły szwagier Wojciecha Wąsowika, dłużnik (zm. przed 1719);#22, #25;1719;2
-120;Bajon;Szymon;;Kraśnik;Świadek zeznający o pożyczeniu 12 zł Wawrzyńcowi Wiatrowi (1719);#22;1719;1
-121;Jarosławski;Jan;;Kraśnik;Pozwany w manifestacji Stanisława Biegaja o pobicie żony i syna (1719);#22;1719;1
-122;Moszkowicz;Eliasz;;Kraśnik;Żyd manifestujący się przeciw Ofsi Moszkowiczowi o kupno domu za 1700 zł (1719);#23, #24;1719;2
-123;Moszkowicz;Ofsia;;Kraśnik;Żyd składający remanifestację przeciw Eliaszowi Moszkowiczowi o dom za 1700 zł (1719);#23, #24;1719;2
-124;Bogutynia;Jadwiga;;Kraśnik;Powódka przeciw Jakubowi Kazance o sukcesję po Deraku (1719);#23, #24;1719;2
-125;Kazanka;Jakub;;Kraśnik;Pozwany w sprawach spadkowych przez Jadwigę Bogutynię i Jędrzeja Bogutę (1719);#23, #24, #25;1719;3
-126;Eliaszowicz;Chaim;;Kraśnik;Żyd wzmiankowany w sporze o dom za 1700 zł (1719);#23;1719;1
-127;Żmigrodzki;Michał;;Kraśnik (okolice);Pan, na którego rezydencję uchwalono składkę miejską 300 zł (1719);#24;1719;1
-128;Olejowa;Katarzyna;Olesiowa?;Kraśnik;Świadek zeznająca w sprawie Bogutyni z Kazanką o gruncie Deraka (1719);#24;1719;1
-129;Derak;Stanisław;;Kraśnik;Wzmiankowany jako sprzedawca gruntu na przedmieściu (1719);#24;1719;1
-130;Drożdżowa;Marjanna;Brodzińska?;Kraśnik;Świadek zeznająca o testamencie Derakowej i Stefanie Traskowskim (1719);#24;1719;1
-131;Traskowski;Stefan;;Kraśnik;Zmarły mieszczanin wzmiankowany w zeznaniu Marjanny Drożdżowej (zm. przed 1719);#24;1719;1
-132;Szymanczykowa;Zofia;;Kraśnik;Świadek zeznająca o dawnej umowie z Jakubem Kazanką (1719);#24;1719;1
-133;Boguta;Jędrzej;;Kraśnik;Powód z żoną przeciw Jakubowi Kazance o ogród po śp. Piotrowej (1719);#25;1719;1
+﻿"Lp";"Nazwisko";"Imię";"Miejsce";"Funkcja społeczna / zawód";"Skany źródłowe";"Zakres lat";"Liczba wzmianek";"Warianty nazwiska"
+"1";"(Żyd arendarz)";"Lejb";"Kraśnik (okolice)";"Żyd arendarz, od którego kupiono gniadego konia za 60 zł (1701)";"#6";"1701";"1";"Moszko?"
+"2";"(Żyd karczmarz)";"Baruch";"Kraśnik";"Karczmarz żydowski, w którego domu doszło do pobicia Macieja Pietrowczyka (1701)";"#7";"1701";"1";""
+"3";"(Żyd)";"Jakub";"Kraśnik";"Obywatel kraśnicki pobity i obrabowany na drodze z jarmarku przez Kaspra Barana (1701); Żyd kraśnicki pozywany przez Kazimierza Radosza i Wojciecha Tokarza (1719)";"#7, #40, #46";"1701–1719";"3";""
+"4";"Baran";"Kasper";"Kraśnik (okolice)";"Pracowity oskarżony o pobicie i obrabowanie Żyda Jakuba (1701)";"#7";"1701";"1";""
+"5";"Barankiewicz";"Jan";"Kraśnik";"Młodzian (1701), następnie burmistrz i wójt kraśnicki (1719); Burmistrz, podwójci i deputowany kraśnicki (1719–1720)";"#8, #15, #18, #20, #23, #27, #33, #35, #40, #45, #46, #50";"1701–1720";"12";""
+"6";"Golec";"Jakub";"Zakrzów";"Mieszkaniec Zakrzowa protestujący w sprawie skradzionego konia wartości 60 zł (1701)";"#6";"1701";"1";""
+"7";"Grymuza";"Antoni";"Kraśnik";"Oskarżony przez Arona Mojżeszowicza o najście na dom z szablami (1701)";"#8";"1701";"1";"Jan?"
+"8";"Mojżeszowicz";"Aron";"Kraśnik";"Starozakonny obywatel kraśnicki skarżący o nocne najście na dom z szablami (1701)";"#8";"1701";"1";""
+"9";"Oleśko";"Wojciech";"Zakrzów";"Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701)";"#6";"1701";"1";"Błesik?"
+"10";"Pietrowczyk";"Maciej";"Kraśnik (Przedmieście)";"Przedmieszczanin pobity w nocy w karczmie Barucha przez Szymona Tokarczyka (1701)";"#7";"1701";"1";""
+"11";"Soliński";"Jakub";"Zakrzów";"Świadek z Zakrzowa obecny przy protestacji Jakuba Golca (1701)";"#6";"1701";"1";"Goliński?"
+"12";"Tokarczyk";"Szymon";"Kraśnik";"Sprawca pobicia Macieja Pietrowczyka w karczmie Barucha (1701)";"#7";"1701";"1";""
+"13";"Barankiewiczówna";"Agnieszka";"Kraśnik (Piaski)";"Wdowa po Wojciechu Kosteckim odbierająca 100 zł ze sprzedaży roli (1703)";"#13";"1703";"1";"Kostecka"
+"14";"Dębicki";"Tomasz";"Kraśnik";"Urzędnik miejski podpisujący akt sprzedaży roli (1703)";"#13";"1703";"1";""
+"15";"Janiewicz";"Tomasz";"Kraśnik";"Wójt kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703)";"#13";"1703";"1";""
+"16";"Kostecki";"Bartłomiej";"Kraśnik (Piaski)";"Nabywca roli na Piaskach od Wojciecha i Mateusza Kosteckich za 237 zł (1703)";"#13";"1703";"1";""
+"17";"Kostecki";"Jan";"Kraśnik (Piaski)";"Burmistrz kraśnicki, sąsiad roli Kosteckich na Piaskach (1703)";"#13";"1703";"1";""
+"18";"Kostecki";"Mateusz";"Kraśnik (Piaski)";"Syn śp. Wojciecha Kosteckiego współsprzedający rolę na Piaskach za 237 zł (1703)";"#13";"1703";"1";""
+"19";"Kostecki";"Wojciech";"Kraśnik (Piaski)";"Syn śp. Wojciecha Kosteckiego sprzedający z bratem Mateuszem rolę na Piaskach za 237 zł (1703)";"#13";"1703";"1";""
+"20";"Moszkowiczowa";"Marjanna";"Kraśnik";"Żydówka kraśnicka odbierająca 30 zł (1703) i dochodząca długów (1719)";"#11, #12, #13, #14";"1703–1719";"4";"Moszkowa"
+"21";"Pietraszko";"Stefan";"Kraśnik";"Urzędnik miejski podpisujący akt sprzedaży roli (1703)";"#13";"1703";"1";""
+"22";"Solecki";"Stanisław";"Kraśnik";"Burmistrz kraśnicki podpisujący akt sprzedaży roli na Piaskach (1703)";"#13";"1703";"1";""
+"23";"Tokarzówna";"Agnieszka";"Kraśnik (Piaski)";"Żona Bartłomieja Kosteckiego współnabywczyni roli na Piaskach (1703)";"#13";"1703";"1";"Kostecka"
+"24";"Wilk";"Józef";"Kraśnik";"Mieszczanin kraśnicki, wierzyciel na 30 zł (1703) i pełnomocnik przy ugodzie (1719); Mieszczanin w sporach o zboże na Pułanku wójta kraśnickiego i kradzież żyta (1719)";"#12, #13, #40, #44, #47";"1703–1719";"5";""
+"25";"Zamoyski";"Jan";"Kraśnik";"Burmistrz kraśnicki i opiekun przy sprzedaży roli Kosteckich (1703)";"#13";"1703";"1";""
+"26";"Żabka";"Tomasz";"Kraśnik";"Urzędnik miejski podpisujący akt sprzedaży roli (1703)";"#13";"1703";"1";""
+"27";"(kupiec zamojski)";"Nataniel";"Zamość";"Kupiec zamojski w sprawie ze starszymi synagogi kraśnickiej (1719)";"#38";"1719";"1";""
+"28";"(nabywczyni)";"Rozalia";"Kraśnik (Góry)";"Nabywczyni pół roli pustej na Przedmieściu Góry za 100 zł (1719)";"#19, #20";"1719";"2";"Walentyna?"
+"29";"(sługa miejski)";"Andrzej";"Kraśnik";"Woźny / sługa miejski asystujący przy intromisji (1719)";"#27";"1719";"1";""
+"30";"(świadek)";"Górniakowa";"Kraśnik";"Świadek zeznająca w sprawie zabitej świni (1719)";"#10";"1719";"1";""
+"31";"(świadek)";"Michał";"Kraśnik";"Świadek zeznający pod przysięgą w sprawie Lejby (1719)";"#44";"1719";"1";""
+"32";"(Żyd)";"Bandek";"Kraśnik";"Żyd kraśnicki, teść Jana Chudzika (1719)";"#26";"1719";"1";""
+"33";"(Żyd)";"Berdo";"Kraśnik";"Żyd kraśnicki nabywający dom z komorą i sklep na rogu rynku za 400 zł (1719)";"#27";"1719";"1";""
+"34";"(Żyd)";"Berko";"Kraśnik";"Żyd kraśnicki współpozwany z Janem Chudzikiem o najście gospody (1719)";"#29";"1719";"1";""
+"35";"(Żyd)";"Chaim";"Kraśnik";"Żyd współoświadczający się z Lejbkiem Markowiczem (1719)";"#14";"1719";"1";""
+"36";"(Żyd)";"Mendel";"Kraśnik / Zamość";"Żyd uczestniczący w sprawie starszych synagogi kraśnickiej (1719)";"#38";"1719";"1";""
+"37";"(Żyd)";"Moszko";"Kraśnik";"Nabywca części ogrodu po Zalewskich za 12 zł (1719)";"#17";"1719";"1";""
+"38";"(Żyd)";"Rubinek";"Kraśnik";"Żyd kraśnicki, u którego doszło do najścia na gospodę (1719)";"#29";"1719";"1";""
+"39";"(Żyd)";"Łazar";"Kraśnik";"Współnabywca części ogrodu po Zalewskich za 12 zł (1719)";"#17";"1719";"1";"Lajzer"
+"40";"Abramowicz";"Manela";"Kraśnik";"Żyd pozwany przez Jakuba Szaniawskiego o pobicie w mieście (1719)";"#39";"1719";"1";""
+"41";"Awramowicz";"(nieznany z imienia)";"Kraśnik";"Żyd kraśnicki, przeciw któremu manifestował się Berek Moszkowicz (1719)";"#31";"1719";"1";""
+"42";"Bajon";"Szymon";"Kraśnik";"Świadek zeznający o pożyczeniu 12 zł Wawrzyńcowi Wiatrowi (1719)";"#22";"1719";"1";""
+"43";"Banach";"Jakub";"Kraśnik";"Pracowity gumienny ręczący za Wojciecha Goleckiego w sprawie pobicia Żyda (1719)";"#22";"1719";"1";""
+"44";"Baran";"Kazimierz";"Kraśnik";"Aktor w sporze przeciw burmistrzowi Kazimierzowi Soleckiemu (1719)";"#44";"1719";"1";"Barankiewicz?"
+"45";"Barankiewicz";"Kazimierz";"Kraśnik";"Mieszczanin w ugodzie z Janem Bielą o 36 zł i sprawie ze Stanisławem Sokołowskim (1719); Mieszczanin w sporze o pograbienie mienia z burmistrzem Soleckim oraz z Lachmanem (1719–1720)";"#12, #14, #39, #40, #42, #50";"1719–1720";"6";""
+"46";"Baroń";"Szymon";"Kraśnik";"Odbiorca spłaty 50 zł z podziału spadkowego (1719)";"#18";"1719";"1";""
+"47";"Bała";"Stanisław";"Kraśnik";"Pozwany przez Jana Chudzyńskiego o 14 zł (1719)";"#10";"1719";"1";""
+"48";"Bałata";"Stanisław";"Kraśnik";"Strona w sprawie przed sądem wójtowskim (1719)";"#9";"1719";"1";"Bołata?"
+"49";"Biegaj";"Sebastian";"Kraśnik";"Powód uzyskujący kontumację (1719)";"#10";"1719";"1";""
+"50";"Biegaj";"Stanisław";"Kraśnik (Piaski)";"Mieszczanin osiadły na Piaskach, w licznych sporach o kradzieże i pasamany (1719); Mieszczanin manifestujący się przeciw Grzegorzowi Zięciowi (1719)";"#9, #10, #15, #16, #17, #18, #19, #22, #38";"1719";"9";""
+"51";"Biegaj";"Szymon";"Kraśnik";"Pozwany przez Józefa Wilka o zniewagę przy zbiorze zboża na Pułanku (1719)";"#40";"1719";"1";""
+"52";"Biegaj";"Łukasz";"Kraśnik";"Uczestnik intromisji ks. Michała Żmijewskiego (1719)";"#15";"1719";"1";""
+"53";"Biela";"Jan";"Kraśnik";"Mieszczanin pozwany przez burmistrza Soleckiego i w ugodzie z Kazimierzem Barankiewiczem (1719)";"#11, #12";"1719";"2";""
+"54";"Bielejski";"Adam";"Kraśnik";"Wójt kraśnicki (1719)";"#32, #40";"1719";"2";""
+"55";"Biesiada";"Jan";"Kraśnik";"Pozwany przez Józefa Wilka o kradzież żyta (1719)";"#47";"1719";"1";"Biega?"
+"56";"Boguta";"Andrzej";"Kraśnik";"Piwowar skazany za warzenie piwa w święto św. Macieja oraz mąż Jadwigi Dzikówny, syn Kazimierza Boguty (1719)";"#44, #45, #46";"1719";"3";""
+"57";"Boguta";"Jędrzej";"Kraśnik";"Powód z żoną przeciw Jakubowi Kazance o ogród po śp. Piotrowej (1719); Strona sporu o ogród z Jakubem Kazanką (1719)";"#25, #26";"1719";"2";""
+"58";"Boguta";"Kazimierz";"Kraśnik";"Ojciec Andrzeja Boguty, któremu dokonano obdukcji ran na plecach i ręce (1719)";"#46";"1719";"1";""
+"59";"Bogutynia";"Jadwiga";"Kraśnik";"Powódka przeciw Jakubowi Kazance o sukcesję po Deraku (1719)";"#23, #24";"1719";"2";""
+"60";"Boryszowski";"Andrzej";"Klucz kraśnicki";"Stolnik parnawski, dzierżawca klucza kraśnickiego (1719–1720)";"#31, #48, #49";"1719–1720";"3";""
+"61";"Budzisławski";"Jan";"Kraśnik";"Strona komplanacji o rolę z Szymanowskimi (1719)";"#37";"1719";"1";""
+"62";"Bębik";"Stanisław";"Kraśnik";"Obwiniony o kradzieże zboża, skazany łagodnie na rózgi lub wygnanie (1719)";"#15, #16";"1719";"2";""
+"63";"Bębik";"Tomasz";"Kraśnik";"Rajca kraśnicki wzmiankowany w sprawie Bałaty (1719)";"#9";"1719";"1";""
+"64";"Błażowski";"(nieznany z imienia)";"Kraśnik";"Właściciel domu, w którym aresztowano Rabina Synagogi Kraśnickiej (1719)";"#36";"1719";"1";""
+"65";"Chodorowski";"Szymon";"Kraśnik";"Świadek komplanacji Jana Chudzika z Błażejem Nowakiem (1719)";"#30";"1719";"1";""
+"66";"Chróst";"Jakub";"Słupie";"Pracowity ze wsi Słupie, któremu dokonano obdukcji ran twarzy (1719)";"#38";"1719";"1";""
+"67";"Chróst";"Szymon";"Kraśnik";"Pracowity zeznający o wyjeździe wozem z domu Michała Żmigroda (1719)";"#34";"1719";"1";"Chróścik?"
+"68";"Chudzik";"Jan";"Kraśnik";"Rymarz, zięć Żyda Bandka; wielokrotnie pozywany o pobicia, najście na gospodę i zabór pieniędzy (1719)";"#26, #27, #29, #30, #43";"1719";"5";""
+"69";"Chudzyński";"Jan";"Kraśnik";"Powód przeciw Stanisławowi Bale o 14 zł (1719)";"#10";"1719";"1";"Chudzicki?"
+"70";"Czystek";"Katarzyna";"Kraśnik";"Mieszkanka na gruncie Szymona Żmigroda, u której Marianna Moszkowiczowa aresztowała fl. 11 gr 12 (1719)";"#41";"1719";"1";""
+"71";"Derak";"Stanisław";"Kraśnik";"Wzmiankowany jako sprzedawca gruntu na przedmieściu (1719)";"#24";"1719";"1";""
+"72";"Dragon";"Matyjasz";"Kraśnik";"Pozwany przez Jana Morzowicza o zranienie ręki (1719)";"#41";"1719";"1";""
+"73";"Drożdżowa";"Marjanna";"Kraśnik";"Świadek zeznająca o testamencie Derakowej i Stefanie Traskowskim (1719)";"#24";"1719";"1";"Brodzińska?"
+"74";"Dziewiński";"Łukasz";"Kraśnik";"Mieszczanin wzmiankowany w zeznaniu Tomasza Pękalskiego (1719)";"#9";"1719";"1";""
+"75";"Dzikówna";"Jadwiga";"Kraśnik";"Żona Andrzeja Boguty sprzedająca dom z chałupą i ogrodem Reginie Soleckiej za 55 złp. (1719)";"#45";"1719";"1";""
+"76";"Dziwak";"Matyjasz";"Kraśnik / Słupie";"Wzmiankowany przy obdukcji ran Jakuba Chrósta (1719)";"#38";"1719";"1";""
+"77";"Dziwik";"Stanisław";"Wola Jaworowska";"Mieszkaniec Woli Jaworowskiej manifestujący się w sprawie dekretu Ordynacji Zamojskiej (1719)";"#36";"1719";"1";"Duwik?"
+"78";"Eliaszowicz";"Chaim";"Kraśnik";"Żyd wzmiankowany w sporze o dom za 1700 zł (1719)";"#23";"1719";"1";""
+"79";"Eliaszowicz";"Lachman";"Kraśnik";"Żyd uzyskujący kontumację przeciw Maciejowi Mrożewskiemu (1719)";"#15";"1719";"1";""
+"80";"Frankiewicz";"Kasper";"Kraśnik";"Deputowany i urzędnik kraśnicki (1719)";"#27, #32, #45, #46, #47";"1719";"5";""
+"81";"Frankiewicz";"Szymon";"Kraśnik";"Uczestnik intromisji roli na Przedmieściu Góry (1719); Burmistrz, rajca i deputowany kraśnicki (1719–1720)";"#20, #27, #30, #34, #35, #38, #45, #46, #48, #49";"1719–1720";"10";""
+"82";"Golecki";"Wojciech";"Kraśnik";"Pozwany w sprawie pobicia Żyda, za którego ręczył Jakub Banach (1719)";"#22";"1719";"1";"Golkowski?"
+"83";"Goziński";"Józef";"Kraśnik";"Pozwany przez Marcina Mrożka (1719)";"#17";"1719";"1";""
+"84";"Gołąb";"Józef";"Kraśnik";"Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719)";"#14";"1719";"1";"Grzela?"
+"85";"Gołąbek";"Jan";"Kraśnik";"Zmarły mąż Katarzyny Gołąbkowej (zm. przed 1719)";"#16";"1719";"1";""
+"86";"Gołąbek";"Józef";"Kraśnik";"Pozwany przez Katarzynę Gołąbkową o sukcesję (1719)";"#16";"1719";"1";""
+"87";"Gołąbkowa";"Katarzyna";"Kraśnik";"Wdowa po Janie Gołąbku w sporze spadkowym z Józefem Gołąbkiem (1719)";"#16";"1719";"1";""
+"88";"Grotowski";"Mikołaj";"Kraśnik";"Urodzony, żołnierz zeznający jako świadek w sprawie Lejby Moszkowicza (1719)";"#43";"1719";"1";""
+"89";"Grymuza";"Jan";"Kraśnik";"Mieszczanin w sporach z Chudzyńskim i Szymonem Szostkowskim (1719); Deputowany miejski oraz powód w sporze z Janem Chudzikiem o 19 zł (1719)";"#10, #12, #27, #43";"1719";"4";""
+"90";"Grymuza";"Stanisław";"Kraśnik";"Deputowany, świadek w procesie o słód i pozwany o zniewagę (1719)";"#32, #47, #48";"1719";"3";""
+"91";"Grzegorzyk";"Łukasz";"Kraśnik";"Współpozwany w sprawie Kazimierza Barankiewicza i poszkodowany w bójce u Józefa Janika (1719)";"#39";"1719";"1";""
+"92";"Grzelkowa";"Katarzyna";"Kraśnik";"Powódka przeciw Szymonowi Truszkowskiemu (1719)";"#14";"1719";"1";"Gołębiowa?"
+"93";"Grzybowski";"(nieznany z imienia)";"Kraśnik";"Osoba wzmiankowana w dekrecie przeciw Janowi Chudzikowi (1719)";"#29";"1719";"1";""
+"94";"Głowacki";"(nieznany z imienia)";"Kraśnik";"Szlachcic / pan, którego sługa prowadził inkwizycję przeciw Janowi Chudzikowi (1719)";"#27";"1719";"1";"Głowicki?"
+"95";"Głowacki";"Adam";"Kraśnik";"Mieszczanin w sporach z Wojciechem Wąsowikiem i sprawach dłużnych (1719); Strona dekretu w sprawie z Wojciechem Wąsowikiem (1719)";"#10, #18, #22, #25, #29";"1719";"5";"Słomkowski?"
+"96";"Ickowicz";"Jakob";"Kraśnik";"Żyd kraśnicki współprzysięgający na rodał z Berkiem Moszkowiczem (1719)";"#31";"1719";"1";""
+"97";"Iwanicki";"Jan";"Kraśnik / Urzędów";"Szlachcic składający 20 fl. do sekwestru u burmistrza Jana Prusieńskiego i manifestujący się o więzienie (1719)";"#41";"1719";"1";""
+"98";"Iwanicki";"Szymon";"Kraśnik / Urzędów";"Szlachcic w sporze jarmarcznym z burmistrzem urzędowskim Andrzejem Prusieńskim (1719)";"#36, #37, #38";"1719";"3";""
+"99";"Jachimek";"Szymon";"Kraśnik";"Pierwszy świadek w inkwizycji Szymona Iwanickiego przeciw Andrzejowi Prusieńskiemu (1719)";"#37";"1719";"1";"Jachimiec"
+"100";"Jamika";"Szymon";"Wyżnica";"Wójt z Wyżnicy wzmiankowany w sporze o zboże na Pułanku (1719)";"#44";"1719";"1";""
+"101";"Janik";"Józef";"Kraśnik";"Żyd, w którego gospodzie doszło do bójki z udziałem dragonów (1719)";"#39";"1719";"1";""
+"102";"Janik";"Szymon";"Polesie";"Wójt z Polesia, drugi świadek w inkwizycji Szymona Iwanickiego (1719)";"#37";"1719";"1";""
+"103";"Jankiewicz";"Szymon";"Kraśnik";"Krawiec kraśnicki, protestant przeciw Żmigrodowi, strona ugody z Zagórskim i świadek (1719)";"#33, #35, #41";"1719";"3";""
+"104";"Jarosławski";"Icek";"Kraśnik";"Kupiec żydowski dochodzący skradzionych pasamanów wartości 142 zł (1719)";"#17, #18, #19";"1719";"3";""
+"105";"Jarosławski";"Jan";"Kraśnik";"Pozwany w manifestacji Stanisława Biegaja o pobicie żony i syna (1719)";"#22";"1719";"1";""
+"106";"Józefowiczówna";"(nieznana z imienia)";"Kraśnik";"Współsprzedająca dom z komorą na rogu rynku Żydowi Berdowi za 400 zł (1719)";"#27";"1719";"1";""
+"107";"Jędrzejowski";"Icko";"Kraśnik";"Żyd pozwany przez Mariannę Moszkowiczową (1719)";"#33";"1719";"1";""
+"108";"Kaczorski";"Jan";"Kraśnik";"Aktor w sporze czynszowym przeciw Jakubowi Żywickiemu (1719)";"#35";"1719";"1";""
+"109";"Kamiński";"(nieznany z imienia)";"Kraśnik";"Żołnierz zeznający pod przysięgą w sprawie Lejby Moszkowicza (1719)";"#43";"1719";"1";""
+"110";"Kawecki";"(nieznany z imienia)";"Kraśnik";"Strona wpisu ugodowego (1719)";"#31";"1719";"1";"Kavecki?"
+"111";"Kazanka";"Jakub";"Kraśnik";"Pozwany w sprawach spadkowych przez Jadwigę Bogutynię i Jędrzeja Bogutę (1719); Pozwany w sporze o ogród z Jędrzejem Bogutą (1719)";"#23, #24, #25, #26";"1719";"4";""
+"112";"Kazimierski";"Kazimierz";"Kraśnik";"Pozwany przez Macieja Rutkowskiego o zniewagę cielesną (1719)";"#34";"1719";"1";""
+"113";"Kempa";"Tomasz";"Kraśnik";"Właściciel ogrodu sąsiadującego z posesją sprzedaną Reginie Soleckiej (1719)";"#45";"1719";"1";""
+"114";"Kidry";"Józef";"Kraśnik";"Mieszczanin protestujący o wyżęcie zboża ze Słodowego i obejmujący ogród od Michała Żmigroda (1719)";"#40, #46";"1719";"2";"Dym?"
+"115";"Kidry";"Maciej";"Kraśnik";"Świadek w inkwizycji Kazimierza Barankiewicza zeznający o bójce dragonów (1719)";"#39";"1719";"1";"Widry"
+"116";"Kielianek";"Stanisław";"Kraśnik";"Rękojemca za Wojciecha Sardzika (1719)";"#21";"1719";"1";""
+"117";"Klinowski";"Mikołaj";"Kraśnik";"Liniarz pozwany przez Żyda Leybusia o zły słód i zepsute piwo (1719)";"#47, #48";"1719";"2";""
+"118";"Kocon";"Stanisław";"Kraśnik";"Drugi świadek w inkwizycji Błażeja Księżyca (1719)";"#41";"1719";"1";""
+"119";"Kordasiewicz";"Jan";"Kraśnik";"Pisarz miejski przeprowadzający z burmistrzem Szymonem Frankiewiczem rewizję winnic (1719)";"#48";"1719";"1";""
+"120";"Kordasiewicz";"Józef";"Kraśnik";"Pisarz protestujący przeciw Stanisławowi Grymuzie o zniewagę u Żyda Leybusia (1719)";"#48";"1719";"1";"Kordaszewski?"
+"121";"Korol";"Jakub";"Kraśnik";"Osoba wzmiankowana w sporze Prusieńskiego z Iwanickim (1719)";"#36";"1719";"1";""
+"122";"Kosiński";"Konstanty";"Kraśnik";"Zwierzchnik / towarzysz Jakuba Opolskiego (1719)";"#45";"1719";"1";""
+"123";"Kotory";"Wojciech";"Kraśnik";"Pierwszy świadek w procesie Leybusia Szynkownika przeciw Mikołajowi Klinowskiemu (1719)";"#47";"1719";"1";""
+"124";"Kowalczyk";"Łukasz";"Kraśnik";"Protestujący przeciw Stanisławowi Zielonce o uderzenie obuchem (1719)";"#12";"1719";"1";""
+"125";"Koza";"Wawrzyniec";"Kraśnik";"Młynarz pozwany przez Krzysztofa Kwiatkowskiego (1719)";"#42";"1719";"1";""
+"126";"Kozieł";"Jakub";"Urzędów";"Mieszczanin urzędowski obecny przy diligentii (1719)";"#35";"1719";"1";""
+"127";"Kołdon";"Łukasz";"Kraśnik";"Pozwany w manifestacji Lejby Moszkowicza (1719)";"#43";"1719";"1";""
+"128";"Kołysz";"Bartłomiej";"Kraśnik (Piaski)";"Pracowity z Piasków protestujący o kradzież zboża (1719)";"#13";"1719";"1";"Stopa?"
+"129";"Kożuchowski";"Wawrzyniec";"Kraśnik";"Pozwany przez Jakuba Zielińskiego (1719)";"#15";"1719";"1";""
+"130";"Krygał";"Andrzej";"Kraśnik";"Pozwany przez Żydówkę Marjankę Moszkową o sprzedaż żyta dworskiego (1719)";"#11, #12";"1719";"2";"Szczygieł?"
+"131";"Krzętowski";"Franciszek";"Kraśnik";"Sługa J.P. Jana Bogusława Starońskiego, aktor w sprawie przeciw Janowi Chudzikowi (1719)";"#29";"1719";"1";"Krzękowski?"
+"132";"Królik";"Stanisław";"Kraśnik";"Pozwany przez Wojciecha Łukmana o 4 zł długu (1719)";"#9";"1719";"1";""
+"133";"Krótek";"Jakub";"Kraśnik";"Współpozwany z Żydem Jakubem przez Wojciecha Tokarza (1719)";"#46";"1719";"1";""
+"134";"Księżyc";"Błażej";"Kraśnik";"Uczciwy prowadzący inkwizycję przeciw Janowi Trzaskowskiemu (1719)";"#41";"1719";"1";""
+"135";"Kurkowski";"Łukasz";"Kraśnik";"Powód przeciw Janowi Żydowskiemu o zabitą świnię (1719)";"#10";"1719";"1";"Kowalczyk?"
+"136";"Kwiatkowski";"Jakub";"Urzędów";"Burmistrz urzędowski pozwany w manifestacji Jana Iwanickiego (1719)";"#41";"1719";"1";""
+"137";"Kwiatkowski";"Krzysztof";"Kraśnik";"Prowadzący inkwizycję przeciw młynarzowi Wawrzyńcowi Kozie, któremu darował przysięgę (1719)";"#42";"1719";"1";""
+"138";"Kędzierski";"Andrzej";"Kraśnik";"Ławnik kraśnicki, arbiter i deputowany do intromisji (1719)";"#35, #45";"1719";"2";""
+"139";"Kędzierski";"Józef";"Kraśnik";"Urzędnik miejski obecny przy obdukcji ran Kazimierza Boguty (1719)";"#46";"1719";"1";""
+"140";"Kępa";"Jan";"Kraśnik";"Pozwany przez Żydówkę Marjankę Moszkowiczową (1719)";"#12";"1719";"1";"Knap?"
+"141";"Kępa";"Maciej";"Kraśnik";"Świadek w inkwizycji Stanisława Biegaja (1719)";"#9";"1719";"1";""
+"142";"Kępa";"Michał";"Kraśnik";"Powód przeciw braciom Sardzikom o zaoranie roli po panu Wiktorze i pobicie syna (1719)";"#20, #21";"1719";"2";""
+"143";"Lach";"Tomasz";"Kraśnik";"Powód przeciw Mateuszowi Zielonkowi (1719)";"#16";"1719";"1";""
+"144";"Lejbowicz";"Jakub";"Kraśnik";"Żyd pozwany przez Lejbka Markowicza i Chaima (1719)";"#14";"1719";"1";""
+"145";"Lis";"Jakub";"Kraśnik (Góry)";"Zmarły mieszczanin, mąż Katarzyny Lisowej (zm. przed 1719)";"#19";"1719";"1";""
+"146";"Lis (syn)";"Jakub";"Kraśnik (Góry)";"Syn Katarzyny i śp. Jakuba Lisów współsprzedający rolę na Górach (1719)";"#19";"1719";"1";"Lis"
+"147";"Lisowa";"Katarzyna";"Kraśnik (Góry)";"Wdowa po Jakubie Lisie sprzedająca z synem pół roli pustej na Górach za 100 zł (1719)";"#19, #20";"1719";"2";"Lis"
+"148";"Lisówna";"Zofia";"Kraśnik (Góry)";"Córka Lisów obecna przy sprzedaży roli na Górach (1719)";"#19";"1719";"1";"Lis"
+"149";"Lucek";"(nieznany z nazwiska)";"Kraśnik";"Pozwany przez Józefa Kidrego o wyżęcie zboża ze Słodowego (1719)";"#40";"1719";"1";""
+"150";"Macal";"Józef";"Kraśnik";"Protestujący przeciw Janowi Morzowiczowi o pobicie in facie officii (1719)";"#41";"1719";"1";"Mąka"
+"151";"Markowicz";"Lejbko";"Kraśnik";"Żyd oświadczający się przeciw Pawłowi Sokołowi i Jakubowi Lejbowiczowi (1719)";"#14";"1719";"1";""
+"152";"Matys";"Szymon";"Kraśnik";"Protestujący przeciw Józefowi Wilkowi o sprzątanie zboża na Pułanku (1719)";"#44";"1719";"1";""
+"153";"Michałek";"Jakub";"Kraśnik";"Leśny protestujący przeciw Janowi Chudzikowi o pobicie i zabór pieniędzy (1719)";"#26";"1719";"1";"Michalski?"
+"154";"Miziołek";"Szymon";"Kraśnik";"Poprzedni posiadacz lub sąsiad gruntu przy intromisji Reginy Soleckiej (1719)";"#45";"1719";"1";""
+"155";"Mnich";"Józef";"Kraśnik";"Pozwany przez Szymona Frankiewicza o zniewagę (1719)";"#38";"1719";"1";"Kmieć?"
+"156";"Morzowicz";"Jan";"Kraśnik";"Poszkodowany z przeciętą ręką w sporze z Matyjaszem Dragonem i pozwany przez Józefa Macala (1719)";"#41";"1719";"1";"Morawiec"
+"157";"Moszkowicz";"Berdo";"Kraśnik";"Obywatel kraśnicki wyznania mojżeszowego pozwany przez Józefa Mulika (1719)";"#30";"1719";"1";""
+"158";"Moszkowicz";"Berek";"Kraśnik";"Żyd kraśnicki składający przysięgę na rodał w bóżnicy kraśnickiej (1719)";"#31";"1719";"1";""
+"159";"Moszkowicz";"Eliasz";"Kraśnik";"Żyd manifestujący się przeciw Ofsi Moszkowiczowi o kupno domu za 1700 zł (1719)";"#23, #24";"1719";"2";""
+"160";"Moszkowicz";"Gydo";"Kraśnik";"Żyd kraśnicki składający obdukcję ran głowy, oka i boku (1719)";"#21";"1719";"1";""
+"161";"Moszkowicz";"Icko";"Kraśnik";"Żyd kraśnicki współprzysięgający na rodał z Berkiem Moszkowiczem (1719)";"#31";"1719";"1";""
+"162";"Moszkowicz";"Lejba";"Kraśnik";"Żyd kraśnicki manifestujący się przeciw Łukaszowi Kołdonowi (1719)";"#43, #44";"1719";"2";""
+"163";"Moszkowicz";"Ofsia";"Kraśnik";"Żyd składający remanifestację przeciw Eliaszowi Moszkowiczowi o dom za 1700 zł (1719)";"#23, #24";"1719";"2";""
+"164";"Moszkowiczowa";"Marianna";"Kraśnik";"Żydówka kraśnicka pozywająca Icka Jędrzejowskiego i aresztująca dług u Katarzyny Czystek (1719)";"#33, #41";"1719";"2";""
+"165";"Mrożek";"Marcin";"Kraśnik";"Oświadczający się przeciw Józefowi Gozińskiemu i Szymonowi Wiatrowi (1719)";"#17";"1719";"1";""
+"166";"Mrożewski";"Maciej";"Kraśnik";"Skazany zaocznie z instancji Żyda Lachmana Eliaszowicza (1719)";"#15";"1719";"1";""
+"167";"Mrożewski";"Szymon";"Kraśnik";"Świadek intromisji na Przedmieściu Góry (1719)";"#20";"1719";"1";""
+"168";"Mulik";"Józef";"Urzędów";"Mieszczanin urzędowski pozywający Berda / Berka Moszkowicza o przysięgę synagogalną (1719)";"#30, #31";"1719";"2";"Malik?"
+"169";"Nowak";"Błażej";"Krakowskie Przedmieście";"Pracowity z Krakowskiego Przedmieścia, strona ugody z Janem Chudzikiem (1719)";"#30";"1719";"1";""
+"170";"Okoń";"Mikołaj";"Kraśnik";"Pisarz miejski kraśnicki, arbiter i protestant przeciw Kazimierzowi Soleckiemu (1719)";"#35, #42";"1719";"2";""
+"171";"Olejowa";"Katarzyna";"Kraśnik";"Świadek zeznająca w sprawie Bogutyni z Kazanką o gruncie Deraka (1719)";"#24";"1719";"1";"Olesiowa?"
+"172";"Opolski";"Jakub";"Kraśnik";"Towarzysz Konstantego Kosińskiego protestujący przeciw burmistrzowi Szymonowi Frankiewiczowi o pobicie w gospodzie (1719)";"#45";"1719";"1";""
+"173";"Pastuszek";"Wawrzyniec";"Kraśnik";"Świadek zeznający w inkwizycji Adama Głowackiego o długach Wiatra (1719)";"#22";"1719";"1";""
+"174";"Piotrowski";"Augustyn";"Kraśnik (Piaski)";"Nowo przyjęty obywatel osiadający na Przedmieściu Piaski (1719)";"#15";"1719";"1";""
+"175";"Piwowarski";"Wawrzyniec";"Kraśnik";"Uczestnik bójki u Żyda Józefa Janika z udziałem dragonów (1719)";"#39";"1719";"1";""
+"176";"Polaskiewicz";"Wawrzyniec";"Kraśnik";"Burmistrz i deputowany kraśnicki (1719)";"#32, #45, #46";"1719";"3";""
+"177";"Prusieński";"Andrzej";"Urzędów";"Burmistrz urzędowski toczący spór z Szymonem Iwanickim o pograbione suknie na jarmarku kraśnickim (1719)";"#35, #36, #37, #38";"1719";"4";""
+"178";"Prusieński";"Jan";"Urzędów";"Burmistrz urzędowski przyjmujący 20 fl. do sekwestru od Jana Iwanickiego (1719)";"#41";"1719";"1";""
+"179";"Pękalski";"Tomasz";"Kraśnik";"Kowal zeznający w sprawie Stanisława Bałaty (1719)";"#9";"1719";"1";"Kędzierski?"
+"180";"Radliński";"Józef";"Kraśnik";"Mieszczanin stający przed urzędem 1 IX 1719 (1719)";"#40";"1719";"1";""
+"181";"Radosz";"Kazimierz";"Kraśnik";"Mieszczanin protestujący i manifestujący się przeciw Żydowi Jakubowi (1719)";"#40, #46";"1719";"2";""
+"182";"Rożanek";"Janek";"Kraśnik";"Pozwany w sporze z Antonim Sajdzikiem o łódkę (1719)";"#33";"1719";"1";"Barankiewicz?"
+"183";"Rutkowski";"Maciej";"Kraśnik";"Szlachcic protestujący przeciw Kazimierzowi Kazimierskiemu i o pobicie Skalińskiego (1719)";"#34, #42";"1719";"2";""
+"184";"Rygał";"Jędrzej";"Kraśnik";"Zieleniarz pozwany przez Wojciecha Rymarczyka o dopłatę 6 fl. za krowę (1719)";"#28";"1719";"1";"Krygał"
+"185";"Rymarczyk";"Bartłomiej";"Kraśnik";"Świadek pobicia chłopca Kępy oraz rękojemca Jana Sardzika (1719)";"#20, #21";"1719";"2";""
+"186";"Rymarczyk";"Józef";"Kraśnik";"Poszkodowany przez kradzież Stanisława Bębika (1719)";"#16";"1719";"1";""
+"187";"Rymarczyk";"Wojciech";"Kraśnik";"Mieszczanin, aktor w sporze z Jędrzejem Rygałem o zapłatę za krowę (1719)";"#28";"1719";"1";""
+"188";"Rzążewski";"Antoni";"Kraśnik / Urzędów";"Szlachcic, uczestnik diligentii w sprawie Szymona Frankiewicza (1719)";"#35";"1719";"1";""
+"189";"Sajdzik";"Antoni";"Kraśnik";"Mieszczanin obejmujący rolę Marcina Wardęgi i pozywający o łódkę (1719)";"#32, #33";"1719";"2";""
+"190";"Saplińska";"Janowa";"Kraśnik";"Aktorka w sporze z Grzegorzową Sielachowiczową (1719)";"#30";"1719";"1";"Jabłońska?"
+"191";"Sapra";"Marianna";"Kraśnik";"Lewkowiczowa, sprzedająca dom z komorą i sklepem na rogu rynku Żydowi Berdowi za 400 zł (1719)";"#27";"1719";"1";"Szapira?"
+"192";"Sardzik";"Jan";"Kraśnik";"Skazany na grzywny i tydzień więzienia za pobicie chłopca Michała Kępy (1719)";"#20, #21";"1719";"2";"Sordzik?"
+"193";"Sardzik";"Wojciech";"Kraśnik";"Brat Jana Sardzika uwolniony w procesie z Michałem Kępą (1719)";"#20, #21";"1719";"2";"Sordzik?"
+"194";"Sielachowiczowa";"Grzegorzowa";"Kraśnik";"Pozwana w sporze z Janową Saplińską (1719)";"#30";"1719";"1";""
+"195";"Skaliński";"(nieznany z imienia)";"Kraśnik";"Poszkodowany w pobiciu, o które protestował Maciej Rutkowski (1719)";"#42";"1719";"1";""
+"196";"Skowron";"Szymon";"Kraśnik";"Gospodarz, którego służący zabił świnię (1719)";"#10";"1719";"1";""
+"197";"Sobestyjan";"Łukasz";"Kraśnik";"Strona wpisu ugodowego (1719)";"#31";"1719";"1";""
+"198";"Sokołowski";"Stanisław";"Kraśnik";"Pozwany przez Kazimierza Barankiewicza (1719)";"#14";"1719";"1";""
+"199";"Sokół";"Paweł";"Kraśnik";"Pozwany przez Żydów Lejbka Markowicza i Chaima (1719)";"#14";"1719";"1";""
+"200";"Solecka";"Regina";"Kraśnik";"Sławetna nabywająca dom z chałupą i ogrodem od Andrzeja Boguty i Jadwigi Dzikówny za 55 złp. (1719)";"#45";"1719";"1";""
+"201";"Solecki";"Kazimierz";"Kraśnik";"Burmistrz kraśnicki procesujący się z Janem Bielą o zasianie pola (1719); Burmistrz i rezydent kraśnicki (1719)";"#11, #32, #35, #39, #42, #44, #46";"1719";"7";""
+"202";"Solski";"Jan";"Kraśnik";"Współpozwany o wieczorny napad na Kazimierza Zielonka (1719)";"#26";"1719";"1";""
+"203";"Solski";"Stanisław";"Kraśnik";"Pozwany o pobicie Kazimierza Zielonka oraz żony Kazimierza Żywaka, skazany na kary pieniężne i więzienie (1719)";"#26, #27, #28";"1719";"3";""
+"204";"Sołtysik";"Wawrzyniec";"Kraśnik";"Młodszy kraśnicki, współpozwany w sprawie Kazimierza Barankiewicza (1719)";"#39";"1719";"1";""
+"205";"Stachoń";"Błażej";"Kraśnik";"Pozwany przez Żydówkę Marjankę o 5 zł 15 gr (1719)";"#14";"1719";"1";"Stachowicz?"
+"206";"Stankiewicz";"Kasper";"Kraśnik";"Pisarz miejski kraśnicki (1719)";"#15, #20";"1719";"2";""
+"207";"Staroński";"Jan Bogusław";"Kraśnik";"Szlachcic, mocodawca Franciszka Krzętowskiego (1719)";"#29";"1719";"1";"Sarnowski?"
+"208";"Stasica";"Wawrzyniec";"Przedmieście Piaski (Kraśnik)";"Mieszczanin powracający na Przedmieście Piaski i składający asekurację podatkową (1719)";"#32";"1719";"1";""
+"209";"Synagogi Kraśnickiej";"Rabin";"Kraśnik";"Rabin kraśnicki przyaresztowany przez ekonoma Ordynacji Zamojskiej w domu Błażowskiego (1719)";"#36";"1719";"1";""
+"210";"Szaja";"Łukasz";"Kraśnik";"Uczestnik ugody Barankiewicza z Bielą (1719)";"#12";"1719";"1";""
+"211";"Szaniawski";"Jakub";"Kraśnik";"Żyd protestujący przeciw Maneli Abramowiczowi o pobicie w mieście (1719)";"#39";"1719";"1";"Bieniasz?"
+"212";"Szczęch";"Jakub";"Kraśnik";"Poszkodowany przez kradzież tatarki (1719)";"#16";"1719";"1";""
+"213";"Szczęsny";"Tomasz";"Kraśnik";"Pozwany o zabicie krowy (1719)";"#32";"1719";"1";"Grzęda?"
+"214";"Szostkowski";"Szymon";"Kraśnik";"Powód przeciw Janowi Grymuzie (1719)";"#12";"1719";"1";""
+"215";"Szymanczykowa";"Zofia";"Kraśnik";"Świadek zeznająca o dawnej umowie z Jakubem Kazanką (1719)";"#24";"1719";"1";""
+"216";"Szymanowski";"Marcin";"Kraśnik";"Strona komplanacji o rolę z Janem Budzisławskim (1719)";"#37";"1719";"1";""
+"217";"Szymanowski";"Paweł";"Kraśnik";"Strona komplanacji o rolę z Janem Budzisławskim (1719)";"#37";"1719";"1";""
+"218";"Szymek";"Józef";"Kraśnik";"Pozwany przez wdowę Szymonową (1719)";"#15";"1719";"1";"Szymczyk?"
+"219";"Szynkownik";"Leybuś";"Kraśnik";"Żyd szynkownik kraśnicki pozywający liniarza Mikołaja Klinowskiego o zły słód i piwo (1719)";"#47, #48";"1719";"2";""
+"220";"Tarnowski";"Szymon";"Kraśnik";"Wójt kraśnicki (1719)";"#15";"1719";"1";""
+"221";"Tokarz";"Wojciech";"Kraśnik";"Mieszczanin protestujący i pozywający Żyda Jakuba i Jakuba Krótka o najście chałupy (1719)";"#46";"1719";"1";""
+"222";"Tomaszewski";"Grzegorz";"Kraśnik";"Urzędnik uczestniczący w intromisji ks. Żmijewskiego (1719)";"#15";"1719";"1";""
+"223";"Traskowski";"Stefan";"Kraśnik";"Zmarły mieszczanin wzmiankowany w zeznaniu Marjanny Drożdżowej (zm. przed 1719)";"#24";"1719";"1";""
+"224";"Truszkowski";"Szymon";"Kraśnik";"Pozwany przez Katarzynę Grzelkową (1719)";"#14";"1719";"1";""
+"225";"Trzaskowski";"Jan";"Kraśnik";"Pozwany w inkwizycji Błażeja Księżyca (1719)";"#41";"1719";"1";""
+"226";"Wardęga";"Marcin";"Kraśnik";"Mieszczanin wypuszczający rolę Antoniemu Sajdzikowi na 3 lata (1719)";"#32";"1719";"1";""
+"227";"Wiatr";"Szymon";"Kraśnik";"Pozwany przez Marcina Mrożka (1719)";"#17";"1719";"1";""
+"228";"Wiatr";"Wawrzyniec";"Kraśnik";"Zmarły szwagier Wojciecha Wąsowika, dłużnik (zm. przed 1719)";"#22, #25";"1719";"2";""
+"229";"Wiatrówna";"Katarzyna";"Kraśnik";"Żona Wojciecha Wąsowika, składająca przysięgę na krucyfiksie (1719)";"#29";"1719";"1";""
+"230";"Witek";"Jan";"Kraśnik";"Poszkodowany przez kradzież jęczmienia (1719)";"#16";"1719";"1";""
+"231";"Witek";"Szymon";"Kraśnik";"Poszkodowany przez kradzież zboża Stanisława Bębika (1719)";"#16";"1719";"1";""
+"232";"Wąsowik";"Wojciech";"Kraśnik";"Powód przeciw Adamowi Głowackiemu o 50 zł oraz sukcesję po szwagrze Wawrzyńcu Wiatrze (1719); Mieszczanin składający przysięgę na krucyfiksie wraz z żoną Katarzyną Wiatrówną (1719)";"#18, #25, #29";"1719";"3";""
+"233";"Zagórski";"Mateusz";"Kraśnik";"Ławnik kraśnicki dokonujący intromisji na Górach (1719); Bednarz, ławnik i świadek ugód miejskich (1719)";"#20, #30, #35, #46";"1719";"4";""
+"234";"Zalewska";"Zofia";"Kraśnik";"Zmarła żona Adama Zalewskiego (zm. przed 1719)";"#17";"1719";"1";"Zalewski"
+"235";"Zalewski";"Adam";"Kraśnik";"Zmarły kupiec, po którym sprzedano część ogrodu za 12 zł (zm. przed 1719)";"#17";"1719";"1";""
+"236";"Zamoyski";"Tomasz Józef";"Zamość / Kraśnik";"Ordynat zamoyski, dziedzic kraśnicki wystawiający mandat sądowy (1719)";"#18";"1719";"1";""
+"237";"Zieliński";"Jakub";"Kraśnik";"Kantor kościoła kraśnickiego i opiekun sierot po Adamie Zalewskim (1719)";"#15, #17";"1719";"2";""
+"238";"Zielonek";"Bartłomiej";"Kraśnik";"Zmarły brat Jana Zielonka (zm. przed 1719)";"#14";"1719";"1";""
+"239";"Zielonek";"Jan";"Kraśnik";"Powód przeciw Kazimierzowi Żywakowi o 23 zł długu po bracie Bartłomieju (1719)";"#12, #14";"1719";"2";""
+"240";"Zielonek";"Kazimierz";"Kraśnik";"Mieszczanin protestujący przeciw Stanisławowi i Janowi Solskim o pobicie (1719)";"#26, #27";"1719";"2";""
+"241";"Zielonek";"Mateusz";"Kraśnik";"Pozwany przez Tomasza Lacha o 1 zł 10 gr (1719)";"#16";"1719";"1";""
+"242";"Zielonka";"Stanisław";"Kraśnik";"Pozwany przez Łukasza Kowalczyka (1719)";"#12";"1719";"1";"Zięba?"
+"243";"Ziółkowski";"Wawrzyniec";"Kraśnik";"Świadek w inkwizycji przeciw Janowi Chudzikowi (1719)";"#27";"1719";"1";""
+"244";"Zięć";"Grzegorz";"Kraśnik";"Pozwany w manifestacji Stanisława Biegaja (1719)";"#38";"1719";"1";""
+"245";"Łazkiewicz";"Jakub";"Kraśnik";"Świadek zeznający o wykupieniu pasamanów od Stanisława Biegaja (1719)";"#17";"1719";"1";"Łaszewski?"
+"246";"Łomnicki";"Franciszek";"Kraśnik";"Pełnomocnik przy ugodzie Barankiewicza z Bielą (1719)";"#12";"1719";"1";""
+"247";"Łukman";"Wojciech";"Kraśnik";"Powód przeciw Stanisławowi Królikowi o 4 zł długu (1719)";"#9";"1719";"1";""
+"248";"Świt";"Maciej";"Kraśnik";"Chłop z obdukcją rany na lewej ręce (1719)";"#39";"1719";"1";""
+"249";"Świętek";"Jakub";"Kraśnik";"Rękojemca za Wojciecha Sardzika (1719)";"#21";"1719";"1";""
+"250";"Żmigrod";"Michał";"Kraśnik";"Burmistrz i rezydent kraśnicki, pozywany i wzmiankowany w sporach urzędowych (1719)";"#30, #33, #34, #35, #45, #46, #47";"1719";"7";"Żmigrodzki?"
+"251";"Żmigrod";"Szymon";"Kraśnik";"Właściciel gruntu, na którym mieszkała Katarzyna Czystek (1719)";"#41";"1719";"1";""
+"252";"Żmigrodzki";"Michał";"Kraśnik (okolice)";"Pan, na którego rezydencję uchwalono składkę miejską 300 zł (1719)";"#24";"1719";"1";""
+"253";"Żmijewski";"Michał";"Kraśnik";"Ksiądz otrzymujący intromisję w długu (1719)";"#15";"1719";"1";""
+"254";"Żydowski";"Jan";"Kraśnik";"Pozwany przez Łukasza Kurkowskiego o zabitą świnię (1719)";"#10";"1719";"1";""
+"255";"Żywak";"Kazimierz";"Kraśnik (Piaski)";"Pozwany o 23 zł przez Jana Zielonka i rękojemca na Piaskach (1719); Mieszczanin, aktor w wygranym sporze ze Stanisławem Solskim o pobicie żony (1719)";"#12, #14, #15, #28";"1719";"4";"Rybak?"
+"256";"Żywakowa";"Marjanna";"Kraśnik";"Żona Kazimierza Żywaka współpozwana o 23 zł (1719)";"#14";"1719";"1";"Żywak"
+"257";"Żywicki";"Jakub";"Kraśnik";"Pozwany o niezapłacony czynsz za 2 lata (1719)";"#35";"1719";"1";"Rzywicki?"
+"258";"(Żyd)";"Icko";"Kraśnik";"Żyd odbierający 7 grzywien od Stanisława Balasy (1720)";"#43";"1720";"1";""
+"259";"(Żyd)";"Józef";"Kraśnik";"Ojciec Jakuba Józefowicza składający przysięgę na rodał w bóżnicy kraśnickiej (1720)";"#49";"1720";"1";""
+"260";"(Żyd)";"Lachman";"Kraśnik";"Żyd kraśnicki dochodzący długów od Jakuba Zajączka oraz Barankiewiczów (1720)";"#49, #50";"1720";"2";""
+"261";"(Żydówka)";"Rejza";"Kraśnik";"Żona Żyda Lachmana dochodząca długów od Barankiewiczów (1720)";"#50";"1720";"1";""
+"262";"Balasa";"Stanisław";"Kraśnik";"Mieszczanin rozliczający 7 grzywien z Żydem Ickiem (1720)";"#43";"1720";"1";""
+"263";"Barankiewiczowa";"Anna";"Kraśnik";"Żona podwójciego Jana Barankiewicza pozwana przez Lachmana i Rejzę o dług fl. 3 gr 21 i fl. 2 gr 27 (1720)";"#50";"1720";"1";""
+"264";"Bojanowski";"Stanisław";"Kraśnik";"Szlachcic zapisujący gniadego konia z Żydem Moszkowiczem za fl. 8 na jarmark do Biłgoraja (1720)";"#49, #50";"1720";"2";""
+"265";"Bożny";"Grzegorz";"Rzeczyca Ziemiańska";"Świadek z Rzeczycy Ziemiańskiej zeznający o koniu wziętym przez Stanisława Mazurka od Tomasza Zdeba (1720)";"#50";"1720";"1";""
+"266";"Jarzycki";"Józef";"Kraśnik";"Pozwany przez Stanisława Zdeba o 20 korców żyta ozimego (1720)";"#49";"1720";"1";"Zarzycki"
+"267";"Józefowicz";"Jakub";"Kraśnik";"Żyd składający przysięgę na rodał w bóżnicy kraśnickiej wraz z ojcem Józefem (1720)";"#49";"1720";"1";""
+"268";"Mazurek";"Stanisław";"Rzeczyca Ziemiańska";"Mieszkaniec Rzeczycy Ziemiańskiej, który wziął konia od Tomasza Zdeba (1720)";"#50";"1720";"1";""
+"269";"Moszkowicz";"(nieznany z imienia)";"Kraśnik";"Żyd kraśnicki w zapisie konia ze Stanisławem Bojanowskim (1720)";"#50";"1720";"1";""
+"270";"Moszkowicz";"Czarny";"Kraśnik";"Żyd kraśnicki uczestniczący w zapisie konia ze Stanisławem Bojanowskim (1720)";"#49";"1720";"1";""
+"271";"Zajączek";"Jakub";"Kraśnik";"Skazany na 1 grzywnę kary za niestawiennictwo w sprawie Lachmana (1720)";"#49";"1720";"1";""
+"272";"Zdeb";"Krzysztof";"Kraśnik";"Brat Stanisława Zdeba (1720)";"#49";"1720";"1";""
+"273";"Zdeb";"Stanisław";"Kraśnik";"Brat Krzysztofa Zdeba, aktor w sporze przeciw Józefowi Jarzyckiemu o 20 korców żyta (1720)";"#49";"1720";"1";""
+"274";"Zdeb";"Tomasz";"Przedmieście (Kraśnik)";"Mieszkaniec przedmieścia, od którego Stanisław Mazurek wziął konia (1720)";"#50";"1720";"1";""
