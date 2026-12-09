@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Jednostka 27 – Akta Miasta Kraśnika (1700–1701) | Cyfrowe Kompendium Źródłowe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --bg-tertiary: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --gold-primary: #f59e0b;
+      --gold-glow: rgba(245, 158, 11, 0.25);
+      --purple-accent: #8b5cf6;
+      --accent-cyan: #06b6d4;
+      --border: #334155;
+      --card-bg: rgba(30, 41, 59, 0.85);
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.5rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .portal-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--gold-primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      transition: all 0.2s;
+    }
+    .portal-back-link:hover {
+      background: rgba(245, 158, 11, 0.2);
+      transform: translateY(-1px);
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* NAV TABS */
+    .tabs-nav {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      color: #fff;
+      background: var(--bg-tertiary);
+      border-color: var(--border);
+    }
+
+    .tab-btn.gold-tab.active {
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold-primary);
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.15rem 0.45rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* KONTENER GŁÓWNY I ZAKŁADKI */
+    .container {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* KARTY KPI */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card.gold { border-top: 3px solid var(--gold-primary); }
+    .stat-card.purple { border-top: 3px solid var(--purple-accent); }
+    .stat-card.cyan { border-top: 3px solid var(--accent-cyan); }
+    .stat-card.success { border-top: 3px solid var(--success); }
+
+    .stat-title {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      font-weight: 500;
+    }
+    .stat-value {
+      font-size: 1.8rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .stat-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .info-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* KONTROLKI, WYSZUKIWARKA, PRZYCISKI */
+    .controls-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+      min-width: 200px;
+    }
+    .control-group.wide {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    input[type="text"], input[type="number"], select {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 0.6rem 0.85rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+      border-color: var(--gold-primary);
+    }
+
+    /* UNIFIED PAGINATION BAR STYLES */
+    .pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .pagination-info { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }
+    .pagination-controls { display: flex; align-items: center; gap: 0.4rem; }
+    .page-indicator { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 600; padding: 0 0.5rem; color: #fff; }
+    .page-jump { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem; }
+    .page-jump input { width: 65px; padding: 0.35rem 0.5rem; background: var(--bg-primary); border: 1px solid var(--border); color: #fff; border-radius: 4px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+    .page-btn { background: var(--bg-tertiary); border: 1px solid var(--border); color: #fff; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }
+    .page-btn:hover:not(:disabled) { background: #475569; border-color: var(--gold-primary); color: var(--gold-primary); }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* TABELA I KONTENER TABLE-WRAPPER */
+    .table-wrapper {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    thead th:hover { color: #fff; }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+      transition: background 0.15s;
+      cursor: pointer;
+    }
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    tbody td {
+      padding: 0.85rem 1rem;
+      vertical-align: middle;
+    }
+
+    .badge-scan {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--gold-primary);
+      background: rgba(245, 158, 11, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      display: inline-block;
+    }
+
+    .badge-district {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: rgba(139, 92, 246, 0.15);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      margin: 0.1rem;
+    }
+
+    .badge-variant {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      margin-top: 2px;
+      display: inline-block;
+      padding: 1px 5px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 3px;
+      border: 1px solid #334155;
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-content {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 85vh;
+      margin: 5vh auto;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.5);
+    }
+
+    .modal-header h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-close:hover { color: #fff; }
+
+    .modal-tabs-bar {
+      display: flex;
+      background: rgba(15, 23, 42, 0.75);
+      border-bottom: 1px solid var(--border);
+      padding: 0 1rem;
+    }
+
+    .modal-tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .modal-tab-btn:hover { color: #fff; }
+    .modal-tab-btn.active {
+      color: var(--gold-primary);
+      border-bottom-color: var(--gold-primary);
+    }
+
+    .modal-body {
+      padding: 1.5rem;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .transcription-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    .swa-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .swa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold-primary);
+      color: #000;
+      font-weight: 700;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.2s;
+    }
+    .swa-btn:hover {
+      background: #d97706;
+      transform: translateY(-1px);
+    }
+
+    .occs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    .occs-table th, .occs-table td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .occs-table th {
+      background: rgba(15, 23, 42, 0.5);
+      color: var(--text-muted);
+      text-align: left;
+    }
+
+    /* MONOGRAFIA I KARTY */
+    .monograph-content, .analytics-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .monograph-chapter, .analytic-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .analytic-card {
+      border-left: 4px solid var(--gold-primary);
+    }
+
+    .chapter-title, .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: var(--gold-primary);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding-bottom: 0.5rem;
+    }
+
+    .chapter-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    .monograph-content p, .analytics-content p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 1.6rem; }
+      .container { padding: 0.75rem; }
+      .tabs-nav { padding: 0.5rem; }
+      .tab-btn { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+      .controls-panel { flex-direction: column; }
+      .control-group { width: 100%; }
+      .pagination-bar { flex-direction: column; align-items: stretch; }
+    }
+  
+    /* UNIFIED MODAL SECTION & BUTTON STYLES */
+    .modal-section {
+      margin-bottom: 1.25rem;
+    }
+    .modal-section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-primary);
+      margin-bottom: 0.4rem;
+    }
+    .btn-copy-trans {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--gold-primary);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-copy-trans:hover {
+      background: var(--gold-primary);
+      color: #0f172a;
+    }
+
+
+    .btn {
+      background: var(--bg-tertiary);
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn:hover { background: #475569; }
+    .btn-gold {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(245, 158, 11, 0.4);
+      color: var(--gold-primary);
+    }
+    .btn-gold:hover { background: rgba(245, 158, 11, 0.25); }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      width: 100%;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+    <a href="index.html" class="portal-back-link">← Powrót do Portalu Głównego Kompendiów</a>
+    <div style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:#94a3b8;">
+      AP Lublin • Zespół 35/40/0 • Sygn. 35/40/0/1/27 (dawna sygn. 11 / mikr. 110360) [1700–1701]
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <h1>Akta Miasta Kraśnika – Księga Ogólna Wójtowsko-Ławnicza (J27)</h1>
+    <div class="subtitle">Księga ogólna wójtowsko-ławnicza (czystopis) / Protokół Dekretów (1700–1701) • Partia 1 (skany 1–25 z 157) • Sygn. 35/40/0/1/27</div>
+  </header>
+
+  <!-- PŁASKI PASEK GŁÓWNYCH ZAKŁADEK (DOKŁADNIE 4 ZAKŁADKI) -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('main-tab', this)">
+      <span>📊 Tabela Indeksowa Skanów</span>
+      <span class="tab-badge" id="mainTabBadge">25</span>
+    </button>
+    <button class="tab-btn gold-tab" onclick="switchTab('genealogy-tab', this)">
+      <span>👥 Słownik Genealogiczny Mieszkańców</span>
+      <span class="tab-badge" id="genTabBadge">90</span>
+    </button>
+    <button class="tab-btn cyan-tab" onclick="switchTab('monograph-tab', this)">
+      <span>📜 Monografia Historyczna i Kancelaria</span>
+      <span class="tab-badge">Rozdziały I–IV</span>
+    </button>
+    <button class="tab-btn purple-tab" onclick="switchTab('analytics-tab', this)">
+      <span>💡 Karty Analityczne i Odkrycia</span>
+      <span class="tab-badge">Karty 1–4</span>
+    </button>
+  </nav>
+
+  <main class="container">
+
+    <!-- SEKCJA 1: TABELA GŁÓWNA SKANÓW -->
+    <section id="main-tab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card primary">
+          <div class="stat-title">Postęp Indeksacji Jednostki 27</div>
+          <div class="stat-value" id="kpiMainCount">25</div>
+          <div class="stat-desc">Partia 1: skany 1–25 z 157 (metryki, okładka, fol. 1r–11v) • AP Lublin</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-title">Zindeksowani Mieszkańcy</div>
+          <div class="stat-value" id="kpiGenCount">90</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Transkrypcje In Extenso</div>
+          <div class="stat-value">100% PASS</div>
+          <div class="stat-desc">Pełny odczyt całych kart, dublety mikrofilmowe, warianty [?]</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Ramy Chronologiczne Jednostki</div>
+          <div class="stat-value">1700–1701 r.</div>
+          <div class="stat-desc">4 karty analityczne • 4 rozdziały syntezy</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="mainSearchInput">Szukaj w rejestrze czynności sądowych:</label>
+          <input type="text" id="mainSearchInput" placeholder="Szukaj osoby, paginy, kategorii, opisu sprawy, kwoty lub fragmentu transkrypcji..." oninput="filterMainData()">
+        </div>
+        <div class="control-group">
+          <label for="mainCategoryFilter">Kategoria:</label>
+          <select id="mainCategoryFilter" onchange="filterMainData()">
+            <option value="">Wszystkie kategorie akt</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="mainCenturyFilter">Okres / Rok:</label>
+          <select id="mainCenturyFilter" onchange="filterMainData()">
+            <option value="">Wszystkie lata / okresy</option>
+            <option value="1700">Rok 1700</option>
+            <option value="1701">Rok 1701</option>
+            <option value="1959">Metryki 1959</option>
+            
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetMainFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportMainCSV()" style="white-space:nowrap;">📥 Eksportuj Indeks CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA REJESTRU -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="mainPaginationInfo">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtn" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicator">1 / 1</span>
+          <button class="page-btn" id="mainNextBtn" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInput" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GŁÓWNA (DOKŁADNIE 7 KOLUMN KANONU J40) -->
+      <div class="table-wrapper">
+        <table id="mainTable">
+          <thead>
+            <tr>
+              <th onclick="sortMainTable('nr_skanu')" style="width: 7%;">Skan ↕</th>
+              <th onclick="sortMainTable('strona_pagina')" style="width: 13%;">Pagina ↕</th>
+              <th onclick="sortMainTable('data_rok')" style="width: 10%;">Rok ↕</th>
+              <th style="width: 24%;">Osoby i Podmioty</th>
+              <th onclick="sortMainTable('kategoria')" style="width: 14%;">Kategoria ↕</th>
+              <th style="width: 22%;">Opis Sprawy / Treść Aktu</th>
+              <th style="width: 10%;">Kwoty / Podatki</th>
+            </tr>
+          </thead>
+          <tbody id="mainTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA REJESTRU -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="mainPaginationInfoBot">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtnBot" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="mainNextBtnBot" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInputBot" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: SŁOWNIK GENEALOGICZNY -->
+    <section id="genealogy-tab" class="tab-content">
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-title">Mieszkańcy Kraśnika (unikalne profile)</div>
+          <div class="stat-value" id="genStatCount">90</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Łączna Liczba Wzmianek</div>
+          <div class="stat-value" id="genMentionsCount">117</div>
+          <div class="stat-desc">Zeznania, dekrety, transakcje, asysty</div>
+        </div>
+        <div class="stat-card cyan">
+          <div class="stat-title">De-duplikacja Tożsamości</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-desc">1 osoba fizyczna = 1 rekord</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Format Danych</div>
+          <div class="stat-value">CSV + HTML</div>
+          <div class="stat-desc">Eksport UTF-8-SIG • 9 kolumn relacyjnych</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="genSearchInput">Szukaj mieszkańca (nazwisko, imię, wariant, przedmieście, rola):</label>
+          <input type="text" id="genSearchInput" placeholder="Szukaj po nazwisku, imieniu, roli, wariancie, numerze skanu..." oninput="filterGenData()">
+        </div>
+        <div class="control-group">
+          <label for="genRoleFilter">Funkcja / Rola:</label>
+          <select id="genRoleFilter" onchange="filterGenData()">
+            <option value="">Wszystkie role i urzędy</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="genDistrictFilter">Miejsce:</label>
+          <select id="genDistrictFilter" onchange="filterGenData()">
+            <option value="">Wszystkie dzielnice / przedmieścia</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetGenFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportGenCSV()" style="white-space:nowrap;">📥 Eksportuj Słownik CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA GENEALOGII -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="genPaginationInfo">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtn" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicator">1 / 1</span>
+          <button class="page-btn" id="genNextBtn" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInput" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GENEALOGICZNA (DOKŁADNIE 7 KOLUMN) -->
+      <div class="table-wrapper">
+        <table id="genTable">
+          <thead>
+            <tr>
+              <th onclick="sortGenTable('lp')" style="width: 5%;">Lp. ↕</th>
+              <th onclick="sortGenTable('nazwisko')" style="width: 18%;">Nazwisko ↕</th>
+              <th onclick="sortGenTable('imie')" style="width: 15%;">Imię ↕</th>
+              <th onclick="sortGenTable('miejsce')" style="width: 18%;">Miejsce zamieszkania ↕</th>
+              <th onclick="sortGenTable('funkcja')" style="width: 16%;">Funkcja społeczna ↕</th>
+              <th style="width: 16%;">Roboczo: Nr skanów ↕</th>
+              <th onclick="sortGenTable('zakres_lat')" style="width: 12%;">Zakres lat ↕</th>
+            </tr>
+          </thead>
+          <tbody id="genTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA GENEALOGII -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="genPaginationInfoBot">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtnBot" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="genNextBtnBot" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInputBot" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: PEŁNA SYNTEZA MONOGRAFICZNA -->
+    <section id="monograph-tab" class="tab-content">
+      <div class="monograph-content">
+        <article id="rozdzial-1" class="chapter-card">
+          <h3>Rozdział I. Kodykologia Księgi Nr 11 i pierwsze akta wójtowsko-ławnicze z 1700 r. (#1–#9)</h3>
+          <p>Jednostka archiwalna <strong>35/40/0/1/27</strong> (dawna sygnatura <strong>11</strong>, mikrofilm AP Lublin nr <code>110360</code> z <code>11 IX 1959 r.</code>, przekazana do mikrofilmowania <code>1 IV 1959 r.</code>, wymiary <code>31 × 20 cm</code>, <code>157</code> skanów wobec <code>152</code> zadeklarowanych zdjęć) nosi tytuł <em>[Księga ogólna wójtowsko-ławnicza (czystopis)]</em> (na metryce mikrofilmowej: <em>Księga m. Kraśnika Protokół Dekretów</em>) z zakresem chronologicznym <strong>1700–1701</strong> (#1–#3). Karta informacyjna (#3) odnotowuje strony puste niefilmowane (<code>6v, 77v</code>).</p>
+          <p>Po ciemnej karcie oprawy przedniej (#4) księgę otwierają protokoły wójtowsko-ławnicze z marca–kwietnia <strong>1700 r.</strong> (#5–#9, <code>fol. 1r–3r</code>): protestacja opiekunów i dzieci (Szymon Budzikowski, Piotr Tokarczyk, Tomasz Stasiak i matka Maryanna) o włamanie do komory (#5), rezygnacja gruntu na przedmieściu Zarzyce przez pisarza miejskiego Wojciecha Zdebiowicza na rzecz Wojciecha Kudrela i Zofii (#6), protestacja ławnika Pawła Słomkowskiego przy radcach Wojciechu Grzymałowskim i Janie Onupkowiczu (#7) oraz sprzedaż ogrodu Wojcierzowskiego przez dawnego burmistrza Stanisława Grymuzę i Annę Żebrównę Wojciechowi Zdebiowiczowi za <code>160 zł</code> (#8).</p>
+        </article>
+        <article id="rozdzial-2" class="chapter-card">
+          <h3>Rozdział II. Elekcja magistratu z 19 I 1701 r., rachunki miejskie i ordynacja pokomisyjna (#10–#15)</h3>
+          <p>Na <code>fol. 3v–6r</code> (#10–#15) wpisano kluczowy zabytek ustrojowo-skarbowy: protokół elekcji i rewizji rachunków miejskich przeprowadzonej <strong>19 stycznia 1701 r.</strong> z woli ordynatowej <strong>Anny z Gnińskich Zamoyskiej</strong>, podskarbinej wielkiej koronnej, przez komisarza Jana Świrskiego. Rozliczono w nim uchwałę poborową <code>2000 zł</code> z 1700 r. (percepty rezydentów <strong>Wojciecha Grzymałowskiego</strong> <code>1600 zł</code> i <strong>Adama Połokowicza</strong> <code>1757 zł 27 gr</code> oraz remanenty z 1699 r. po P. Małońskim <code>195 zł 17 gr</code>), wykazując spłaty długów miejskich m.in. Andrzejowi Kopeckiemu (<code>350 zł</code>), Żydom (<code>566 zł 20 gr</code>) i arendarzom Pinkwasowi (<code>33 zł</code>) i Szypkowi (<code>30 zł 10 gr</code>).</p>
+          <p>W elekcji na rok <strong>1701</strong> (#13) konfirmowano na wójta <strong>Jana Majowskiego</strong>, obrano czterech burmistrzów (<strong>Adama Połokowicza</strong>, <strong>Wojciecha Grzymałowskiego</strong>, <strong>Wawrzyńca Pilaszkiewicza</strong> i <strong>Stanisława Szczutkowicza</strong>) oraz deputata do Trybunału Zamoyskiego (<strong>Jana Barankiewicza</strong>). Ordynacja komisarza w 6 punktach (#14–#15) nakazywała wybór szafarza i pisarza, dokończenie budowy ratusza (<code>50 zł</code> od Żydów), naprawę dróg oraz uchwałę <code>1000 zł</code> na spłatę długów żydowskich.</p>
+        </article>
+        <article id="rozdzial-3" class="chapter-card">
+          <h3>Rozdział III. Sesje sądowe ze stycznia i początku lutego 1701 r.: spory o drzewo, bractwo i zwady (#16–#20)</h3>
+          <p>Po pustym odwrociu <code>fol. 6v</code> księga przechodzi do regularnych rokówek sądu wójtowsko-ławniczego od <strong>28 stycznia 1701 r.</strong> (#16–#20, <code>fol. 7r–9r</code>) pod przewodnictwem wójta Jana Majowskiego i ławników Jana Barankowicza, Stefana Czutkowicza oraz Wojciecha Boszkiewicza. Rozpatrywano m.in. skargę dzierżawcy wapiennego Jakuba Żyda przeciw Wojciechowej Szyrynie o drzewo (#16), proces podskarbiego bractwa Różańca Świętego Adama Połokowicza przeciw Tomaszowi Jardzykowi (#17), spór burmistrza Wojciecha Grzymałowskiego z młynarzem Józefem Wilkiem o wymiar kapusty (#17) oraz inkwizycję w sprawie zwady braci Jardzyków przed domem Żyda Cyrla i w domu Żyda Helki (#18–#19).</p>
+          <p>W sesji z środy po św. Walentym (#20) odnotowano komplanację przedmieszczanina Stanisława Bratkowskiego z Jakubem Wielhazym z Zarzyc (<code>1 zł 1 gr</code> za furę żyta), spory Jakuba Wadziana ze Stanisławem Parzyką i Stanisława Pisarzkowicza z Tomaszem Banaszkiem (<code>1 zł 10 gr</code>) oraz świadectwo młynarza Józefa Wilka.</p>
+        </article>
+        <article id="rozdzial-4" class="chapter-card">
+          <h3>Rozdział IV. Procesy o długi, handel lubelski i egzekucja Trybunału Zamoyskiego (II 1701, #21–#25)</h3>
+          <p>Końcowe karty Partii 1 (<code>fol. 9v–11v</code>, #21–#25) obejmują sesje z 18–25 lutego <strong>1701 r.</strong>: inkwizycję Wojciecha Dalmaczyka przeciw Agnieszce Barankowiczównie (córce Jana Barankowicza i Katarzyny) z zeznaniami Pawła Niedziałka i Macieja Bidy (#21), wyrok w sprawie Żyda lubelskiego Izraela przeciw Janowi Taszyńskiemu o <code>24 zł</code> z karty lubelskiej (#22) oraz proces Lejbusia Markowicza przeciw Wojciechowi Słocie o <code>12 zł</code> za skórki (#22).</p>
+          <p>Na #23 zapisano rezygnację kwatery roli na Piasku przez Stanisława Pękacza (z udziałem Andrzeja Pękacza i Doroty z Kozarynów) na rzecz Jana Mielca, a na #24–#25 dekrety o <code>17 zł 22 gr</code> długu, kontumacje z powództwa Jana Barankowicza, Wojciecha Grzymałowskiego i Tomasza Banaszka oraz sprawę mieszczanina Bartłomieja Macaka przeciw Lejzorowi Dawidowiczowi o egzekucję dekretu Trybunału Zamojskiego (#25).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEKCJA 4: KLUCZOWE ODKRYCIA I PRZEŁOMY -->
+    <section id="analytics-tab" class="tab-content">
+      <div class="analytics-content">
+        <div class="card">
+            <div class="card-header"><span>Karta 1 • Skany #1–#9 (1700; 1959)</span><span class="tag">Kodykologia / Zarzyce</span></div>
+            <p><strong>Zakres:</strong> metryki z 1959 r., oprawa przednia oraz <code>fol. 1r–3r</code>. Księga czystopisu wójtowsko-ławniczego nr 11 (mikr. 110360, 31×20 cm); sprzedaż gruntu na Zarzyce przez pisarza W. Zdebiowicza (#6) oraz ogrodu Wojcierzowskiego za <code>160 zł</code> przez dawnego burmistrza S. Grymuzę (#8).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 2 • Skany #10–#15 (19 I 1701)</span><span class="tag">Elekcja / Rachunki</span></div>
+            <p><strong>Zakres:</strong> <code>fol. 3v–6r</code>. Elekcja magistratu i bilans rachunków miejskich przed komisarzem Janem Świrskim z woli podskarbinej Anny Zamoyskiej: uchwała <code>2000 zł</code>, percepty W. Grzymałowskiego (<code>1600 zł</code>) i A. Połokowicza (<code>1757 zł 27 gr</code>), wójt Jan Majowski i 6-punktowa ordynacja o dokończeniu ratusza (#13–#15).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 3 • Skany #16–#20 (I–II 1701)</span><span class="tag">Sąd Wójtowski</span></div>
+            <p><strong>Zakres:</strong> <code>fol. 7r–9r</code>. Sesje sądu wójta Jana Majowskiego i ławników: proces podskarbiego bractwa Różańca Świętego Adama Połokowicza (#17), spór o wymiar kapusty z młynarzem Józefem Wilkiem (#17) oraz inkwizycja o pobicie w domu Żyda Helki i przed domem Cyrla (#18–#19).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 4 • Skany #21–#25 (II 1701)</span><span class="tag">Handel / Trybunał</span></div>
+            <p><strong>Zakres:</strong> <code>fol. 9v–11v</code>. Sprawa Dalmaczyka z Agnieszką Barankowiczówną (#21), dekret Żyda lubelskiego Izraela na <code>24 zł</code> (#22), sprzedaż kwatery roli na Piasku (#23) oraz egzekucja dekretu Trybunału Zamojskiego Bartłomieja Macaka z Lejzorem Dawidowiczem (#25).</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL SZCZEGÓŁÓW (3 ZAKŁADKI KANONU J40 DLA SKANU / MODAL DLA GENEALOGII) -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">SZCZEGÓŁY</h3>
+        <button class="modal-close" onclick="closeModal()">×</button>
+      </div>
+
+      <!-- Pasek 3 zakładek modalu skanu (ukrywany w modalu osoby) -->
+      <div id="modalTabsBar" class="modal-tabs-bar" style="display: none;">
+        <button class="modal-tab-btn active" id="tabBtnMeta" onclick="switchModalTab('meta')">📋 Opis i metadane</button>
+        <button class="modal-tab-btn" id="tabBtnTrans" onclick="switchModalTab('trans')">📜 Transkrypcja</button>
+        <button class="modal-tab-btn" id="tabBtnLink" onclick="switchModalTab('link')">🔗 Link do oryginału</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Zawartość wstrzykiwana przez JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DANE ŹRÓDŁOWE J19
+    const mainData = [{"nr_skanu": "1", "pagina": "Metryka początkowa", "data_rok": "1959", "osoby_i_podmioty": "", "kategoria": "Metryka archiwalna", "opis_sprawy": "Karta tytułowa mikrofilmu Wojewódzkiego Archiwum Państwowego w Lublinie (Akta Miasta Kraśnika, nr tomu 11, nr mikrofilmu 110360, początek, 11 IX 1959 r.).", "kwoty_i_podatki": "brak", "transkrypcja": "WOJEWÓDZKIE\nARCHIWUM PAŃSTWOWE\nLUBLIN\nAKTA MIASTA: KRAŚNIKA\nNR TOMU 11\nNR MIKROFILMU 110360\nLAB. MIKROFILM. ARCH. DOKUM. MECHANICZNEJ\nPOCZĄTEK\nDN. 11 M-C 9 ROK 1959 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "2", "pagina": "Metryczka mikrofilmowa", "data_rok": "1959", "osoby_i_podmioty": "", "kategoria": "Metryka archiwalna", "opis_sprawy": "Formularz metryczki archiwalnej (Wzór 1): Księga m. Kraśnika Protokół Dekretów, sygnatura archiwalna 11, data przekazania do mikrofilmowania 1 IV 1959 r., ilość zdjęć 152, nr mikrofilmu 110360.", "kwoty_i_podatki": "brak", "transkrypcja": "Wojewódzkie Archiwum Państwowe w Lublinie\nWzór 1\nWypełnia archiwum\n1. Nazwa Archiwum\n2. Nazwa zespołu lub zbioru: Księga m. Kraśnika Protokół Dekretów\n3. Sygnatura archiwalna: 11\n4. Data przekazania akt do mikrofilmowania: 1.IV.1959 r.\n5. Ilość zdjęć: 152\n6. Nr książki kontrolnej: 110.360\nWypełnia stacja mikrofilmowa\n1. Fotografowano dnia\n2. K.T. przyjęła całość\n3. Data przekazania do magazynu", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "3", "pagina": "Karta informacyjna", "data_rok": "1959", "osoby_i_podmioty": "", "kategoria": "Metryka archiwalna", "opis_sprawy": "Karta informacyjna mikrofilmu (Kraśnik 11): łączna ilość zdjęć 152, wykaz stron pustych niefilmowanych: 6v, 77v; wymiary jednostki archiwalnej 31 x 20 cm.", "kwoty_i_podatki": "brak", "transkrypcja": "Kraśnik 11\nKARTA INFORMACYJNA\nŁączna ilość zdjęć: 152\nWykaz stron pustych niefilmowanych:\n6v, 77v,\nWymiary dokumentu, obmiar jednostki archiwalnej\nw cm. wysokość x szerokość 31 x 20", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "4", "pagina": "Okładka przednia", "data_rok": "1700", "osoby_i_podmioty": "", "kategoria": "Okładka / Kodykologia", "opis_sprawy": "Ciemna karta oprawy przedniej księgi wójtowsko-ławniczej (czystopisu) z widocznymi przetarciami na prawej krawędzi.", "kwoty_i_podatki": "brak", "transkrypcja": "[karta oprawy przedniej — niemal całkowicie czarna, z drobnymi przetarciami na prawej krawędzi bez czytelnego tekstu]", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "5", "pagina": "fol. 1r", "data_rok": "1700", "osoby_i_podmioty": "[Szymon Budzikowski / Szymona Budzikos?], [Piotr Tokarczyk / Piotra Tokarczyka], [Jakub Pacanek / Jakuba Pacanka?], [Tomasz Stasiak / Tomasza Stasiaka], [Maryanna Stasiakowa / Maryanny matki]", "kategoria": "Protestacja", "opis_sprawy": "Pierwsza karta księgi (1700 r.): zatarty początek wpisu oraz protestacja przed urzędem wójtowsko-ławniczym kraśnickim (Feria Quarta post Dominicam Passionis Quadrag. 1700) w imieniu dzieci i opiekunów (Szymon Budzikowski, Piotr Tokarczyk, Jakub Pacanek, Tomasz Stasiak i matka Maryanna) o włamanie do komory i zabranie sprzętów domowych.", "kwoty_i_podatki": "brak", "transkrypcja": "[górne wiersze mocno zatarte, ledwo czytelne:]\n... in forma protestationis solita ...\nActum Coram Officio Advocatiali\nScabinali Crasnicensi Feria Quarta\npost Dominicam Passionis Quadrag.\nproxima Anno Domini Millesimo\nSeptingentesimo [1700]\nPrzed Sądem y Aktami mieyskiemi Woytowskiemi\ny Ławniczemi Krasnickiemi w osobie swey przy\n... Szymona [Budzikos? / Budzikowskiego?] y Małzonka w przytomnosci\nPiotra Tokarczyka Przedmieszczanina y\nMacieia y Jakuba [Pacanka?] synowie ...\nmieysca niemaiący z choroby od Boga nawiedzo\nnego Opiekunow ... przed tymże urzędem\n... Tomasza Stasiaka y Maryanny matki ...\nsolennie protestowali się oto że Oni synowie\nswoich Szymona y innych przechowaią ...\nbie ktorzy szkody rożne sąsiadom czynią ...\nnowie protestuiącym się powazyli się ...\nsposobem dobyc się do Komory tamże rożne\ncenne sprzęty domowe zabrać ... na ostatku\ntenże sobie na statych bo pomienieni ...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "6", "pagina": "fol. 1v", "data_rok": "1700", "osoby_i_podmioty": "[Wojciech Zdebiowicz / Woyciech Zdebiowicz Pisarz Mieyski Krasnicki], [Adam Zdebiowicz / Adama Zdebiowicza], [Wojciech Kudrel / Woyciechowi Kudrelowi], [Zofia Kudrelowa / Zofii małżonkom], [Stanisław Szafranek / Stanisława Safranka], [Wojciech Jardzyk / Woyciecha Jardzyka]", "kategoria": "Sprzedaż gruntu", "opis_sprawy": "Dokończenie łacińskiej protestacji z fol. 1r; wpis z czwartku po Niedzieli Męki Pańskiej 1700 r.: pisarz miejski kraśnicki Wojciech Zdebiowicz zeznaje rezygnację gruntu po Adamie Zdebiowiczu na przedmieściu Zarzyce (między Stanisławem Szafrankiem a Wojciechem Jardzykiem) na rzecz Wojciecha Kudrela i żony Zofii.", "kwoty_i_podatki": "kwota wpisana na dalszej karcie / zatarta", "transkrypcja": "... [dokończenie protestacji po łacinie:] ...\nCuius Protestationis venia ... praesentavit ...\ncomprobare parati protestantes\ndamno iure mediante vindicaturus.\nActum Coram Officio Advocatiali\net Scabinali Crasnicensi Feria Quin\nta post Dominicam Passionis Qua\ndrag. proxima Anno Domini Mil\nlesimo Septingentesimo.\nPrzed Urzędem y Aktami ninieyszemi Woytow\nskiemi y Ławniczemi Krasnickiemi w osobie swo\niey stanąwszy Ucciwy Woyciech Zdebiowicz Pi\nsarz Mieyski Krasnicki zdrowym Umysłem na\nCiele dobrowolnie zeznał praesentibusque zeznaje\nIz On dobra swoie własne przez Adama Zdebio\nwicza ad praesens przytomnego do zapisu niney\nszego stosuiąc się Ucciwemu Woyciechowi Ku\ndrelowi y Zofii małżonkom za summe złotych\npolskich ... z przydzielenia roli leżącey między\nmiedzami Ucciwych Stanisława Safranka z ie\ndney a Woyciecha Jardzyka z drugiey strony\nna Przedmiesciu Zarzyce nazwanego przedali dali daro[wali]", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "7", "pagina": "fol. 2r", "data_rok": "1700", "osoby_i_podmioty": "[Paweł Słomkowski / Sławetny Pan Paweł Słomkowski Ławnik], [Wojciech Grzymałowski / Sławetny Pan Woyciech Grzymałowski], [Jan Onupkowicz / Jan Onupkowicz Radca], [Boruch / Nieewiernym Boruchem Zydem], [Marcin Rymarczyk / Rymarczyk]", "kategoria": "Protestacja / Spór sądowy", "opis_sprawy": "Dokończenie rezygnacji gruntu na Zarzyce; protestacja ławnika Pawła Słomkowskiego o powołaniu świadków przy burmistrzu i radcach Wojciechu Grzymałowskim i Janie Onupkowiczu oraz szkodzie z długu nieboszczyka; początek sprawy Borucha Żyda przeciw Marcinowi Rymarczykowi.", "kwoty_i_podatki": "brak", "transkrypcja": "zostawiaiąc ani excepuiąc y owszem w polskie\nprawo na pomienionych Kupcow doświadczonych\nymci mocą własną intromissyi dopuszczaiąc\nZa którą od wszelkich impeticyi zapisuią\nsię ... in forma Juris ... quam plenissi\nma et perfectissima.\nSub eodem Actu\nPrzed Sądem y Aktami ninieyszemi Woytowskiemi y Ławniczemi\nKrasnickiemi w osobie swoiey przyszedłszy\nSławetny Pan Paweł Słomkowski Sądowy y Kra\nsnicki Ławnik ... dowiedziało się od tych\nludzi ... przysięgali że Sławetny Pan Woyciech\nGrzymałowski y Jan Onupkowicz Radca y Burmi\nstrz będąc przy tey sprawie tym świadkom od\ngadzali po stronie ... odpowiadali Ucciwi\ny kto tako nie dosięga sprawie in foro compe\ntenti ... za tamowanie\nsprawy ztąd szkody nie znosi protestant dla\nich impeticyi dlaczego ... długu swe\ngo ... Nieboszczyka ... y rze\nczy ... iterum atque iterum\nprotestant ... in forma proce\nssionis ... quam plenissima et perfectissima.\nInter Boruch et Rymarczyk.\nW sprawie y Akcyi między Niewiernym Boruchem\nZydem Obywatelem Krasnickim a Ucciwym Mar...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "8", "pagina": "fol. 2v", "data_rok": "1700", "osoby_i_podmioty": "[Stanisław Grymuza / Sławetny Stanisław Grymuza Burmistrz dawny Krasnicki], [Anna Żebrówna / Anna Zebrowna Małżonkowie], [Wojciech Zdebiowicz / Ucciwemu Woyciechowi Zdebiowiczowi]", "kategoria": "Sprzedaż nieruchomości", "opis_sprawy": "Dokończenie zapisu z fol. 2r (od drogi publicznej przedmiejskiej aż do granic wyżnickich); sprzedaż ogrodu Wojcierzowskiego na przedmieściu kraśnickim przez dawnego burmistrza Stanisława Grymuzę i Annę Żebrównę Wojciechowi Zdebiowiczowi za 160 zł polskich.", "kwoty_i_podatki": "160 zł polskich (cena ogrodu Wojcierzowskiego)", "transkrypcja": "wali wiecznemi czasy ... grunta ... mie\nczyniąc od drogi publiczney Przedmieyskiey aż\ndo granic Wyznickich wolne nie zawiedzione ani\nżadnym długiem nie obciązone pomienionym Kupcom\ny Onych Sukcessorom przedali darowali obadwa\nSyn z Oycem Intromissyi dopuscili Za którą\nkola impeticyi ... opusciunt sese\ntuituros ... in forma Juris Venditores ac pro Evictio\nne cautione quam plenissima et perfectissima.\nSub eodem Actu.\nPrzed Urzędem y Aktami ninieyszemi Woytow\nskiemi y Ławniczemi Krasnickiemi w osobach\nswoich stanąwszy Sławetny Stanisław Grymuza\nBurmistrz dawny Krasnicki y Anna Zebrowna\nMałżonkowie zdrowi na Cielech y Umysłach\nbędący Jasnie Jawnie dobrowolnie zeznali pre\nsentibusque zeznaią Iż Oni dobra swoie własne\nspecifice Ogrod Woycierzowski seu We\nolonowski z dawna nazwany tu na Przedmie\nsciu Krasnickim leżący z jego należytościami Uc\nciwemu Woyciechowi Zdebiowiczowi y Jego Suk\ncessorom za summę złotych polskich sto szesc\ndziesiąt monety w Koronie idącey wolny nie\nzawiedziony Ani długami y Wyderkaffami nie\nobciązony ... oblioni przedali daro\nwali ... przedaią daią daruią\nku sobie prawa wolności uzywania nie...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "9", "pagina": "fol. 3r", "data_rok": "1700", "osoby_i_podmioty": "[Marcin Rymarczyk / Rymarczyka], [Boruch / Boruchem Zydem], [Matyasz Plewik / Matyaszem Plewikiem], [Wojciech Skalski / Woyciechem Skalskim], [Stanisław Tyrawski / Stanislaum Tyrawski]", "kategoria": "Dekret / Spór sądowy", "opis_sprawy": "Dokończenie dekretu przeciw Marcinowi Rymarczykowi (nakaz oddania 3 zł lub sukni oraz sprawa z Boruchem o kaszę); dekret w sprawie Matyasza Plewika przeciw Wojciechowi Skalskiemu o 8 zł długu i koszty; rozpoczęcie wpisu sprawy szlachetnego Stanisława Tyrawskiego z małżonką (Feria Sexta post Dominicam Laetare 1700).", "kwoty_i_podatki": "3 zł (Rymarczyk); 8 zł (Plewik vs Skalski)", "transkrypcja": "... snow Rymarczyka Sąd ninieyszy nakazał aby pozwa\nny złoty 3 y ... in instanti oddał także zło\ntych trzy co suknie sub poena ... odbieraiąc\nInter eosdem.\nW sprawie y Akcyi między Niewiernym Boruchem\nŻydem Aktorem z iedney A Marcinem Rymarczykiem\nz drugiey strony pozwanym o kaszę ... alio\nmo ... quatenus ... Citatus ...\npłacić ... rąk ... aktorowi\nnieidzie.\nInter Matiam Plewik Actorem\nW sprawie między Ucciwym Matyaszem Plewi\nkiem Aktorem A Woyciechem Skalskim pozwa\nnym de ... adradzi Urząd ... dekretuje\npozwany złotych osm polskich z Kosztami Akto\nrowi ... drogę czyniąc niemu\nExactorowi zachować ... sub rigore\nActum Coram Officio Advocatiali et Scabinali\nCrasnicensi Feria Sexta post Dominicam\nLaetare Quadragesimalem proxima Anno\nDomini Millesimo Septingentesimo\nInter Honoratum Stanislaum Tyrawski Acto\nrem ab una et Honoratam Consortem suam ...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "10", "pagina": "fol. 3v", "data_rok": "1701", "osoby_i_podmioty": "[Anna Zamoyska / Jasnie Wielmozney JeyMci Pani Anny z Gnińskich Zamoyskiey Podskarbiney Wielkiey Koronney], [Jan Świrski / JM Pana Jana Swinskiego?], [Wojciech Grzymałowski / P. Grzymałowskiego Rezydenta], [Małoński / P. Małońskiego]", "kategoria": "Elekcja / Rachunki miejskie", "opis_sprawy": "Uroczyste otwarcie elekcji magistratu i rozliczenia rachunków miejskich z dnia 19 I 1701 r. z woli Anny z Gnińskich Zamoyskiej podskarbiny wielkiej koronnej: przegląd percept i ekspens za rok 1700 (uchwała 2000 zł, remanent po P. Grzymałowskim 293 zł 27 gr oraz z r. 1699 po P. Małońskim 195 zł 17 gr — razem 489 zł 14 gr).", "kwoty_i_podatki": "2000 zł (uchwała roczna); 293 zł 27 gr + 195 zł 17 gr = 489 zł 14 gr (remanenty)", "transkrypcja": "Działo się dnia dziewiętnaste\ngo Miesiąca Stycznia Roku Panske\ngo Tysiącznego Siedmsetnego Pierwszego\nCzyniąc dosyć funkcyi moiey stosuiąc się oraz\ndo praw y Przywilejow Miasta Krasnika z\nwoli Jasnie Wielmozney JeyMci Pani Anny\nz Gnińskich Zamoyskiey Podskarbiney\nWielkiey Koronney, Gnienskiey, Bolimow\nskiey, Płockiey, Żydaczewskiey Starosciney\nzjechałem na Elekcyą Magistratu, do\nktorey niżelim przystąpił w przod Rachun\nki Percept y Expens od PP. Burmistrzow\nodebrałem, ktorych Rachunkow takowa\nkładzie się specyfikacya.\nZ przeszłoroczney Elekcyi do Kommissyi, kto\nra się przez mnie y JM Pana Jana [Swinskiego?]\nexpensowała uchwalono było poboru\nna zł. 2000. z tychże dał calculum P. Grzy\nmałowski Rezydent na ten czas według\nrachunku summy tey zostało było na Re\nmanentach między Pospólstwem fl. 293 gr 27\nRemanentu także między Pospólstwem\nex Anno 1699 było ze składki na sto\ntył tysiąc za rezydencyi natenczas\nP. Małońskiego uchwaloney — fl. 195 gr 17\nIn Summa fl. 489 gr 14.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "11", "pagina": "fol. 4r", "data_rok": "1701", "osoby_i_podmioty": "[Wojciech Grzymałowski / P. Grzymałowskiego Rezydenta], [Andrzej Kopecki / IMci Panu Andrzejowi Kopeckiemu]", "kategoria": "Rachunki miejskie", "opis_sprawy": "Dalszy ciąg rozliczenia remanentów (niewybrane 67 zł, residuum 482 zł 15 gr przeznaczone na składkę komisji z maja 1700 r.) oraz Percepta i Expensa za rezydencji P. Grzymałowskiego: z uchwały 2000 zł po potrąceniu długów zostało 1600 zł, z czego wypłacono IMci Panu Andrzejowi Kopeckiemu 350 zł i Żydom 566 zł 20 gr.", "kwoty_i_podatki": "67 zł (niewybrane); 482 zł 15 gr (residuum); 1600 zł (percepta Grzymałowskiego); 350 zł (A. Kopecki); 566 zł 20 gr (Żydom)", "transkrypcja": "Na też Remanenta niewybrali ba\nwili tylko fl. 67 —\nKtóremi długi winne popłacono w\nracie, a in parte Dłużnikom się\nniekazało aby od dziesiątnowych\nbiorących długach swoich na co dało\nim Regestryk ręką moią podpisane.\nResiduum tego Remanentu fl. 482\ngr 15 zostało dla Pospolstwa dłu\ngu. Następuią Składki wybierane\ndo Kommissyi d. 7 Maii Anno 1700\nodprawioney do tego czasu.\nPercepta do rąk P. Grzyma\nłowskiego Rezydenta.\nStanęła Uchwała na fl. 2000, ale że\nludzi po exekwowaniu tych Uchwał\nktore na zapłacenie długow u bez\nKatolikow zaciągnionych bywaią sta\nnowione, dla tego wytrąciwszy na\nte grosz na nich przychodzący, zo\nstało do wybrania od Pospolstwa fl. 1600.\nExpensa tey Summy.\nZapłacono długu winnego IMci Panu An\ndrzeiowi Kopeckiemu — fl. 350\nŻydom oddano długu winnego — fl. 566 gr 20", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "12", "pagina": "fol. 4v", "data_rok": "1701", "osoby_i_podmioty": "[Gorayski / Gorayskiemu], [Pinkwas / Pinkwasowi Arendarzowi], [Szypek / Szypkowi Arendarzowi], [Adam Połokowicz / P. Połokowicza Rezydenta], [Wojciech Grzymałowski / P. Grzymałowskiego]", "kategoria": "Rachunki miejskie", "opis_sprawy": "Dokończenie ekspensy P. Grzymałowskiego (Podstarościemu stróżkiemu 88 zł 10 gr, Gorayskiemu 13 zł, arendarzowi Pinkwasowi 33 zł, arendarzowi Szypkowi 30 zł 10 gr, P. Połokowiczowi 157 zł 27 gr, reszty u pospólstwa 366 zł 16 gr, remanent 16 zł — łącznie 1600 zł) oraz Percepta P. Połokowicza (1600 zł + 157 zł 27 gr = 1757 zł 27 gr).", "kwoty_i_podatki": "88 zł 10 gr, 13 zł, 33 zł, 30 zł 10 gr, 157 zł 27 gr, 366 zł 16 gr, 16 zł (suma 1600 zł); 1757 zł 27 gr (percepta Połokowicza)", "transkrypcja": "Podstarościemu Strożkiemu dłu\ngu oddano — fl. 88. 10.\nGorayskiemu ad rationem długu — fl. 13.\nPinkwasowi Arendarzowi długu kto\nry w domach miewa za stracony do dłu\ngow nie wchodzi — fl. 33.\nSzypkowi Arendarzowi także — fl. 30. 10\nP. Połokowicz za rezydencyi swoiey\nwybrał, ktore się w Perceptę jego\nin pra kładą — fl. 157. 27\nNa resztach zostało, to iest co\nwybrać nie mogł inopiae in quia\nPospólstwa — fl. 366. 16\nRemanet u P. Grzymałowskiego — fl. 16\nTe się na dług Żydom uiechały.\nSumma fl. facit fl. 1600\nPercepta do rąk P. Poło\nkowicza Rezydenta.\nStanęła Uchwała na fl. 2000 ale\nz tey racyi jako się wyżey położy\nło nie wybierał tylko — fl. 1600\nPo skończoney Rezydencyi P. Grzy\nmałowskiego wybrał z pierwszey U\nchwały na fl. 2000 — fl. 157. 27.\nSumma fl. 1757. 27.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "13", "pagina": "fol. 5r", "data_rok": "1701", "osoby_i_podmioty": "[Adam Połokowicz / R. Adam Połokowicz], [Jan Majowski / Sławetny Jan Maionski?], [Wojciech Grzymałowski / R. Woyciech Grzymałowski], [Wawrzyniec Pilaszkiewicz / R. Wawrzyniec Pilaszkowic], [Stanisław Szczutkowicz / R. Stanisław Szczutkowicz], [Jan Barankiewicz / P. Jan Barankiewicz]", "kategoria": "Elekcja / Rachunki miejskie", "opis_sprawy": "Ekspensa P. Połokowicza z sumy 1757 zł 27 gr (1474 zł 7 gr wykazane regestrem, 269 zł 15 gr dla pospólstwa, 14 zł 5 gr remanentu = 1757 zł 27 gr), wzmianka o niewybranej składce 160 zł oraz wynik elekcji magistratu na rok 1701: wójt Jan Majowski, burmistrzowie Adam Połokowicz, Wojciech Grzymałowski, Wawrzyniec Pilaszkiewicz, Stanisław Szczutkowicz i deputat trybunalski Jan Barankiewicz.", "kwoty_i_podatki": "1474 zł 7 gr + 269 zł 15 gr + 14 zł 5 gr = 1757 zł 27 gr; 160 zł (składka niewybrana)", "transkrypcja": "Expensa tey Summy.\nPokazał expensę Regestrem wy\nkazanym z długami popłaconemi — fl. 1474. 7\nWybrał dobrał ludzi dla Pospolstwa — fl. 269. 15\nRemanet przy P. Połokowiczu — fl. 14. 5\nSumma fl. facit fl. 1757. 27.\nUchwalona iest także składka na\nzłotych sto szesdziesiąt, ale że nie\niest in toto wybrana dla tego\nz niey Rachunek reservatur do\nprzyszłoroczney circa electionem kal\nkulacyi. Do skończonych tedy ma\ndo iednego Rachunkow do Elek\ncyi przystąpiłem.\nNa Urząd Woytowski\nSławetny Jan [Maionski? / Majowski?] confirmowany.\nNa Urząd Burmistrzowski.\n1. R. Adam Połokowicz.\n2. R. Woyciech Grzymałowski.\n3. R. Wawrzyniec Pilaszkowic.\n4. R. Stanisław Szczutkowicz.\nDeputat na Sądy Trybunału\nZamoyskiego P. Jan Barankiewicz.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "14", "pagina": "fol. 5v", "data_rok": "1701", "osoby_i_podmioty": "[Wawrzyniec Pilaszkiewicz / Pilaszkowic], [Stanisław Szczutkowicz / Szczutkowicz]", "kategoria": "Elekcja / Ordynacja", "opis_sprawy": "Dalszy ciąg aktu elekcyjnego z 19 I 1701 r.: obowiązek wyboru szafarza miejskiego i zdolnego pisarza, zaprzysiężenie nowo obranych rajców i burmistrzów Pilaszkiewicza i Szczutkowicza na prawo magdeburskie oraz pierwszy punkt ordynacji komisarza dla magistratu (ochrona ubogich, naprawa dróg publicznych, zakaz niepotrzebnych ekspens i prywatnych targic).", "kwoty_i_podatki": "brak", "transkrypcja": "Szafarza któryby według Sumienia y potrze\nby Miasta wybierał podatki Magi\nstrat powinien obrać.\nPisarza także hunc Officio idoneum Ma\ngistrat starać się będzie aby miał.\nNowo tedy obrany Magistrat albo\nraczey Burmistrze dwa to iest Pilasz\nkowic y Szczutkowicz jurament na ro\ntę w Prawie Maydeburskim opisaną\nodprawili. Po odprawioney też mo\ndo sedmio Elekcyi, te się daią Magi\nstratowi Ordynacye.\n1. Przy przeszłoroczney Elekcyi do conser\nwacyi dobrego porządku dały się były\nordynacye, te że ad effectum niewszy\nstkie, ob negligentiam Magistratu meriti\npowinni by byli karani, ob spem iednak\ncorrectionis onym indultum, ea conditi\none aby wszystkim punctom dosyć uczy\nnili, osobliwie w postanowieniu sądziech\nexclusis miserabilibus personis, w napra\nwowaniu drog publicznych, w wstrzymaniu\nsię od niepotrzebnych expens y targicyi\nprywatnych, bo inaczy surowo oto Ma\ngistrat karany będzie, ieżeli tego prze\nstrzegac nie będzie, y w Rachunkach da\nBog przyszłych przyjęto nie będzie.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "15", "pagina": "fol. 6r", "data_rok": "1701", "osoby_i_podmioty": "[Jan Świrski / Jan Swirski?]", "kategoria": "Elekcja / Ordynacja", "opis_sprawy": "Punkty 2–6 ordynacji pokomisyjnej z 19 I 1701 r.: nakaz dokończenia budowy ratusza (50 zł oddane już przez Żydów), zakaz wydawania z publicznych składek na prywatne potrzeby z wyjątkiem płacy pisarzowi i słudze miejskiemu, terminowość wybierania uchwał bez remanentów, powołanie się na komisję z 7 V 1700 r. oraz uchwała na 1000 zł na spłatę długów żydowskich z podpisem komisarza.", "kwoty_i_podatki": "50 zł (od Żydów na ratusz); 1000 zł (uchwała na długi żydowskie)", "transkrypcja": "2. Ratusz zaczęty, aby iako nayprędzey był skoń\nczony sumptem samym Katolikow, poniewasz iusz\nwedług Commissyi Żydzi oddali do rąk Magistra\ntu Złotych Pięcdziesiąt.\n3. Banione, Sateczne, Solowe Magistrat wybierać\nmoże z tego prowentu Pisarzowi y Słudze miey\nskiemu płacić powinien, a z publicznych składek\nna prywatne expensa chłoskie, y wyrażone salaria\nnic nie wydawać.\n4. W wybieraniu Uchwał mieyskich, aby był Magi\nstrat pilny, żeby tych Remanentow zbytecznych\nnie zostawało, nikomu w wybieraniu nie folgować\nexceptis miserabilibus którzy nie mogą dac.\n5. Ponieważ w Commissyi die septima Maii An\nno Millesimo Septingentesimo expedyowaney, ma\nią dostateczną informacyą iako postępować sobie\nMagistrat in promovendo bono ordine, dla tego wszyst\nkie w niey wypisane puncta reasumuią y według nich\naby się sprawowano przykazuię.\n6. Uchwały na złotych Tysiąc aby zaraz po spisaney\ntymże Magistrat postanowił a to na zapłacenie dłu\ngow pozostałych, osobliwie Skarbowi, który ia od Ży\ndow wziąłem. Na co dla lepszey wiary ręką\nwłasną podpisatem się w Krasniku die et ut supra.\n[Jan Swirski? / Jan Swięcicki?] mpp.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "16", "pagina": "fol. 7r", "data_rok": "1701", "osoby_i_podmioty": "[Jan Majowski / Joannis Maiowski Advocati], [Jan Barankowicz / Joannis Barankowic], [Stefan Czutkowicz / Stephani Czutkowic], [Wojciech Boszkiewicz / Alberti Boszkiewic? Scabini], [Jakub / Niewiernym Jakubem Zydem], [Wojciechowa Szyryna / Ucciwa Woyciechowa Szyryna?], [Izrael / Niewiernym Izraelem Zydem Obywatelem Krasnickim], [Paweł Szafranko / Pawłem Safrankiem?], [Szymon Manakowicz / Niewiernym Szymonem Manakowiczem?]", "kategoria": "Dekret / Dylacja", "opis_sprawy": "Sesja sądu wójtowsko-ławniczego z 28 I 1701 r. (wójt Jan Majowski, ławnicy Jan Barankowicz, Stefan Czutkowicz, Wojciech Boszkiewicz): sprawa Żyda Jakuba przeciw Wojciechowej Szyrynie o zabranie drzewa, sprawa Żyda Izraela przeciw Pawłowi o dług i skórę wołową oraz początek sprawy Szymona Manakowicza.", "kwoty_i_podatki": "dług z karty (sprawa Izraela)", "transkrypcja": "Actum Coram Officio Advocatiali et\nScabinali Crasnicensi Feria Sexta post Fe\nstum Conversionis S. Pauli Apostoli Anno Domini\nMillesimo Septingentesimo Primo. In praesentia\nFamatorum Joannis Maiowski\nAdvocati Crasnicensis, Joannis Barankowic\nNiednocis, Stephani Czutkowic Scabini\nNoviter electorum Alberti Boszkiewic\nW sprawie y Akcyi między Niewiernym Jakubem Żydem\nDzierżawcą Wapiennym Stanu wolnego A Ucciwą\nWoyciechowską [Szyryną?] wdową o zabranie pewne drze\nwa ... Zydowskiego zabrania strona zaś po\nzwana broniła się ... za trzy dni w więzieniu w odbo\niu ... Aktor z strony tey Inquizycyą wyprowa\ndzić quatenus ... dekretu y terminus\nconferuatur ... sequenti Decreti\nsub vigore.\nW sprawie y Akcyi między Niewiernym Izraelem Ży\ndem Obywatelem Krasnickim Aktorem a Pawłem\nS... pozwanym także o dług pewny z karty\npokazanej et ... y o skore wołową z długu aby\nza tydzień zapłacił pozwany nakazał sąd terminum\nconferuat peremptorius.\nW sprawie y Akcyi między Niewiernym Szymonem [Manakowiczem?]", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "17", "pagina": "fol. 7v", "data_rok": "1701", "osoby_i_podmioty": "[Szymon Manakowicz / Zydem], [Dąbrowski / P. Dąbrowskim], [Stanisław Parzyka / Stanisławem Parzyką], [Adam Jakubczyk / Adamem y Macieiem Jakubczykami], [Maciej Jakubczyk / Macieiem Jakubczykami], [Adam Połokowicz / Sławetnym Panem Adamem Połokowiczem Rezydentem Podskarbim Bractwa], [Tomasz Jardzyk / Thomą Jardzykiem], [Wojciech Grzymałowski / Sławetnym Panem Woyciechem Grzymałowskim Burmistrzem], [Józef Wilk / Ucciwym Jozefem Wilkiem Młynarzem Krasnickim], [Marcin Rymarczyk / Marcinem Rymarczykiem], [Franciszek Dąbrowski / Franciszkiem Dąbrowskim]", "kategoria": "Dekret / Dylacja", "opis_sprawy": "Dokończenie sprawy Żyda Szymona z Dąbrowskim; sprawa Stanisława Parzyki przeciw Adamowi i Maciejowi Jakubczykom; proces rezydenta i podskarbiego bractwa Różańca Świętego Adama Połokowicza przeciw Tomaszowi Jardzykowi o znieważenie bractwa; sprawa burmistrza Wojciecha Grzymałowskiego przeciw młynarzowi Józefowi Wilkowi o wymiar kapusty; sprawa Marcina Rymarczyka z Franciszkiem Dąbrowskim.", "kwoty_i_podatki": "brak", "transkrypcja": "Zydem ... z Dąbrowskim ... o nieoddanie ...\nkonii stronie ... odłożony ... w sprawie\nUcciwego Pana Dąbrowskiego ... terminum conferuatur.\nW sprawie y Akcyi między Ucciwym Stanisławem Parzyką\nAktorem a Adamem y Macieiem Jakubczykami o nie\nwaze Aktora przy ... przed ... sąd ... in\nimpetu ... terminum in eadem Juris\nconferuatur peremptorius Decreti praesentis vigore.\nW sprawie między Stroną Sławetnym Panem Adamem\nPołokowiczem Rezydentem Podskarbim Bractwa Rozan\nca Swiętego Rzymskokatolickiego Krasnickiego a Tho\nmaszem Jardzykiem o mowienie słow ... in sul\ntum Bractwa ... żony pozwanego\niako słowa z Aktorem zawarte in supplementum\nAnimae żony swoiey ... dał dylacyi Inqui\nsycyi z terminem conferuatur.\nW sprawie y Akcyi między Sławetnym Panem Woyciechem\nGrzymałowskim Burmistrzem Aktorem a Ucciwym\nJozefem Wilkiem Młynarzem Krasnickim aby poło\nwę oddał ... wymiaru kapusty\n... obie strony sobie\nmogą poprawic te pretensye terminum conferuatur.\nW sprawie między Ucciwym Marcinem Rymarczykiem\nAktorem a Franciszkiem Dąbrowskim pozwa\nnym ... o pretendowane ... o te rzeczy\nstrony obronego ... dylacyi Inquisicyi termi\nnum conferuatur peremptorius.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "18", "pagina": "fol. 8r", "data_rok": "1701", "osoby_i_podmioty": "[Paweł Bednarz / Paweł Bednarz?], [Tomasz Okowski / Thomas Okowski], [Wawrzyniec Jardzyk / Laurentii Jardzykow], [Grzegorz Jardzyk / Gregorii Jardzykow], [Jan Piskorowski / Honestus Joannes Piskorowski Lateritanus Conventus Crasnicensis], [Cyryl / Cyrla Zyda]", "kategoria": "Inkwizycja", "opis_sprawy": "Zeznania świadków (Paweł Bednarz i Tomasz Okowski) z 1 II 1701 r. w sprawie między Jardzykami oraz zeznanie sługi konwentu kraśnickiego Jana Piskorowskiego z 1 II 1701 r. na instancję braci Wawrzyńca i Grzegorza Jardzyków o zwadzie przed domem Żyda Cyrla.", "kwoty_i_podatki": "brak", "transkrypcja": "Actum Coram Officio Advocatiali et Scabinali Crasnicensi\nFeria Tertia ante Festum Purificationis Beatissimae\nMariae Virginis proxima A.D. 1701. Ex Inquisitio\n... Paulus [Bednarz?] ...\nz ... z tymże ... przed\ndomem Szpitalnym ze ... Jardzyk rzekł do Adama\nJardzyka ... niegodzien ... po pijanemu ...\nza ... w rękach ... chodzi\nOn rzekł kto chodzi w nie naszym kościele ...\n... na każdego ale nie przyszedł ...\ntacto pectore recognovit.\nEx Inducto Eiusdem ... Recognovit It. Thomas\nOkowski ... w muzyce ... przed\nszynk ... z Adamem Jardzykiem ... wywołali po\ntem ... nie uciekaiąc w tym ... z niego\n... a potem ... uciekł ...\nw tym słyszał że maią ... do kłotni\ndwoyga ... z torbami ... tacto pectore.\nActum Coram Officio Advocatiali et Scabinali Cra\nsnicensi Feria Secunda in Vigilia Festi Puri\nficationis B.M.V. Anno Dni 1701.\nAd Instantiam H. Laurentii et Gregorii Jardzykow\nfratrum Testis Honestus Joannes Pisko\nrowski Lateritanus Conventus Crasnicensis Re\ncognovit tacto Pectore ... nie dawno\nprzeszłą Niedzielę przed Domem Starozakon\nnego Cyrla Żyda na drodze publiczney że pan\ntych ... wołał na sąsiadow swoich ... w tym\ntych obuch ... kiedy onego zięchowy ...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "19", "pagina": "fol. 8v", "data_rok": "1701", "osoby_i_podmioty": "[Wawrzyniec Jardzyk / Jardzykow], [Grzegorz Jardzyk / Gregorii], [Stanisław Łosiński / Honestus Stanislaus Losinski?], [Helka / Helki Zyda Krasnickiego], [Adam Jardzyk / Adam Jardzyk], [Piotr Jardzyk / Piotra], [Stanisław / Stanisław ...owicz?]", "kategoria": "Inkwizycja / Protestacja", "opis_sprawy": "Dokończenie zeznania Jana Piskorowskiego oraz zeznanie Stanisława Łosińskiego na instancję braci Jardzyków o pobiciu w domu Żyda Helki przez Adama Jardzyka; protestacja z poniedziałku zapustnego (7 II 1701 r.) o najście i gwałt w niedzielę zapustną wieczorem.", "kwoty_i_podatki": "brak", "transkrypcja": "... aby ... starzy ... po głowie y brodzie\n... z ... z ... ziemi do pana\n... wyznaje ... przed ... Jardzykow ...\n... tacto pectore. Recognovit.\nEx Instantia eorundem Honestus Stanislaus [Lo\nsinski?] tacto Pectore Recognovit It. w domu\nHelki Żyda Krasnickiego był ... Adam\nz Piotrem brat ... Jardzyk ... y\nnie sobie nie mowili Jardzykowie z Jardzykiem ani się\nwadzili ... na dwor ... brata\n... słyszałem że z ... Jardzyka bił y z pola\nciężkiemi kijami na drodze y załoby ... na się\nw tym tumulcie rozbił zęby. Ultra nihil.\nActum Coram Officio Advocatiali et Scabinali Cra\nsnicensi Feria Secunda Bacchanaliorum Anno\nDomini Millesimo Septingentesimo Primo.\nPrzed Sądem y Aktami ninieyszemi w osobie swoiey przy\n... Stanisław [Szwatkowicz?] ...\nz bratem swoim Woyciechem ...\n... solennie z wielkim żalem protestował się ...\n... przed tymi ... w sprawie\n... w ... o ktorym ...\nwielkim gwałtem ... w Niedzielę\nzapustną powazyli się ... w domu\npomienionego wprzód bić a potem ... cza\ndnie ... co ... on szanował ... także\nzelżył y potym ... de Violencia et in\nato ... protestował się.\nIn quorum protestationis verificationem ...\nna to świadki do ktorych wszystkich ...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "20", "pagina": "fol. 9r", "data_rok": "1701", "osoby_i_podmioty": "[Stanisław Bratkowski / Ucciwym Stanisławem Bratkowskim Przedmieszczaninem], [Jakub Wielhazy / Jakubem Wielhazym? z Zarzyc], [Tomasz Pająk / Thomasa Payąka], [Jakub Wadzian / Jacobus Wadzian], [Stanisław Parzyka / Stanislaum Parzyka], [Tomasz Wojtowicz / Thomas Woytowicz], [Józef Wilk / Josephum Wilk Molitorem], [Stanisław Pisarzkowicz / Stanisław Pisarzkowicz], [Tomasz Banaszek / Thoma Banaszek], [Stefan Czutkowicz / Stefan Czutkowic Ławnik]", "kategoria": "Komplanacja / Dekret / Zeznanie", "opis_sprawy": "Dokończenie protestacji z fol. 8v; sesja ze środy po św. Walentym 1701 r.: komplanacja przedmieszczanina Stanisława Bratkowskiego z Jakubem Wielhazym z Zarzyc o 1 zł 1 gr za furę żyta i szkodę Tomasza Pająka; sprawa Jakuba Wadziana ze Stanisławem Parzyką; sprawa Tomasza Wojtowicza z młynarzem Józefem Wilkiem; sprawa Stanisława Pisarzkowicza z Tomaszem Banaszkiem o 1 zł 10 gr oraz zeznanie młynarza Józefa Wilka przed ławnikiem Stefanem Czutkowiczem.", "kwoty_i_podatki": "1 zł 1 gr (Bratkowski); 1 zł 10 gr (Pisarzkowicz vs Banaszek)", "transkrypcja": "... po plecach ... z tym ... rany\n... przemocy ... ku synowi\n... na boku ...\nActum Coram Officio Advocatiali et Scabinali Crasnicensi\nFeria Quarta post Festum Sancti Valentini proxa\nA. Domini Millesimo Septingentesimo Primo.\nW sprawie między Ucciwym Stanisławem Bratkowskim Przed\nmieszczaninem Aktorem A Jakubem [Wielhazy?] z Zarzyc\nPrzedmiescia Zarzyce o niedanie złotego iednego groszy\ni iednego gr za furę żyta za szkodę Ucciwego\nThomasa Payąka aby in instanti nie oddał za szkodę\nw tym stała się Complanacia kosztow prawnych ... od\nAktora y terminum conferuatur peremptorius.\nHonestus Jacobus Wadzian cum Consorte contra Stanislaum\nParzyka ratione ... gwałtu ...\n... in contumaciam ...\nin causa ... Parzyka Aktor.\nIt. Thomas Woytowicz contra et Josephum Wilk molitorem\nnon statuit ... Juramenti ... praestandi ...\n... in evasiore ... exiit Actum.\nEx Instantia Stanislai Pisarzkowicz et Thomae Banaszek\nratione non restitutionis florenorum unius et grossorum decem ...\nSub eodem Actu.\nPrzed Urzędem ninieyszym w osobie swoiey stanąwszy It. Stefan\nCzutkowic Ławnik y Jozef Wilk Młynarz mieyski Krasnicki", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "21", "pagina": "fol. 9v", "data_rok": "1701", "osoby_i_podmioty": "[Wojciech Dalmaczyk / Alberti Dalmaczyk], [Agnieszka Barankowiczówna / D. Agnetem Barankowiczową], [Jan Barankowicz / Famati Joannis Barankowic], [Katarzyna Barankowiczowa / Katarzyna], [Paweł Niedziałek / Paweła Niedziałka], [Maciej Bida / Mathias Bida]", "kategoria": "Inkwizycja", "opis_sprawy": "Dokończenie wpisu z fol. 9r; inkwizycja z piątku przed św. Maciejem 1701 r. na instancję Wojciecha Dalmaczyka przeciw Agnieszce Barankowiczównie (córce Jana Barankowicza i Katarzyny) z zeznaniami Pawła Niedziałka i Macieja Bidy w sprawie zajścia w domu Jana Barankowicza i słów o Pani Połokowiczowej.", "kwoty_i_podatki": "brak", "transkrypcja": "... zeznaią ... między ... Grzymałowskim\n... a Jakubem Mazurkiem ...\n...\nActum Coram Officio Advocatiali et Scabinali Crasnicensi\nFeria Sexta ante Festum Sancti Mathiae Apostoli\nproxima Anno Domini Millesimo Septingentesimo Primo.\nEx Instantia H. Alberti Dalmaczyk contra D. Agnetem\nBarankowiczową filiam Famati Joannis Barankowic\net Katarzyna Ludzina It. Paulus Niedziałek iurato legi\ntime recognovit mieszkaiąc u Sławetnego Pana Jana Baran\nkowicza widziałem ... pewnego ... Dalma\nczyk ... w dom Sławetnego\nPana Jana Barankowicza ... do Agnieszki\ncorki P. Barankowicza mowiąc ... zeznanie\n... o Pani\nPołokowiczowey ... nie chciała ... nie\nwiem ... Agnieszka ...\ntam ... w ... mu ...\nSławetna ... cnota ... radzi ...\ntamże ...\nSwiadkowie ex Instantia Dalmaczyk ... tak\ndictus ... It. Mathias Bida ... do kłotni\n... słyszałem ... nie zadała\nnie ... Interea sprawę\nmiędzy stronami to iest Sławetnym P. Wojciechem\nDalmaczykiem A Janem Barankowiczem o ...\n... w ...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "22", "pagina": "fol. 10r", "data_rok": "1701", "osoby_i_podmioty": "[Izrael / Niewiernym Izraelem Zydem Obywatelem Lubelskim], [Jan Taszyński / Ucciwym Janem Tasynskim], [Katarzyna / Ucciwą Katarzyną], [Stanisław Parzyka / Stanisławem Parzyką], [Lejbuś Markowicz / Niewiernym Leybusiem Markowiczem Zydem Obywatelem Krasnickim], [Wojciech Słota / Woyciechem Słotą?], [Jakub Kiełbasa / Ucciwym Jakubem Kiełbasą], [Wawrzyniec Włochowicz / Wawrzyncem Włochowiczem?], [Pinchas Dawidowicz / Starozakonny Pinchas Dawidowicz Arendarz Krasnicki]", "kategoria": "Dekret / Długi / Manifestacja", "opis_sprawy": "Dokończenie sprawy Dalmaczyka z Barankowiczem; dekret Żyda lubelskiego Izraela przeciw Janowi Taszyńskiemu o 24 zł z karty lubelskiej; sprawa Katarzyny ze Stanisławem Parzyką o konfuzję; dekret Lejbusia Markowicza przeciw Wojciechowi o 12 zł długu i skórki; sprawa Jakuba Kiełbasy przeciw Wawrzyńcowi o pół kopy żyta i 2 zł 2 gr; manifestacja arendarza Pinchasa Dawidowicza o gotowości do przysięgi.", "kwoty_i_podatki": "24 zł (Izrael vs Taszyński); 12 zł (Markowicz); 2 zł 2 gr + pół kopy żyta (Kiełbasa)", "transkrypcja": "plenariis ... suspenditur Sub eodem Juris vigore.\nW sprawie y Akcyi między Niewiernym Izraelem Żydem Obywa\ntelem Lubelskim A Ucciwym Janem Tasynskim pozwa\nnym aby dług ten według karty złotych dwadziescia y cze\ntery ... na ... oddał Lubelskie zaręcze ... za\nprzysięgą ... inkwizycyj ... w niedzielę\n... sub poena ... decreti praesentis vigore.\nW sprawie między Ucciwą Katarzyną A Stanisławem Par\nzyką z ... konfuzyi ... za sukmaną aby od\n... part et Officio per medium. Interea aby Inqui\nsicya ... sprawy swey prima Juris termino conser\nuatur.\nW sprawie y Akcyi między Niewiernym Leybusiem Markowiczem\nZydem Obywatelem Krasnickim Aktorem A Woyciechem\n[Słotą?] synem Smichanki ... o złotych dwanascie per me\ndium ... za skorki oddał w niedzielę ...\nsub poena ... dwanascie a ... przysiądz\n... omyślnego aktora pomienionego\n... prima Juris termino conseruatur.\nW sprawie między Ucciwym Jakubem Kiełbasą ... o\nniezapłacenie y nie oddanie puł kopy żyta ... za puł kopy\nA Wawrzyncem [Włochowiczem?] pozwany ma byc oddał resztę za tego\nżyta pułkorca ... pułkorca za brata ktory za kosz tego or\n... za ... złotych dwoch groszy dwie na cze\n... powinien ... nie schodząc\nz ... terminum conseruatur.\nSub eodem Actu Starozakonny Pinchas Dawidowicz Aren\ndarz Krasnicki Solennie manifestował się według terminu\ndnia dzisieyszego gotow Jurament wykonac.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "23", "pagina": "fol. 10v", "data_rok": "1701", "osoby_i_podmioty": "[Stanisław Pękacz / Stanisław Pękacz?], [Andrzej Pękacz / Andrzeia Pękacza], [Dorota / Doroty], [Anna Piwowarka / Anną Piwowarką?], [Jan Mielec / Ucciwemu Janowi Mielcowi?], [Wojciech Czapla / Alberti Czapla?]", "kategoria": "Sprzedaż gruntu / Dylacja", "opis_sprawy": "Rezygnacja kwatery roli po matce przez Stanisława Pękacza (z udziałem Andrzeja Pękacza, Doroty i Anny) na rzecz Jana Mielca (w niwie na Piasku?); poniżej wpis łaciński z poniedziałku przed św. Maciejem 1701 r. w sprawie Wojciecha (świadkowie Wojciech Czapla, Dawid i inni).", "kwoty_i_podatki": "kwota w złotych polskich zatarta w zgięciu", "transkrypcja": "Sub eodem Actu.\nPrzed Urzędem y Aktami ninieyszemi Woytowskiemi y Ła\nwniczemi Krasnickiemi w osobie swoiey stanąwszy Stani\nsław [Pękacz?] z żoną ... Andrzeia Pękacza y\nDoroty z domu Kozaryny matki swey spłodzonych ...\nzdrowy na ciele y umysle będąc ... przy ma\n... y Anną [Piwowarką?] małżonkow obywatelow\nKrasnickich ... z ręki swoiey włas\nney ... Ucciwemu Janowi [Mielcowi?] na kwatery ...\n... Obywatela na Piasku ...\n... z kwatery ... quondam\nna swoiey sukcessyi ... aby sobie\ntey kwatery ... wolne ... pro ... przedali za złotych polskich\n... przedali dali darowali ... prawa swego\nprzyrodzonego ... ku sobie\nprawa wolności używania nie ... In\ntromyssyi ... dopuszczaią alias\nin forma Juris ... quam plenissima et\nperfectissima.\nActum Coram Officio Advocatiali et Scabinali Feria\nSecunda ante Festum Sancti Mathiae Apostoli proxima\nAnno 1701.\nDiligentiae ... Alberti ... pozwani ...\n...\nItidem Alberti [Czapla?]\nItidem Davidis ...\nItidem ...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "24", "pagina": "fol. 11r", "data_rok": "1701", "osoby_i_podmioty": "[Stanisław Goliszewski / Stanisław Goliszewski?], [Wawrzyniec Koszorek / Wawrzyncem Koszorkiem?], [Jakub Jasiński / Jakubem Jasinskim?]", "kategoria": "Zeznanie / Dekret", "opis_sprawy": "Zeznanie Stanisława Goliszewskiego przed prezydentem (wzmianki o ogrodzie i płotach); sesja ze środy przed św. Maciejem 1701 r.: dekret o 17 zł 22 gr w dwóch ratach (połowa na święta), sprawa o inkwizycję oraz początek sprawy Marcina przeciw Jakubowi Jasińskiemu.", "kwoty_i_podatki": "17 zł 22 gr (dwie raty, połowa na kwietniową)", "transkrypcja": "Sub eodem Actu.\nUcciwy Stanisław [Goliszewski?] ... przed tymże\n... przed Prezydentem ...\n... iż on ... w swym ogrodzie ...\n... na płot ...\n... wszystko ...\nActum Coram Officio Advocatiali et Scabinali Feria\nQuarta ante Festum Sancti Mathiae Apostoli.\nW sprawie ... między Ucciwym Marcinem ... Aktorem a Ucciwym\nWawrzyncem [Koszorkiem?] pozwanym ... dług\nktórego ... przez Aktora ... i\n... złotych ... w sprawie ... i\n... Aktora ... in instanti ... na\n... złotych 17 gr 22 aby na\npierwszey racie one wypłacił, połowicę na kwietnia przy\n...\nSub eodem Actu.\nInter ... Judaeum Semel Actorem et Honestum ... simo\nnem ... dilatio Inquisicionis ad feriam\nquartam ... Sub eodem Actu.\nW sprawie ... między Ucciwym Marcinem ... Aktorem\na Ucciwym Jakubem [Jasinskim?] pozwanym ... o dług\n... po śmierci ... ręką pisanego\n... długu", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}, {"nr_skanu": "25", "pagina": "fol. 11v", "data_rok": "1701", "osoby_i_podmioty": "[Jan Barankowicz / Joannis Barankowic], [Wojciech Grzymałowski / Alberti Grzymałowski], [Tomasz Banaszek / Thomae Banaszek], [Bartłomiej Macak / Ucciwym Bartłomiejem Macakiem Mieszczaninem Krasnickim], [Lejzor Dawidowicz / Leyzorem Dawidowiczem Obywatelem Krasnickim], [Józef Macak / Ucciwy Jozef Macak Mieszczanin]", "kategoria": "Dylacja / Dekret", "opis_sprawy": "Dokończenie sprawy z fol. 11r; łacińskie wpisy o niestawiennictwie pozwanych w sprawach Jana Barankowicza, Wojciecha Grzymałowskiego i Tomasza Banaszka; sprawa z 25 II 1701 r. Bartłomieja Macaka przeciw Lejzorowi Dawidowiczowi o egzekucję dekretu z Trybunału Zamojskiego oraz początek zeznania Józefa Macaka.", "kwoty_i_podatki": "brak", "transkrypcja": "... na ... summe ... przez ...\n... na ... in ... Hospitalis\n... Inquisicionis ...\nActor ... de ... datur\n... ad feriam ... cum ...\net ...\nDiligentia ... Joannis Barankowic Actoris\ncontra ... prima citatione non comparuit\ncontumax Judicii ... ...\nDiligentia ... Alberti Grzymałowski Actoris\ncontra ... prima citatione ... non comparuit\nDiligentia ... Thomae Banaszek Actoris\nprima citatione ... et non comparuit\nActum Coram Officio Advocatiali et Scabinali Crasni\ncensi Feria Sexta in Crastino Festi Sancti Mathiae Apo\nstoli A.D. 1701.\nW sprawie między Ucciwym Bartłomiejem Macakiem Mieszczaninem\nKrasnickim Aktorem do Exekucyi Dekretu Sądowego Try\nbunału Zamoyskiego przeciwko ... Leyzorem\nDawidowiczem Obywatelem Krasnickim pozwanym ...\nad primas ... ob non plenariam ... ex\n... Nobili Advocato et Residenti ...\nterminum conferuatur.\nSub eodem Actu.\nPrzed Sądem ninieyszym stanąwszy Ucciwy Jozef Macak Mieszczanin", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213"}];
+    const genData = [{"lp": 1, "nazwisko": "Budzikowski", "imie": "Szymon", "wariant_nazwiska": "Budzikowski, Szymona Budzikos?", "miejsce": "Kraśnik", "funkcja": "mieszczanin / opiekun", "skany_roboczo": "#5", "skany_list": [5], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1700", "rola": "występujący przy protestacji z 1700 r.", "kategoria": "Protestacja"}]}, {"lp": 2, "nazwisko": "Tokarczyk", "imie": "Piotr", "wariant_nazwiska": "Tokarczyk, Piotra Tokarczyka", "miejsce": "Kraśnik", "funkcja": "przedmieszczanin", "skany_roboczo": "#5", "skany_list": [5], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1700", "rola": "przedmieszczanin w protestacji o włamanie do komory", "kategoria": "Protestacja"}]}, {"lp": 3, "nazwisko": "Pacanek", "imie": "Jakub", "wariant_nazwiska": "Pacanek, Jakuba Pacanka?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#5", "skany_list": [5], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1700", "rola": "występujący przy protestacji z 1700 r.", "kategoria": "Protestacja"}]}, {"lp": 4, "nazwisko": "Stasiak", "imie": "Tomasz", "wariant_nazwiska": "Stasiak, Tomasza Stasiaka", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#5", "skany_list": [5], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1700", "rola": "protestujący z matką Maryanną o włamanie do komory", "kategoria": "Protestacja"}]}, {"lp": 5, "nazwisko": "Stasiakowa", "imie": "Maryanna", "wariant_nazwiska": "Stasiakowa, Maryanny matki", "miejsce": "Kraśnik", "funkcja": "matka Tomasza Stasiaka", "skany_roboczo": "#5", "skany_list": [5], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1700", "rola": "współprotestująca z synem Tomaszem", "kategoria": "Protestacja"}]}, {"lp": 6, "nazwisko": "Zdebiowicz", "imie": "Wojciech", "wariant_nazwiska": "Zdebiowicz, Woyciech Zdebiowicz Pisarz Mieyski Krasnicki, Ucciwemu Woyciechowi Zdebiowiczowi", "miejsce": "Kraśnik", "funkcja": "pisarz miejski kraśnicki", "skany_roboczo": "#6, #8", "skany_list": [6, 8], "zakres_lat": "1700", "liczba_wystapien": 2, "wystapienia": [{"skan": 6, "rok": "1700", "rola": "sprzedawca gruntu na Zarzyce Wojciechowi Kudrelowi", "kategoria": "Sprzedaż gruntu"}, {"skan": 8, "rok": "1700", "rola": "nabywca ogrodu Wojcierzowskiego od S. Grymuzy za 160 zł", "kategoria": "Sprzedaż nieruchomości"}]}, {"lp": 7, "nazwisko": "Zdebiowicz", "imie": "Adam", "wariant_nazwiska": "Zdebiowicz, Adama Zdebiowicza", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1700", "rola": "poprzedni posiadacz gruntu na Zarzyce", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 8, "nazwisko": "Kudrel", "imie": "Wojciech", "wariant_nazwiska": "Kudrel, Woyciechowi Kudrelowi", "miejsce": "Kraśnik / Zarzyce", "funkcja": "mieszczanin / przedmieszczanin", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1700", "rola": "nabywca gruntu na Zarzyce od Wojciecha Zdebiowicza", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 9, "nazwisko": "Kudrelowa", "imie": "Zofia", "wariant_nazwiska": "Kudrelowa, Zofii małżonkom", "miejsce": "Kraśnik / Zarzyce", "funkcja": "żona Wojciecha Kudrela", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1700", "rola": "współnabywczyni gruntu na Zarzyce", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 10, "nazwisko": "Szafranek", "imie": "Stanisław", "wariant_nazwiska": "Szafranek, Stanisława Safranka", "miejsce": "Zarzyce", "funkcja": "przedmieszczanin", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1700", "rola": "sąsiad sprzedanego gruntu na przedmieściu Zarzyce", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 11, "nazwisko": "Jardzyk", "imie": "Wojciech", "wariant_nazwiska": "Jardzyk, Woyciecha Jardzyka", "miejsce": "Zarzyce", "funkcja": "przedmieszczanin", "skany_roboczo": "#6", "skany_list": [6], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1700", "rola": "sąsiad sprzedanego gruntu na przedmieściu Zarzyce", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 12, "nazwisko": "Słomkowski", "imie": "Paweł", "wariant_nazwiska": "Słomkowski, Sławetny Pan Paweł Słomkowski Ławnik", "miejsce": "Kraśnik", "funkcja": "ławnik miejski", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1700", "rola": "ławnik składający protestację o tamowanie sprawy", "kategoria": "Protestacja"}]}, {"lp": 13, "nazwisko": "Grzymałowski", "imie": "Wojciech", "wariant_nazwiska": "Grzymałowski, Sławetny Pan Woyciech Grzymałowski, P. Grzymałowskiego Rezydenta, P. Grzymałowskiego, R. Woyciech Grzymałowski, Sławetnym Panem Woyciechem Grzymałowskim Burmistrzem, Alberti Grzymałowski", "miejsce": "Kraśnik", "funkcja": "radca / burmistrz / rezydent kraśnicki", "skany_roboczo": "#7, #10, #11, #12, #13, #17, #25", "skany_list": [7, 10, 11, 12, 13, 17, 25], "zakres_lat": "1700–1701", "liczba_wystapien": 7, "wystapienia": [{"skan": 7, "rok": "1700", "rola": "radca i burmistrz przywołany w protestacji P. Słomkowskiego", "kategoria": "Protestacja"}, {"skan": 10, "rok": "1701", "rola": "rezydent składający rachunek z uchwały 2000 zł (remanent 293 zł 27 gr)", "kategoria": "Rachunki miejskie"}, {"skan": 11, "rok": "1701", "rola": "rozliczający 1600 zł percepty i ekspensę", "kategoria": "Rachunki miejskie"}, {"skan": 12, "rok": "1701", "rola": "zakończenie ekspensy za swojej rezydencji (1600 zł)", "kategoria": "Rachunki miejskie"}, {"skan": 13, "rok": "1701", "rola": "obrany drugim burmistrzem w elekcji 1701 r.", "kategoria": "Elekcja"}, {"skan": 17, "rok": "1701", "rola": "aktor przeciw młynarzowi Józefowi Wilkowi o wymiar kapusty", "kategoria": "Dekret"}, {"skan": 25, "rok": "1701", "rola": "aktor w sprawie o niestawienie się pozwanego", "kategoria": "Dylacja"}]}, {"lp": 14, "nazwisko": "Onupkowicz", "imie": "Jan", "wariant_nazwiska": "Onupkowicz, Jan Onupkowicz Radca", "miejsce": "Kraśnik", "funkcja": "radca / burmistrz kraśnicki", "skany_roboczo": "#7", "skany_list": [7], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1700", "rola": "radca przywołany w protestacji Pawła Słomkowskiego", "kategoria": "Protestacja"}]}, {"lp": 15, "nazwisko": "Boruch", "imie": "Boruch", "wariant_nazwiska": "Boruch, Nieewiernym Boruchem Zydem, Boruchem Zydem", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#7, #9", "skany_list": [7, 9], "zakres_lat": "1700", "liczba_wystapien": 2, "wystapienia": [{"skan": 7, "rok": "1700", "rola": "aktor przeciw Marcinowi Rymarczykowi", "kategoria": "Spór sądowy"}, {"skan": 9, "rok": "1700", "rola": "aktor przeciw Marcinowi Rymarczykowi o kaszę", "kategoria": "Dekret"}]}, {"lp": 16, "nazwisko": "Rymarczyk", "imie": "Marcin", "wariant_nazwiska": "Rymarczyk, Rymarczyk, Rymarczyka, Marcinem Rymarczykiem", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#7, #9, #17", "skany_list": [7, 9, 17], "zakres_lat": "1700–1701", "liczba_wystapien": 3, "wystapienia": [{"skan": 7, "rok": "1700", "rola": "pozwany przez Borucha Żyda", "kategoria": "Spór sądowy"}, {"skan": 9, "rok": "1700", "rola": "skazany na oddanie 3 zł i w sporze o kaszę", "kategoria": "Dekret"}, {"skan": 17, "rok": "1701", "rola": "aktor przeciw Franciszkowi Dąbrowskiemu", "kategoria": "Dylacja"}]}, {"lp": 17, "nazwisko": "Grymuza", "imie": "Stanisław", "wariant_nazwiska": "Grymuza, Sławetny Stanisław Grymuza Burmistrz dawny Krasnicki", "miejsce": "Kraśnik", "funkcja": "dawny burmistrz kraśnicki", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1700", "rola": "sprzedawca ogrodu Wojcierzowskiego z żoną Anną za 160 zł", "kategoria": "Sprzedaż nieruchomości"}]}, {"lp": 18, "nazwisko": "Żebrówna", "imie": "Anna", "wariant_nazwiska": "Żebrówna, Anna Zebrowna Małżonkowie", "miejsce": "Kraśnik", "funkcja": "żona Stanisława Grymuzy", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1700", "rola": "współsprzedawczyni ogrodu Wojcierzowskiego za 160 zł", "kategoria": "Sprzedaż nieruchomości"}]}, {"lp": 19, "nazwisko": "Plewik", "imie": "Matyasz", "wariant_nazwiska": "Plewik, Matyaszem Plewikiem", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1700", "rola": "aktor przeciw Wojciechowi Skalskiemu o 8 zł długu", "kategoria": "Dekret"}]}, {"lp": 20, "nazwisko": "Skalski", "imie": "Wojciech", "wariant_nazwiska": "Skalski, Woyciechem Skalskim", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1700", "rola": "skazany na zapłacenie 8 zł i kosztów Matyaszowi Plewikowi", "kategoria": "Dekret"}]}, {"lp": 21, "nazwisko": "Tyrawski", "imie": "Stanisław", "wariant_nazwiska": "Tyrawski, Stanislaum Tyrawski", "miejsce": "Kraśnik", "funkcja": "mieszczanin / szlachetny", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1700", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1700", "rola": "aktor z małżonką w sprawie z 1700 r.", "kategoria": "Spór sądowy"}]}, {"lp": 22, "nazwisko": "Zamoyska", "imie": "Anna", "wariant_nazwiska": "Zamoyska, Jasnie Wielmozney JeyMci Pani Anny z Gnińskich Zamoyskiey Podskarbiney Wielkiey Koronney", "miejsce": "Zamość / Ordynacja", "funkcja": "podskarbina wielka koronna / ordynatowa", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1701", "rola": "z jej woli odbyła się elekcja magistratu z 19 I 1701 r.", "kategoria": "Elekcja"}]}, {"lp": 23, "nazwisko": "Świrski", "imie": "Jan", "wariant_nazwiska": "Świrski, JM Pana Jana Swinskiego?, Jan Swirski?", "miejsce": "Ordynacja Zamoyska", "funkcja": "komisarz ordynacki", "skany_roboczo": "#10, #15", "skany_list": [10, 15], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 10, "rok": "1701", "rola": "komisarz prowadzący rachunki i elekcję z 19 I 1701 r.", "kategoria": "Elekcja"}, {"skan": 15, "rok": "1701", "rola": "podpisujący ordynację pokomisyjną dla magistratu kraśnickiego", "kategoria": "Ordynacja"}]}, {"lp": 24, "nazwisko": "Małoński", "imie": "Małoński", "wariant_nazwiska": "Małoński, P. Małońskiego", "miejsce": "Kraśnik", "funkcja": "rezydent miejski z 1699 r.", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1701", "rola": "wzmiankowany przy rozliczeniu remanentu z 1699 r. (195 zł 17 gr)", "kategoria": "Rachunki miejskie"}]}, {"lp": 25, "nazwisko": "Kopecki", "imie": "Andrzej", "wariant_nazwiska": "Kopecki, IMci Panu Andrzejowi Kopeckiemu", "miejsce": "Kraśnik (okolice)", "funkcja": "szlachcic / wierzyciel miasta", "skany_roboczo": "#11", "skany_list": [11], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 11, "rok": "1701", "rola": "otrzymał 350 zł spłaty długu miejskiego", "kategoria": "Rachunki miejskie"}]}, {"lp": 26, "nazwisko": "Gorayski", "imie": "Gorayski", "wariant_nazwiska": "Gorayski, Gorayskiemu", "miejsce": "Kraśnik (okolice)", "funkcja": "wierzyciel miasta", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1701", "rola": "otrzymał 13 zł na poczet długu miejskiego", "kategoria": "Rachunki miejskie"}]}, {"lp": 27, "nazwisko": "Pinkwas", "imie": "Pinkwas", "wariant_nazwiska": "Pinkwas, Pinkwasowi Arendarzowi", "miejsce": "Kraśnik", "funkcja": "arendarz kraśnicki", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1701", "rola": "otrzymał 33 zł spłaty długu miejskiego", "kategoria": "Rachunki miejskie"}]}, {"lp": 28, "nazwisko": "Szypek", "imie": "Szypek", "wariant_nazwiska": "Szypek, Szypkowi Arendarzowi", "miejsce": "Kraśnik", "funkcja": "arendarz kraśnicki", "skany_roboczo": "#12", "skany_list": [12], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1701", "rola": "otrzymał 30 zł 10 gr spłaty długu miejskiego", "kategoria": "Rachunki miejskie"}]}, {"lp": 29, "nazwisko": "Połokowicz", "imie": "Adam", "wariant_nazwiska": "Połokowicz, P. Połokowicza Rezydenta, R. Adam Połokowicz, Sławetnym Panem Adamem Połokowiczem Rezydentem Podskarbim Bractwa", "miejsce": "Kraśnik", "funkcja": "rezydent / burmistrz / podskarbi bractwa Różańca Świętego", "skany_roboczo": "#12, #13, #17", "skany_list": [12, 13, 17], "zakres_lat": "1701", "liczba_wystapien": 3, "wystapienia": [{"skan": 12, "rok": "1701", "rola": "rezydent rozliczający 1757 zł 27 gr percepty miejskiej", "kategoria": "Rachunki miejskie"}, {"skan": 13, "rok": "1701", "rola": "rozliczający ekspensę (1757 zł 27 gr) i obrany pierwszym burmistrzem", "kategoria": "Elekcja"}, {"skan": 17, "rok": "1701", "rola": "aktor przeciw Tomaszowi Jardzykowi o znieważenie bractwa", "kategoria": "Dekret"}]}, {"lp": 30, "nazwisko": "Majowski", "imie": "Jan", "wariant_nazwiska": "Majowski, Sławetny Jan Maionski?, Joannis Maiowski Advocati", "miejsce": "Kraśnik", "funkcja": "wójt kraśnicki", "skany_roboczo": "#13, #16", "skany_list": [13, 16], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 13, "rok": "1701", "rola": "konfirmowany na urząd wójtowski w elekcji z 19 I 1701 r.", "kategoria": "Elekcja"}, {"skan": 16, "rok": "1701", "rola": "wójt przewodniczący sesji sądu z 28 I 1701 r.", "kategoria": "Dekret"}]}, {"lp": 31, "nazwisko": "Pilaszkiewicz", "imie": "Wawrzyniec", "wariant_nazwiska": "Pilaszkiewicz, R. Wawrzyniec Pilaszkowic, Pilaszkowic", "miejsce": "Kraśnik", "funkcja": "burmistrz kraśnicki", "skany_roboczo": "#13, #14", "skany_list": [13, 14], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 13, "rok": "1701", "rola": "obrany trzecim burmistrzem w elekcji 1701 r.", "kategoria": "Elekcja"}, {"skan": 14, "rok": "1701", "rola": "zaprzysiężony na prawo magdeburskie", "kategoria": "Elekcja"}]}, {"lp": 32, "nazwisko": "Szczutkowicz", "imie": "Stanisław", "wariant_nazwiska": "Szczutkowicz, R. Stanisław Szczutkowicz, Szczutkowicz", "miejsce": "Kraśnik", "funkcja": "burmistrz kraśnicki", "skany_roboczo": "#13, #14", "skany_list": [13, 14], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 13, "rok": "1701", "rola": "obrany czwartym burmistrzem w elekcji 1701 r.", "kategoria": "Elekcja"}, {"skan": 14, "rok": "1701", "rola": "zaprzysiężony na prawo magdeburskie", "kategoria": "Elekcja"}]}, {"lp": 33, "nazwisko": "Barankiewicz", "imie": "Jan", "wariant_nazwiska": "Barankiewicz, P. Jan Barankiewicz, Jan Barankowicz, Joannis Barankowic, Famati Joannis Barankowic, Joannis Barankowic Actoris", "miejsce": "Kraśnik", "funkcja": "deputat Trybunału Zamojskiego / ławnik miejski", "skany_roboczo": "#13, #16, #21, #25", "skany_list": [13, 16, 21, 25], "zakres_lat": "1701", "liczba_wystapien": 4, "wystapienia": [{"skan": 13, "rok": "1701", "rola": "obrany deputatem na sądy Trybunału Zamojskiego", "kategoria": "Elekcja"}, {"skan": 16, "rok": "1701", "rola": "ławnik na sesji z 28 I 1701 r.", "kategoria": "Dekret"}, {"skan": 21, "rok": "1701", "rola": "świadek i strona w sprawie Dalmaczyka z córką Agnieszką", "kategoria": "Inkwizycja"}, {"skan": 25, "rok": "1701", "rola": "aktor w sprawie o niestawienie się pozwanego", "kategoria": "Dylacja"}]}, {"lp": 34, "nazwisko": "Czutkowicz", "imie": "Stefan", "wariant_nazwiska": "Czutkowicz, Stephani Czutkowic, Stefan Czutkowic Ławnik", "miejsce": "Kraśnik", "funkcja": "ławnik miejski", "skany_roboczo": "#16, #20", "skany_list": [16, 20], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "ławnik na sesji sądu z 28 I 1701 r.", "kategoria": "Dekret"}, {"skan": 20, "rok": "1701", "rola": "ławnik obecny przy zeznaniu młynarza Józefa Wilka", "kategoria": "Zeznanie"}]}, {"lp": 35, "nazwisko": "Boszkiewicz", "imie": "Wojciech", "wariant_nazwiska": "Boszkiewicz, Alberti Boszkiewic? Scabini", "miejsce": "Kraśnik", "funkcja": "ławnik nowo obrany", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "nowo obrany ławnik na sesji z 28 I 1701 r.", "kategoria": "Dekret"}]}, {"lp": 36, "nazwisko": "Żyd", "imie": "Jakub", "wariant_nazwiska": "Żyd, Niewiernym Jakubem Zydem", "miejsce": "Kraśnik", "funkcja": "dzierżawca wapienny", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "aktor przeciw Wojciechowej Szyrynie o zabranie drzewa", "kategoria": "Dekret"}]}, {"lp": 37, "nazwisko": "Szyryna", "imie": "Wojciechowa", "wariant_nazwiska": "Szyryna, Ucciwa Woyciechowa Szyryna?", "miejsce": "Kraśnik", "funkcja": "wdowa", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "pozwana przez Jakuba Żyda o zabranie drzewa", "kategoria": "Dekret"}]}, {"lp": 38, "nazwisko": "Żyd", "imie": "Izrael", "wariant_nazwiska": "Żyd, Niewiernym Izraelem Zydem Obywatelem Krasnickim", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "aktor przeciw Pawłowi Szafrance o dług z karty i skórę wołową", "kategoria": "Dekret"}]}, {"lp": 39, "nazwisko": "Szafranko", "imie": "Paweł", "wariant_nazwiska": "Szafranko, Pawłem Safrankiem?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#16", "skany_list": [16], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "pozwany przez Izraela o dług i skórę wołową", "kategoria": "Dekret"}]}, {"lp": 40, "nazwisko": "Manakowicz", "imie": "Szymon", "wariant_nazwiska": "Manakowicz, Niewiernym Szymonem Manakowiczem?, Zydem", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#16, #17", "skany_list": [16, 17], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 16, "rok": "1701", "rola": "aktor w sprawie sądowej z 28 I 1701 r.", "kategoria": "Dylacja"}, {"skan": 17, "rok": "1701", "rola": "dokończenie sprawy z Panem Dąbrowskim", "kategoria": "Dylacja"}]}, {"lp": 41, "nazwisko": "Dąbrowski", "imie": "Dąbrowski", "wariant_nazwiska": "Dąbrowski, P. Dąbrowskim", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "pozwany przez Szymona Manakowicza", "kategoria": "Dylacja"}]}, {"lp": 42, "nazwisko": "Parzyka", "imie": "Stanisław", "wariant_nazwiska": "Parzyka, Stanisławem Parzyką, Stanislaum Parzyka", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#17, #20, #22", "skany_list": [17, 20, 22], "zakres_lat": "1701", "liczba_wystapien": 3, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "aktor przeciw Adamowi i Maciejowi Jakubczykom", "kategoria": "Dylacja"}, {"skan": 20, "rok": "1701", "rola": "pozwany przez Jakuba Wadziana o gwałt", "kategoria": "Dekret"}, {"skan": 22, "rok": "1701", "rola": "pozwany przez Katarzynę o konfuzję i sukmanę", "kategoria": "Dekret"}]}, {"lp": 43, "nazwisko": "Jakubczyk", "imie": "Adam", "wariant_nazwiska": "Jakubczyk, Adamem y Macieiem Jakubczykami", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "pozwany przez Stanisława Parzykę", "kategoria": "Dylacja"}]}, {"lp": 44, "nazwisko": "Jakubczyk", "imie": "Maciej", "wariant_nazwiska": "Jakubczyk, Macieiem Jakubczykami", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "współpozwany z Adamem przez Stanisława Parzykę", "kategoria": "Dylacja"}]}, {"lp": 45, "nazwisko": "Jardzyk", "imie": "Tomasz", "wariant_nazwiska": "Jardzyk, Thomą Jardzykiem", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "pozwany przez Adama Połokowicza o znieważenie bractwa", "kategoria": "Dylacja"}]}, {"lp": 46, "nazwisko": "Wilk", "imie": "Józef", "wariant_nazwiska": "Wilk, Ucciwym Jozefem Wilkiem Młynarzem Krasnickim, Josephum Wilk Molitorem", "miejsce": "Kraśnik", "funkcja": "młynarz miejski kraśnicki", "skany_roboczo": "#17, #20", "skany_list": [17, 20], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "pozwany przez burmistrza W. Grzymałowskiego o wymiar kapusty", "kategoria": "Dylacja"}, {"skan": 20, "rok": "1701", "rola": "strona sporu z Tomaszem Wojtowiczem i składający zeznanie przed ławnikiem", "kategoria": "Zeznanie"}]}, {"lp": 47, "nazwisko": "Dąbrowski", "imie": "Franciszek", "wariant_nazwiska": "Dąbrowski, Franciszkiem Dąbrowskim", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1701", "rola": "pozwany przez Marcina Rymarczyka", "kategoria": "Dylacja"}]}, {"lp": 48, "nazwisko": "Bednarz", "imie": "Paweł", "wariant_nazwiska": "Bednarz, Paweł Bednarz?", "miejsce": "Kraśnik", "funkcja": "świadek", "skany_roboczo": "#18", "skany_list": [18], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1701", "rola": "świadek w sprawie między Jardzykami (1 II 1701 r.)", "kategoria": "Inkwizycja"}]}, {"lp": 49, "nazwisko": "Okowski", "imie": "Tomasz", "wariant_nazwiska": "Okowski, Thomas Okowski", "miejsce": "Kraśnik", "funkcja": "świadek", "skany_roboczo": "#18", "skany_list": [18], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1701", "rola": "świadek w sprawie z Adamem Jardzykiem", "kategoria": "Inkwizycja"}]}, {"lp": 50, "nazwisko": "Jardzyk", "imie": "Wawrzyniec", "wariant_nazwiska": "Jardzyk, Laurentii Jardzykow, Jardzykow", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#18, #19", "skany_list": [18, 19], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 18, "rok": "1701", "rola": "instygator inkwizycji z bratem Grzegorzem przeciw Adamowi Jardzykowi", "kategoria": "Inkwizycja"}, {"skan": 19, "rok": "1701", "rola": "dokończenie inkwizycji z 1 II 1701 r.", "kategoria": "Inkwizycja"}]}, {"lp": 51, "nazwisko": "Jardzyk", "imie": "Grzegorz", "wariant_nazwiska": "Jardzyk, Gregorii Jardzykow, Gregorii", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#18, #19", "skany_list": [18, 19], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 18, "rok": "1701", "rola": "współinstygator inkwizycji z bratem Wawrzyńcem", "kategoria": "Inkwizycja"}, {"skan": 19, "rok": "1701", "rola": "dokończenie inkwizycji braci Jardzyków", "kategoria": "Inkwizycja"}]}, {"lp": 52, "nazwisko": "Piskorowski", "imie": "Jan", "wariant_nazwiska": "Piskorowski, Honestus Joannes Piskorowski Lateritanus Conventus Crasnicensis", "miejsce": "Kraśnik", "funkcja": "świecki sługa konwentu kraśnickiego", "skany_roboczo": "#18", "skany_list": [18], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1701", "rola": "świadek zajścia przed domem Żyda Cyrla", "kategoria": "Inkwizycja"}]}, {"lp": 53, "nazwisko": "Żyd", "imie": "Cyryl", "wariant_nazwiska": "Żyd, Cyrla Zyda", "miejsce": "Kraśnik", "funkcja": "mieszkaniec żydowski", "skany_roboczo": "#18", "skany_list": [18], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1701", "rola": "przed jego domem doszło do zwady Jardzyków", "kategoria": "Inkwizycja"}]}, {"lp": 54, "nazwisko": "Łosiński", "imie": "Stanisław", "wariant_nazwiska": "Łosiński, Honestus Stanislaus Losinski?", "miejsce": "Kraśnik", "funkcja": "świadek", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1701", "rola": "świadek pobicia Piotra Jardzyka przez Adama w domu Żyda Helki", "kategoria": "Inkwizycja"}]}, {"lp": 55, "nazwisko": "Żyd", "imie": "Helka", "wariant_nazwiska": "Żyd, Helki Zyda Krasnickiego", "miejsce": "Kraśnik", "funkcja": "mieszkaniec żydowski", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1701", "rola": "w jego domu Adam Jardzyk pobił brata Piotra", "kategoria": "Inkwizycja"}]}, {"lp": 56, "nazwisko": "Jardzyk", "imie": "Adam", "wariant_nazwiska": "Jardzyk, Adam Jardzyk", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1701", "rola": "obwiniony o pobicie Piotra Jardzyka w domu Żyda Helki", "kategoria": "Inkwizycja"}]}, {"lp": 57, "nazwisko": "Jardzyk", "imie": "Piotr", "wariant_nazwiska": "Jardzyk, Piotra", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1701", "rola": "pobity przez Adama Jardzyka w domu Żyda Helki", "kategoria": "Inkwizycja"}]}, {"lp": 58, "nazwisko": "Szwatkowicz", "imie": "Stanisław", "wariant_nazwiska": "Szwatkowicz, Stanisław ...owicz?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#19", "skany_list": [19], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1701", "rola": "protestujący w poniedziałek zapustny o gwałt i najście domu", "kategoria": "Protestacja"}]}, {"lp": 59, "nazwisko": "Bratkowski", "imie": "Stanisław", "wariant_nazwiska": "Bratkowski, Ucciwym Stanisławem Bratkowskim Przedmieszczaninem", "miejsce": "Kraśnik", "funkcja": "przedmieszczanin", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "aktor w komplanacji z Jakubem Wielhazym z Zarzyc", "kategoria": "Komplanacja"}]}, {"lp": 60, "nazwisko": "Wielhazy", "imie": "Jakub", "wariant_nazwiska": "Wielhazy, Jakubem Wielhazym? z Zarzyc", "miejsce": "Zarzyce", "funkcja": "przedmieszczanin z Zarzyc", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "pozwany o 1 zł 1 gr za furę żyta", "kategoria": "Komplanacja"}]}, {"lp": 61, "nazwisko": "Pająk", "imie": "Tomasz", "wariant_nazwiska": "Pająk, Thomasa Payąka", "miejsce": "Kraśnik / Zarzyce", "funkcja": "mieszczanin / przedmieszczanin", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "wzmiankowany w komplanacji o szkodę", "kategoria": "Komplanacja"}]}, {"lp": 62, "nazwisko": "Wadzian", "imie": "Jakub", "wariant_nazwiska": "Wadzian, Jacobus Wadzian", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "aktor z żoną przeciw Stanisławowi Parzyce o gwałt", "kategoria": "Dekret"}]}, {"lp": 63, "nazwisko": "Wojtowicz", "imie": "Tomasz", "wariant_nazwiska": "Wojtowicz, Thomas Woytowicz", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "aktor przeciw młynarzowi Józefowi Wilkowi", "kategoria": "Dekret"}]}, {"lp": 64, "nazwisko": "Pisarzkowicz", "imie": "Stanisław", "wariant_nazwiska": "Pisarzkowicz, Stanisław Pisarzkowicz", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "aktor przeciw Tomaszowi Banaszkowi o 1 zł 10 gr", "kategoria": "Dekret"}]}, {"lp": 65, "nazwisko": "Banaszek", "imie": "Tomasz", "wariant_nazwiska": "Banaszek, Thoma Banaszek, Thomae Banaszek", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#20, #25", "skany_list": [20, 25], "zakres_lat": "1701", "liczba_wystapien": 2, "wystapienia": [{"skan": 20, "rok": "1701", "rola": "pozwany przez Stanisława Pisarzkowicza o 1 zł 10 gr", "kategoria": "Dekret"}, {"skan": 25, "rok": "1701", "rola": "aktor w sprawie o niestawienie się pozwanego", "kategoria": "Dylacja"}]}, {"lp": 66, "nazwisko": "Dalmaczyk", "imie": "Wojciech", "wariant_nazwiska": "Dalmaczyk, Alberti Dalmaczyk", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1701", "rola": "instygator inkwizycji przeciw Agnieszce Barankowiczównie", "kategoria": "Inkwizycja"}]}, {"lp": 67, "nazwisko": "Barankowiczówna", "imie": "Agnieszka", "wariant_nazwiska": "Barankowiczówna, D. Agnetem Barankowiczową", "miejsce": "Kraśnik", "funkcja": "córka Jana Barankowicza", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1701", "rola": "pozwana przez Wojciecha Dalmaczyka", "kategoria": "Inkwizycja"}]}, {"lp": 68, "nazwisko": "Barankowiczowa", "imie": "Katarzyna", "wariant_nazwiska": "Barankowiczowa, Katarzyna", "miejsce": "Kraśnik", "funkcja": "żona Jana Barankowicza", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1701", "rola": "matka Agnieszki Barankowiczówny", "kategoria": "Inkwizycja"}]}, {"lp": 69, "nazwisko": "Niedziałek", "imie": "Paweł", "wariant_nazwiska": "Niedziałek, Paweła Niedziałka", "miejsce": "Kraśnik", "funkcja": "świadek / domownik Barankowicza", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1701", "rola": "świadek mieszkający u Jana Barankowicza", "kategoria": "Inkwizycja"}]}, {"lp": 70, "nazwisko": "Bida", "imie": "Maciej", "wariant_nazwiska": "Bida, Mathias Bida", "miejsce": "Kraśnik", "funkcja": "świadek", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1701", "rola": "świadek na instancję Wojciecha Dalmaczyka", "kategoria": "Inkwizycja"}]}, {"lp": 71, "nazwisko": "Żyd Lubelski", "imie": "Izrael", "wariant_nazwiska": "Żyd Lubelski, Niewiernym Izraelem Zydem Obywatelem Lubelskim", "miejsce": "Lublin", "funkcja": "obywatel żydowski lubelski", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "aktor przeciw Janowi Taszyńskiemu o 24 zł z karty lubelskiej", "kategoria": "Dekret"}]}, {"lp": 72, "nazwisko": "Taszyński", "imie": "Jan", "wariant_nazwiska": "Taszyński, Ucciwym Janem Tasynskim", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "pozwany przez Izraela z Lublina o 24 zł", "kategoria": "Dekret"}]}, {"lp": 73, "nazwisko": "Katarzyna", "imie": "Katarzyna", "wariant_nazwiska": "Katarzyna, Ucciwą Katarzyną", "miejsce": "Kraśnik", "funkcja": "mieszczka", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "aktorka przeciw Stanisławowi Parzyce o konfuzję", "kategoria": "Dekret"}]}, {"lp": 74, "nazwisko": "Markowicz", "imie": "Lejbuś", "wariant_nazwiska": "Markowicz, Niewiernym Leybusiem Markowiczem Zydem Obywatelem Krasnickim", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "aktor przeciw Wojciechowi Słocie o 12 zł długu", "kategoria": "Dekret"}]}, {"lp": 75, "nazwisko": "Słota", "imie": "Wojciech", "wariant_nazwiska": "Słota, Woyciechem Słotą?", "miejsce": "Kraśnik", "funkcja": "mieszczanin / syn Smichanki", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "pozwany przez Lejbusia Markowicza o 12 zł", "kategoria": "Dekret"}]}, {"lp": 76, "nazwisko": "Kiełbasa", "imie": "Jakub", "wariant_nazwiska": "Kiełbasa, Ucciwym Jakubem Kiełbasą", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "aktor przeciw Wawrzyńcowi Włochowiczowi o żyto i 2 zł 2 gr", "kategoria": "Dekret"}]}, {"lp": 77, "nazwisko": "Włochowicz", "imie": "Wawrzyniec", "wariant_nazwiska": "Włochowicz, Wawrzyncem Włochowiczem?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "pozwany przez Jakuba Kiełbasę", "kategoria": "Dekret"}]}, {"lp": 78, "nazwisko": "Dawidowicz", "imie": "Pinchas", "wariant_nazwiska": "Dawidowicz, Starozakonny Pinchas Dawidowicz Arendarz Krasnicki", "miejsce": "Kraśnik", "funkcja": "arendarz kraśnicki", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1701", "rola": "manifestujący gotowość do wykonania przysięgi", "kategoria": "Manifestacja"}]}, {"lp": 79, "nazwisko": "Pękacz", "imie": "Stanisław", "wariant_nazwiska": "Pękacz, Stanisław Pękacz?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1701", "rola": "sprzedawca kwatery roli Janowi Mielcowi", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 80, "nazwisko": "Pękacz", "imie": "Andrzej", "wariant_nazwiska": "Pękacz, Andrzeia Pękacza", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1701", "rola": "wzmiankowany przy rezygnacji kwatery roli", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 81, "nazwisko": "Kozaryna", "imie": "Dorota", "wariant_nazwiska": "Kozaryna, Doroty", "miejsce": "Kraśnik", "funkcja": "matka Stanisława Pękacza", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1701", "rola": "wzmiankowana jako matka z domu Kozaryna", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 82, "nazwisko": "Piwowarka", "imie": "Anna", "wariant_nazwiska": "Piwowarka, Anną Piwowarką?", "miejsce": "Kraśnik", "funkcja": "mieszczka", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1701", "rola": "współwystępująca przy sprzedaży kwatery roli", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 83, "nazwisko": "Mielec", "imie": "Jan", "wariant_nazwiska": "Mielec, Ucciwemu Janowi Mielcowi?", "miejsce": "Piaski", "funkcja": "mieszczanin / obywatel na Piasku", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1701", "rola": "nabywca kwatery roli od Stanisława Pękacza", "kategoria": "Sprzedaż gruntu"}]}, {"lp": 84, "nazwisko": "Czapla", "imie": "Wojciech", "wariant_nazwiska": "Czapla, Alberti Czapla?", "miejsce": "Kraśnik", "funkcja": "świadek", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1701", "rola": "świadek w sprawie sądowej z lutego 1701 r.", "kategoria": "Dylacja"}]}, {"lp": 85, "nazwisko": "Goliszewski", "imie": "Stanisław", "wariant_nazwiska": "Goliszewski, Stanisław Goliszewski?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 24, "rok": "1701", "rola": "zeznający przed prezydentem w sprawie ogrodu i płotów", "kategoria": "Zeznanie"}]}, {"lp": 86, "nazwisko": "Koszorek", "imie": "Wawrzyniec", "wariant_nazwiska": "Koszorek, Wawrzyncem Koszorkiem?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 24, "rok": "1701", "rola": "pozwany przez Marcina o 17 zł 22 gr długu", "kategoria": "Dekret"}]}, {"lp": 87, "nazwisko": "Jasiński", "imie": "Jakub", "wariant_nazwiska": "Jasiński, Jakubem Jasinskim?", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#24", "skany_list": [24], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 24, "rok": "1701", "rola": "pozwany przez Marcina o dług z karty", "kategoria": "Dekret"}]}, {"lp": 88, "nazwisko": "Macak", "imie": "Bartłomiej", "wariant_nazwiska": "Macak, Ucciwym Bartłomiejem Macakiem Mieszczaninem Krasnickim", "miejsce": "Kraśnik", "funkcja": "mieszczanin kraśnicki", "skany_roboczo": "#25", "skany_list": [25], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 25, "rok": "1701", "rola": "aktor przeciw Lejzorowi Dawidowiczowi o egzekucję dekretu trybunalskiego", "kategoria": "Dekret"}]}, {"lp": 89, "nazwisko": "Dawidowicz", "imie": "Lejzor", "wariant_nazwiska": "Dawidowicz, Leyzorem Dawidowiczem Obywatelem Krasnickim", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#25", "skany_list": [25], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 25, "rok": "1701", "rola": "pozwany przez Bartłomieja Macaka o egzekucję dekretu z Trybunału Zamojskiego", "kategoria": "Dekret"}]}, {"lp": 90, "nazwisko": "Macak", "imie": "Józef", "wariant_nazwiska": "Macak, Ucciwy Jozef Macak Mieszczanin", "miejsce": "Kraśnik", "funkcja": "mieszczanin", "skany_roboczo": "#25", "skany_list": [25], "zakres_lat": "1701", "liczba_wystapien": 1, "wystapienia": [{"skan": 25, "rok": "1701", "rola": "zeznający przed sądem wójtowsko-ławniczym 25 II 1701 r.", "kategoria": "Zeznanie"}]}];
+
+    let filteredMain = [...mainData];
+    let filteredGen = [...genData];
+
+    let mainCurrentPage = 1;
+    const mainPageSize = 25;
+    let mainSortCol = 'nr_skanu';
+    let mainSortAsc = true;
+
+    let genCurrentPage = 1;
+    const genPageSize = 25;
+    let genSortCol = 'lp';
+    let genSortAsc = true;
+
+    let currentModalScan = null;
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '';
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'main-tab') renderMainTable();
+      if (tabId === 'genealogy-tab') renderGenTable();
+      if (typeof window.scrollTo === 'function') window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GŁÓWNEJ
+    function filterMainData() {
+      const q = (document.getElementById('mainSearchInput').value || '').toLowerCase().trim();
+      const cat = document.getElementById('mainCategoryFilter').value;
+      const cent = document.getElementById('mainCenturyFilter').value;
+
+      filteredMain = mainData.filter(d => {
+        if (cat && d.kategoria !== cat) return false;
+        if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
+        if (!q) return true;
+        const opis = d.opis_pozycji || d.opis_sprawy || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        return (
+          String(d.nr_skanu).includes(q) ||
+          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
+          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
+          opis.toLowerCase().includes(q) ||
+          kwoty.toLowerCase().includes(q) ||
+          (d.transkrypcja && d.transkrypcja.toLowerCase().includes(q))
+        );
+      });
+
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function resetMainFilters() {
+      document.getElementById('mainSearchInput').value = '';
+      document.getElementById('mainCategoryFilter').value = '';
+      document.getElementById('mainCenturyFilter').value = '';
+      filteredMain = [...mainData];
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function sortMainTable(col) {
+      if (mainSortCol === col) {
+        mainSortAsc = !mainSortAsc;
+      } else {
+        mainSortCol = col;
+        mainSortAsc = true;
+      }
+      filteredMain.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'nr_skanu') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return mainSortAsc ? -1 : 1;
+        if (vA > vB) return mainSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderMainTable();
+    }
+
+    function renderMainTable() {
+      const tbody = document.getElementById('mainTableBody');
+      if (!tbody) return;
+      const total = filteredMain.length;
+      const totalPages = Math.ceil(total / mainPageSize) || 1;
+      if (mainCurrentPage > totalPages) mainCurrentPage = totalPages;
+
+      const start = (mainCurrentPage - 1) * mainPageSize;
+      const end = Math.min(start + mainPageSize, total);
+      const pageData = filteredMain.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} wpisów (Strona ${mainCurrentPage} z ${totalPages})`
+        : 'Brak wyników wyszukiwania';
+      const pageText = `${mainCurrentPage} / ${totalPages}`;
+
+      ['mainPaginationInfo', 'mainPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['mainPageIndicator', 'mainPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['mainJumpInput', 'mainJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = mainCurrentPage; }
+      });
+      ['mainPrevBtn', 'mainPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage <= 1);
+      });
+      ['mainNextBtn', 'mainNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        html += `
+          <tr onclick="openMainModal(${r.nr_skanu})">
+            <td><span class="badge-scan">#${r.nr_skanu}</span></td>
+            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
+            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
+            <td>${escapeHtml(opis)}</td>
+            <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevMainPage() { if (mainCurrentPage > 1) { mainCurrentPage--; renderMainTable(); } }
+    function nextMainPage() { const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1; if (mainCurrentPage < totalPages) { mainCurrentPage++; renderMainTable(); } }
+    function jumpMainPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('mainJumpInput') || document.getElementById('mainJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        mainCurrentPage = p;
+        renderMainTable();
+      }
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GENEALOGICZNEJ
+    function filterGenData() {
+      const q = (document.getElementById('genSearchInput').value || '').toLowerCase().trim();
+      const role = document.getElementById('genRoleFilter').value;
+      const dist = document.getElementById('genDistrictFilter').value;
+
+      filteredGen = genData.filter(d => {
+        if (role && (!d.funkcja || !d.funkcja.includes(role))) return false;
+        if (dist && (!d.miejsce || !d.miejsce.includes(dist))) return false;
+        if (!q) return true;
+        return (
+          (d.nazwisko && d.nazwisko.toLowerCase().includes(q)) ||
+          (d.imie && d.imie.toLowerCase().includes(q)) ||
+          (d.wariant_nazwiska && d.wariant_nazwiska.toLowerCase().includes(q)) ||
+          (d.miejsce && d.miejsce.toLowerCase().includes(q)) ||
+          (d.funkcja && d.funkcja.toLowerCase().includes(q)) ||
+          (d.skany_roboczo && d.skany_roboczo.toLowerCase().includes(q))
+        );
+      });
+
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function resetGenFilters() {
+      document.getElementById('genSearchInput').value = '';
+      document.getElementById('genRoleFilter').value = '';
+      document.getElementById('genDistrictFilter').value = '';
+      filteredGen = [...genData];
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function sortGenTable(col) {
+      if (genSortCol === col) {
+        genSortAsc = !genSortAsc;
+      } else {
+        genSortCol = col;
+        genSortAsc = true;
+      }
+      filteredGen.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'lp') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return genSortAsc ? -1 : 1;
+        if (vA > vB) return genSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderGenTable();
+    }
+
+    function renderGenTable() {
+      const tbody = document.getElementById('genTableBody');
+      if (!tbody) return;
+      const total = filteredGen.length;
+      const totalPages = Math.ceil(total / genPageSize) || 1;
+      if (genCurrentPage > totalPages) genCurrentPage = totalPages;
+
+      const start = (genCurrentPage - 1) * genPageSize;
+      const end = Math.min(start + genPageSize, total);
+      const pageData = filteredGen.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} profili (Strona ${genCurrentPage} z ${totalPages})`
+        : 'Brak wyników w słowniku';
+      const pageText = `${genCurrentPage} / ${totalPages}`;
+
+      ['genPaginationInfo', 'genPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['genPageIndicator', 'genPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['genJumpInput', 'genJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = genCurrentPage; }
+      });
+      ['genPrevBtn', 'genPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage <= 1);
+      });
+      ['genNextBtn', 'genNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(p => {
+        let surnameDisplay = `<strong>${escapeHtml(p.nazwisko)}</strong>`;
+        if (p.wariant_nazwiska) {
+          surnameDisplay += `<br/><span class="badge-variant">wariant: ${escapeHtml(p.wariant_nazwiska)}</span>`;
+        }
+
+        html += `
+          <tr onclick="openGenModal(${p.lp})">
+            <td style="font-family:'JetBrains Mono', monospace; color:var(--text-muted);">${p.lp}</td>
+            <td>${surnameDisplay}</td>
+            <td>${escapeHtml(p.imie || '—')}</td>
+            <td><span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span></td>
+            <td>${escapeHtml(p.funkcja || 'Mieszkaniec')}</td>
+            <td><span class="badge-scan">${escapeHtml(p.skany_roboczo)}</span></td>
+            <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(p.zakres_lat || '')}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevGenPage() { if (genCurrentPage > 1) { genCurrentPage--; renderGenTable(); } }
+    function nextGenPage() { const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1; if (genCurrentPage < totalPages) { genCurrentPage++; renderGenTable(); } }
+    function jumpGenPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('genJumpInput') || document.getElementById('genJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        genCurrentPage = p;
+        renderGenTable();
+      }
+    }
+
+    // MODAL SKANU (3 ZAKŁADKI KANONU J40 — IDENTYCZNY Z J16)
+    function openMainModal(scanNr) {
+      const item = mainData.find(d => parseInt(d.nr_skanu) === parseInt(scanNr));
+      if (!item) return;
+
+      currentModalScan = item;
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'flex';
+
+      const transFormatted = item.transkrypcja
+        ? escapeHtml(item.transkrypcja)
+        : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
+      const opis = item.opis_pozycji || item.opis_sprawy || '—';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990213';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div id="modalTabContentMeta" class="modal-tab-content">
+          <div class="modal-section">
+            <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
+            <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Regest i opis historyczno-dyplomatyczny</div>
+            <div style="font-size:0.95rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(opis)}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
+            <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
+              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Wymiary finansowe, taksy i jednostki monetarne</div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.9rem; color:var(--gold-primary);">
+              ${escapeHtml(kwoty)}
+            </div>
+          </div>
+        </div>
+
+        <div id="modalTabContentTrans" class="modal-tab-content" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">Transkrypcja dyplomatyczna in extenso z aparatem krytycznym i kodykologicznym</span>
+            ${item.transkrypcja ? '<button class="btn-copy-trans" onclick="copyTranscription()">📋 Kopiuj transkrypcję</button>' : ''}
+          </div>
+          <div class="transcription-box" id="transcriptionText">${transFormatted}</div>
+        </div>
+
+        <div id="modalTabContentLink" class="modal-tab-content" style="display:none;">
+          <div class="modal-section">
+            <div class="modal-section-title">Dostęp do skanu cyfrowego w zasobie Archiwum Państwowego</div>
+            <p style="color:#cbd5e1; font-size:0.9rem; margin-bottom:1rem;">
+              Oryginalny skan w pełnej rozdzielczości dostępny jest w państwowym portalu <strong>SzukajwArchiwach.gov.pl</strong> w zespole <em>35/40/0 Akta miasta Kraśnika</em>.
+            </p>
+            <div style="background:#0f172a; padding:1rem; border-radius:6px; border:1px solid var(--border); word-break:break-all; font-family:'JetBrains Mono', monospace; font-size:0.85rem; margin-bottom:1rem; font-weight:700; color:#f8fafc;">
+              ${escapeHtml(linkUrl)}
+            </div>
+            <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+              Instrukcja: Aby wyświetlić skan #${item.nr_skanu}, kliknij poniższy przycisk, przejdź do zakładki <strong>„Skany”</strong> w serwisie archiwalnym i wybierz skan numer <strong>${item.nr_skanu}</strong>.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="${escapeHtml(linkUrl)}" target="_blank" rel="noopener" class="btn btn-gold" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.25rem; font-weight:700;">
+                🌐 Otwórz Skan #${item.nr_skanu} w Szukaj w Archiwach
+              </a>
+              <a href="https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/1890" target="_blank" rel="noopener" class="btn" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.1rem; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:#e2e8f0;">
+                📁 Zespół 35/40/0 (Akta m. Kraśnika)
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      switchModalTab('meta');
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    // MODAL GENEALOGICZNY (PROFIL MIESZKAŃCA — IDENTYCZNY Z J16)
+    function openGenModal(lp) {
+      currentModalScan = null;
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'none';
+
+      const p = genData.find(d => parseInt(d.lp) === parseInt(lp));
+      if (!p) return;
+
+      const imieStr = p.imie || '';
+      const funkcjaStr = p.funkcja || 'Mieszkaniec';
+      const isWidow = imieStr.endsWith('owa') || imieStr.includes('Wdowa') || funkcjaStr.toLowerCase().includes('wdowa');
+      const mentions = p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1);
+
+      let occsHtml = '';
+      if (p.wystapienia && p.wystapienia.length > 0) {
+        occsHtml = `
+          <table class="occs-table">
+            <thead>
+              <tr>
+                <th style="width:14%;">Skan</th>
+                <th style="width:16%;">Rok</th>
+                <th style="width:34%;">Zapis w rękopisie</th>
+                <th style="width:36%;">Podatek / Rola / Kontekst</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.wystapienia.map(o => `
+                <tr>
+                  <td style="font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--gold-primary);"><a href="javascript:void(0)" onclick="closeModal(); setTimeout(() => openMainModal(${parseInt(o.skan)}), 150);" class="badge-scan" style="text-decoration:none; cursor:pointer;">#${o.skan}</a></td>
+                  <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(o.rok)}</td>
+                  <td style="font-style:italic;"><strong>${escapeHtml(o.zapis_oryginalny || (imieStr + ' ' + p.nazwisko))}</strong></td>
+                  <td>${escapeHtml(o.kwota_ctx || o.rola || '—')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('modalTitle').innerText = `${imieStr} ${p.nazwisko} (${p.miejsce || 'Kraśnik'})`.toUpperCase();
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-section">
+          <div class="modal-section-title">Dane biograficzne i status społeczno-prawny</div>
+          <div style="font-size:1.05rem; margin-bottom:0.5rem;">
+            <strong>${escapeHtml(imieStr)} ${escapeHtml(p.nazwisko)}</strong>
+            &nbsp;•&nbsp; <span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span>
+            &nbsp;•&nbsp; <span class="badge-role ${isWidow ? 'badge-widow' : ''}">${escapeHtml(funkcjaStr)}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--text-muted);">
+            Zakres poświadczeń w księdze: <strong>${escapeHtml(p.zakres_lat || '—')}</strong> &nbsp;|&nbsp; Łączna liczba wzmianek źródłowych: <strong>${mentions}</strong>
+          </div>
+          ${p.wariant_nazwiska ? `
+            <div style="background:#1e293b; border-left:3px solid var(--gold-primary); padding:0.6rem 0.85rem; border-radius:4px; margin-top:0.75rem; font-size:0.88rem; color:#e2e8f0;">
+              <strong style="color:var(--gold-primary);">💡 Lekcje i warianty zapisu w rękopisie:</strong> ${escapeHtml(p.wariant_nazwiska)}
+              <div style="font-size:0.78rem; color:#94a3b8; margin-top:3px;">Wpisanie dowolnej z tych form w wyszukiwarce natychmiast filtruje ten profil (zasada 1 osoba = 1 rekord).</div>
+            </div>
+          ` : ''}
+        </div>
+
+        ${p.notatka_biograficzna ? `
+          <div class="modal-section">
+            <div class="modal-section-title">Notatka biograficzna i rola historyczna</div>
+            <div style="font-size:0.92rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(p.notatka_biograficzna)}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="modal-section">
+          <div class="modal-section-title">Poświadczenia źródłowe w jednostce (kliknij skan aby otworzyć)</div>
+          ${occsHtml}
+        </div>
+      `;
+
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    function switchModalTab(tabKey) {
+      const tabs = ['meta', 'trans', 'link'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const pane = document.getElementById('modalTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (btn) btn.classList.toggle('active', t === tabKey);
+        if (pane) pane.style.display = (t === tabKey) ? 'block' : 'none';
+      });
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+      currentModalScan = null;
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detailModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+
+    function copyTranscription() {
+      if (!currentModalScan || !currentModalScan.transkrypcja) return;
+      navigator.clipboard.writeText(currentModalScan.transkrypcja).then(() => {
+        const btn = document.querySelector('.btn-copy-trans');
+        if (btn) {
+          const orig = btn.innerText;
+          btn.innerText = '✅ Skopiowano do schowka!';
+          setTimeout(() => { btn.innerText = orig; }, 2000);
+        }
+      }).catch(err => {
+        console.error('Błąd kopiowania:', err);
+      });
+    }
+
+    function downloadBlob(content, filename, contentType) {
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const pom = document.createElement('a');
+      pom.href = url;
+      pom.setAttribute('download', filename);
+      pom.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMainCSV() {
+      const headers = ['Nr skanu', 'Paginacja', 'Datacja', 'Kategoria', 'Opis / Regest', 'Osoby / Podmioty', 'Kwoty / Miary'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredMain.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+          .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_indeks_skanow.csv', 'text/csv;charset=utf-8;');
+    }
+
+    function exportGenCSV() {
+      const headers = ['Lp', 'Nazwisko', 'Imię', 'Miejsce', 'Funkcja społeczna / zawód', 'Skany źródłowe', 'Zakres lat', 'Liczba wzmianek', 'Warianty nazwiska'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredGen.forEach(p => {
+        const row = [
+          p.lp,
+          p.nazwisko,
+          p.imie,
+          p.miejsce,
+          p.funkcja || '',
+          p.skany_roboczo || '',
+          p.zakres_lat,
+          p.liczba_wystapien || 1,
+          p.wariant_nazwiska || ''
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_slownik_genealogiczny.csv', 'text/csv;charset=utf-8;');
+    }
+
+    // DYNAMIC COUNTERS & INITIAL RENDER
+    if (document.getElementById('mainTabBadge')) document.getElementById('mainTabBadge').innerText = mainData.length;
+    if (document.getElementById('kpiMainCount')) document.getElementById('kpiMainCount').innerText = mainData.length;
+    if (document.getElementById('genTabBadge')) document.getElementById('genTabBadge').innerText = genData.length;
+    if (document.getElementById('kpiGenCount')) document.getElementById('kpiGenCount').innerText = genData.length;
+    if (document.getElementById('genStatCount')) document.getElementById('genStatCount').innerText = genData.length;
+    const totalMentionsCalc = genData.reduce((acc, p) => acc + (p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1)), 0);
+    if (document.getElementById('genMentionsCount')) document.getElementById('genMentionsCount').innerText = totalMentionsCalc;
+
+    const catSelect = document.getElementById('mainCategoryFilter');
+    if (catSelect) {
+      const categories = [...new Set(mainData.map(d => d.kategoria))].filter(Boolean).sort();
+      categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.innerText = cat;
+        catSelect.appendChild(opt);
+      });
+    }
+
+    const roleSelect = document.getElementById('genRoleFilter');
+    if (roleSelect) {
+      const roles = [...new Set(genData.map(d => d.funkcja))].filter(Boolean).sort();
+      roles.forEach(role => {
+        const opt = document.createElement('option');
+        opt.value = role;
+        opt.innerText = role;
+        roleSelect.appendChild(opt);
+      });
+    }
+
+    const distSelect = document.getElementById('genDistrictFilter');
+    if (distSelect) {
+      const dists = [...new Set(genData.map(d => d.miejsce))].filter(Boolean).sort();
+      dists.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.innerText = d;
+        distSelect.appendChild(opt);
+      });
+    }
+
+    renderMainTable();
+    renderGenTable();
+  </script>
+</body>
+</html>

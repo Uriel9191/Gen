@@ -1,0 +1,2171 @@
+[
+  {
+    "lp": 1,
+    "nazwisko": "Budzikowski",
+    "imie": "Szymon",
+    "wariant_nazwiska": "Budzikowski, Szymona Budzikos?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin / opiekun",
+    "skany_roboczo": "#5",
+    "skany_list": [
+      5
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1700",
+        "rola": "występujący przy protestacji z 1700 r.",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 2,
+    "nazwisko": "Tokarczyk",
+    "imie": "Piotr",
+    "wariant_nazwiska": "Tokarczyk, Piotra Tokarczyka",
+    "miejsce": "Kraśnik",
+    "funkcja": "przedmieszczanin",
+    "skany_roboczo": "#5",
+    "skany_list": [
+      5
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1700",
+        "rola": "przedmieszczanin w protestacji o włamanie do komory",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 3,
+    "nazwisko": "Pacanek",
+    "imie": "Jakub",
+    "wariant_nazwiska": "Pacanek, Jakuba Pacanka?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#5",
+    "skany_list": [
+      5
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1700",
+        "rola": "występujący przy protestacji z 1700 r.",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 4,
+    "nazwisko": "Stasiak",
+    "imie": "Tomasz",
+    "wariant_nazwiska": "Stasiak, Tomasza Stasiaka",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#5",
+    "skany_list": [
+      5
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1700",
+        "rola": "protestujący z matką Maryanną o włamanie do komory",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 5,
+    "nazwisko": "Stasiakowa",
+    "imie": "Maryanna",
+    "wariant_nazwiska": "Stasiakowa, Maryanny matki",
+    "miejsce": "Kraśnik",
+    "funkcja": "matka Tomasza Stasiaka",
+    "skany_roboczo": "#5",
+    "skany_list": [
+      5
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 5,
+        "rok": "1700",
+        "rola": "współprotestująca z synem Tomaszem",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 6,
+    "nazwisko": "Zdebiowicz",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Zdebiowicz, Woyciech Zdebiowicz Pisarz Mieyski Krasnicki, Ucciwemu Woyciechowi Zdebiowiczowi",
+    "miejsce": "Kraśnik",
+    "funkcja": "pisarz miejski kraśnicki",
+    "skany_roboczo": "#6, #8",
+    "skany_list": [
+      6,
+      8
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1700",
+        "rola": "sprzedawca gruntu na Zarzyce Wojciechowi Kudrelowi",
+        "kategoria": "Sprzedaż gruntu"
+      },
+      {
+        "skan": 8,
+        "rok": "1700",
+        "rola": "nabywca ogrodu Wojcierzowskiego od S. Grymuzy za 160 zł",
+        "kategoria": "Sprzedaż nieruchomości"
+      }
+    ]
+  },
+  {
+    "lp": 7,
+    "nazwisko": "Zdebiowicz",
+    "imie": "Adam",
+    "wariant_nazwiska": "Zdebiowicz, Adama Zdebiowicza",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#6",
+    "skany_list": [
+      6
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1700",
+        "rola": "poprzedni posiadacz gruntu na Zarzyce",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 8,
+    "nazwisko": "Kudrel",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Kudrel, Woyciechowi Kudrelowi",
+    "miejsce": "Kraśnik / Zarzyce",
+    "funkcja": "mieszczanin / przedmieszczanin",
+    "skany_roboczo": "#6",
+    "skany_list": [
+      6
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1700",
+        "rola": "nabywca gruntu na Zarzyce od Wojciecha Zdebiowicza",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 9,
+    "nazwisko": "Kudrelowa",
+    "imie": "Zofia",
+    "wariant_nazwiska": "Kudrelowa, Zofii małżonkom",
+    "miejsce": "Kraśnik / Zarzyce",
+    "funkcja": "żona Wojciecha Kudrela",
+    "skany_roboczo": "#6",
+    "skany_list": [
+      6
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1700",
+        "rola": "współnabywczyni gruntu na Zarzyce",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 10,
+    "nazwisko": "Szafranek",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Szafranek, Stanisława Safranka",
+    "miejsce": "Zarzyce",
+    "funkcja": "przedmieszczanin",
+    "skany_roboczo": "#6",
+    "skany_list": [
+      6
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1700",
+        "rola": "sąsiad sprzedanego gruntu na przedmieściu Zarzyce",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 11,
+    "nazwisko": "Jardzyk",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Jardzyk, Woyciecha Jardzyka",
+    "miejsce": "Zarzyce",
+    "funkcja": "przedmieszczanin",
+    "skany_roboczo": "#6",
+    "skany_list": [
+      6
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 6,
+        "rok": "1700",
+        "rola": "sąsiad sprzedanego gruntu na przedmieściu Zarzyce",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 12,
+    "nazwisko": "Słomkowski",
+    "imie": "Paweł",
+    "wariant_nazwiska": "Słomkowski, Sławetny Pan Paweł Słomkowski Ławnik",
+    "miejsce": "Kraśnik",
+    "funkcja": "ławnik miejski",
+    "skany_roboczo": "#7",
+    "skany_list": [
+      7
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1700",
+        "rola": "ławnik składający protestację o tamowanie sprawy",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 13,
+    "nazwisko": "Grzymałowski",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Grzymałowski, Sławetny Pan Woyciech Grzymałowski, P. Grzymałowskiego Rezydenta, P. Grzymałowskiego, R. Woyciech Grzymałowski, Sławetnym Panem Woyciechem Grzymałowskim Burmistrzem, Alberti Grzymałowski",
+    "miejsce": "Kraśnik",
+    "funkcja": "radca / burmistrz / rezydent kraśnicki",
+    "skany_roboczo": "#7, #10, #11, #12, #13, #17, #25",
+    "skany_list": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      17,
+      25
+    ],
+    "zakres_lat": "1700–1701",
+    "liczba_wystapien": 7,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1700",
+        "rola": "radca i burmistrz przywołany w protestacji P. Słomkowskiego",
+        "kategoria": "Protestacja"
+      },
+      {
+        "skan": 10,
+        "rok": "1701",
+        "rola": "rezydent składający rachunek z uchwały 2000 zł (remanent 293 zł 27 gr)",
+        "kategoria": "Rachunki miejskie"
+      },
+      {
+        "skan": 11,
+        "rok": "1701",
+        "rola": "rozliczający 1600 zł percepty i ekspensę",
+        "kategoria": "Rachunki miejskie"
+      },
+      {
+        "skan": 12,
+        "rok": "1701",
+        "rola": "zakończenie ekspensy za swojej rezydencji (1600 zł)",
+        "kategoria": "Rachunki miejskie"
+      },
+      {
+        "skan": 13,
+        "rok": "1701",
+        "rola": "obrany drugim burmistrzem w elekcji 1701 r.",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "aktor przeciw młynarzowi Józefowi Wilkowi o wymiar kapusty",
+        "kategoria": "Dekret"
+      },
+      {
+        "skan": 25,
+        "rok": "1701",
+        "rola": "aktor w sprawie o niestawienie się pozwanego",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 14,
+    "nazwisko": "Onupkowicz",
+    "imie": "Jan",
+    "wariant_nazwiska": "Onupkowicz, Jan Onupkowicz Radca",
+    "miejsce": "Kraśnik",
+    "funkcja": "radca / burmistrz kraśnicki",
+    "skany_roboczo": "#7",
+    "skany_list": [
+      7
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1700",
+        "rola": "radca przywołany w protestacji Pawła Słomkowskiego",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 15,
+    "nazwisko": "Boruch",
+    "imie": "Boruch",
+    "wariant_nazwiska": "Boruch, Nieewiernym Boruchem Zydem, Boruchem Zydem",
+    "miejsce": "Kraśnik",
+    "funkcja": "obywatel żydowski",
+    "skany_roboczo": "#7, #9",
+    "skany_list": [
+      7,
+      9
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1700",
+        "rola": "aktor przeciw Marcinowi Rymarczykowi",
+        "kategoria": "Spór sądowy"
+      },
+      {
+        "skan": 9,
+        "rok": "1700",
+        "rola": "aktor przeciw Marcinowi Rymarczykowi o kaszę",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 16,
+    "nazwisko": "Rymarczyk",
+    "imie": "Marcin",
+    "wariant_nazwiska": "Rymarczyk, Rymarczyk, Rymarczyka, Marcinem Rymarczykiem",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#7, #9, #17",
+    "skany_list": [
+      7,
+      9,
+      17
+    ],
+    "zakres_lat": "1700–1701",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 7,
+        "rok": "1700",
+        "rola": "pozwany przez Borucha Żyda",
+        "kategoria": "Spór sądowy"
+      },
+      {
+        "skan": 9,
+        "rok": "1700",
+        "rola": "skazany na oddanie 3 zł i w sporze o kaszę",
+        "kategoria": "Dekret"
+      },
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "aktor przeciw Franciszkowi Dąbrowskiemu",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 17,
+    "nazwisko": "Grymuza",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Grymuza, Sławetny Stanisław Grymuza Burmistrz dawny Krasnicki",
+    "miejsce": "Kraśnik",
+    "funkcja": "dawny burmistrz kraśnicki",
+    "skany_roboczo": "#8",
+    "skany_list": [
+      8
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1700",
+        "rola": "sprzedawca ogrodu Wojcierzowskiego z żoną Anną za 160 zł",
+        "kategoria": "Sprzedaż nieruchomości"
+      }
+    ]
+  },
+  {
+    "lp": 18,
+    "nazwisko": "Żebrówna",
+    "imie": "Anna",
+    "wariant_nazwiska": "Żebrówna, Anna Zebrowna Małżonkowie",
+    "miejsce": "Kraśnik",
+    "funkcja": "żona Stanisława Grymuzy",
+    "skany_roboczo": "#8",
+    "skany_list": [
+      8
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 8,
+        "rok": "1700",
+        "rola": "współsprzedawczyni ogrodu Wojcierzowskiego za 160 zł",
+        "kategoria": "Sprzedaż nieruchomości"
+      }
+    ]
+  },
+  {
+    "lp": 19,
+    "nazwisko": "Plewik",
+    "imie": "Matyasz",
+    "wariant_nazwiska": "Plewik, Matyaszem Plewikiem",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#9",
+    "skany_list": [
+      9
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1700",
+        "rola": "aktor przeciw Wojciechowi Skalskiemu o 8 zł długu",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 20,
+    "nazwisko": "Skalski",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Skalski, Woyciechem Skalskim",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#9",
+    "skany_list": [
+      9
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1700",
+        "rola": "skazany na zapłacenie 8 zł i kosztów Matyaszowi Plewikowi",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 21,
+    "nazwisko": "Tyrawski",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Tyrawski, Stanislaum Tyrawski",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin / szlachetny",
+    "skany_roboczo": "#9",
+    "skany_list": [
+      9
+    ],
+    "zakres_lat": "1700",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 9,
+        "rok": "1700",
+        "rola": "aktor z małżonką w sprawie z 1700 r.",
+        "kategoria": "Spór sądowy"
+      }
+    ]
+  },
+  {
+    "lp": 22,
+    "nazwisko": "Zamoyska",
+    "imie": "Anna",
+    "wariant_nazwiska": "Zamoyska, Jasnie Wielmozney JeyMci Pani Anny z Gnińskich Zamoyskiey Podskarbiney Wielkiey Koronney",
+    "miejsce": "Zamość / Ordynacja",
+    "funkcja": "podskarbina wielka koronna / ordynatowa",
+    "skany_roboczo": "#10",
+    "skany_list": [
+      10
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1701",
+        "rola": "z jej woli odbyła się elekcja magistratu z 19 I 1701 r.",
+        "kategoria": "Elekcja"
+      }
+    ]
+  },
+  {
+    "lp": 23,
+    "nazwisko": "Świrski",
+    "imie": "Jan",
+    "wariant_nazwiska": "Świrski, JM Pana Jana Swinskiego?, Jan Swirski?",
+    "miejsce": "Ordynacja Zamoyska",
+    "funkcja": "komisarz ordynacki",
+    "skany_roboczo": "#10, #15",
+    "skany_list": [
+      10,
+      15
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1701",
+        "rola": "komisarz prowadzący rachunki i elekcję z 19 I 1701 r.",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 15,
+        "rok": "1701",
+        "rola": "podpisujący ordynację pokomisyjną dla magistratu kraśnickiego",
+        "kategoria": "Ordynacja"
+      }
+    ]
+  },
+  {
+    "lp": 24,
+    "nazwisko": "Małoński",
+    "imie": "Małoński",
+    "wariant_nazwiska": "Małoński, P. Małońskiego",
+    "miejsce": "Kraśnik",
+    "funkcja": "rezydent miejski z 1699 r.",
+    "skany_roboczo": "#10",
+    "skany_list": [
+      10
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 10,
+        "rok": "1701",
+        "rola": "wzmiankowany przy rozliczeniu remanentu z 1699 r. (195 zł 17 gr)",
+        "kategoria": "Rachunki miejskie"
+      }
+    ]
+  },
+  {
+    "lp": 25,
+    "nazwisko": "Kopecki",
+    "imie": "Andrzej",
+    "wariant_nazwiska": "Kopecki, IMci Panu Andrzejowi Kopeckiemu",
+    "miejsce": "Kraśnik (okolice)",
+    "funkcja": "szlachcic / wierzyciel miasta",
+    "skany_roboczo": "#11",
+    "skany_list": [
+      11
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 11,
+        "rok": "1701",
+        "rola": "otrzymał 350 zł spłaty długu miejskiego",
+        "kategoria": "Rachunki miejskie"
+      }
+    ]
+  },
+  {
+    "lp": 26,
+    "nazwisko": "Gorayski",
+    "imie": "Gorayski",
+    "wariant_nazwiska": "Gorayski, Gorayskiemu",
+    "miejsce": "Kraśnik (okolice)",
+    "funkcja": "wierzyciel miasta",
+    "skany_roboczo": "#12",
+    "skany_list": [
+      12
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1701",
+        "rola": "otrzymał 13 zł na poczet długu miejskiego",
+        "kategoria": "Rachunki miejskie"
+      }
+    ]
+  },
+  {
+    "lp": 27,
+    "nazwisko": "Pinkwas",
+    "imie": "Pinkwas",
+    "wariant_nazwiska": "Pinkwas, Pinkwasowi Arendarzowi",
+    "miejsce": "Kraśnik",
+    "funkcja": "arendarz kraśnicki",
+    "skany_roboczo": "#12",
+    "skany_list": [
+      12
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1701",
+        "rola": "otrzymał 33 zł spłaty długu miejskiego",
+        "kategoria": "Rachunki miejskie"
+      }
+    ]
+  },
+  {
+    "lp": 28,
+    "nazwisko": "Szypek",
+    "imie": "Szypek",
+    "wariant_nazwiska": "Szypek, Szypkowi Arendarzowi",
+    "miejsce": "Kraśnik",
+    "funkcja": "arendarz kraśnicki",
+    "skany_roboczo": "#12",
+    "skany_list": [
+      12
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1701",
+        "rola": "otrzymał 30 zł 10 gr spłaty długu miejskiego",
+        "kategoria": "Rachunki miejskie"
+      }
+    ]
+  },
+  {
+    "lp": 29,
+    "nazwisko": "Połokowicz",
+    "imie": "Adam",
+    "wariant_nazwiska": "Połokowicz, P. Połokowicza Rezydenta, R. Adam Połokowicz, Sławetnym Panem Adamem Połokowiczem Rezydentem Podskarbim Bractwa",
+    "miejsce": "Kraśnik",
+    "funkcja": "rezydent / burmistrz / podskarbi bractwa Różańca Świętego",
+    "skany_roboczo": "#12, #13, #17",
+    "skany_list": [
+      12,
+      13,
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 12,
+        "rok": "1701",
+        "rola": "rezydent rozliczający 1757 zł 27 gr percepty miejskiej",
+        "kategoria": "Rachunki miejskie"
+      },
+      {
+        "skan": 13,
+        "rok": "1701",
+        "rola": "rozliczający ekspensę (1757 zł 27 gr) i obrany pierwszym burmistrzem",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "aktor przeciw Tomaszowi Jardzykowi o znieważenie bractwa",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 30,
+    "nazwisko": "Majowski",
+    "imie": "Jan",
+    "wariant_nazwiska": "Majowski, Sławetny Jan Maionski?, Joannis Maiowski Advocati",
+    "miejsce": "Kraśnik",
+    "funkcja": "wójt kraśnicki",
+    "skany_roboczo": "#13, #16",
+    "skany_list": [
+      13,
+      16
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1701",
+        "rola": "konfirmowany na urząd wójtowski w elekcji z 19 I 1701 r.",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "wójt przewodniczący sesji sądu z 28 I 1701 r.",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 31,
+    "nazwisko": "Pilaszkiewicz",
+    "imie": "Wawrzyniec",
+    "wariant_nazwiska": "Pilaszkiewicz, R. Wawrzyniec Pilaszkowic, Pilaszkowic",
+    "miejsce": "Kraśnik",
+    "funkcja": "burmistrz kraśnicki",
+    "skany_roboczo": "#13, #14",
+    "skany_list": [
+      13,
+      14
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1701",
+        "rola": "obrany trzecim burmistrzem w elekcji 1701 r.",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 14,
+        "rok": "1701",
+        "rola": "zaprzysiężony na prawo magdeburskie",
+        "kategoria": "Elekcja"
+      }
+    ]
+  },
+  {
+    "lp": 32,
+    "nazwisko": "Szczutkowicz",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Szczutkowicz, R. Stanisław Szczutkowicz, Szczutkowicz",
+    "miejsce": "Kraśnik",
+    "funkcja": "burmistrz kraśnicki",
+    "skany_roboczo": "#13, #14",
+    "skany_list": [
+      13,
+      14
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1701",
+        "rola": "obrany czwartym burmistrzem w elekcji 1701 r.",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 14,
+        "rok": "1701",
+        "rola": "zaprzysiężony na prawo magdeburskie",
+        "kategoria": "Elekcja"
+      }
+    ]
+  },
+  {
+    "lp": 33,
+    "nazwisko": "Barankiewicz",
+    "imie": "Jan",
+    "wariant_nazwiska": "Barankiewicz, P. Jan Barankiewicz, Jan Barankowicz, Joannis Barankowic, Famati Joannis Barankowic, Joannis Barankowic Actoris",
+    "miejsce": "Kraśnik",
+    "funkcja": "deputat Trybunału Zamojskiego / ławnik miejski",
+    "skany_roboczo": "#13, #16, #21, #25",
+    "skany_list": [
+      13,
+      16,
+      21,
+      25
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 4,
+    "wystapienia": [
+      {
+        "skan": 13,
+        "rok": "1701",
+        "rola": "obrany deputatem na sądy Trybunału Zamojskiego",
+        "kategoria": "Elekcja"
+      },
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "ławnik na sesji z 28 I 1701 r.",
+        "kategoria": "Dekret"
+      },
+      {
+        "skan": 21,
+        "rok": "1701",
+        "rola": "świadek i strona w sprawie Dalmaczyka z córką Agnieszką",
+        "kategoria": "Inkwizycja"
+      },
+      {
+        "skan": 25,
+        "rok": "1701",
+        "rola": "aktor w sprawie o niestawienie się pozwanego",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 34,
+    "nazwisko": "Czutkowicz",
+    "imie": "Stefan",
+    "wariant_nazwiska": "Czutkowicz, Stephani Czutkowic, Stefan Czutkowic Ławnik",
+    "miejsce": "Kraśnik",
+    "funkcja": "ławnik miejski",
+    "skany_roboczo": "#16, #20",
+    "skany_list": [
+      16,
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "ławnik na sesji sądu z 28 I 1701 r.",
+        "kategoria": "Dekret"
+      },
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "ławnik obecny przy zeznaniu młynarza Józefa Wilka",
+        "kategoria": "Zeznanie"
+      }
+    ]
+  },
+  {
+    "lp": 35,
+    "nazwisko": "Boszkiewicz",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Boszkiewicz, Alberti Boszkiewic? Scabini",
+    "miejsce": "Kraśnik",
+    "funkcja": "ławnik nowo obrany",
+    "skany_roboczo": "#16",
+    "skany_list": [
+      16
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "nowo obrany ławnik na sesji z 28 I 1701 r.",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 36,
+    "nazwisko": "Żyd",
+    "imie": "Jakub",
+    "wariant_nazwiska": "Żyd, Niewiernym Jakubem Zydem",
+    "miejsce": "Kraśnik",
+    "funkcja": "dzierżawca wapienny",
+    "skany_roboczo": "#16",
+    "skany_list": [
+      16
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "aktor przeciw Wojciechowej Szyrynie o zabranie drzewa",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 37,
+    "nazwisko": "Szyryna",
+    "imie": "Wojciechowa",
+    "wariant_nazwiska": "Szyryna, Ucciwa Woyciechowa Szyryna?",
+    "miejsce": "Kraśnik",
+    "funkcja": "wdowa",
+    "skany_roboczo": "#16",
+    "skany_list": [
+      16
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "pozwana przez Jakuba Żyda o zabranie drzewa",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 38,
+    "nazwisko": "Żyd",
+    "imie": "Izrael",
+    "wariant_nazwiska": "Żyd, Niewiernym Izraelem Zydem Obywatelem Krasnickim",
+    "miejsce": "Kraśnik",
+    "funkcja": "obywatel żydowski",
+    "skany_roboczo": "#16",
+    "skany_list": [
+      16
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "aktor przeciw Pawłowi Szafrance o dług z karty i skórę wołową",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 39,
+    "nazwisko": "Szafranko",
+    "imie": "Paweł",
+    "wariant_nazwiska": "Szafranko, Pawłem Safrankiem?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#16",
+    "skany_list": [
+      16
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "pozwany przez Izraela o dług i skórę wołową",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 40,
+    "nazwisko": "Manakowicz",
+    "imie": "Szymon",
+    "wariant_nazwiska": "Manakowicz, Niewiernym Szymonem Manakowiczem?, Zydem",
+    "miejsce": "Kraśnik",
+    "funkcja": "obywatel żydowski",
+    "skany_roboczo": "#16, #17",
+    "skany_list": [
+      16,
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 16,
+        "rok": "1701",
+        "rola": "aktor w sprawie sądowej z 28 I 1701 r.",
+        "kategoria": "Dylacja"
+      },
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "dokończenie sprawy z Panem Dąbrowskim",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 41,
+    "nazwisko": "Dąbrowski",
+    "imie": "Dąbrowski",
+    "wariant_nazwiska": "Dąbrowski, P. Dąbrowskim",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#17",
+    "skany_list": [
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "pozwany przez Szymona Manakowicza",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 42,
+    "nazwisko": "Parzyka",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Parzyka, Stanisławem Parzyką, Stanislaum Parzyka",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#17, #20, #22",
+    "skany_list": [
+      17,
+      20,
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 3,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "aktor przeciw Adamowi i Maciejowi Jakubczykom",
+        "kategoria": "Dylacja"
+      },
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "pozwany przez Jakuba Wadziana o gwałt",
+        "kategoria": "Dekret"
+      },
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "pozwany przez Katarzynę o konfuzję i sukmanę",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 43,
+    "nazwisko": "Jakubczyk",
+    "imie": "Adam",
+    "wariant_nazwiska": "Jakubczyk, Adamem y Macieiem Jakubczykami",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#17",
+    "skany_list": [
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "pozwany przez Stanisława Parzykę",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 44,
+    "nazwisko": "Jakubczyk",
+    "imie": "Maciej",
+    "wariant_nazwiska": "Jakubczyk, Macieiem Jakubczykami",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#17",
+    "skany_list": [
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "współpozwany z Adamem przez Stanisława Parzykę",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 45,
+    "nazwisko": "Jardzyk",
+    "imie": "Tomasz",
+    "wariant_nazwiska": "Jardzyk, Thomą Jardzykiem",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#17",
+    "skany_list": [
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "pozwany przez Adama Połokowicza o znieważenie bractwa",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 46,
+    "nazwisko": "Wilk",
+    "imie": "Józef",
+    "wariant_nazwiska": "Wilk, Ucciwym Jozefem Wilkiem Młynarzem Krasnickim, Josephum Wilk Molitorem",
+    "miejsce": "Kraśnik",
+    "funkcja": "młynarz miejski kraśnicki",
+    "skany_roboczo": "#17, #20",
+    "skany_list": [
+      17,
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "pozwany przez burmistrza W. Grzymałowskiego o wymiar kapusty",
+        "kategoria": "Dylacja"
+      },
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "strona sporu z Tomaszem Wojtowiczem i składający zeznanie przed ławnikiem",
+        "kategoria": "Zeznanie"
+      }
+    ]
+  },
+  {
+    "lp": 47,
+    "nazwisko": "Dąbrowski",
+    "imie": "Franciszek",
+    "wariant_nazwiska": "Dąbrowski, Franciszkiem Dąbrowskim",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#17",
+    "skany_list": [
+      17
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 17,
+        "rok": "1701",
+        "rola": "pozwany przez Marcina Rymarczyka",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 48,
+    "nazwisko": "Bednarz",
+    "imie": "Paweł",
+    "wariant_nazwiska": "Bednarz, Paweł Bednarz?",
+    "miejsce": "Kraśnik",
+    "funkcja": "świadek",
+    "skany_roboczo": "#18",
+    "skany_list": [
+      18
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1701",
+        "rola": "świadek w sprawie między Jardzykami (1 II 1701 r.)",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 49,
+    "nazwisko": "Okowski",
+    "imie": "Tomasz",
+    "wariant_nazwiska": "Okowski, Thomas Okowski",
+    "miejsce": "Kraśnik",
+    "funkcja": "świadek",
+    "skany_roboczo": "#18",
+    "skany_list": [
+      18
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1701",
+        "rola": "świadek w sprawie z Adamem Jardzykiem",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 50,
+    "nazwisko": "Jardzyk",
+    "imie": "Wawrzyniec",
+    "wariant_nazwiska": "Jardzyk, Laurentii Jardzykow, Jardzykow",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#18, #19",
+    "skany_list": [
+      18,
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1701",
+        "rola": "instygator inkwizycji z bratem Grzegorzem przeciw Adamowi Jardzykowi",
+        "kategoria": "Inkwizycja"
+      },
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "dokończenie inkwizycji z 1 II 1701 r.",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 51,
+    "nazwisko": "Jardzyk",
+    "imie": "Grzegorz",
+    "wariant_nazwiska": "Jardzyk, Gregorii Jardzykow, Gregorii",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#18, #19",
+    "skany_list": [
+      18,
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1701",
+        "rola": "współinstygator inkwizycji z bratem Wawrzyńcem",
+        "kategoria": "Inkwizycja"
+      },
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "dokończenie inkwizycji braci Jardzyków",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 52,
+    "nazwisko": "Piskorowski",
+    "imie": "Jan",
+    "wariant_nazwiska": "Piskorowski, Honestus Joannes Piskorowski Lateritanus Conventus Crasnicensis",
+    "miejsce": "Kraśnik",
+    "funkcja": "świecki sługa konwentu kraśnickiego",
+    "skany_roboczo": "#18",
+    "skany_list": [
+      18
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1701",
+        "rola": "świadek zajścia przed domem Żyda Cyrla",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 53,
+    "nazwisko": "Żyd",
+    "imie": "Cyryl",
+    "wariant_nazwiska": "Żyd, Cyrla Zyda",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszkaniec żydowski",
+    "skany_roboczo": "#18",
+    "skany_list": [
+      18
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 18,
+        "rok": "1701",
+        "rola": "przed jego domem doszło do zwady Jardzyków",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 54,
+    "nazwisko": "Łosiński",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Łosiński, Honestus Stanislaus Losinski?",
+    "miejsce": "Kraśnik",
+    "funkcja": "świadek",
+    "skany_roboczo": "#19",
+    "skany_list": [
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "świadek pobicia Piotra Jardzyka przez Adama w domu Żyda Helki",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 55,
+    "nazwisko": "Żyd",
+    "imie": "Helka",
+    "wariant_nazwiska": "Żyd, Helki Zyda Krasnickiego",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszkaniec żydowski",
+    "skany_roboczo": "#19",
+    "skany_list": [
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "w jego domu Adam Jardzyk pobił brata Piotra",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 56,
+    "nazwisko": "Jardzyk",
+    "imie": "Adam",
+    "wariant_nazwiska": "Jardzyk, Adam Jardzyk",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#19",
+    "skany_list": [
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "obwiniony o pobicie Piotra Jardzyka w domu Żyda Helki",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 57,
+    "nazwisko": "Jardzyk",
+    "imie": "Piotr",
+    "wariant_nazwiska": "Jardzyk, Piotra",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#19",
+    "skany_list": [
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "pobity przez Adama Jardzyka w domu Żyda Helki",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 58,
+    "nazwisko": "Szwatkowicz",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Szwatkowicz, Stanisław ...owicz?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#19",
+    "skany_list": [
+      19
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 19,
+        "rok": "1701",
+        "rola": "protestujący w poniedziałek zapustny o gwałt i najście domu",
+        "kategoria": "Protestacja"
+      }
+    ]
+  },
+  {
+    "lp": 59,
+    "nazwisko": "Bratkowski",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Bratkowski, Ucciwym Stanisławem Bratkowskim Przedmieszczaninem",
+    "miejsce": "Kraśnik",
+    "funkcja": "przedmieszczanin",
+    "skany_roboczo": "#20",
+    "skany_list": [
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "aktor w komplanacji z Jakubem Wielhazym z Zarzyc",
+        "kategoria": "Komplanacja"
+      }
+    ]
+  },
+  {
+    "lp": 60,
+    "nazwisko": "Wielhazy",
+    "imie": "Jakub",
+    "wariant_nazwiska": "Wielhazy, Jakubem Wielhazym? z Zarzyc",
+    "miejsce": "Zarzyce",
+    "funkcja": "przedmieszczanin z Zarzyc",
+    "skany_roboczo": "#20",
+    "skany_list": [
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "pozwany o 1 zł 1 gr za furę żyta",
+        "kategoria": "Komplanacja"
+      }
+    ]
+  },
+  {
+    "lp": 61,
+    "nazwisko": "Pająk",
+    "imie": "Tomasz",
+    "wariant_nazwiska": "Pająk, Thomasa Payąka",
+    "miejsce": "Kraśnik / Zarzyce",
+    "funkcja": "mieszczanin / przedmieszczanin",
+    "skany_roboczo": "#20",
+    "skany_list": [
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "wzmiankowany w komplanacji o szkodę",
+        "kategoria": "Komplanacja"
+      }
+    ]
+  },
+  {
+    "lp": 62,
+    "nazwisko": "Wadzian",
+    "imie": "Jakub",
+    "wariant_nazwiska": "Wadzian, Jacobus Wadzian",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#20",
+    "skany_list": [
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "aktor z żoną przeciw Stanisławowi Parzyce o gwałt",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 63,
+    "nazwisko": "Wojtowicz",
+    "imie": "Tomasz",
+    "wariant_nazwiska": "Wojtowicz, Thomas Woytowicz",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#20",
+    "skany_list": [
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "aktor przeciw młynarzowi Józefowi Wilkowi",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 64,
+    "nazwisko": "Pisarzkowicz",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Pisarzkowicz, Stanisław Pisarzkowicz",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#20",
+    "skany_list": [
+      20
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "aktor przeciw Tomaszowi Banaszkowi o 1 zł 10 gr",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 65,
+    "nazwisko": "Banaszek",
+    "imie": "Tomasz",
+    "wariant_nazwiska": "Banaszek, Thoma Banaszek, Thomae Banaszek",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#20, #25",
+    "skany_list": [
+      20,
+      25
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 2,
+    "wystapienia": [
+      {
+        "skan": 20,
+        "rok": "1701",
+        "rola": "pozwany przez Stanisława Pisarzkowicza o 1 zł 10 gr",
+        "kategoria": "Dekret"
+      },
+      {
+        "skan": 25,
+        "rok": "1701",
+        "rola": "aktor w sprawie o niestawienie się pozwanego",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 66,
+    "nazwisko": "Dalmaczyk",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Dalmaczyk, Alberti Dalmaczyk",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#21",
+    "skany_list": [
+      21
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1701",
+        "rola": "instygator inkwizycji przeciw Agnieszce Barankowiczównie",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 67,
+    "nazwisko": "Barankowiczówna",
+    "imie": "Agnieszka",
+    "wariant_nazwiska": "Barankowiczówna, D. Agnetem Barankowiczową",
+    "miejsce": "Kraśnik",
+    "funkcja": "córka Jana Barankowicza",
+    "skany_roboczo": "#21",
+    "skany_list": [
+      21
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1701",
+        "rola": "pozwana przez Wojciecha Dalmaczyka",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 68,
+    "nazwisko": "Barankowiczowa",
+    "imie": "Katarzyna",
+    "wariant_nazwiska": "Barankowiczowa, Katarzyna",
+    "miejsce": "Kraśnik",
+    "funkcja": "żona Jana Barankowicza",
+    "skany_roboczo": "#21",
+    "skany_list": [
+      21
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1701",
+        "rola": "matka Agnieszki Barankowiczówny",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 69,
+    "nazwisko": "Niedziałek",
+    "imie": "Paweł",
+    "wariant_nazwiska": "Niedziałek, Paweła Niedziałka",
+    "miejsce": "Kraśnik",
+    "funkcja": "świadek / domownik Barankowicza",
+    "skany_roboczo": "#21",
+    "skany_list": [
+      21
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1701",
+        "rola": "świadek mieszkający u Jana Barankowicza",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 70,
+    "nazwisko": "Bida",
+    "imie": "Maciej",
+    "wariant_nazwiska": "Bida, Mathias Bida",
+    "miejsce": "Kraśnik",
+    "funkcja": "świadek",
+    "skany_roboczo": "#21",
+    "skany_list": [
+      21
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 21,
+        "rok": "1701",
+        "rola": "świadek na instancję Wojciecha Dalmaczyka",
+        "kategoria": "Inkwizycja"
+      }
+    ]
+  },
+  {
+    "lp": 71,
+    "nazwisko": "Żyd Lubelski",
+    "imie": "Izrael",
+    "wariant_nazwiska": "Żyd Lubelski, Niewiernym Izraelem Zydem Obywatelem Lubelskim",
+    "miejsce": "Lublin",
+    "funkcja": "obywatel żydowski lubelski",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "aktor przeciw Janowi Taszyńskiemu o 24 zł z karty lubelskiej",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 72,
+    "nazwisko": "Taszyński",
+    "imie": "Jan",
+    "wariant_nazwiska": "Taszyński, Ucciwym Janem Tasynskim",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "pozwany przez Izraela z Lublina o 24 zł",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 73,
+    "nazwisko": "Katarzyna",
+    "imie": "Katarzyna",
+    "wariant_nazwiska": "Katarzyna, Ucciwą Katarzyną",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczka",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "aktorka przeciw Stanisławowi Parzyce o konfuzję",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 74,
+    "nazwisko": "Markowicz",
+    "imie": "Lejbuś",
+    "wariant_nazwiska": "Markowicz, Niewiernym Leybusiem Markowiczem Zydem Obywatelem Krasnickim",
+    "miejsce": "Kraśnik",
+    "funkcja": "obywatel żydowski",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "aktor przeciw Wojciechowi Słocie o 12 zł długu",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 75,
+    "nazwisko": "Słota",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Słota, Woyciechem Słotą?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin / syn Smichanki",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "pozwany przez Lejbusia Markowicza o 12 zł",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 76,
+    "nazwisko": "Kiełbasa",
+    "imie": "Jakub",
+    "wariant_nazwiska": "Kiełbasa, Ucciwym Jakubem Kiełbasą",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "aktor przeciw Wawrzyńcowi Włochowiczowi o żyto i 2 zł 2 gr",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 77,
+    "nazwisko": "Włochowicz",
+    "imie": "Wawrzyniec",
+    "wariant_nazwiska": "Włochowicz, Wawrzyncem Włochowiczem?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "pozwany przez Jakuba Kiełbasę",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 78,
+    "nazwisko": "Dawidowicz",
+    "imie": "Pinchas",
+    "wariant_nazwiska": "Dawidowicz, Starozakonny Pinchas Dawidowicz Arendarz Krasnicki",
+    "miejsce": "Kraśnik",
+    "funkcja": "arendarz kraśnicki",
+    "skany_roboczo": "#22",
+    "skany_list": [
+      22
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 22,
+        "rok": "1701",
+        "rola": "manifestujący gotowość do wykonania przysięgi",
+        "kategoria": "Manifestacja"
+      }
+    ]
+  },
+  {
+    "lp": 79,
+    "nazwisko": "Pękacz",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Pękacz, Stanisław Pękacz?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#23",
+    "skany_list": [
+      23
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1701",
+        "rola": "sprzedawca kwatery roli Janowi Mielcowi",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 80,
+    "nazwisko": "Pękacz",
+    "imie": "Andrzej",
+    "wariant_nazwiska": "Pękacz, Andrzeia Pękacza",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#23",
+    "skany_list": [
+      23
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1701",
+        "rola": "wzmiankowany przy rezygnacji kwatery roli",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 81,
+    "nazwisko": "Kozaryna",
+    "imie": "Dorota",
+    "wariant_nazwiska": "Kozaryna, Doroty",
+    "miejsce": "Kraśnik",
+    "funkcja": "matka Stanisława Pękacza",
+    "skany_roboczo": "#23",
+    "skany_list": [
+      23
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1701",
+        "rola": "wzmiankowana jako matka z domu Kozaryna",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 82,
+    "nazwisko": "Piwowarka",
+    "imie": "Anna",
+    "wariant_nazwiska": "Piwowarka, Anną Piwowarką?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczka",
+    "skany_roboczo": "#23",
+    "skany_list": [
+      23
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1701",
+        "rola": "współwystępująca przy sprzedaży kwatery roli",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 83,
+    "nazwisko": "Mielec",
+    "imie": "Jan",
+    "wariant_nazwiska": "Mielec, Ucciwemu Janowi Mielcowi?",
+    "miejsce": "Piaski",
+    "funkcja": "mieszczanin / obywatel na Piasku",
+    "skany_roboczo": "#23",
+    "skany_list": [
+      23
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1701",
+        "rola": "nabywca kwatery roli od Stanisława Pękacza",
+        "kategoria": "Sprzedaż gruntu"
+      }
+    ]
+  },
+  {
+    "lp": 84,
+    "nazwisko": "Czapla",
+    "imie": "Wojciech",
+    "wariant_nazwiska": "Czapla, Alberti Czapla?",
+    "miejsce": "Kraśnik",
+    "funkcja": "świadek",
+    "skany_roboczo": "#23",
+    "skany_list": [
+      23
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 23,
+        "rok": "1701",
+        "rola": "świadek w sprawie sądowej z lutego 1701 r.",
+        "kategoria": "Dylacja"
+      }
+    ]
+  },
+  {
+    "lp": 85,
+    "nazwisko": "Goliszewski",
+    "imie": "Stanisław",
+    "wariant_nazwiska": "Goliszewski, Stanisław Goliszewski?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#24",
+    "skany_list": [
+      24
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": "1701",
+        "rola": "zeznający przed prezydentem w sprawie ogrodu i płotów",
+        "kategoria": "Zeznanie"
+      }
+    ]
+  },
+  {
+    "lp": 86,
+    "nazwisko": "Koszorek",
+    "imie": "Wawrzyniec",
+    "wariant_nazwiska": "Koszorek, Wawrzyncem Koszorkiem?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#24",
+    "skany_list": [
+      24
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": "1701",
+        "rola": "pozwany przez Marcina o 17 zł 22 gr długu",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 87,
+    "nazwisko": "Jasiński",
+    "imie": "Jakub",
+    "wariant_nazwiska": "Jasiński, Jakubem Jasinskim?",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#24",
+    "skany_list": [
+      24
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 24,
+        "rok": "1701",
+        "rola": "pozwany przez Marcina o dług z karty",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 88,
+    "nazwisko": "Macak",
+    "imie": "Bartłomiej",
+    "wariant_nazwiska": "Macak, Ucciwym Bartłomiejem Macakiem Mieszczaninem Krasnickim",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin kraśnicki",
+    "skany_roboczo": "#25",
+    "skany_list": [
+      25
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1701",
+        "rola": "aktor przeciw Lejzorowi Dawidowiczowi o egzekucję dekretu trybunalskiego",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 89,
+    "nazwisko": "Dawidowicz",
+    "imie": "Lejzor",
+    "wariant_nazwiska": "Dawidowicz, Leyzorem Dawidowiczem Obywatelem Krasnickim",
+    "miejsce": "Kraśnik",
+    "funkcja": "obywatel żydowski",
+    "skany_roboczo": "#25",
+    "skany_list": [
+      25
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1701",
+        "rola": "pozwany przez Bartłomieja Macaka o egzekucję dekretu z Trybunału Zamojskiego",
+        "kategoria": "Dekret"
+      }
+    ]
+  },
+  {
+    "lp": 90,
+    "nazwisko": "Macak",
+    "imie": "Józef",
+    "wariant_nazwiska": "Macak, Ucciwy Jozef Macak Mieszczanin",
+    "miejsce": "Kraśnik",
+    "funkcja": "mieszczanin",
+    "skany_roboczo": "#25",
+    "skany_list": [
+      25
+    ],
+    "zakres_lat": "1701",
+    "liczba_wystapien": 1,
+    "wystapienia": [
+      {
+        "skan": 25,
+        "rok": "1701",
+        "rola": "zeznający przed sądem wójtowsko-ławniczym 25 II 1701 r.",
+        "kategoria": "Zeznanie"
+      }
+    ]
+  }
+]
