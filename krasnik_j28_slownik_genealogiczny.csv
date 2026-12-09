@@ -1,82 +1,137 @@
-﻿"Lp";"Nazwisko";"Imię";"Miejsce";"Funkcja społeczna / zawód";"Skany źródłowe";"Zakres lat";"Liczba wzmianek";"Warianty nazwiska"
-"1";"Frankiewicz";"Wojciech";"Kraśnik";"właściciel wpisu na wyklejce";"#5";"1708";"1";"Frankiewicz, Wojciech Frankiewicz"
-"2";"Zamoyski";"Tomasz Józef";"Zamość / Ordynacja";"V ordynat zamoyski, starosta płoskirowski, grodecki i knyszyński";"#6, #7, #18, #25";"1708–1711";"4";"Zamoyski, Tomasz Józef Zamoyski Ordynat na Zamościu, Tomasz Józef Zamoyski Ordynat"
-"3";"Majowski";"Jan";"Kraśnik";"wójt / deputat trybunalski";"#7, #9, #10, #21";"1708–1709";"4";"Majowski, Jan Majowski, Majowski, Sławetny Pan Jan Majowski"
-"4";"Grzymałowski";"Wojciech";"Kraśnik";"pisarz / burmistrz / mieszczanin";"#7, #9, #11, #23";"1708–1709";"4";"Grzymałowski, Wojciech Grzymałowski, Grzymałowski"
-"5";"Kłęk";"Szczepan";"Kraśnik";"mieszczanin / magister";"#8";"1708";"1";"Kłęk, Szczepan Kłęk?"
-"6";"Podczaszy Winnicki";"Mokotowski";"Kraśnik / Zamojszczyzna";"podczaszy winnicki";"#8, #13";"1708";"2";"Podczaszy Winnicki, Pan Podczaszy Winnicki, Pan Mokotowski? Podczaszy Winnicki"
-"7";"Wietrzychowski";"Wietrzychowski";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Wietrzychowski, Pan Wietrzychowski?"
-"8";"Moszyński";"Moszyński";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Moszyński, Pan Moszyński"
-"9";"Dubińska";"Żydówka";"Kraśnik";"wierzycielka miasta";"#8";"1708";"1";"Dubińska, Żydówka Dubińska?"
-"10";"Sobiecki";"Sobiecki";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Sobiecki, Pan Sobiecki?"
-"11";"Dzierzgowski";"Dzierzgowski";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Dzierzgowski, Pan Dzierzgowski"
-"12";"Gorzkowski";"Gorzkowski";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Gorzkowski, Gorzkowski"
-"13";"Jan";"Jan";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Jan, Pan Jan?"
-"14";"Nowacki";"Nowacki";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Nowacki, Nowacki"
-"15";"Piotrowicz";"Piotrowicz";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Piotrowicz, Piotrowicz?"
-"16";"Zadecki";"Tomasz";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Zadecki, Tomasz Zadecki?"
-"17";"Biegaj";"Biegaj";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Biegaj, Biegaj"
-"18";"Solanowicz";"Matyasz";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Solanowicz, Matyasz Solanowicz?"
-"19";"Grzymała";"Marcin";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Grzymała, Marcin Grzymała"
-"20";"Rymarczyk";"Paweł";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Rymarczyk, Paweł Rymarczyk"
-"21";"Panek";"Wojtek";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Panek, Wojtek Panek"
-"22";"Organista";"Organista";"Kraśnik";"organista kraśnicki";"#8";"1708";"1";"Organista, Organista"
-"23";"Budzichowa";"Grymuzka";"Kraśnik";"wierzycielka miasta";"#8";"1708";"1";"Budzichowa, Grymuzka Budzichowa?"
-"24";"Grymuła";"Jan";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Grymuła, Jan Grymuła"
-"25";"Pielaszkowicz";"Pielaszkowicz";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Pielaszkowicz, Pielaszkowicz"
-"26";"Umiastowski";"Umiastowski";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Umiastowski, Umiastowski?"
-"27";"Michał";"Michał";"Kraśnik";"wierzyciel miasta";"#8";"1708";"1";"Michał, Michał?"
-"28";"Czapka";"Czapka";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Czapka, Czapka?"
-"29";"Andrzejczyk";"Stanisław";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Andrzejczyk, Stanisław Andrzejczyk?"
-"30";"Połokowicz";"Adam";"Kraśnik";"deputat / mieszczanin";"#9, #21";"1708–1709";"2";"Połokowicz, Połokowicz, Sławetny Adam Połokowicz"
-"31";"Prostek";"Maciej";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Prostek, Maciej Prostek?"
-"32";"Kępa";"Jan";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Kępa, Jan Kępa"
-"33";"z Podlesia";"Wolakowa";"Przedmieście Podlesie";"wierzycielka miasta";"#9";"1708";"1";"z Podlesia, Wolakowa z Podlesia"
-"34";"Maziarzyk";"Maziarzyk";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Maziarzyk, Maziarzyk"
-"35";"Dzierlatka";"Dzierlatka";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Dzierlatka, Dzierlatka"
-"36";"Połokowicz";"Matyasz";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Połokowicz, Matyasz Połokowicz"
-"37";"Boszkiewicz";"Wojciech";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Boszkiewicz, Wojciech Boszkiewicz?"
-"38";"Pełka";"Michał";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Pełka, Michał Pełka?"
-"39";"Biernacka";"Biernacka";"Kraśnik";"wierzycielka miasta";"#9";"1708";"1";"Biernacka, Pani Biernacka?"
-"40";"Moszkowicz";"Szymon";"Kraśnik";"wierzyciel miasta";"#9";"1708";"1";"Moszkowicz, Szymon Moszkowicz"
-"41";"Arendarz";"Pinkwas";"Kraśnik";"arendarz kraśnicki";"#9, #22, #23";"1708–1709";"3";"Arendarz, Pinkwas Arendarz, Pinkwas"
-"42";"Żyd";"Wigdor";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Żyd, Wigdor"
-"43";"Rubinowicz";"Moszko";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Rubinowicz, Moszko Rubinowicz"
-"44";"Żyd";"Herszko";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Żyd, Herszko Żyd"
-"45";"Żyd";"Szmul";"Kraśnik";"szafarz miejski / obywatel żydowski";"#9, #10";"1708";"2";"Żyd, Szmul Żyd"
-"46";"Gorajski";"Izaak";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Gorajski, Izaak Gorajski?"
-"47";"Erzyk";"Abram";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Erzyk, Abram Erzyk?"
-"48";"Maziarzyk";"Lewek";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Maziarzyk, Lewek Maziarzyk?"
-"49";"Gąsior";"Rabusz";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Gąsior, Rabusz Gąsior?"
-"50";"Żyd";"Boruch";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Żyd, Boruch"
-"51";"Żyd";"Manias";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Żyd, Manias?"
-"52";"Żyd";"Eliasz";"Kraśnik";"szafarz miejski / obywatel żydowski";"#9, #10";"1708";"2";"Żyd, Eliasz Żyd, Elias Żyd"
-"53";"Moszkowicz";"Herszko";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Moszkowicz, Herszko Moszkowicz"
-"54";"Moszkowicz";"Berdo";"Kraśnik";"obywatel żydowski";"#9";"1708";"1";"Moszkowicz, Berdo Moszkowicz"
-"55";"Stefanowicz";"Stefanowicz";"Kraśnik";"wójt kraśnicki (1708 r.)";"#10";"1708";"1";"Stefanowicz, Pan Stefanowicz?"
-"56";"Boszkowicz";"Stefan";"Kraśnik";"burmistrz / ławnik (1708 r.)";"#10";"1708";"1";"Boszkowicz, Stefan Boszkowicz?"
-"57";"Błaszkowicz";"Wawrzyniec";"Kraśnik";"burmistrz / ławnik (1708 r.)";"#10";"1708";"1";"Błaszkowicz, Wawrzyniec Błaszkowicz"
-"58";"Zminda";"Jan";"Kraśnik";"burmistrz / ławnik (1708 r.)";"#10, #19, #20";"1708–1709";"3";"Zminda, Jan Zminda?, Pan Zminda, Jan Zminda"
-"59";"Rzewacki";"Matyasz";"Kraśnik";"burmistrz / ławnik (1708 r.)";"#10";"1708";"1";"Rzewacki, Matyasz Rzewacki?"
-"60";"Frankiewicz";"Kasper";"Kraśnik";"pisarz miejski (1708 r.)";"#10, #11";"1708";"2";"Frankiewicz, Kasper Frankiewicz, Kasper Frankiewicz Notarius"
-"61";"Rzepecki";"Matyasz";"Kraśnik";"szafarz miejski (1708 r.)";"#10";"1708";"1";"Rzepecki, Matyasz Rzepecki?"
-"62";"Ekonomiczny";"Administrator";"Kraśnik";"administrator ordynacki";"#11, #12";"1708";"2";"Ekonomiczny, Pan Administrator"
-"63";"Żyd";"Heyzyk";"Kraśnik";"obywatel żydowski";"#13";"1708";"1";"Żyd, Heyzyk Żyd?"
-"64";"Nawrocki";"Stefan";"Kraśnik";"mieszczanin / dłużnik";"#14";"1708";"1";"Nawrocki, Stefan Nawrocki"
-"65";"Piotrowski";"Michał";"Kraśnik";"właściciel ogrodu";"#14";"1708";"1";"Piotrowski, Michał Piotrowski"
-"66";"Panna";"Zamoyska";"Kraśnik / Zamość";"fundatorka klasztoru św. Klary";"#14";"1708";"1";"Panna, Panna Zamoyska"
-"67";"Rzeźnik";"Gordol";"Kraśnik";"rzeźnik kraśnicki";"#17";"1708";"1";"Rzeźnik, Gordol rzeźnik?"
-"68";"Mycielski";"Krzysztof";"Zamość / Kraśnik";"komisarz ekonomiczny ordynacji zamoyskiej";"#17, #24";"1708–1709";"2";"Mycielski, Krzysztof Mycielski Komisarz"
-"69";"Rzewiński";"Matyasz";"Kraśnik";"szafarz miejski";"#20";"1709";"1";"Rzewiński, Szafarz Matyasz Rzewiński"
-"70";"Szajka";"Berek";"Kraśnik";"obywatel żydowski";"#20";"1709";"1";"Szajka, Berek Szajka?"
-"71";"Wójt z Piasku";"Tomasz";"Przedmieście Piaski";"wójt z Piasku";"#20";"1709";"1";"Wójt z Piasku, Tomasz Wójt z Piasku"
-"72";"Żyd";"Muszny";"Kraśnik";"obywatel żydowski";"#20";"1709";"1";"Żyd, Żyd Muszny?"
-"73";"Barankowicz";"Jan";"Kraśnik";"burmistrz kraśnicki (1709 r.)";"#21";"1709";"1";"Barankowicz, Sławetny Jan Barankowicz"
-"74";"Pielaszkowicz";"Wawrzyniec";"Kraśnik";"burmistrz kraśnicki (1709 r.)";"#21";"1709";"1";"Pielaszkowicz, Sławetny Wawrzyniec Pielaszkowicz"
-"75";"Banaszek";"Banaszek";"Kraśnik";"burmistrz kraśnicki (1709 r.)";"#21";"1709";"1";"Banaszek, Sławetny Banaszek"
-"76";"Luterek";"Stanisław";"Kraśnik";"burmistrz kraśnicki (1709 r.)";"#21";"1709";"1";"Luterek, Sławetny Stanisław Luterek"
-"77";"Kraśnicki";"Proboszcz";"Kraśnik";"proboszcz kraśnicki";"#22";"1709";"1";"Kraśnicki, JMć X. Proboszcz"
-"78";"Sosnowski";"Sosnowski";"Kraśnik";"wierzyciel miasta";"#22";"1709";"1";"Sosnowski, JMć Pan Sosnowski"
-"79";"Wierzbowski";"Wierzbowski";"Kraśnik";"wierzyciel miasta";"#22";"1709";"1";"Wierzbowski, JMć Pan Wierzbowski"
-"80";"Skarbowy";"Arendarz";"Kraśnik";"arendarz skarbowy";"#23";"1709";"1";"Skarbowy, Arendarz Skarbowy"
-"81";"Miejski";"Pisarz";"Kraśnik";"pisarz miejski";"#23";"1709";"1";"Miejski, Pisarz Miejski"
+﻿Lp;Nazwisko;Imię;Miejsce;Funkcja społeczna / zawód;Skany źródłowe;Zakres lat;Liczba wzmianek;Warianty nazwiska
+1;Frankiewicz;Wojciech;Kraśnik;właściciel wpisu na wyklejce;#5;1708;1;Frankiewicz, Wojciech Frankiewicz
+2;Zamoyski;Tomasz Józef;Zamość / Ordynacja;V ordynat zamoyski, starosta płoskirowski, grodecki i knyszyński;#6, #7, #18, #25;1708–1711;4;Zamoyski, Tomasz Józef Zamoyski Ordynat na Zamościu, Tomasz Józef Zamoyski Ordynat
+3;Majowski;Jan;Kraśnik;wójt / deputat trybunalski;#7, #9, #10, #21;1708–1709;4;Majowski, Jan Majowski, Majowski, Sławetny Pan Jan Majowski
+4;Grzymałowski;Wojciech;Kraśnik;pisarz / burmistrz / mieszczanin;#7, #9, #11, #23;1708–1709;4;Grzymałowski, Wojciech Grzymałowski, Grzymałowski
+5;Kłęk;Szczepan;Kraśnik;mieszczanin / magister;#8;1708;1;Kłęk, Szczepan Kłęk?
+6;Podczaszy Winnicki;Mokotowski;Kraśnik / Zamojszczyzna;podczaszy winnicki;#8, #13;1708;2;Podczaszy Winnicki, Pan Podczaszy Winnicki, Pan Mokotowski? Podczaszy Winnicki
+7;Wietrzychowski;Wietrzychowski;Kraśnik;wierzyciel miasta;#8;1708;1;Wietrzychowski, Pan Wietrzychowski?
+8;Moszyński;Moszyński;Kraśnik;wierzyciel miasta;#8;1708;1;Moszyński, Pan Moszyński
+9;Dubińska;Żydówka;Kraśnik;wierzycielka miasta;#8;1708;1;Dubińska, Żydówka Dubińska?
+10;Sobiecki;Sobiecki;Kraśnik;wierzyciel miasta;#8;1708;1;Sobiecki, Pan Sobiecki?
+11;Dzierzgowski;Dzierzgowski;Kraśnik;wierzyciel miasta;#8;1708;1;Dzierzgowski, Pan Dzierzgowski
+12;Gorzkowski;Gorzkowski;Kraśnik;wierzyciel miasta;#8;1708;1;Gorzkowski, Gorzkowski
+13;Jan;Jan;Kraśnik;wierzyciel miasta;#8;1708;1;Jan, Pan Jan?
+14;Nowacki;Nowacki;Kraśnik;wierzyciel miasta;#8;1708;1;Nowacki, Nowacki
+15;Piotrowicz;Piotrowicz;Kraśnik;wierzyciel miasta;#8;1708;1;Piotrowicz, Piotrowicz?
+16;Zadecki;Tomasz;Kraśnik;wierzyciel miasta;#8;1708;1;Zadecki, Tomasz Zadecki?
+17;Biegaj;Biegaj;Kraśnik;wierzyciel miasta;#8;1708;1;Biegaj, Biegaj
+18;Solanowicz;Matyasz;Kraśnik;wierzyciel miasta;#8;1708;1;Solanowicz, Matyasz Solanowicz?
+19;Grzymała;Marcin;Kraśnik;wierzyciel miasta;#8;1708;1;Grzymała, Marcin Grzymała
+20;Rymarczyk;Paweł;Kraśnik;wierzyciel miasta;#8;1708;1;Rymarczyk, Paweł Rymarczyk
+21;Panek;Wojtek;Kraśnik;wierzyciel miasta;#8;1708;1;Panek, Wojtek Panek
+22;Organista;Organista;Kraśnik;organista kraśnicki;#8;1708;1;Organista, Organista
+23;Budzichowa;Grymuzka;Kraśnik;wierzycielka miasta;#8;1708;1;Budzichowa, Grymuzka Budzichowa?
+24;Grymuła;Jan;Kraśnik;wierzyciel miasta;#8;1708;1;Grymuła, Jan Grymuła
+25;Pielaszkowicz;Pielaszkowicz;Kraśnik;wierzyciel miasta;#8;1708;1;Pielaszkowicz, Pielaszkowicz
+26;Umiastowski;Umiastowski;Kraśnik;wierzyciel miasta;#8;1708;1;Umiastowski, Umiastowski?
+27;Michał;Michał;Kraśnik;wierzyciel miasta;#8;1708;1;Michał, Michał?
+28;Czapka;Czapka;Kraśnik;wierzyciel miasta;#9;1708;1;Czapka, Czapka?
+29;Andrzejczyk;Stanisław;Kraśnik;wierzyciel miasta;#9;1708;1;Andrzejczyk, Stanisław Andrzejczyk?
+30;Połokowicz;Adam;Kraśnik;deputat / mieszczanin;#9, #21;1708–1709;2;Połokowicz, Połokowicz, Sławetny Adam Połokowicz
+31;Prostek;Maciej;Kraśnik;wierzyciel miasta;#9;1708;1;Prostek, Maciej Prostek?
+32;Kępa;Jan;Kraśnik;wierzyciel miasta;#9;1708;1;Kępa, Jan Kępa
+33;z Podlesia;Wolakowa;Przedmieście Podlesie;wierzycielka miasta;#9;1708;1;z Podlesia, Wolakowa z Podlesia
+34;Maziarzyk;Maziarzyk;Kraśnik;wierzyciel miasta;#9;1708;1;Maziarzyk, Maziarzyk
+35;Dzierlatka;Dzierlatka;Kraśnik;wierzyciel miasta;#9;1708;1;Dzierlatka, Dzierlatka
+36;Połokowicz;Matyasz;Kraśnik;wierzyciel miasta;#9;1708;1;Połokowicz, Matyasz Połokowicz
+37;Boszkiewicz;Wojciech;Kraśnik;wierzyciel miasta;#9;1708;1;Boszkiewicz, Wojciech Boszkiewicz?
+38;Pełka;Michał;Kraśnik;wierzyciel miasta;#9;1708;1;Pełka, Michał Pełka?
+39;Biernacka;Biernacka;Kraśnik;wierzycielka miasta;#9;1708;1;Biernacka, Pani Biernacka?
+40;Moszkowicz;Szymon;Kraśnik;wierzyciel miasta;#9;1708;1;Moszkowicz, Szymon Moszkowicz
+41;Arendarz;Pinkwas;Kraśnik;arendarz kraśnicki;#9, #22, #23;1708–1709;3;Arendarz, Pinkwas Arendarz, Pinkwas
+42;Żyd;Wigdor;Kraśnik;obywatel żydowski;#9;1708;1;Żyd, Wigdor
+43;Rubinowicz;Moszko;Kraśnik;obywatel żydowski;#9;1708;1;Rubinowicz, Moszko Rubinowicz
+44;Żyd;Herszko;Kraśnik;obywatel żydowski;#9;1708;1;Żyd, Herszko Żyd
+45;Żyd;Szmul;Kraśnik;szafarz miejski / obywatel żydowski;#9, #10;1708;2;Żyd, Szmul Żyd
+46;Gorajski;Izaak;Kraśnik;obywatel żydowski;#9;1708;1;Gorajski, Izaak Gorajski?
+47;Erzyk;Abram;Kraśnik;obywatel żydowski;#9;1708;1;Erzyk, Abram Erzyk?
+48;Maziarzyk;Lewek;Kraśnik;obywatel żydowski;#9;1708;1;Maziarzyk, Lewek Maziarzyk?
+49;Gąsior;Rabusz;Kraśnik;obywatel żydowski;#9;1708;1;Gąsior, Rabusz Gąsior?
+50;Żyd;Boruch;Kraśnik;obywatel żydowski;#9;1708;1;Żyd, Boruch
+51;Żyd;Manias;Kraśnik;obywatel żydowski;#9;1708;1;Żyd, Manias?
+52;Żyd;Eliasz;Kraśnik;szafarz miejski / obywatel żydowski;#9, #10;1708;2;Żyd, Eliasz Żyd, Elias Żyd
+53;Moszkowicz;Herszko;Kraśnik;obywatel żydowski;#9;1708;1;Moszkowicz, Herszko Moszkowicz
+54;Moszkowicz;Berdo;Kraśnik;obywatel żydowski;#9;1708;1;Moszkowicz, Berdo Moszkowicz
+55;Stefanowicz;Stefanowicz;Kraśnik;wójt kraśnicki (1708 r.);#10;1708;1;Stefanowicz, Pan Stefanowicz?
+56;Boszkowicz;Stefan;Kraśnik;burmistrz / ławnik (1708 r.);#10;1708;1;Boszkowicz, Stefan Boszkowicz?
+57;Błaszkowicz;Wawrzyniec;Kraśnik;burmistrz / ławnik (1708 r.);#10;1708;1;Błaszkowicz, Wawrzyniec Błaszkowicz
+58;Zminda;Jan;Kraśnik;burmistrz / ławnik (1708 r.);#10, #19, #20;1708–1709;3;Zminda, Jan Zminda?, Pan Zminda, Jan Zminda
+59;Rzewacki;Matyasz;Kraśnik;burmistrz / ławnik (1708 r.);#10;1708;1;Rzewacki, Matyasz Rzewacki?
+60;Frankiewicz;Kasper;Kraśnik;pisarz miejski (1708 r.);#10, #11;1708;2;Frankiewicz, Kasper Frankiewicz, Kasper Frankiewicz Notarius
+61;Rzepecki;Matyasz;Kraśnik;szafarz miejski (1708 r.);#10;1708;1;Rzepecki, Matyasz Rzepecki?
+62;Ekonomiczny;Administrator;Kraśnik;administrator ordynacki;#11, #12;1708;2;Ekonomiczny, Pan Administrator
+63;Żyd;Heyzyk;Kraśnik;obywatel żydowski;#13;1708;1;Żyd, Heyzyk Żyd?
+64;Nawrocki;Stefan;Kraśnik;mieszczanin / dłużnik;#14;1708;1;Nawrocki, Stefan Nawrocki
+65;Piotrowski;Michał;Kraśnik;właściciel ogrodu;#14;1708;1;Piotrowski, Michał Piotrowski
+66;Panna;Zamoyska;Kraśnik / Zamość;fundatorka klasztoru św. Klary;#14;1708;1;Panna, Panna Zamoyska
+67;Rzeźnik;Gordol;Kraśnik;rzeźnik kraśnicki;#17;1708;1;Rzeźnik, Gordol rzeźnik?
+68;Mycielski;Krzysztof;Zamość / Kraśnik;komisarz ekonomiczny ordynacji zamoyskiej;#17, #24;1708–1709;2;Mycielski, Krzysztof Mycielski Komisarz
+69;Rzewiński;Matyasz;Kraśnik;szafarz miejski;#20;1709;1;Rzewiński, Szafarz Matyasz Rzewiński
+70;Szajka;Berek;Kraśnik;obywatel żydowski;#20;1709;1;Szajka, Berek Szajka?
+71;Wójt z Piasku;Tomasz;Przedmieście Piaski;wójt z Piasku;#20;1709;1;Wójt z Piasku, Tomasz Wójt z Piasku
+72;Żyd;Muszny;Kraśnik;obywatel żydowski;#20;1709;1;Żyd, Żyd Muszny?
+73;Barankowicz;Jan;Kraśnik;burmistrz kraśnicki (1709 r.);#21;1709;1;Barankowicz, Sławetny Jan Barankowicz
+74;Pielaszkowicz;Wawrzyniec;Kraśnik;burmistrz kraśnicki (1709 r.);#21;1709;1;Pielaszkowicz, Sławetny Wawrzyniec Pielaszkowicz
+75;Banaszek;Banaszek;Kraśnik;burmistrz kraśnicki (1709 r.);#21;1709;1;Banaszek, Sławetny Banaszek
+76;Luterek;Stanisław;Kraśnik;burmistrz kraśnicki (1709 r.);#21;1709;1;Luterek, Sławetny Stanisław Luterek
+77;Kraśnicki;Proboszcz;Kraśnik;proboszcz kraśnicki;#22;1709;1;Kraśnicki, JMć X. Proboszcz
+78;Sosnowski;Sosnowski;Kraśnik;wierzyciel miasta;#22;1709;1;Sosnowski, JMć Pan Sosnowski
+79;Wierzbowski;Wierzbowski;Kraśnik;wierzyciel miasta;#22;1709;1;Wierzbowski, JMć Pan Wierzbowski
+80;Skarbowy;Arendarz;Kraśnik;arendarz skarbowy;#23;1709;1;Skarbowy, Arendarz Skarbowy
+81;Miejski;Pisarz;Kraśnik;pisarz miejski;#23;1709;1;Miejski, Pisarz Miejski
+82;Żuryński;Matyasz;Miasto Kraśnik;szafarz, burmistrz;26, 27, 28, 29, 31, 34, 38, 45, 48, 50;1711–1717;10;Szafarz Żuryński, Matyasz Żuryński
+83;Szafarz;Felix;Miasto Kraśnik;szafarz żydowski;26, 28, 29, 31;1711;4;Felix, Szafarz Felix, Felix Szmul
+84;Stolnik Buski;N.;Ordynacja Zamoyska;stolnik buski, marszałek domu pańskiego;27;1711;1;Stolnik Buski, Marszałek Domu Pańskiego
+85;Miączyński;N.;Korona / Zamojszczyzna;egzekutor podatków [?];27;1711;1;JMP Miączyński? / Sieniawski?, Sieniawski?
+86;Pinkwas;N.;Miasto Kraśnik;arendarz żydowski;28, 46, 48;1711–1717;3;Pinkwas
+87;Połokowicz;Adam;Miasto Kraśnik;wójt, burmistrz;28, 29, 31, 33, 38, 48;1711–1717;6;Adam Połokowicz
+88;Barankowicz;Jan;Miasto Kraśnik;burmistrz, lentwójt, deputat, szafarz;28, 29, 31, 38, 39, 50;1711–1717;6;Jan Barankowicz
+89;Pilaszkiewicz;Wawrzyniec;Miasto Kraśnik;burmistrz / rajca;28, 38;1711–1712;2;Wawrzyniec Pilaszkiewicz
+90;Nowacki;Matyasz;Miasto Kraśnik;burmistrz / rajca;28, 29, 31;1711;3;Matyasz Nowacki
+91;Zminda;Jan;Miasto Kraśnik;lentwójt, burmistrz;28, 29, 31, 38, 41, 45;1711–1712;6;Jan Zminda, Żmindlina
+92;Boszkowski;Wawrzyniec;Miasto Kraśnik;deputat miejski;28;1711;1;Wawrzyniec Boszkowski, Broszkowski?
+93;Wilk;Adam;Miasto Kraśnik;pisarz miejski;28;1711;1;Adam Wilk
+94;Opatowski;Stanisław;Miasto Kraśnik;szafarz miejski, exactor;28, 34, 35, 45, 48;1711–1717;5;Stanisław Opatowski, Opatowski
+95;Młynarz;Jan;Miasto Kraśnik;młynarz;29, 31;1711;2;Młynarz Jan
+96;Krawiec;Żyd;Miasto Kraśnik;krawiec;29, 31;1711;2;Żyd Krawiec
+97;Maryanka;N.;Miasto Kraśnik;mieszkanka / wierzycielka;29, 31, 45;1711–1712;3;Maryanka
+98;Berko;Moszkowicz;Miasto Kraśnik;arendarz Ratusza kraśnickiego;30, 32, 42, 49;1711–1717;4;Berko Żyd, Berko Moszkowicz
+99;Miecznik Kaliski;N.;Ordynacja Zamoyska;miecznik kaliski, komisarz;30, 32, 41;1711–1712;3;P. Miecznik Kaliski
+100;Piotrowski;Paweł Stanisław;Ordynacja Zamoyska;starosta horodelski, podskarbi ordynacji, komisarz;30, 32, 33, 43, 46, 48, 49;1711–1717;7;Paweł Stan. Piotrowski
+101;Rodzonek;Jan;Przedmieście Piasek / Zarzecze;exactor, przedmieszczanin;35, 37, 45, 46;1712;4;Jan Rodzonek
+102;Żak;Mikołaj;Miasto Kraśnik;exactor, szafarz;36, 46, 48, 50;1712–1717;4;Mikołaj Żak
+103;Zycha;Jakub;Przedmieście Piasek;wójt gromadzki, exactor;36, 45;1712;2;Jakub Zycha, Łycha?
+104;Jeść;Matyasz;Przedmieście Piasek;exactor przedmiejski;36, 46;1712;2;Matyasz Jeść
+105;Kwiatek;Szymon;Przedmieście Zarzecze;exactor przedmiejski;36, 46;1712;2;Szymon Kwiatek
+106;Kieliszek;Stanisław;Przedmieście Zarzecze;exactor przedmiejski;37;1712;1;Stanisław Kieliszek, Kiełbasa?
+107;Szymek;Andrzej;Przedmieście Góry i Podlesie;dziesiętnik, exactor;37, 45, 48;1712–1717;3;Andrzej Szymek
+108;Taszyński;Jan;Miasto Kraśnik;burmistrz;38;1712;1;Jan Taszyński
+109;Frankowicz;Kacper;Miasto Kraśnik;pisarz miejski;38, 39, 43;1712;3;Kacper Frankowicz
+110;Solecki;Kazimierz;Miasto Kraśnik;szafarz miejski;39, 50;1712–1717;2;Kazimierz Solecki, Kazimierz Solecki?, Kaliński?
+111;Dzierżawca;N.;Klucz Kraśnicki;dzierżawca klucza kraśnickiego;39, 45;1712;2;JPan Pisarzewicz, P. Dzierżawca
+112;Wójtowie Przedmiejscy;Zbiorczo;Przedmieścia Kraśnika;wójtowie przedmiejscy;40;1712;1;Wójtowie Przedmiejscy
+113;Marońska;Wdowa;Miasto Kraśnik;wdowa, właścicielka domu;41;1712;1;Wdowa Marońska, Maronchowa?
+114;Kędzieliński;N.;Miasto Kraśnik;wierzyciel [?];41;1712;1;Kędzieliński?, Szczygliński?
+115;Morelowski;Stanisław Antoni;Ordynacja Zamoyska;ekonom generalny, podczaszy winnicki;41, 49;1712–1717;2;Morelowski, Stanisław Antoni Morelowski
+116;Stańczyk;N.;Miasto Kraśnik;wierzyciel miasta;42;1712;1;Stańczyk, Staryk?
+117;Wilk;Józef;Miasto Kraśnik;młynarz;45, 46;1712;2;Józef Wilk
+118;Jędrzej;N.;Miasto Kraśnik;mieszkaniec [?];45;1712;1;Jędrzej
+119;Moszkowicz;Szmul;Miasto Kraśnik;wierzyciel żydowski;45, 46;1712;2;Szmul Moszkowicz
+120;Szmulka;N.;Miasto Kraśnik;szafarz żydowski;45;1712;1;Szmulka Szafarz
+121;Matyasz;N.;Miasto Kraśnik;mieszkaniec / płatnik;45;1712;1;Matyasz
+122;Abram;N.;Miasto Kraśnik;wierzyciel żydowski;45;1712;1;Abram
+123;Tokarczyk;N.;Miasto Kraśnik;mieszkaniec;45;1712;1;Tokarczyk
+124;Doktor;Wojciech;Miasto Kraśnik;mieszkaniec;45;1712;1;Wojciech Doktor
+125;Klegnik;Abram;Miasto Kraśnik;wierzyciel żydowski;45;1712;1;Abram Klegnik, Szlegnik?
+126;Tkaczyk;Jędrzej;Miasto Kraśnik;mieszkaniec;45;1712;1;Jędrzej Tkaczyk
+127;Barańkowa;N.;Miasto Kraśnik;wierzycielka / mieszkanka;45;1712;1;Barańkowa, Brańkowa?
+128;Ickowicz;Abram;Miasto Kraśnik;wierzyciel żydowski;46;1712;1;Abram Ickowicz
+129;Leśko;N.;Miasto Kraśnik;mieszkaniec / płatnik;46;1712;1;Leśko
+130;Wysołek;Andrzej;Miasto Kraśnik;mieszkaniec / płatnik;46;1712;1;Andrzej Wysołek
+131;Zamoyski;Tomasz Józef;Zamość / Kraśnik;ordynat zamoyski, starosta grodecki i płoskirowski;47;1717;1;Tomasz Józef Zamoyski
+132;Jakub;Żyd;Miasto Kraśnik;mieszkaniec żydowski;48;1717;1;Jakub Żyd
+133;Józef;Pan;Miasto Kraśnik / Dwór;wierzyciel [?];49;1717;1;Józef
+134;Głazewski;N.;Ordynacja Zamoyska;pisarz generalny prowentowy;50;1717;1;JM Pan Głazewski
+135;Grymuza;Jan;Miasto Kraśnik;szafarz;50;1717;1;Grymuza, Jan Grymuza
+136;Zacharowski;N.;Przedmieście Zarzecze [?];mieszkaniec / płatnik;50;1717;1;Zacharowski?, Zachory?
