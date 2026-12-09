@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Jednostka 28 – Liber Electionum Miasta Kraśnika (1708–1768) | Cyfrowe Kompendium Źródłowe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --bg-tertiary: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --gold-primary: #f59e0b;
+      --gold-glow: rgba(245, 158, 11, 0.25);
+      --purple-accent: #8b5cf6;
+      --accent-cyan: #06b6d4;
+      --border: #334155;
+      --card-bg: rgba(30, 41, 59, 0.85);
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.5rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .portal-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--gold-primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      transition: all 0.2s;
+    }
+    .portal-back-link:hover {
+      background: rgba(245, 158, 11, 0.2);
+      transform: translateY(-1px);
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* NAV TABS */
+    .tabs-nav {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      color: #fff;
+      background: var(--bg-tertiary);
+      border-color: var(--border);
+    }
+
+    .tab-btn.gold-tab.active {
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold-primary);
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.15rem 0.45rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* KONTENER GŁÓWNY I ZAKŁADKI */
+    .container {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* KARTY KPI */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card.gold { border-top: 3px solid var(--gold-primary); }
+    .stat-card.purple { border-top: 3px solid var(--purple-accent); }
+    .stat-card.cyan { border-top: 3px solid var(--accent-cyan); }
+    .stat-card.success { border-top: 3px solid var(--success); }
+
+    .stat-title {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      font-weight: 500;
+    }
+    .stat-value {
+      font-size: 1.8rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .stat-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .info-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* KONTROLKI, WYSZUKIWARKA, PRZYCISKI */
+    .controls-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+      min-width: 200px;
+    }
+    .control-group.wide {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    input[type="text"], input[type="number"], select {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 0.6rem 0.85rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+      border-color: var(--gold-primary);
+    }
+
+    /* UNIFIED PAGINATION BAR STYLES */
+    .pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .pagination-info { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }
+    .pagination-controls { display: flex; align-items: center; gap: 0.4rem; }
+    .page-indicator { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 600; padding: 0 0.5rem; color: #fff; }
+    .page-jump { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem; }
+    .page-jump input { width: 65px; padding: 0.35rem 0.5rem; background: var(--bg-primary); border: 1px solid var(--border); color: #fff; border-radius: 4px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+    .page-btn { background: var(--bg-tertiary); border: 1px solid var(--border); color: #fff; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }
+    .page-btn:hover:not(:disabled) { background: #475569; border-color: var(--gold-primary); color: var(--gold-primary); }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* TABELA I KONTENER TABLE-WRAPPER */
+    .table-wrapper {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    thead th:hover { color: #fff; }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+      transition: background 0.15s;
+      cursor: pointer;
+    }
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    tbody td {
+      padding: 0.85rem 1rem;
+      vertical-align: middle;
+    }
+
+    .badge-scan {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--gold-primary);
+      background: rgba(245, 158, 11, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      display: inline-block;
+    }
+
+    .badge-district {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: rgba(139, 92, 246, 0.15);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      margin: 0.1rem;
+    }
+
+    .badge-variant {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      margin-top: 2px;
+      display: inline-block;
+      padding: 1px 5px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 3px;
+      border: 1px solid #334155;
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-content {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 85vh;
+      margin: 5vh auto;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.5);
+    }
+
+    .modal-header h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-close:hover { color: #fff; }
+
+    .modal-tabs-bar {
+      display: flex;
+      background: rgba(15, 23, 42, 0.75);
+      border-bottom: 1px solid var(--border);
+      padding: 0 1rem;
+    }
+
+    .modal-tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .modal-tab-btn:hover { color: #fff; }
+    .modal-tab-btn.active {
+      color: var(--gold-primary);
+      border-bottom-color: var(--gold-primary);
+    }
+
+    .modal-body {
+      padding: 1.5rem;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .transcription-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    .swa-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .swa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold-primary);
+      color: #000;
+      font-weight: 700;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.2s;
+    }
+    .swa-btn:hover {
+      background: #d97706;
+      transform: translateY(-1px);
+    }
+
+    .occs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    .occs-table th, .occs-table td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .occs-table th {
+      background: rgba(15, 23, 42, 0.5);
+      color: var(--text-muted);
+      text-align: left;
+    }
+
+    /* MONOGRAFIA I KARTY */
+    .monograph-content, .analytics-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .monograph-chapter, .analytic-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .analytic-card {
+      border-left: 4px solid var(--gold-primary);
+    }
+
+    .chapter-title, .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: var(--gold-primary);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding-bottom: 0.5rem;
+    }
+
+    .chapter-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    .monograph-content p, .analytics-content p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 1.6rem; }
+      .container { padding: 0.75rem; }
+      .tabs-nav { padding: 0.5rem; }
+      .tab-btn { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+      .controls-panel { flex-direction: column; }
+      .control-group { width: 100%; }
+      .pagination-bar { flex-direction: column; align-items: stretch; }
+    }
+  
+    /* UNIFIED MODAL SECTION & BUTTON STYLES */
+    .modal-section {
+      margin-bottom: 1.25rem;
+    }
+    .modal-section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-primary);
+      margin-bottom: 0.4rem;
+    }
+    .btn-copy-trans {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--gold-primary);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-copy-trans:hover {
+      background: var(--gold-primary);
+      color: #0f172a;
+    }
+
+
+    .btn {
+      background: var(--bg-tertiary);
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn:hover { background: #475569; }
+    .btn-gold {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(245, 158, 11, 0.4);
+      color: var(--gold-primary);
+    }
+    .btn-gold:hover { background: rgba(245, 158, 11, 0.25); }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      width: 100%;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+    <a href="index.html" class="portal-back-link">← Powrót do Portalu Głównego Kompendiów</a>
+    <div style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:#94a3b8;">
+      AP Lublin • Zespół 35/40/0 • Sygn. 35/40/0/1/28 (dawna sygn. 12 / mikr. 110361) [1708–1768]
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <h1>Akta Miasta Kraśnika – Liber Electionum Miasta Kraśnika (J28)</h1>
+    <div class="subtitle">Liber electionum miasta Kraśnika (1708–1768) • Partia 1 (skany 1–25 z 237) • Sygn. 35/40/0/1/28</div>
+  </header>
+
+  <!-- PŁASKI PASEK GŁÓWNYCH ZAKŁADEK (DOKŁADNIE 4 ZAKŁADKI) -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('main-tab', this)">
+      <span>📊 Tabela Indeksowa Skanów</span>
+      <span class="tab-badge" id="mainTabBadge">25</span>
+    </button>
+    <button class="tab-btn gold-tab" onclick="switchTab('genealogy-tab', this)">
+      <span>👥 Słownik Genealogiczny Mieszkańców</span>
+      <span class="tab-badge" id="genTabBadge">81</span>
+    </button>
+    <button class="tab-btn cyan-tab" onclick="switchTab('monograph-tab', this)">
+      <span>📜 Monografia Historyczna i Kancelaria</span>
+      <span class="tab-badge">Rozdziały I–IV</span>
+    </button>
+    <button class="tab-btn purple-tab" onclick="switchTab('analytics-tab', this)">
+      <span>💡 Karty Analityczne i Odkrycia</span>
+      <span class="tab-badge">Karty 1–4</span>
+    </button>
+  </nav>
+
+  <main class="container">
+
+    <!-- SEKCJA 1: TABELA GŁÓWNA SKANÓW -->
+    <section id="main-tab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card primary">
+          <div class="stat-title">Postęp Indeksacji Jednostki 27</div>
+          <div class="stat-value" id="kpiMainCount">25</div>
+          <div class="stat-desc">Partia 1: skany 1–25 z 237 (metryki, oprawa, fol. 1r–12r) • AP Lublin</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-title">Zindeksowani Mieszkańcy</div>
+          <div class="stat-value" id="kpiGenCount">81</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Transkrypcje In Extenso</div>
+          <div class="stat-value">100% PASS</div>
+          <div class="stat-desc">Pełny odczyt całych kart, dublety mikrofilmowe, warianty [?]</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Ramy Chronologiczne Jednostki</div>
+          <div class="stat-value">1708–1768 r.</div>
+          <div class="stat-desc">4 karty analityczne • 4 rozdziały syntezy</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="mainSearchInput">Szukaj w rejestrze czynności sądowych:</label>
+          <input type="text" id="mainSearchInput" placeholder="Szukaj osoby, paginy, kategorii, opisu sprawy, kwoty lub fragmentu transkrypcji..." oninput="filterMainData()">
+        </div>
+        <div class="control-group">
+          <label for="mainCategoryFilter">Kategoria:</label>
+          <select id="mainCategoryFilter" onchange="filterMainData()">
+            <option value="">Wszystkie kategorie akt</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="mainCenturyFilter">Okres / Rok:</label>
+          <select id="mainCenturyFilter" onchange="filterMainData()">
+            <option value="">Wszystkie lata / okresy</option>
+            <option value="1700">Rok 1700</option>
+            <option value="1701">Rok 1701</option>
+            <option value="1959">Metryki 1959</option>
+            
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetMainFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportMainCSV()" style="white-space:nowrap;">📥 Eksportuj Indeks CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA REJESTRU -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="mainPaginationInfo">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtn" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicator">1 / 1</span>
+          <button class="page-btn" id="mainNextBtn" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInput" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GŁÓWNA (DOKŁADNIE 7 KOLUMN KANONU J40) -->
+      <div class="table-wrapper">
+        <table id="mainTable">
+          <thead>
+            <tr>
+              <th onclick="sortMainTable('nr_skanu')" style="width: 7%;">Skan ↕</th>
+              <th onclick="sortMainTable('strona_pagina')" style="width: 13%;">Pagina ↕</th>
+              <th onclick="sortMainTable('data_rok')" style="width: 10%;">Rok ↕</th>
+              <th style="width: 24%;">Osoby i Podmioty</th>
+              <th onclick="sortMainTable('kategoria')" style="width: 14%;">Kategoria ↕</th>
+              <th style="width: 22%;">Opis Sprawy / Treść Aktu</th>
+              <th style="width: 10%;">Kwoty / Podatki</th>
+            </tr>
+          </thead>
+          <tbody id="mainTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA REJESTRU -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="mainPaginationInfoBot">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtnBot" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="mainNextBtnBot" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInputBot" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: SŁOWNIK GENEALOGICZNY -->
+    <section id="genealogy-tab" class="tab-content">
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-title">Mieszkańcy Kraśnika (unikalne profile)</div>
+          <div class="stat-value" id="genStatCount">81</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Łączna Liczba Wzmianek</div>
+          <div class="stat-value" id="genMentionsCount">101</div>
+          <div class="stat-desc">Zeznania, dekrety, transakcje, asysty</div>
+        </div>
+        <div class="stat-card cyan">
+          <div class="stat-title">De-duplikacja Tożsamości</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-desc">1 osoba fizyczna = 1 rekord</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Format Danych</div>
+          <div class="stat-value">CSV + HTML</div>
+          <div class="stat-desc">Eksport UTF-8-SIG • 9 kolumn relacyjnych</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="genSearchInput">Szukaj mieszkańca (nazwisko, imię, wariant, przedmieście, rola):</label>
+          <input type="text" id="genSearchInput" placeholder="Szukaj po nazwisku, imieniu, roli, wariancie, numerze skanu..." oninput="filterGenData()">
+        </div>
+        <div class="control-group">
+          <label for="genRoleFilter">Funkcja / Rola:</label>
+          <select id="genRoleFilter" onchange="filterGenData()">
+            <option value="">Wszystkie role i urzędy</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="genDistrictFilter">Miejsce:</label>
+          <select id="genDistrictFilter" onchange="filterGenData()">
+            <option value="">Wszystkie dzielnice / przedmieścia</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetGenFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportGenCSV()" style="white-space:nowrap;">📥 Eksportuj Słownik CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA GENEALOGII -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="genPaginationInfo">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtn" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicator">1 / 1</span>
+          <button class="page-btn" id="genNextBtn" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInput" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GENEALOGICZNA (DOKŁADNIE 7 KOLUMN) -->
+      <div class="table-wrapper">
+        <table id="genTable">
+          <thead>
+            <tr>
+              <th onclick="sortGenTable('lp')" style="width: 5%;">Lp. ↕</th>
+              <th onclick="sortGenTable('nazwisko')" style="width: 18%;">Nazwisko ↕</th>
+              <th onclick="sortGenTable('imie')" style="width: 15%;">Imię ↕</th>
+              <th onclick="sortGenTable('miejsce')" style="width: 18%;">Miejsce zamieszkania ↕</th>
+              <th onclick="sortGenTable('funkcja')" style="width: 16%;">Funkcja społeczna ↕</th>
+              <th style="width: 16%;">Roboczo: Nr skanów ↕</th>
+              <th onclick="sortGenTable('zakres_lat')" style="width: 12%;">Zakres lat ↕</th>
+            </tr>
+          </thead>
+          <tbody id="genTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA GENEALOGII -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="genPaginationInfoBot">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtnBot" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="genNextBtnBot" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInputBot" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: PEŁNA SYNTEZA MONOGRAFICZNA -->
+    <section id="monograph-tab" class="tab-content">
+      <div class="monograph-content">
+        <article id="rozdzial-1" class="chapter-card">
+          <h3>Rozdział I. Kodykologia Księgi Nr 12 i założenie «Liber Electionum» (27 VII 1708, #1–#7)</h3>
+          <p>Jednostka archiwalna <strong>35/40/0/1/28</strong> (dawna sygnatura <strong>12</strong>, mikrofilm AP Lublin nr <code>110361</code> z <code>11 IX 1959 r.</code>, przekazana do mikrofilmowania <code>2 IV 1959 r.</code>, wymiary <code>32 × 20 cm</code>, <code>237</code> skanów wobec <code>228</code> zadeklarowanych zdjęć) nosi tytuł <em>Liber electionum miasta Kraśnika</em> (na metryce mikrofilmowej: <em>Księga Elekcjonalna m. Kraśnika</em>) z zakresem chronologicznym <strong>1708–1768</strong> (#1–#3). Karta informacyjna (#3) odnotowuje strony puste niefilmowane (<code>7v, 11v, 15v, 22, 22v, 34v, 62v, 95v, 101, 118v</code>).</p>
+          <p>Po oprawie przedniej (#4) i wyklejce z podpisem <strong>Wojciecha Frankiewicza</strong> oraz notą archiwalną (#5) księgę otwiera ozdobna karta tytułowa <em>Liber Electionum Miasta Kraśnika</em> z <strong>27 lipca 1708 r.</strong> (#6, <code>fol. 1r</code>), spisana za starostwa i ordynacji <strong>Tomasza Józefa Zamoyskiego</strong>, ordynata zamojskiego. Na <code>fol. 2r</code> (#7) wpisano prolog komisarza ekonomicznego wyznaczonego do przeprowadzenia elekcji po klęskach wojennych i zamęcie.</p>
+        </article>
+        <article id="rozdzial-2" class="chapter-card">
+          <h3>Rozdział II. Wielki rejestr długów miasta Kraśnika i elekcja z 1708 r. (#8–#10)</h3>
+          <p>Na <code>fol. 2v–3r</code> (#8–#9) po dokończeniu prologu (ze wzmianką o <strong>Szczepanie Kłęku?</strong> i karze <code>50 grzywien</code>) wpisano dwukolumnowy rejestr długów miasta Kraśnika: po stronie pierwszej m.in. wierzytelności <strong>Mokotowskiego / Podczaszego Winnickiego</strong> (<code>500 zł</code>, uznane <code>300 zł</code>) i konwentu kraśnickiego (<code>400 zł</code>), a na <code>fol. 3r</code> (#9) listę wierzycieli chrześcijańskich (<strong>Połokowicz</strong> <code>60 zł</code>, <strong>Majowski</strong> <code>266 zł</code>, <strong>Wątroba</strong> <code>60 zł</code>, <strong>Wróblowa</strong> <code>20 zł</code>, <strong>Frankowicz</strong> <code>71 zł</code>, <strong>Jakub Żak</strong> <code>30 zł</code>, suma <code>1412 zł</code>) i sumę ogólną pretensji (<code>10 472 zł</code> / <code>11 465 zł 27 gr</code>).</p>
+          <p>Na <code>fol. 3v</code> (#10) zapisano protokół elekcji nowego Magistratu w 1708 r.: urząd wójtowski (<strong>Stefanowicz?</strong>), czterech burmistrzów/ławników (<strong>Stefan Boszkowicz</strong>, <strong>Paweł Słomkowski</strong>, <strong>Stanisław Grymuza</strong>, <strong>Tomasz Kłęk?</strong>), szafarze chrześcijańscy (<strong>Jan Majowski</strong>, <strong>Wojciech Boszkowicz</strong>) oraz szafarze żydowscy (<strong>Szmul</strong> i <strong>Eliasz</strong>).</p>
+        </article>
+        <article id="rozdzial-3" class="chapter-card">
+          <h3>Rozdział III. Ordynacja 30-punktowa z 1708 r.: finanse, morowe powietrze i Synagoga (#11–#17)</h3>
+          <p>Na <code>fol. 4r–7r</code> (#11–#17) rozciąga się obszerna, <strong>30-punktowa ordynacja pokomisyjna</strong> z 1708 r. Reguluje ona ochronę ubogich przed niesprawiedliwymi składkami i nakaz przechowywania ksiąg pod kluczami w skrzynce u wójta (#11–#12), zakaz bezprawnego więzienia mieszczan pod karą <code>50 grzywien</code> (#13), uregulowanie długu <code>400 zł</code> po <strong>Stefanie Nawrockim</strong> i wyderkafu <code>82 zł</code> dla Konwentu Panien Zakonnych (#14) oraz obowiązki cechowe rzeźników i piekarzy (#15).</p>
+          <p>Szczególne znaczenie mają punkty 20–25 (#15–#16): punkt 20 poświęcony ochronie miasta w czasie <strong>morowego powietrza</strong> (<em>pestis</em>) z zakazem przyjmowania obcych z miejsc zapowietrzonych, punkt 21 zakazujący wykupu domów na przedmieściach przez Żydów oraz punkt 24 rozliczający <code>5833 zł 28 gr</code> wydatków wojennych Synagogi Kraśnickiej. Ordynację kończą punkty 26–30 (m.in. sprawa rzeźnika <strong>Gordola?</strong>) wraz z pieczęcią i podpisem komisarza <strong>Krzysztofa Mycielskiego</strong> (#17).</p>
+        </article>
+        <article id="rozdzial-4" class="chapter-card">
+          <h3>Rozdział IV. Elekcja i rachunek z 12 VII 1709 r. oraz początek elekcji z 24 III 1711 r. (#18–#25)</h3>
+          <p>Po pustym odwrociu <code>fol. 7v</code> na <code>fol. 8r–11r</code> (#18–#24) wpisano elekcję z <strong>12 lipca 1709 r.</strong> (piątek przed św. Małgorzatą) przed komisarzem <strong>Krzysztofem Mycielskim</strong>. W rachunku przedelekcyjnym za rok 1708/1709 (#19–#20) odnotowano <em>Perceptę</em> <code>2230 zł 20 gr</code> i <em>Expensę</em> <code>2751 zł 26 gr 3 den.</code> z wyraźną dystynkcją podatków: <code>1/3</code> przypadała na Żydów (<code>743 zł 11 gr</code>), a <code>2/3</code> na Chrześcijan (<code>1487 zł 8 gr 12 den.</code>).</p>
+          <p>W elekcji z 12 VII 1709 r. (#21) obrano wójta <strong>Jana Majowskiego</strong> oraz burmistrzów <strong>Jana Barankowicza</strong>, <strong>Wawrzyńca Pielaszkiewicza</strong>, <strong>Wojciecha Boszkowicza</strong> i <strong>Pawła Słomkowicza</strong>, wydając następnie 15-punktową ordynację o naprawie palisad, bram i dachów, uwolnieniu domu arendarskiego od podwód oraz wykupieniu zastawionego konia żołnierskiego (#21–#24). Ostatni skan Partii 1 (<code>fol. 12r</code>, #25) otwiera prolog kolejnej elekcji z <strong>24 marca 1711 r.</strong> (wtorek po niedzieli <em>Judica</em>).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEKCJA 4: KLUCZOWE ODKRYCIA I PRZEŁOMY -->
+    <section id="analytics-tab" class="tab-content">
+      <div class="analytics-content">
+        <div class="card">
+            <div class="card-header"><span>Karta 1 • Skany #1–#9 (1708; 1959)</span><span class="tag">Kodykologia / Długi</span></div>
+            <p><strong>Zakres:</strong> metryki z 1959 r., oprawa, wyklejka oraz <code>fol. 1r–3r</code>. Księga nr 12 <em>Liber Electionum</em> założona 27 VII 1708 r. za ordynata Tomasza Józefa Zamoyskiego; podpis Wojciecha Frankiewicza (#5) oraz wielki rejestr długów miasta na sumę <code>1412 zł</code> i <code>10 472 / 11 465 zł 27 gr</code> (#8–#9).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 2 • Skany #10–#17 (27 VII 1708)</span><span class="tag">Ordynacja / Zaraza</span></div>
+            <p><strong>Zakres:</strong> <code>fol. 3v–7r</code>. Elekcja wójta i szafarzy chrześcijańskich (J. Majowski, W. Boszkowicz) oraz żydowskich (Szmul, Eliasz), a następnie 30-punktowa ordynacja komisarza Krzysztofa Mycielskiego: wyderkaf <code>82 zł</code> dla Konwentu, środki ostrożności przeciwko morowemu powietrzu (<em>pestis</em>, #15) i wydatki wojenne Synagogi (<code>5833 zł 28 gr</code>, #16).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 3 • Skany #18–#24 (12 VII 1709)</span><span class="tag">Elekcja / Podatki 1:2</span></div>
+            <p><strong>Zakres:</strong> <code>fol. 8r–11r</code>. Rachunek miejski przed komisarzem K. Mycielskim: <em>Percepta</em> <code>2230 zł 20 gr</code> i <em>Expensa</em> <code>2751 zł 26 gr 3 den.</code> z proporcją podatkową <code>1/3</code> Żydzi / <code>2/3</code> Chrześcijanie (#20). Elekcja wójta Jana Majowskiego oraz 15-punktowa ordynacja miejska (#21–#24).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 4 • Skan #25 (24 III 1711)</span><span class="tag">Elekcja 1711</span></div>
+            <p><strong>Zakres:</strong> <code>fol. 12r</code>. Po opuszczonej przez mikrofilm pustej karcie <code>11v</code> rozpoczyna się prolog komisarza ekonomicznego na elekcję z 24 marca 1711 r. (wtorek po niedzieli <em>Judica</em>), otwierający kolejny etap prac magistratu (ciąg dalszy w Partii 2).</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL SZCZEGÓŁÓW (3 ZAKŁADKI KANONU J40 DLA SKANU / MODAL DLA GENEALOGII) -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">SZCZEGÓŁY</h3>
+        <button class="modal-close" onclick="closeModal()">×</button>
+      </div>
+
+      <!-- Pasek 3 zakładek modalu skanu (ukrywany w modalu osoby) -->
+      <div id="modalTabsBar" class="modal-tabs-bar" style="display: none;">
+        <button class="modal-tab-btn active" id="tabBtnMeta" onclick="switchModalTab('meta')">📋 Opis i metadane</button>
+        <button class="modal-tab-btn" id="tabBtnTrans" onclick="switchModalTab('trans')">📜 Transkrypcja</button>
+        <button class="modal-tab-btn" id="tabBtnLink" onclick="switchModalTab('link')">🔗 Link do oryginału</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Zawartość wstrzykiwana przez JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DANE ŹRÓDŁOWE J19
+    const mainData = [{"nr_skanu": "1", "pagina": "Metryka początkowa", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — metryka mikrofilmu WAP Lublin]", "kategoria": "Metryka archiwalna", "opis_sprawy": "Karta tytułowa mikrofilmu nr 110361 Wojewódzkiego Archiwum Państwowego w Lublinie (Akta Miasta Kraśnika, nr tomu 12), sporządzona w Laboratorium Mikrofilmowym Archiwum Dokumentacji Mechanicznej dnia 11 IX 1959 r.", "kwoty_i_podatki": "brak", "transkrypcja": "WOJEWÓDZKIE ARCHIWUM PAŃSTWOWE LUBLIN\nAKTA MIASTA: KRAŚNIKA\nNR TOMU 12\nNR MIKROFILMU 110361\nLAB. MIKROFILM. ARCH. DOKUM. MECHANICZNEJ\nPOCZĄTEK\nDN. 11 M-C 9 ROK 1959 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "2", "pagina": "Metryka mikrofilmu", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — metryczka mikrofilmowa]", "kategoria": "Metryka archiwalna", "opis_sprawy": "Metryczka archiwalna przygotowania akt do mikrofilmowania z 2 IV 1959 r. (Księga Elekcjonalna m. Kraśnika, sygn. arch. 12, ilość zdjęć 228, nr mikrofilmu 110361).", "kwoty_i_podatki": "brak", "transkrypcja": "Wojewódzkie Archiwum Państwowe w Lublinie\nMETRYKA AKT\n1. Nazwa Archiwum: ...\n2. Nazwa zespołu lub zbioru: Księga Elekcjonalna m. Kraśnika\n3. Sygnatura archiwalna: 12\n4. Data przygotowania akt do mikrofilmowania: 2.IV.59 r.\n5. Ilość zdjęć: 228\n6. Nr książki kontrolnej: 110361", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "3", "pagina": "Karta informacyjna", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — karta informacyjna]", "kategoria": "Metryka archiwalna", "opis_sprawy": "Karta informacyjna dla jednostki Kraśnik 12: łączna ilość zdjęć 228, wykaz stron pustych niefilmowanych (7v, 11v, 15v, 22, 22v, 34v, 62v, 95v, 101, 118v), wymiary księgi 32 x 20 cm.", "kwoty_i_podatki": "brak", "transkrypcja": "Kraśnik 12\nKARTA INFORMACYJNA\nŁączna ilość zdjęć: 228\nWykaz stron pustych niefilmowanych: 7v, 11v, 15v, 22, 22v, 34v, 62v, 95v, 101, 118v.\nWymiary dokumentu, obmiar jednostki archiwalnej w cm. wysokość x szerokość: 32 x 20", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "4", "pagina": "Okładka przednia", "data_rok": "1708", "osoby_i_podmioty": "[Brak podmiotów osobowych — okładka przednia]", "kategoria": "Kodykologia / Oprawa", "opis_sprawy": "Zewnętrzna okładka przednia księgi elekcyjnej (klatka silnie niedoświetlona / ciemna okładka skórzana lub tekturowa).", "kwoty_i_podatki": "brak", "transkrypcja": "[Okładka przednia księgi — klatka niemal całkowicie ciemna, bez czytelnego tekstu]", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "5", "pagina": "Wyklejka przednia", "data_rok": "1708", "osoby_i_podmioty": "[Wojciech Frankiewicz]", "kategoria": "Kodykologia / Zapiska własnościowa", "opis_sprawy": "Wewnętrzna strona okładki przedniej (wyklejka) z podpisem Wojciecha Frankiewicza i ołówkową notą archiwalną «str. 6 - pieczęć». Po prawej brzeg karty tytułowej.", "kwoty_i_podatki": "brak", "transkrypcja": "Woyciech Frankiewicz\n[dopisek ołówkowy archiwalny:] str. 6 - pieczęć\n[na widocznym brzegu sąsiedniej karty:] LIBER... MIASTA...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "6", "pagina": "fol. 1r", "data_rok": "1708", "osoby_i_podmioty": "[Tomasz Józef Zamoyski Ordynat na Zamościu]", "kategoria": "Karta tytułowa", "opis_sprawy": "Ozdobna karta tytułowa księgi: «Liber Electionum Miasta Kraśnika», założonej 27 VII 1708 r. za starostwa i ordynacji Tomasza Józefa Zamoyskiego (starosty płoskirowskiego, grodeckiego i knyszyńskiego, pułkownika wojsk Rzeczypospolitej).", "kwoty_i_podatki": "brak", "transkrypcja": "LIBER Electionum\nMIASTA KRAŚNIKA\nZa Starostwie Jaśnie Wielmożnego JMci Pana Thomasa Jozepha na Zamościu Ordynata, Płoskirowskiego, Grodeckiego, Knyszyńskiego Starosty, Pułkownika Woysk Rzeczypospolitej będącego,\nDie 27 Julij 1708 Anno Postanowiona", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "7", "pagina": "fol. 2r", "data_rok": "1708", "osoby_i_podmioty": "[Tomasz Józef Zamoyski Ordynat], [Jan Majowski], [Wojciech Grzymałowski]", "kategoria": "Elekcja / Prolog ordynacki", "opis_sprawy": "Wstęp komisarza ekonomicznego wyznaczonego przez ordynata Tomasza Józefa Zamoyskiego do przeprowadzenia elekcji nowego Magistratu w 1708 r. oraz rewizji percept i expens. Komisarz odnotowuje zaginięcie akt poprzedniej elekcji z 30 V 1706 r., którymi zawiadywali Majowski i Grzymałowski z pisarzem.", "kwoty_i_podatki": "brak", "transkrypcja": "[fol. 2r]\nDziało się w Kraśniku... w Roku Pańskim Tysiącznym Siedmsetnym Ósmym.\nLubom przy zatrudnionym czasie widziawszy jednakową opportunitatem abyśmy na dwie niedziele z Klubu boni regiminis wypadłe obrony Miasta... na siebie włożono prowincję ekonomiczną od Jaśnie Wielmożnego JMci Pana Thomasa Jozefa na Zamościu Ordynata Zamoyskiego, Płoskirowskiego, Grodeckiego, Knyszyńskiego Starosty, Woysk Rzeczypospolitej Pułkownika... nie tylko Obranie Nowego Magistratu ale też ad exequendas rationes Perceptorum et Expensorum z prowentów Miasta... od przeszłorocznej Elekcji d. 30 Maij 1706... żadnej nie mogłem mieć informacji... że Sławetni Majowski y Grzymałowski z Pisarzem Papierami zawiadowali...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "8", "pagina": "fol. 2v", "data_rok": "1708", "osoby_i_podmioty": "[Szczepan Kłęk?], [Pan Mokotowski? Podczaszy Winnicki], [Pan Wietrzychowski?], [Pan Moszyński], [Żydówka Dubińska?], [Pan Sobiecki?], [Pan Dzierzgowski], [Gorzkowski], [Pan Jan?], [Nowacki], [Piotrowicz?], [Tomasz Zadecki?], [Biegaj], [Matyasz Solanowicz?], [Marcin Grzymała], [Paweł Rymarczyk], [Wojtek Panek], [Organista], [Grymuzka Budzichowa?], [Jan Grymuła], [Pielaszkowicz], [Umiastowski?], [Michał?]", "kategoria": "Rejestr długów i pretensji", "opis_sprawy": "Dokończenie wstępu komisarza (wzmianka o Szczepanie Kłęku? i karze 50 grzywien) oraz pierwsza część dwukolumnowego rejestru długów i pretensji Miasta Kraśnika (lewa kolumna: kwota zgłoszona, prawa: kwota zredukowana / uznana), suma łączna 1412 zł.", "kwoty_i_podatki": "Suma pretensji 1412 zł (m.in. 500/300 zł Podczaszy Winnicki, 220 zł Jan, 130/65 zł Sobiecki, 92 zł Dzierzgowski, 90/38 zł J. Grymuła, 75/37 zł Pielaszkowicz)", "transkrypcja": "[fol. 2v]\n...Ubogich ludzi y zrujnowanego Pospólstwa... Pan Szczepan [Kłęk?] nazwany Magister... po grzywien pięćdziesiąt na Skarb irremissibiliter.\nA tak żadnej nie mogąc mieć inkwizycji w Perceptach y Expensach...\nIMCi Panu [Mokotowskiemu?] Podczaszemu Winnickiemu summa Miasta: 500 zł | [prawa:] 300 zł\nIMCi Panu [Wietrzychowskiemu?]: 80 zł | 80 zł\nIMCi Panu Moszyńskiemu osobiście...\n[Dubiskiemu?]: 60 zł | 60 zł; Panu [Sobieckiemu?]: 130 zł | 65 zł; Panu Dzierzgowskiemu: 92 zł | 92 zł; Gorzkowskiemu juramento comprob.: 35 zł | 17 zł 15 gr; Panu Janowi: 220 zł | 110 zł?; Nowackiemu: 20 | 20; [Piotrowiczowi?]: 10 | 5; Tomaszowi [Zadeckiemu?]: 6 | 6; Biegajowi: 6 | 6; [Matyaszowi?]: 20 | 10; Marcinowi Grzymale: 6 | 6; Pawłowi Rymarczykowi: 30 | 15; Wojtkowi Pankowi: 20 | 10; Organista: 50 | 25; Grymuzka [Budzichowa?]: 18 | 9; Janowi Grymule: 90 | 38; Pielaszkowiczowi: 75 | 37; [Umiastowskiemu?]: 24 | 12; Michałowi: 12 | 6. Summa: 1412 zł.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "9", "pagina": "fol. 3r", "data_rok": "1708", "osoby_i_podmioty": "[Czapka?], [Stanisław Andrzejczyk?], [Połokowicz], [Maciej Prostek?], [Jan Kępa], [Wolakowa z Podlesia], [Maziarzyk], [Dzierlatka], [Matyasz Połokowicz], [Wojciech Boszkiewicz?], [Michał Pełka?], [Majowski], [Pani Biernacka?], [Grzymałowski], [Szymon Moszkowicz], [Pinkwas Arendarz], [Wigdor], [Moszko Rubinowicz], [Herszko Żyd], [Szmul Żyd], [Izaak Gorajski?], [Abram Erzyk?], [Lewek Maziarzyk?], [Rabusz Gąsior?], [Boruch], [Manias?], [Eliasz Żyd], [Herszko Moszkowicz], [Berdo Moszkowicz]", "kategoria": "Rejestr długów i pretensji", "opis_sprawy": "Druga część rejestru długów Miasta Kraśnika z podziałem na wierzycieli chrześcijańskich (m.in. Połokowicz 60 zł, Majowski 90 zł, Biernacka 50 zł) oraz wierzycieli żydowskich (Pinkwas Arendarz 2313 zł 11 gr, Herszko 903 zł, Moszko Rubinowicz 622 zł, Synagoga 633 zł 22 gr); suma ogólna 10 472 zł (z dopiskiem 11 465 zł 27 gr).", "kwoty_i_podatki": "Suma 10 472 zł / 11 465 zł 27 gr (w tym Pinkwas Arendarz 2313 zł 11 gr, Moszko Rubinowicz 622 zł, Synagoga 633 zł 22 gr)", "transkrypcja": "[fol. 3r]\n[Czapce?]: 20 | 10; Stanisławowi [Andrzejczykowi?]: 20 | 10; Wojciechowej: 20 | 10; Połokowiczowi: 60 | 30; [Mawrowskiemu?]: 12 | 6; Maciejowi: 60 | 30; Maciejowi [Prostkowi?]: 25 | 12; Młynarzowi: 50 | 25; Chudzikowi: 15 | 7; Janowi Kępie: 20 | 10; Marcinkowi: 25 | 12; Janowi [Cieszkowiczowi?]: 5 | 5; Wolakowej z Podlesia: 15 | 7; Maziarzykowi: 40 | 20; Chmarzynie: 2 | 2; Dzierlatce: 30 | 15; Stanisławowi Chmielowi: 16 | 8; Matyaszowi Połokowiczowi: 16 | 8; Wojciechowi [Boszkiewiczowi?]: 20 | 10; Rymarzowi: 15 | 7; Michałowi [Pełce?]: 24 | 12; Majowskiemu: 90 | 45; Pani [Biernackiej?]: 50 | 25; Grzymałowskiemu: 12.29 | 6; Szymonowi Moszkowiczowi: 20 | 10.\nŻydowie:\nPinkwasowi Arendarzowi: 2313.11 | 200; Wigdorowi: 400 | 206; Moszkowi Rubinowiczowi: 622 | 622; [Herszkowi?]: 903 | 200; Szmulowi: 70 | 30; Izaakowi [Gorajskiemu?]: 160 | 70; Abramowi [Erzykowi?]: 40 | 20; Lewkowi [Maziarzykowi?]: 29 | 12; Rabuszowi [Gąsiorowi?]: 8 | 8; Boruchowi: 127 | 63; Maniasowi: 15 | 7; Feydes: 15 | 7; Eliaszowi: 140 | 70; Szmukowi: 50 | 25; Herszkowi Moszkowiczowi: 100 | 50; Berdowi Moszkowiczowi: 100 | 50; Synagodze całej Żydowskiej: 633.22 | 316.\nSumma: 10472 [993 -> 11465.27].", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "10", "pagina": "fol. 3v", "data_rok": "1708", "osoby_i_podmioty": "[Pan Stefanowicz?], [Stefan Boszkowicz?], [Wawrzyniec Błaszkowicz], [Jan Zminda?], [Matyasz Rzewacki?], [Kasper Frankiewicz], [Sławetny Pan Jan Majowski], [Matyasz Rzepecki?], [Szmul Żyd], [Elias Żyd]", "kategoria": "Elekcja Magistratu / Ordynacja miejska", "opis_sprawy": "Protokół elekcji nowego Magistratu Kraśnika w 1708 r.: wójt (Stefanowicz?), czterej burmistrzowie/ławnicy (Stefan Boszkowicz?, Wawrzyniec Błaszkowicz, Jan Zminda?, Matyasz Rzewacki?), pisarz Kasper Frankiewicz, deputat do Trybunału Zamoyskiego Jan Majowski oraz szafarze (Matyasz Rzepecki? z chrześcijan oraz Żydzi Szmul i Elias). Poniżej odnowienie przysięgi i punkt 1 ordynacji (zgoda w urzędzie).", "kwoty_i_podatki": "brak", "transkrypcja": "[fol. 3v]\n...per Magistratum... ad vota bene sentientium et communi bono...\nNa Urząd Wójtowski Sławetnego Pana [Stefanowicza?]\nNa Burmistrzów / Scabinów: 1. Stefana [Boszkowicza?] Pierwszego, 2. Wawrzyńca Błaszkowicza Drugiego, 3. Jana [Zmindy?] Trzeciego, 4. Matyasza [Rzewackiego?] Czwartego\nNa Pisarzstwo: Kaspra Frankiewicza\nNa Deputację do Trybunału Zamoyskiego: Sławetnego Pana Majowskiego\nNa Szafarstwo: Matyasza [Rzepeckiego?] z Chrześcijan, Szmula et Eliasa z Żydów.\nKtórych wszystkich Renovatio Juramenti z Starej Rady... 1mo: O zgodzie y jedności w Magistracie...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "11", "pagina": "fol. 4r", "data_rok": "1708", "osoby_i_podmioty": "[Pan Administrator], [Grzymałowski], [Kasper Frankiewicz Notarius]", "kategoria": "Ordynacja miejska", "opis_sprawy": "Punkty 2–4 ordynacji z 1708 r.: ochrona ubogich przed niesprawiedliwymi składkami, nakaz rzetelnych rejestrów podatkowych pod nadzorem Administratora oraz powierzenie nowemu pisarzowi Kasprowi Frankiewiczowi spisania inwentarza praw i papierów miejskich (po zaniedbaniach poprzednika Grzymałowskiego).", "kwoty_i_podatki": "brak", "transkrypcja": "[fol. 4r]\n2do. Nowo Obrany Magistrat... aby ubogich ludzi nie ujmowali...\n3tio. W żadnym razie Pospólstwo ani Hultajstwo na przeładowanie... salvo jure do Pana Administratora...\n4to. Statuta tutejsze obserwować... iż pisarz dawny Grzymałowski... teraz wybrany Notarius Kasper Frankiewicz wszystkich Praw Miejskich y Papierów porządny Inwentarz spisać ma...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "12", "pagina": "fol. 4v", "data_rok": "1708", "osoby_i_podmioty": "[Pan Administrator]", "kategoria": "Ordynacja miejska", "opis_sprawy": "Dokończenie punktu 4 (przechowywanie ksiąg pod kluczami w skrzynce u wójta) oraz punkty 5–8 ordynacji: kontrola percept i expens, udział Synagogi Żydowskiej w podatkach miejskich (pół grosza z grosza / połowa do składek publicznych), składka 20 zł na puszkarzy oraz spłata kredytorów.", "kwoty_i_podatki": "pół grosza z grosza (Synagoga); 20 zł na puszkarzy", "transkrypcja": "[4v]\n...skrzynce należycie zamykać sub clavibus u Sławetnego Wójta...\n5to. Rzetelne percepty y expensy przed Panem Administratorem rachować...\n6to. Z powodu wielkiej ruiny... Synagoga Żydowska pół grosza do składek miejskich przykładać się powinna...\n7mo [Duo]. Puszkarzom tutejsze Miasto wypłacać ma złotych dwadzieścia wraz z Synagogą...\n8vo [Imo]. Ponieważ za tym Aktem odezwało się tak wiele kredytorów...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "13", "pagina": "fol. 5r", "data_rok": "1708", "osoby_i_podmioty": "[Heyzyk Żyd?], [Pan Podczaszy Winnicki]", "kategoria": "Ordynacja miejska", "opis_sprawy": "Dokończenie punktu 8/9 oraz punkty 10–12 ordynacji: zakaz bezprawnego więzienia mieszczan w ratuszu i wieży (kara 50 grzywien), obowiązek kontroli miar i wag co miesiąc po domach (kara 30 grzywien za fałszywe garce i kwaterki) oraz sprawa pretensji Żyda Heyzyka? z Podczaszym Winnickim.", "kwoty_i_podatki": "kary: 50 grzywien; 30 grzywien za fałszywe miary", "transkrypcja": "[5.]\n...kredytorów... na Świątki y św. Bartłomiej...\n10mo. Skargi pospólstwa na Magistrat o rozkwaterowanie wojsk Moskwy y Kozaków... kto by bez przyczyny do ratusza brał, grzywien 50 y siedzeniem w turmie karany będzie.\n11mo. Dla nieporządku Miasta... co miesiąc rewizja po domach miar y wag, aby garców y kwaterków fałszywych nie było, pod karą grzywien trzydziestu na Skarb.\n12mo. Pretensja [Heyzyka?] z Pana Podczaszego Winnickiego o Ratusz Miejski...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "14", "pagina": "fol. 5v", "data_rok": "1708", "osoby_i_podmioty": "[Stefan Nawrocki], [Michał Piotrowski], [Panna Zamoyska]", "kategoria": "Ordynacja miejska / Fundacje kościelne", "opis_sprawy": "Punkty 13–16 ordynacji: uregulowanie długu 400 zł po Stefanie Nawrockim, obowiązek płacenia wyderkafu 82 zł rocznie Konwentowi Kanoników Regularnych z ogrodu Michała Piotrowskiego, przypomnienie o dziesięcinie snopowej i konopnej dla Konwentu oraz fundacji klasztoru Panien św. Klary, a także zalecenie przyciągania rzemieślników do prawa miejskiego.", "kwoty_i_podatki": "400 zł długu S. Nawrockiego; 82 zł rocznie wyderkafu dla Konwentu", "transkrypcja": "[5v]\n13tio. Ponieważ Stefan Nawrocki zostawił dług z Miasta złotych czterysta...\n14to. Z ogrodu Michała Piotrowskiego należy wyderkaf do Konwentu Kraśnickiego po złotych 82...\n15to. Quod est Dei Deo, Caesari Caesaris... dziesięciny snopowej y konopnej Konwentowi oddawać y o fundacji Panny Zamoyskiej pamiętać...\n16to. Aby popularitas w Mieście znajdowała się, rzemieślników do prawa miejskiego przyjmować...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "15", "pagina": "fol. 6r", "data_rok": "1708", "osoby_i_podmioty": "[Brak podmiotów osobowych — punkty 17–20 ordynacji]", "kategoria": "Ordynacja miejska / Morowe powietrze", "opis_sprawy": "Punkty 17–20 ordynacji: zakaz podkupowania i fałszowania miar przez rzeźników i piekarzy (kara 10 grzywien), obowiązek podatkowy wszystkich domów żydowskich, ochrona szpitalika ubogich pod Bramą oraz nakaz naprawy murów, palisad, bram i baszt oraz ścisłej straży przed szerzącym się w sąsiedztwie morowym powietrzem (pestis).", "kwoty_i_podatki": "kara 10 grzywien", "transkrypcja": "[6.]\n17mo. Rzeźnikom y piekarzom pod karą grzywien dziesięciu wagi nie fałszować...\n18vo. Synagoga ze wszystkich domów podatki do rąk szafarzy oddawać powinna...\n19no. Ubóstwo w chałupce pod Bramą od podatków wolne być ma...\n20mo. Konserwacja Murów, Palisad, Bram y Baszt... a w teraźniejszym czasie grasującego in vicinia morowego powietrza (pestis) ostrożność zachować y ludzi nieznajomych bez paszportów nie przyjmować.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "16", "pagina": "fol. 6v", "data_rok": "1708", "osoby_i_podmioty": "[Brak podmiotów osobowych — punkty 21–25 ordynacji]", "kategoria": "Ordynacja miejska / Finanse wojenne", "opis_sprawy": "Punkty 21–25 ordynacji: zakaz wykupu domów na przedmieściach przez Żydów, wynagrodzenie deputatów i sług miejskich (100 zł i 8 zł), uchwalenie składki 2000 zł na długi miejskie oraz rozliczenie wydatków wojennych Synagogi Żydowskiej dla generałów i wojsk na kwotę 5833 zł 28 gr (prócz 3000 zł w towarach: suknie, korzeniach i żelazie).", "kwoty_i_podatki": "składka 2000 zł; 100 zł i 8 zł dla deputatów; expensy wojenne Synagogi 5833 zł 28 gr + 3000 zł", "transkrypcja": "[6v]\n21mo. Zakaz wykupowania domów chrześcijańskich na przedmieściach przez Żydów...\n22do. Na deputatów y sługi miejskie złotych 100 y złotych 8...\n23tio. Uchwalić składkę na złotych dwa tysiące na spłatę długów miejskich...\n24to. Oprócz wyrażonych Żydowskich długów Synagoga cała produxit Expensy gotowiznami realnymi na różnych wojsk generałów y dywizje na złotych pięć tysięcy ośmset trzydzieści trzy y groszy dwadzieścia ośm, prócz zaciągów sukna, korzeni y żelaza na trzy tysiące złotych...\n25to. Nowo obrany Magistrat unanimem curam mieć powinien...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "17", "pagina": "fol. 7r", "data_rok": "1708", "osoby_i_podmioty": "[Gordol rzeźnik?], [Krzysztof Mycielski Komisarz]", "kategoria": "Ordynacja miejska (zakończenie)", "opis_sprawy": "Punkty 26–30 ordynacji z 1708 r.: zakaz prześladowania ubogich, rozliczenie rzeźnika Gordola? z kredytów żołnierskich, opieka nad wdowami i sierotami, ochrona prowentu ratuszowego oraz zatwierdzenie podpisem i pieczęcią lakową komisarza Krzysztofa Mycielskiego. Na dole dopisek o zakazie obierania doktorów przez Synagogę bez wiedzy Superintendencji Ekonomicznej.", "kwoty_i_podatki": "brak", "transkrypcja": "[7.]\n...26to. Aby jeden na drugiego nienawiści nie miał, pod karą więzienia...\n27mo. [Gordol?] rzeźnik ma wypłacić należność za żołnierzy y wykupić zastawy...\n28vo. Wdowy y sieroty w osobliwym mieć respekcie...\n29no. Prowent do Ratusza należący bez impedimentu oddawać...\n30mo. Które to punkta wszystkie sub rigorosissima poena obserwowane być mają. Krzysztof Mycielski [pieczęć].\nSynagoga tameczna Kraśnicka aby się nie ważyła bez wiadomości Superintendencji Ekonomicznej obierać Doktorów... Krzysztof Mycielski.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "18", "pagina": "fol. 8r", "data_rok": "1709", "osoby_i_podmioty": "[Tomasz Józef Zamoyski Ordynat na Zamościu]", "kategoria": "Elekcja / Prolog ordynacki", "opis_sprawy": "Wstęp komisarza ekonomicznego z 12 VII 1709 r. (piątek przed św. Małgorzatą) na mocy plenipotencji ordynata Tomasza Józefa Zamoyskiego: zapowiedź przeprowadzenia elekcji nowego Magistratu oraz rozliczenia rachunków miejskich (percept i expens) za miniony rok 1708/1709.", "kwoty_i_podatki": "brak", "transkrypcja": "[8.]\nDziało się w Kraśniku Feria Sexta ante Festum Sanctae Margaritae Virginis et Martyris Anno Millesimo Septingentesimo Nono.\nCzyniąc dosyć włożonej na mnie Plenipotencji od Jaśnie Wielmożnego JMci Pana Thomasa Jozefa Ordynata na Zamościu Zamoyskiego, Płoskirowskiego, Grodeckiego, Knyszyńskiego Starosty, Pułkownika Woysk Cudzoziemskich Polskich Rzeczypospolitej... zjechałem tu do Kraśnika abym uczynił należyty Porządek y Elekcję Magistratu tutejszego postanowił... od Rachunków Miejskich Publicznych które się przed Elekcją powinny expedować...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "19", "pagina": "fol. 8v", "data_rok": "1709", "osoby_i_podmioty": "[Pan Zminda]", "kategoria": "Rachunki przedelekcyjne", "opis_sprawy": "Rachunek przedelekcyjny Miasta Kraśnika za rok 1708/1709: Percepty (składki z 6 VIII 1708 — 300 zł, z 8 XI 1708 — 400 zł, Pana Zmindy — 200 zł, tegoroczna — 300 zł, na puszkarzy — 70 zł, podymne ze 114 dymów: 8 żydowskich po 30 zł = 240 zł i 84 chrześcijańskich = 609 zł 24 gr?, palety 19 zł 14 gr, pożyczka 72 zł 20 gr; razem 2230 zł 20 gr) oraz Expensa (1760 zł 29 gr 12 den., egzekucje 134 zł 6 gr, podymne 856 zł 26 gr 3 den.; razem 2751 zł 26 gr 3 den.; superata wydana przez Żydów 510 zł 20 gr 3 den.).", "kwoty_i_podatki": "Summa Percepty: 2230 zł 20 gr; Summa Expens: 2751 zł 26 gr 3 den.; Superata Żydów: 510 zł 20 gr 3 den.", "transkrypcja": "[8v]\nRACHUNEK PRZEDELEKCYJNY\nPercepty:\n1mo. Składka d. 6 Augusti 1708: fl. 300\n2do. Składka d. 8 9bris eiusdem Anni: fl. 400\n3tio. Składka Pana Zmindy: fl. 200\n4ta. Składka tegoroczna: fl. 300\n5to. Składka na Puszkarzów: fl. 70\n6to. Uchwalone Podymne z Dymów in N. 114 (Żydzi z dymów 8 po fl. 30 = 240; Chrześcijanie z dymów 84 = 609.24?): fl. 869. 24.\n7mo. Z Paletów na Zatory: fl. 19. 14.\n8vo. Długu zaciągnionego gotowizną: fl. 72. 20.\nSumma Percepty czyni: fl. 2230. 20.\nExpensa z tej Summy:\n1mo. Regestr wydany na różne Expensa wespół z Żydami: fl. 1760. 29. 12\n2do. Drugi Regestr na różne Exekucje: fl. 134. 6.\n3tio. Podymnego wypłacili z Żydami: fl. 856. 26. 3\nSumma Expens czyni: fl. 2751. 26. 3.\nSuperaty jest którą Żydzi nad Mieszczan wydali: fl. 510. 20. 3.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "20", "pagina": "fol. 9r", "data_rok": "1709", "osoby_i_podmioty": "[Szafarz Matyasz Rzewiński], [Jan Zminda], [Berek Szajka?], [Tomasz Wójt z Piasku], [Żyd Muszny?]", "kategoria": "Rachunki przedelekcyjne / Długi", "opis_sprawy": "Dystynkcja podatków Żydów (1/3 = 743 zł 11 gr) od Chrześcijan (2/3 = 1487 zł 8 gr 12 den.) w rachunku za rok 1709 (Percepty 2230 zł 20 gr, Expensy 2751 zł 26 gr 3 den.). Poniżej wykaz długów bieżących Miasta: Matyasz Rzewiński 18 zł 23 gr, Jan Zminda 29 zł 17 gr, Berek Szajka? 15 zł, Tomasz Wójt z Piasku Żydowi Musznemu? 14 zł (razem 77 zł 10 gr; retenta 107 zł 6 gr).", "kwoty_i_podatki": "Żydzi: 743 zł 11 gr; Chrześcijanie: 1487 zł 8 gr 12 den.; Długi: 77 zł 10 gr; Retenta: 107 zł 6 gr", "transkrypcja": "[9.]\nDYSTYNKCJA ŻYDÓW OD CHRZEŚCIJAN ratione Percepty y Expensy w Roku 1709:\nPercepty 2230. 20. (Żydzi dają fl. 743. 11., Chrześcijanie fl. 1487. 8. 12)\nExpensy 2751. 26. 3 (Superaty Żydzi wydali fl. 510. 28. 3)\nDługi komu co winni Miasto:\nSzafarz Matyasz Rzewiński z Żydem Szafarzem winien ludziom: fl. 18. 23.\nWinni Janowi Zmindzie: fl. 29. 17.\nPospólstwo winno Berkowi [Szajce?]: fl. 15.\nTomasz Wójt z Piasku Żydowi [Musznemu?]: fl. 14.\nSumma Długów: fl. 77. 10.\nNad które to długi jest Retent pozostałych: fl. 107. 6.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "21", "pagina": "fol. 9v", "data_rok": "1709", "osoby_i_podmioty": "[Sławetny Pan Jan Majowski], [Sławetny Jan Barankowicz], [Sławetny Wawrzyniec Pielaszkowicz], [Sławetny Banaszek], [Sławetny Stanisław Luterek], [Sławetny Adam Połokowicz]", "kategoria": "Elekcja Magistratu / Ordynacja miejska", "opis_sprawy": "Elekcja Magistratu Miasta Kraśnika z 12 VII 1709 r.: wójt Jan Majowski, burmistrzowie Jan Barankowicz, Wawrzyniec Pielaszkowicz, Banaszek i Stanisław Luterek, deputat Adam Połokowicz, pisarz i szafarze dawni zatwierdzeni. Poniżej odnowienie przysięgi i punkty 1–3 ordynacji (zachowanie akt, sprawiedliwy rozkład ciężarów przez Magistrat, udział Żydów trzecim groszem).", "kwoty_i_podatki": "Żydzi dokładają trzecim groszem (1/3)", "transkrypcja": "[9v]\nPo skończonej tedy jako wyżej kalkulacji przystąpiono do Obrania Nowego Magistratu per vota całego pospólstwa podanych:\nNa Wójtostwo: Sławetnego P. Majowskiego\nNa Burmistrze: Sławetnego Barankowicza, Sławetnego Wawrzyńca Pilaszkowica, Sławetnego Banaszka, Sławetnego Luterka\nNa Deputacją: Sław. Połokowicz\nPisarz dawny constituitur; Szafarze itidem dawni approbantur.\n1mo. Zachowanie dawnych instrukcji... 2do. Aby bogatsi nie uciekali od składek a Magistrat połowę płacił... 3tio. Z Synagogą zwyczaj dokładania się trzecim groszem do Chrześcijan potwierdza się...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "22", "pagina": "fol. 10r", "data_rok": "1709", "osoby_i_podmioty": "[JMć X. Proboszcz], [JMć Pan Sosnowski], [JMć Pan Wierzbowski], [Pinkwas]", "kategoria": "Ordynacja miejska", "opis_sprawy": "Punkty 4–9 ordynacji z 1709 r.: zakaz wydawania pieniędzy bez asygnacji, naprawa palisad, bram i dachów miejskich, zakaz prywatnych miar i wag po kamienicach, ochrona prowentu ratuszowego od wódki i żelaza, zakaz pędzenia gorzałki przez Żydów w niedziele i święta na skargę proboszcza oraz spłata długów Sosnowskiego, Wierzbowskiego i rozliczenie Pinkwasa.", "kwoty_i_podatki": "brak", "transkrypcja": "[10.]\n4to. Szafarze bez asygnacji Magistratu nic wydawać nie mają...\n5to. Palisady koło miasta, bramy y baszty naprawiać...\n6to. Zakaz prywatnych miar y wag po kamienicach...\n7mo. Prowent od wódki y żelaza do Ratusza należący...\n8vo. JMć X. Proboszcz uskarżał się na Żydów że podczas Świąt y Dni Niedzielnych gorzałki palą y kurzą... zakazuje się pod karą grzywien...\n9no. Długi zapisane w przeszłej elekcji spłacić, w tym JMci Pana Sosnowskiego y JMci P. Wierzbowskiego, y Pinkwas stawać ma do rozliczeń...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "23", "pagina": "fol. 10v", "data_rok": "1709", "osoby_i_podmioty": "[Arendarz Skarbowy], [Grzymałowski], [Pinkwas], [Pisarz Miejski]", "kategoria": "Ordynacja miejska", "opis_sprawy": "Punkty 10–15 ordynacji z 1709 r.: uwolnienie domu arendarskiego od podwód (kara 20 grzywien), wykupienie zastawionego kożucha Grzymałowskiego, zasady szacowania przepadłych fantów w zastawach, oczyszczenie Pinkwasa i pisarza miejskiego z fałszywego zarzutu sfałszowania dekretu trybunalskiego oraz nakaz 6-niedzielnej kadencji każdego burmistrza.", "kwoty_i_podatki": "kara 20 grzywien", "transkrypcja": "[10v]\n...10mo. Aby Arendarz Skarbowy nie miał impedimentu y dom arendarski wolny był od podwód pod karą dwudziestu grzywien.\n11mo. Kożuch Grzymałowskiego na potrzebę publiczną zastawiony Magistrat wykupić ma.\n12mo. O fantach w zastawach przepadłych...\n13tio. W wniesionej relacji Pinkwasa o imposturę niewinnego Grzymałowskiego... y pisarz miejski niewinnym się okazał...\n14to. Każdy z Burmistrzów po sześć niedziel rezydencję odprawować ma.\n15to. Wszystkie punkta dawnej y teraźniejszej elekcji Magistrat do skutku przywodzić powinien...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "24", "pagina": "fol. 11r", "data_rok": "1709", "osoby_i_podmioty": "[Krzysztof Mycielski Komisarz]", "kategoria": "Ordynacja miejska (zakończenie)", "opis_sprawy": "Zakończenie ordynacji z 1709 r. z rygorem karania urzędników za niedbalstwo oraz własnoręcznym podpisem komisarza Krzysztofa Mycielskiego.", "kwoty_i_podatki": "brak", "transkrypcja": "[11.]\n...pro negligentia w przyszłym da Bóg czasie officiales karani będą... dla skuteczniejszej tej Elekcji powagi... podpisuję w Kraśniku ut supra.\nKrzysztof Mycielski [m.p.]", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}, {"nr_skanu": "25", "pagina": "fol. 12r", "data_rok": "1711", "osoby_i_podmioty": "[Tomasz Józef Zamoyski Ordynat na Zamościu]", "kategoria": "Elekcja / Prolog ordynacki", "opis_sprawy": "Prolog komisarza ekonomicznego z 24 III 1711 r. (wtorek po niedzieli Judica), zjeżdżającego z ramienia ordynata Tomasza Józefa Zamoyskiego w niespokojnych czasach wojny i zamieszania, aby na prośbę pospólstwa przeprowadzić w Kraśniku elekcję nowego Magistratu (ciąg dalszy na fol. 12v).", "kwoty_i_podatki": "brak", "transkrypcja": "[12.]\nDziało się w Kraśniku Feria tertia post Dominicam Judica Quadragesimalem Millesimo Septingentesimo Undecimo Anno.\nJeżeli kiedy to pod czas teraźniejszy niespokojny ciężko przychodzi ludziom prowadzić dobry porządek tak w Miastach, Miasteczkach iako y Wsiach... dla zamieszania wielkiego niemal na całym świecie... Jasnie Wielmożnego JMci Pana Thomasa Jozefa Ordynata na Zamościu Zamoyskiego, Grodeckiego, Knyszyńskiego, Płoskirowskiego etc. Starosty, Pułkownika JKMci Woysk Cudzoziemskich Rzeczypospolitej... zjechałem tu chcąc w mieście tutejszym... Nowy Magistrat... juxta normam et praxim całej Ordynacji...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228"}];
+    const genData = [{"lp": 1, "nazwisko": "Frankiewicz", "imie": "Wojciech", "wariant_nazwiska": "Frankiewicz, Wojciech Frankiewicz", "miejsce": "Kraśnik", "funkcja": "właściciel wpisu na wyklejce", "skany_roboczo": "#5", "skany_list": [5], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 5, "rok": "1708", "rola": "podpis na wyklejce przedniej księgi elekcyjnej", "kategoria": "Kodykologia"}]}, {"lp": 2, "nazwisko": "Zamoyski", "imie": "Tomasz Józef", "wariant_nazwiska": "Zamoyski, Tomasz Józef Zamoyski Ordynat na Zamościu, Tomasz Józef Zamoyski Ordynat", "miejsce": "Zamość / Ordynacja", "funkcja": "V ordynat zamoyski, starosta płoskirowski, grodecki i knyszyński", "skany_roboczo": "#6, #7, #18, #25", "skany_list": [6, 7, 18, 25], "zakres_lat": "1708–1711", "liczba_wystapien": 4, "wystapienia": [{"skan": 6, "rok": "1708", "rola": "wystawca księgi elekcyjnej Miasta Kraśnika (27 VII 1708)", "kategoria": "Karta tytułowa"}, {"skan": 7, "rok": "1708", "rola": "zwierzchnik ekonomiczny w prologu elekcji 1708 r.", "kategoria": "Elekcja"}, {"skan": 18, "rok": "1709", "rola": "zwierzchnik ekonomiczny w prologu elekcji 1709 r.", "kategoria": "Elekcja"}, {"skan": 25, "rok": "1711", "rola": "zwierzchnik ekonomiczny w prologu elekcji 1711 r.", "kategoria": "Elekcja"}]}, {"lp": 3, "nazwisko": "Majowski", "imie": "Jan", "wariant_nazwiska": "Majowski, Jan Majowski, Majowski, Sławetny Pan Jan Majowski", "miejsce": "Kraśnik", "funkcja": "wójt / deputat trybunalski", "skany_roboczo": "#7, #9, #10, #21", "skany_list": [7, 9, 10, 21], "zakres_lat": "1708–1709", "liczba_wystapien": 4, "wystapienia": [{"skan": 7, "rok": "1708", "rola": "wzmiankowany jako zarządzający papierami miejskimi", "kategoria": "Elekcja"}, {"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 90 zł (uznane 45 zł)", "kategoria": "Rejestr długów"}, {"skan": 10, "rok": "1708", "rola": "obrany deputatem do Trybunału Zamoyskiego", "kategoria": "Elekcja Magistratu"}, {"skan": 21, "rok": "1709", "rola": "obrany na urząd wójta kraśnickiego (12 VII 1709)", "kategoria": "Elekcja Magistratu"}]}, {"lp": 4, "nazwisko": "Grzymałowski", "imie": "Wojciech", "wariant_nazwiska": "Grzymałowski, Wojciech Grzymałowski, Grzymałowski", "miejsce": "Kraśnik", "funkcja": "pisarz / burmistrz / mieszczanin", "skany_roboczo": "#7, #9, #11, #23", "skany_list": [7, 9, 11, 23], "zakres_lat": "1708–1709", "liczba_wystapien": 4, "wystapienia": [{"skan": 7, "rok": "1708", "rola": "wzmiankowany jako zarządzający papierami miejskimi", "kategoria": "Elekcja"}, {"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 12 zł 29 gr", "kategoria": "Rejestr długów"}, {"skan": 11, "rok": "1708", "rola": "wzmiankowany jako dawny pisarz", "kategoria": "Ordynacja miejska"}, {"skan": 23, "rok": "1709", "rola": "właściciel zastawionego kożucha oraz strona w relacji Pinkwasa", "kategoria": "Ordynacja miejska"}]}, {"lp": 5, "nazwisko": "Kłęk", "imie": "Szczepan", "wariant_nazwiska": "Kłęk, Szczepan Kłęk?", "miejsce": "Kraśnik", "funkcja": "mieszczanin / magister", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wzmiankowany w ordynacji komisarza z 1708 r.", "kategoria": "Rejestr długów"}]}, {"lp": 6, "nazwisko": "Podczaszy Winnicki", "imie": "Mokotowski", "wariant_nazwiska": "Podczaszy Winnicki, Pan Podczaszy Winnicki, Pan Mokotowski? Podczaszy Winnicki", "miejsce": "Kraśnik / Zamojszczyzna", "funkcja": "podczaszy winnicki", "skany_roboczo": "#8, #13", "skany_list": [8, 13], "zakres_lat": "1708", "liczba_wystapien": 2, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 500 zł (uznane 300 zł)", "kategoria": "Rejestr długów"}, {"skan": 13, "rok": "1708", "rola": "wzmiankowany w punkcie 12 ordynacji", "kategoria": "Ordynacja miejska"}]}, {"lp": 7, "nazwisko": "Wietrzychowski", "imie": "Wietrzychowski", "wariant_nazwiska": "Wietrzychowski, Pan Wietrzychowski?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 80 zł", "kategoria": "Rejestr długów"}]}, {"lp": 8, "nazwisko": "Moszyński", "imie": "Moszyński", "wariant_nazwiska": "Moszyński, Pan Moszyński", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wzmiankowany jako wierzyciel osobisty w rejestrze długów", "kategoria": "Rejestr długów"}]}, {"lp": 9, "nazwisko": "Dubińska", "imie": "Żydówka", "wariant_nazwiska": "Dubińska, Żydówka Dubińska?", "miejsce": "Kraśnik", "funkcja": "wierzycielka miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzycielka miasta na 60 zł", "kategoria": "Rejestr długów"}]}, {"lp": 10, "nazwisko": "Sobiecki", "imie": "Sobiecki", "wariant_nazwiska": "Sobiecki, Pan Sobiecki?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 130 zł (uznane 65 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 11, "nazwisko": "Dzierzgowski", "imie": "Dzierzgowski", "wariant_nazwiska": "Dzierzgowski, Pan Dzierzgowski", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 92 zł", "kategoria": "Rejestr długów"}]}, {"lp": 12, "nazwisko": "Gorzkowski", "imie": "Gorzkowski", "wariant_nazwiska": "Gorzkowski, Gorzkowski", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 35 zł (uznane 17 zł 15 gr)", "kategoria": "Rejestr długów"}]}, {"lp": 13, "nazwisko": "Jan", "imie": "Jan", "wariant_nazwiska": "Jan, Pan Jan?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 220 zł bez przysięgi", "kategoria": "Rejestr długów"}]}, {"lp": 14, "nazwisko": "Nowacki", "imie": "Nowacki", "wariant_nazwiska": "Nowacki, Nowacki", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 20 zł", "kategoria": "Rejestr długów"}]}, {"lp": 15, "nazwisko": "Piotrowicz", "imie": "Piotrowicz", "wariant_nazwiska": "Piotrowicz, Piotrowicz?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 10 zł (uznane 5 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 16, "nazwisko": "Zadecki", "imie": "Tomasz", "wariant_nazwiska": "Zadecki, Tomasz Zadecki?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 6 zł", "kategoria": "Rejestr długów"}]}, {"lp": 17, "nazwisko": "Biegaj", "imie": "Biegaj", "wariant_nazwiska": "Biegaj, Biegaj", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 6 zł", "kategoria": "Rejestr długów"}]}, {"lp": 18, "nazwisko": "Solanowicz", "imie": "Matyasz", "wariant_nazwiska": "Solanowicz, Matyasz Solanowicz?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 19, "nazwisko": "Grzymała", "imie": "Marcin", "wariant_nazwiska": "Grzymała, Marcin Grzymała", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 6 zł", "kategoria": "Rejestr długów"}]}, {"lp": 20, "nazwisko": "Rymarczyk", "imie": "Paweł", "wariant_nazwiska": "Rymarczyk, Paweł Rymarczyk", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 30 zł (uznane 15 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 21, "nazwisko": "Panek", "imie": "Wojtek", "wariant_nazwiska": "Panek, Wojtek Panek", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 22, "nazwisko": "Organista", "imie": "Organista", "wariant_nazwiska": "Organista, Organista", "miejsce": "Kraśnik", "funkcja": "organista kraśnicki", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 50 zł (uznane 25 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 23, "nazwisko": "Budzichowa", "imie": "Grymuzka", "wariant_nazwiska": "Budzichowa, Grymuzka Budzichowa?", "miejsce": "Kraśnik", "funkcja": "wierzycielka miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzycielka miasta na 18 zł (uznane 9 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 24, "nazwisko": "Grymuła", "imie": "Jan", "wariant_nazwiska": "Grymuła, Jan Grymuła", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 90 zł (uznane 38 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 25, "nazwisko": "Pielaszkowicz", "imie": "Pielaszkowicz", "wariant_nazwiska": "Pielaszkowicz, Pielaszkowicz", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 75 zł (uznane 37 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 26, "nazwisko": "Umiastowski", "imie": "Umiastowski", "wariant_nazwiska": "Umiastowski, Umiastowski?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 24 zł (uznane 12 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 27, "nazwisko": "Michał", "imie": "Michał", "wariant_nazwiska": "Michał, Michał?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#8", "skany_list": [8], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1708", "rola": "wierzyciel miasta na 12 zł (uznane 6 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 28, "nazwisko": "Czapka", "imie": "Czapka", "wariant_nazwiska": "Czapka, Czapka?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 29, "nazwisko": "Andrzejczyk", "imie": "Stanisław", "wariant_nazwiska": "Andrzejczyk, Stanisław Andrzejczyk?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 30, "nazwisko": "Połokowicz", "imie": "Adam", "wariant_nazwiska": "Połokowicz, Połokowicz, Sławetny Adam Połokowicz", "miejsce": "Kraśnik", "funkcja": "deputat / mieszczanin", "skany_roboczo": "#9, #21", "skany_list": [9, 21], "zakres_lat": "1708–1709", "liczba_wystapien": 2, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 60 zł (uznane 30 zł)", "kategoria": "Rejestr długów"}, {"skan": 21, "rok": "1709", "rola": "obrany deputatem miejskim (12 VII 1709)", "kategoria": "Elekcja Magistratu"}]}, {"lp": 31, "nazwisko": "Prostek", "imie": "Maciej", "wariant_nazwiska": "Prostek, Maciej Prostek?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 25 zł (uznane 12 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 32, "nazwisko": "Kępa", "imie": "Jan", "wariant_nazwiska": "Kępa, Jan Kępa", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 33, "nazwisko": "z Podlesia", "imie": "Wolakowa", "wariant_nazwiska": "z Podlesia, Wolakowa z Podlesia", "miejsce": "Przedmieście Podlesie", "funkcja": "wierzycielka miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzycielka miasta na 15 zł (uznane 7 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 34, "nazwisko": "Maziarzyk", "imie": "Maziarzyk", "wariant_nazwiska": "Maziarzyk, Maziarzyk", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 40 zł (uznane 20 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 35, "nazwisko": "Dzierlatka", "imie": "Dzierlatka", "wariant_nazwiska": "Dzierlatka, Dzierlatka", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 30 zł (uznane 15 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 36, "nazwisko": "Połokowicz", "imie": "Matyasz", "wariant_nazwiska": "Połokowicz, Matyasz Połokowicz", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 16 zł (uznane 8 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 37, "nazwisko": "Boszkiewicz", "imie": "Wojciech", "wariant_nazwiska": "Boszkiewicz, Wojciech Boszkiewicz?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 38, "nazwisko": "Pełka", "imie": "Michał", "wariant_nazwiska": "Pełka, Michał Pełka?", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 24 zł (uznane 12 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 39, "nazwisko": "Biernacka", "imie": "Biernacka", "wariant_nazwiska": "Biernacka, Pani Biernacka?", "miejsce": "Kraśnik", "funkcja": "wierzycielka miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzycielka miasta na 50 zł (uznane 25 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 40, "nazwisko": "Moszkowicz", "imie": "Szymon", "wariant_nazwiska": "Moszkowicz, Szymon Moszkowicz", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 20 zł (uznane 10 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 41, "nazwisko": "Arendarz", "imie": "Pinkwas", "wariant_nazwiska": "Arendarz, Pinkwas Arendarz, Pinkwas", "miejsce": "Kraśnik", "funkcja": "arendarz kraśnicki", "skany_roboczo": "#9, #22, #23", "skany_list": [9, 22, 23], "zakres_lat": "1708–1709", "liczba_wystapien": 3, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "główny wierzyciel miasta na 2313 zł 11 gr", "kategoria": "Rejestr długów"}, {"skan": 22, "rok": "1709", "rola": "zobowiązany do stawania na rozliczenia", "kategoria": "Ordynacja miejska"}, {"skan": 23, "rok": "1709", "rola": "oczyszczony z zarzutu w sprawie dekretu trybunalskiego", "kategoria": "Ordynacja miejska"}]}, {"lp": 42, "nazwisko": "Żyd", "imie": "Wigdor", "wariant_nazwiska": "Żyd, Wigdor", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 400 zł (uznane 206 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 43, "nazwisko": "Rubinowicz", "imie": "Moszko", "wariant_nazwiska": "Rubinowicz, Moszko Rubinowicz", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 622 zł", "kategoria": "Rejestr długów"}]}, {"lp": 44, "nazwisko": "Żyd", "imie": "Herszko", "wariant_nazwiska": "Żyd, Herszko Żyd", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 903 zł (uznane 200 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 45, "nazwisko": "Żyd", "imie": "Szmul", "wariant_nazwiska": "Żyd, Szmul Żyd", "miejsce": "Kraśnik", "funkcja": "szafarz miejski / obywatel żydowski", "skany_roboczo": "#9, #10", "skany_list": [9, 10], "zakres_lat": "1708", "liczba_wystapien": 2, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 70 zł (uznane 30 zł)", "kategoria": "Rejestr długów"}, {"skan": 10, "rok": "1708", "rola": "obrany szafarzem miejskim z ramienia Żydów", "kategoria": "Elekcja Magistratu"}]}, {"lp": 46, "nazwisko": "Gorajski", "imie": "Izaak", "wariant_nazwiska": "Gorajski, Izaak Gorajski?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 160 zł (uznane 70 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 47, "nazwisko": "Erzyk", "imie": "Abram", "wariant_nazwiska": "Erzyk, Abram Erzyk?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 40 zł (uznane 20 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 48, "nazwisko": "Maziarzyk", "imie": "Lewek", "wariant_nazwiska": "Maziarzyk, Lewek Maziarzyk?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 29 zł (uznane 12 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 49, "nazwisko": "Gąsior", "imie": "Rabusz", "wariant_nazwiska": "Gąsior, Rabusz Gąsior?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 8 zł", "kategoria": "Rejestr długów"}]}, {"lp": 50, "nazwisko": "Żyd", "imie": "Boruch", "wariant_nazwiska": "Żyd, Boruch", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 127 zł (uznane 63 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 51, "nazwisko": "Żyd", "imie": "Manias", "wariant_nazwiska": "Żyd, Manias?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 15 zł (uznane 7 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 52, "nazwisko": "Żyd", "imie": "Eliasz", "wariant_nazwiska": "Żyd, Eliasz Żyd, Elias Żyd", "miejsce": "Kraśnik", "funkcja": "szafarz miejski / obywatel żydowski", "skany_roboczo": "#9, #10", "skany_list": [9, 10], "zakres_lat": "1708", "liczba_wystapien": 2, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 140 zł (uznane 70 zł)", "kategoria": "Rejestr długów"}, {"skan": 10, "rok": "1708", "rola": "obrany szafarzem miejskim z ramienia Żydów", "kategoria": "Elekcja Magistratu"}]}, {"lp": 53, "nazwisko": "Moszkowicz", "imie": "Herszko", "wariant_nazwiska": "Moszkowicz, Herszko Moszkowicz", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 100 zł (uznane 50 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 54, "nazwisko": "Moszkowicz", "imie": "Berdo", "wariant_nazwiska": "Moszkowicz, Berdo Moszkowicz", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#9", "skany_list": [9], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1708", "rola": "wierzyciel miasta na 100 zł (uznane 50 zł)", "kategoria": "Rejestr długów"}]}, {"lp": 55, "nazwisko": "Stefanowicz", "imie": "Stefanowicz", "wariant_nazwiska": "Stefanowicz, Pan Stefanowicz?", "miejsce": "Kraśnik", "funkcja": "wójt kraśnicki (1708 r.)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany na urząd wójtowski w 1708 r.", "kategoria": "Elekcja Magistratu"}]}, {"lp": 56, "nazwisko": "Boszkowicz", "imie": "Stefan", "wariant_nazwiska": "Boszkowicz, Stefan Boszkowicz?", "miejsce": "Kraśnik", "funkcja": "burmistrz / ławnik (1708 r.)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany pierwszym burmistrzem/ławnikiem w 1708 r.", "kategoria": "Elekcja Magistratu"}]}, {"lp": 57, "nazwisko": "Błaszkowicz", "imie": "Wawrzyniec", "wariant_nazwiska": "Błaszkowicz, Wawrzyniec Błaszkowicz", "miejsce": "Kraśnik", "funkcja": "burmistrz / ławnik (1708 r.)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany drugim burmistrzem/ławnikiem w 1708 r.", "kategoria": "Elekcja Magistratu"}]}, {"lp": 58, "nazwisko": "Zminda", "imie": "Jan", "wariant_nazwiska": "Zminda, Jan Zminda?, Pan Zminda, Jan Zminda", "miejsce": "Kraśnik", "funkcja": "burmistrz / ławnik (1708 r.)", "skany_roboczo": "#10, #19, #20", "skany_list": [10, 19, 20], "zakres_lat": "1708–1709", "liczba_wystapien": 3, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany trzecim burmistrzem/ławnikiem w 1708 r.", "kategoria": "Elekcja Magistratu"}, {"skan": 19, "rok": "1709", "rola": "wzmiankowany przy składce 200 zł", "kategoria": "Rachunki przedelekcyjne"}, {"skan": 20, "rok": "1709", "rola": "wierzyciel miasta na 29 zł 17 gr", "kategoria": "Rachunki przedelekcyjne"}]}, {"lp": 59, "nazwisko": "Rzewacki", "imie": "Matyasz", "wariant_nazwiska": "Rzewacki, Matyasz Rzewacki?", "miejsce": "Kraśnik", "funkcja": "burmistrz / ławnik (1708 r.)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany czwartym burmistrzem/ławnikiem w 1708 r.", "kategoria": "Elekcja Magistratu"}]}, {"lp": 60, "nazwisko": "Frankiewicz", "imie": "Kasper", "wariant_nazwiska": "Frankiewicz, Kasper Frankiewicz, Kasper Frankiewicz Notarius", "miejsce": "Kraśnik", "funkcja": "pisarz miejski (1708 r.)", "skany_roboczo": "#10, #11", "skany_list": [10, 11], "zakres_lat": "1708", "liczba_wystapien": 2, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany pisarzem miejskim w 1708 r.", "kategoria": "Elekcja Magistratu"}, {"skan": 11, "rok": "1708", "rola": "zobowiązany do spisania inwentarza praw i ksiąg", "kategoria": "Ordynacja miejska"}]}, {"lp": 61, "nazwisko": "Rzepecki", "imie": "Matyasz", "wariant_nazwiska": "Rzepecki, Matyasz Rzepecki?", "miejsce": "Kraśnik", "funkcja": "szafarz miejski (1708 r.)", "skany_roboczo": "#10", "skany_list": [10], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1708", "rola": "obrany szafarzem miejskim z ramienia chrześcijan", "kategoria": "Elekcja Magistratu"}]}, {"lp": 62, "nazwisko": "Ekonomiczny", "imie": "Administrator", "wariant_nazwiska": "Ekonomiczny, Pan Administrator", "miejsce": "Kraśnik", "funkcja": "administrator ordynacki", "skany_roboczo": "#11, #12", "skany_list": [11, 12], "zakres_lat": "1708", "liczba_wystapien": 2, "wystapienia": [{"skan": 11, "rok": "1708", "rola": "organ kontrolny nad składkami miejskimi", "kategoria": "Ordynacja miejska"}, {"skan": 12, "rok": "1708", "rola": "organ odbierający rachunki percept i expens", "kategoria": "Ordynacja miejska"}]}, {"lp": 63, "nazwisko": "Żyd", "imie": "Heyzyk", "wariant_nazwiska": "Żyd, Heyzyk Żyd?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#13", "skany_list": [13], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1708", "rola": "strona w sporze z Podczaszym Winnickim o ratusz", "kategoria": "Ordynacja miejska"}]}, {"lp": 64, "nazwisko": "Nawrocki", "imie": "Stefan", "wariant_nazwiska": "Nawrocki, Stefan Nawrocki", "miejsce": "Kraśnik", "funkcja": "mieszczanin / dłużnik", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1708", "rola": "wzmiankowany jako dłużnik miasta na 400 zł", "kategoria": "Ordynacja miejska"}]}, {"lp": 65, "nazwisko": "Piotrowski", "imie": "Michał", "wariant_nazwiska": "Piotrowski, Michał Piotrowski", "miejsce": "Kraśnik", "funkcja": "właściciel ogrodu", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1708", "rola": "z jego ogrodu płacono 82 zł wyderkafu Konwentowi", "kategoria": "Ordynacja miejska"}]}, {"lp": 66, "nazwisko": "Panna", "imie": "Zamoyska", "wariant_nazwiska": "Panna, Panna Zamoyska", "miejsce": "Kraśnik / Zamość", "funkcja": "fundatorka klasztoru św. Klary", "skany_roboczo": "#14", "skany_list": [14], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1708", "rola": "wzmiankowana jako fundatorka klasztoru Panien św. Klary", "kategoria": "Ordynacja miejska"}]}, {"lp": 67, "nazwisko": "Rzeźnik", "imie": "Gordol", "wariant_nazwiska": "Rzeźnik, Gordol rzeźnik?", "miejsce": "Kraśnik", "funkcja": "rzeźnik kraśnicki", "skany_roboczo": "#17", "skany_list": [17], "zakres_lat": "1708", "liczba_wystapien": 1, "wystapienia": [{"skan": 17, "rok": "1708", "rola": "zobowiązany do spłaty kredytów żołnierskich i wykupu zastawów", "kategoria": "Ordynacja miejska"}]}, {"lp": 68, "nazwisko": "Mycielski", "imie": "Krzysztof", "wariant_nazwiska": "Mycielski, Krzysztof Mycielski Komisarz", "miejsce": "Zamość / Kraśnik", "funkcja": "komisarz ekonomiczny ordynacji zamoyskiej", "skany_roboczo": "#17, #24", "skany_list": [17, 24], "zakres_lat": "1708–1709", "liczba_wystapien": 2, "wystapienia": [{"skan": 17, "rok": "1708", "rola": "komisarz podpisujący i pieczętujący ordynację z 1708 r.", "kategoria": "Ordynacja miejska"}, {"skan": 24, "rok": "1709", "rola": "komisarz podpisujący ordynację z 1709 r.", "kategoria": "Ordynacja miejska"}]}, {"lp": 69, "nazwisko": "Rzewiński", "imie": "Matyasz", "wariant_nazwiska": "Rzewiński, Szafarz Matyasz Rzewiński", "miejsce": "Kraśnik", "funkcja": "szafarz miejski", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1709", "rola": "rozliczający dług 18 zł 23 gr w rachunkach przedelekcyjnych", "kategoria": "Rachunki przedelekcyjne"}]}, {"lp": 70, "nazwisko": "Szajka", "imie": "Berek", "wariant_nazwiska": "Szajka, Berek Szajka?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1709", "rola": "wierzyciel pospólstwa na 15 zł", "kategoria": "Rachunki przedelekcyjne"}]}, {"lp": 71, "nazwisko": "Wójt z Piasku", "imie": "Tomasz", "wariant_nazwiska": "Wójt z Piasku, Tomasz Wójt z Piasku", "miejsce": "Przedmieście Piaski", "funkcja": "wójt z Piasku", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1709", "rola": "dłużnik Żyda Musznego? na 14 zł", "kategoria": "Rachunki przedelekcyjne"}]}, {"lp": 72, "nazwisko": "Żyd", "imie": "Muszny", "wariant_nazwiska": "Żyd, Żyd Muszny?", "miejsce": "Kraśnik", "funkcja": "obywatel żydowski", "skany_roboczo": "#20", "skany_list": [20], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1709", "rola": "wierzyciel Tomasza Wójta z Piasku na 14 zł", "kategoria": "Rachunki przedelekcyjne"}]}, {"lp": 73, "nazwisko": "Barankowicz", "imie": "Jan", "wariant_nazwiska": "Barankowicz, Sławetny Jan Barankowicz", "miejsce": "Kraśnik", "funkcja": "burmistrz kraśnicki (1709 r.)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1709", "rola": "obrany burmistrzem kraśnickim (12 VII 1709)", "kategoria": "Elekcja Magistratu"}]}, {"lp": 74, "nazwisko": "Pielaszkowicz", "imie": "Wawrzyniec", "wariant_nazwiska": "Pielaszkowicz, Sławetny Wawrzyniec Pielaszkowicz", "miejsce": "Kraśnik", "funkcja": "burmistrz kraśnicki (1709 r.)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1709", "rola": "obrany burmistrzem kraśnickim (12 VII 1709)", "kategoria": "Elekcja Magistratu"}]}, {"lp": 75, "nazwisko": "Banaszek", "imie": "Banaszek", "wariant_nazwiska": "Banaszek, Sławetny Banaszek", "miejsce": "Kraśnik", "funkcja": "burmistrz kraśnicki (1709 r.)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1709", "rola": "obrany burmistrzem kraśnickim (12 VII 1709)", "kategoria": "Elekcja Magistratu"}]}, {"lp": 76, "nazwisko": "Luterek", "imie": "Stanisław", "wariant_nazwiska": "Luterek, Sławetny Stanisław Luterek", "miejsce": "Kraśnik", "funkcja": "burmistrz kraśnicki (1709 r.)", "skany_roboczo": "#21", "skany_list": [21], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1709", "rola": "obrany burmistrzem kraśnickim (12 VII 1709)", "kategoria": "Elekcja Magistratu"}]}, {"lp": 77, "nazwisko": "Kraśnicki", "imie": "Proboszcz", "wariant_nazwiska": "Kraśnicki, JMć X. Proboszcz", "miejsce": "Kraśnik", "funkcja": "proboszcz kraśnicki", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1709", "rola": "skarżący Żydów o pędzenie gorzałki w niedziele i święta", "kategoria": "Ordynacja miejska"}]}, {"lp": 78, "nazwisko": "Sosnowski", "imie": "Sosnowski", "wariant_nazwiska": "Sosnowski, JMć Pan Sosnowski", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1709", "rola": "wzmiankowany w punkcie 9 ordynacji o spłacie długów", "kategoria": "Ordynacja miejska"}]}, {"lp": 79, "nazwisko": "Wierzbowski", "imie": "Wierzbowski", "wariant_nazwiska": "Wierzbowski, JMć Pan Wierzbowski", "miejsce": "Kraśnik", "funkcja": "wierzyciel miasta", "skany_roboczo": "#22", "skany_list": [22], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1709", "rola": "wzmiankowany w punkcie 9 ordynacji o spłacie długów", "kategoria": "Ordynacja miejska"}]}, {"lp": 80, "nazwisko": "Skarbowy", "imie": "Arendarz", "wariant_nazwiska": "Skarbowy, Arendarz Skarbowy", "miejsce": "Kraśnik", "funkcja": "arendarz skarbowy", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1709", "rola": "wzmiankowany w punkcie 10 ordynacji (wolność domu od podwód)", "kategoria": "Ordynacja miejska"}]}, {"lp": 81, "nazwisko": "Miejski", "imie": "Pisarz", "wariant_nazwiska": "Miejski, Pisarz Miejski", "miejsce": "Kraśnik", "funkcja": "pisarz miejski", "skany_roboczo": "#23", "skany_list": [23], "zakres_lat": "1709", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1709", "rola": "oczyszczony z zarzutu w sprawie dekretu trybunalskiego", "kategoria": "Ordynacja miejska"}]}];
+
+    let filteredMain = [...mainData];
+    let filteredGen = [...genData];
+
+    let mainCurrentPage = 1;
+    const mainPageSize = 25;
+    let mainSortCol = 'nr_skanu';
+    let mainSortAsc = true;
+
+    let genCurrentPage = 1;
+    const genPageSize = 25;
+    let genSortCol = 'lp';
+    let genSortAsc = true;
+
+    let currentModalScan = null;
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '';
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'main-tab') renderMainTable();
+      if (tabId === 'genealogy-tab') renderGenTable();
+      if (typeof window.scrollTo === 'function') window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GŁÓWNEJ
+    function filterMainData() {
+      const q = (document.getElementById('mainSearchInput').value || '').toLowerCase().trim();
+      const cat = document.getElementById('mainCategoryFilter').value;
+      const cent = document.getElementById('mainCenturyFilter').value;
+
+      filteredMain = mainData.filter(d => {
+        if (cat && d.kategoria !== cat) return false;
+        if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
+        if (!q) return true;
+        const opis = d.opis_pozycji || d.opis_sprawy || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        return (
+          String(d.nr_skanu).includes(q) ||
+          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
+          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
+          opis.toLowerCase().includes(q) ||
+          kwoty.toLowerCase().includes(q) ||
+          (d.transkrypcja && d.transkrypcja.toLowerCase().includes(q))
+        );
+      });
+
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function resetMainFilters() {
+      document.getElementById('mainSearchInput').value = '';
+      document.getElementById('mainCategoryFilter').value = '';
+      document.getElementById('mainCenturyFilter').value = '';
+      filteredMain = [...mainData];
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function sortMainTable(col) {
+      if (mainSortCol === col) {
+        mainSortAsc = !mainSortAsc;
+      } else {
+        mainSortCol = col;
+        mainSortAsc = true;
+      }
+      filteredMain.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'nr_skanu') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return mainSortAsc ? -1 : 1;
+        if (vA > vB) return mainSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderMainTable();
+    }
+
+    function renderMainTable() {
+      const tbody = document.getElementById('mainTableBody');
+      if (!tbody) return;
+      const total = filteredMain.length;
+      const totalPages = Math.ceil(total / mainPageSize) || 1;
+      if (mainCurrentPage > totalPages) mainCurrentPage = totalPages;
+
+      const start = (mainCurrentPage - 1) * mainPageSize;
+      const end = Math.min(start + mainPageSize, total);
+      const pageData = filteredMain.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} wpisów (Strona ${mainCurrentPage} z ${totalPages})`
+        : 'Brak wyników wyszukiwania';
+      const pageText = `${mainCurrentPage} / ${totalPages}`;
+
+      ['mainPaginationInfo', 'mainPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['mainPageIndicator', 'mainPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['mainJumpInput', 'mainJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = mainCurrentPage; }
+      });
+      ['mainPrevBtn', 'mainPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage <= 1);
+      });
+      ['mainNextBtn', 'mainNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        html += `
+          <tr onclick="openMainModal(${r.nr_skanu})">
+            <td><span class="badge-scan">#${r.nr_skanu}</span></td>
+            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
+            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
+            <td>${escapeHtml(opis)}</td>
+            <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevMainPage() { if (mainCurrentPage > 1) { mainCurrentPage--; renderMainTable(); } }
+    function nextMainPage() { const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1; if (mainCurrentPage < totalPages) { mainCurrentPage++; renderMainTable(); } }
+    function jumpMainPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('mainJumpInput') || document.getElementById('mainJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        mainCurrentPage = p;
+        renderMainTable();
+      }
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GENEALOGICZNEJ
+    function filterGenData() {
+      const q = (document.getElementById('genSearchInput').value || '').toLowerCase().trim();
+      const role = document.getElementById('genRoleFilter').value;
+      const dist = document.getElementById('genDistrictFilter').value;
+
+      filteredGen = genData.filter(d => {
+        if (role && (!d.funkcja || !d.funkcja.includes(role))) return false;
+        if (dist && (!d.miejsce || !d.miejsce.includes(dist))) return false;
+        if (!q) return true;
+        return (
+          (d.nazwisko && d.nazwisko.toLowerCase().includes(q)) ||
+          (d.imie && d.imie.toLowerCase().includes(q)) ||
+          (d.wariant_nazwiska && d.wariant_nazwiska.toLowerCase().includes(q)) ||
+          (d.miejsce && d.miejsce.toLowerCase().includes(q)) ||
+          (d.funkcja && d.funkcja.toLowerCase().includes(q)) ||
+          (d.skany_roboczo && d.skany_roboczo.toLowerCase().includes(q))
+        );
+      });
+
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function resetGenFilters() {
+      document.getElementById('genSearchInput').value = '';
+      document.getElementById('genRoleFilter').value = '';
+      document.getElementById('genDistrictFilter').value = '';
+      filteredGen = [...genData];
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function sortGenTable(col) {
+      if (genSortCol === col) {
+        genSortAsc = !genSortAsc;
+      } else {
+        genSortCol = col;
+        genSortAsc = true;
+      }
+      filteredGen.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'lp') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return genSortAsc ? -1 : 1;
+        if (vA > vB) return genSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderGenTable();
+    }
+
+    function renderGenTable() {
+      const tbody = document.getElementById('genTableBody');
+      if (!tbody) return;
+      const total = filteredGen.length;
+      const totalPages = Math.ceil(total / genPageSize) || 1;
+      if (genCurrentPage > totalPages) genCurrentPage = totalPages;
+
+      const start = (genCurrentPage - 1) * genPageSize;
+      const end = Math.min(start + genPageSize, total);
+      const pageData = filteredGen.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} profili (Strona ${genCurrentPage} z ${totalPages})`
+        : 'Brak wyników w słowniku';
+      const pageText = `${genCurrentPage} / ${totalPages}`;
+
+      ['genPaginationInfo', 'genPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['genPageIndicator', 'genPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['genJumpInput', 'genJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = genCurrentPage; }
+      });
+      ['genPrevBtn', 'genPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage <= 1);
+      });
+      ['genNextBtn', 'genNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(p => {
+        let surnameDisplay = `<strong>${escapeHtml(p.nazwisko)}</strong>`;
+        if (p.wariant_nazwiska) {
+          surnameDisplay += `<br/><span class="badge-variant">wariant: ${escapeHtml(p.wariant_nazwiska)}</span>`;
+        }
+
+        html += `
+          <tr onclick="openGenModal(${p.lp})">
+            <td style="font-family:'JetBrains Mono', monospace; color:var(--text-muted);">${p.lp}</td>
+            <td>${surnameDisplay}</td>
+            <td>${escapeHtml(p.imie || '—')}</td>
+            <td><span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span></td>
+            <td>${escapeHtml(p.funkcja || 'Mieszkaniec')}</td>
+            <td><span class="badge-scan">${escapeHtml(p.skany_roboczo)}</span></td>
+            <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(p.zakres_lat || '')}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevGenPage() { if (genCurrentPage > 1) { genCurrentPage--; renderGenTable(); } }
+    function nextGenPage() { const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1; if (genCurrentPage < totalPages) { genCurrentPage++; renderGenTable(); } }
+    function jumpGenPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('genJumpInput') || document.getElementById('genJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        genCurrentPage = p;
+        renderGenTable();
+      }
+    }
+
+    // MODAL SKANU (3 ZAKŁADKI KANONU J40 — IDENTYCZNY Z J16)
+    function openMainModal(scanNr) {
+      const item = mainData.find(d => parseInt(d.nr_skanu) === parseInt(scanNr));
+      if (!item) return;
+
+      currentModalScan = item;
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'flex';
+
+      const transFormatted = item.transkrypcja
+        ? escapeHtml(item.transkrypcja)
+        : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
+      const opis = item.opis_pozycji || item.opis_sprawy || '—';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div id="modalTabContentMeta" class="modal-tab-content">
+          <div class="modal-section">
+            <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
+            <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Regest i opis historyczno-dyplomatyczny</div>
+            <div style="font-size:0.95rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(opis)}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
+            <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
+              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Wymiary finansowe, taksy i jednostki monetarne</div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.9rem; color:var(--gold-primary);">
+              ${escapeHtml(kwoty)}
+            </div>
+          </div>
+        </div>
+
+        <div id="modalTabContentTrans" class="modal-tab-content" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">Transkrypcja dyplomatyczna in extenso z aparatem krytycznym i kodykologicznym</span>
+            ${item.transkrypcja ? '<button class="btn-copy-trans" onclick="copyTranscription()">📋 Kopiuj transkrypcję</button>' : ''}
+          </div>
+          <div class="transcription-box" id="transcriptionText">${transFormatted}</div>
+        </div>
+
+        <div id="modalTabContentLink" class="modal-tab-content" style="display:none;">
+          <div class="modal-section">
+            <div class="modal-section-title">Dostęp do skanu cyfrowego w zasobie Archiwum Państwowego</div>
+            <p style="color:#cbd5e1; font-size:0.9rem; margin-bottom:1rem;">
+              Oryginalny skan w pełnej rozdzielczości dostępny jest w państwowym portalu <strong>SzukajwArchiwach.gov.pl</strong> w zespole <em>35/40/0 Akta miasta Kraśnika</em>.
+            </p>
+            <div style="background:#0f172a; padding:1rem; border-radius:6px; border:1px solid var(--border); word-break:break-all; font-family:'JetBrains Mono', monospace; font-size:0.85rem; margin-bottom:1rem; font-weight:700; color:#f8fafc;">
+              ${escapeHtml(linkUrl)}
+            </div>
+            <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+              Instrukcja: Aby wyświetlić skan #${item.nr_skanu}, kliknij poniższy przycisk, przejdź do zakładki <strong>„Skany”</strong> w serwisie archiwalnym i wybierz skan numer <strong>${item.nr_skanu}</strong>.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="${escapeHtml(linkUrl)}" target="_blank" rel="noopener" class="btn btn-gold" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.25rem; font-weight:700;">
+                🌐 Otwórz Skan #${item.nr_skanu} w Szukaj w Archiwach
+              </a>
+              <a href="https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/1890" target="_blank" rel="noopener" class="btn" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.1rem; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:#e2e8f0;">
+                📁 Zespół 35/40/0 (Akta m. Kraśnika)
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      switchModalTab('meta');
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    // MODAL GENEALOGICZNY (PROFIL MIESZKAŃCA — IDENTYCZNY Z J16)
+    function openGenModal(lp) {
+      currentModalScan = null;
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'none';
+
+      const p = genData.find(d => parseInt(d.lp) === parseInt(lp));
+      if (!p) return;
+
+      const imieStr = p.imie || '';
+      const funkcjaStr = p.funkcja || 'Mieszkaniec';
+      const isWidow = imieStr.endsWith('owa') || imieStr.includes('Wdowa') || funkcjaStr.toLowerCase().includes('wdowa');
+      const mentions = p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1);
+
+      let occsHtml = '';
+      if (p.wystapienia && p.wystapienia.length > 0) {
+        occsHtml = `
+          <table class="occs-table">
+            <thead>
+              <tr>
+                <th style="width:14%;">Skan</th>
+                <th style="width:16%;">Rok</th>
+                <th style="width:34%;">Zapis w rękopisie</th>
+                <th style="width:36%;">Podatek / Rola / Kontekst</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.wystapienia.map(o => `
+                <tr>
+                  <td style="font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--gold-primary);"><a href="javascript:void(0)" onclick="closeModal(); setTimeout(() => openMainModal(${parseInt(o.skan)}), 150);" class="badge-scan" style="text-decoration:none; cursor:pointer;">#${o.skan}</a></td>
+                  <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(o.rok)}</td>
+                  <td style="font-style:italic;"><strong>${escapeHtml(o.zapis_oryginalny || (imieStr + ' ' + p.nazwisko))}</strong></td>
+                  <td>${escapeHtml(o.kwota_ctx || o.rola || '—')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('modalTitle').innerText = `${imieStr} ${p.nazwisko} (${p.miejsce || 'Kraśnik'})`.toUpperCase();
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-section">
+          <div class="modal-section-title">Dane biograficzne i status społeczno-prawny</div>
+          <div style="font-size:1.05rem; margin-bottom:0.5rem;">
+            <strong>${escapeHtml(imieStr)} ${escapeHtml(p.nazwisko)}</strong>
+            &nbsp;•&nbsp; <span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span>
+            &nbsp;•&nbsp; <span class="badge-role ${isWidow ? 'badge-widow' : ''}">${escapeHtml(funkcjaStr)}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--text-muted);">
+            Zakres poświadczeń w księdze: <strong>${escapeHtml(p.zakres_lat || '—')}</strong> &nbsp;|&nbsp; Łączna liczba wzmianek źródłowych: <strong>${mentions}</strong>
+          </div>
+          ${p.wariant_nazwiska ? `
+            <div style="background:#1e293b; border-left:3px solid var(--gold-primary); padding:0.6rem 0.85rem; border-radius:4px; margin-top:0.75rem; font-size:0.88rem; color:#e2e8f0;">
+              <strong style="color:var(--gold-primary);">💡 Lekcje i warianty zapisu w rękopisie:</strong> ${escapeHtml(p.wariant_nazwiska)}
+              <div style="font-size:0.78rem; color:#94a3b8; margin-top:3px;">Wpisanie dowolnej z tych form w wyszukiwarce natychmiast filtruje ten profil (zasada 1 osoba = 1 rekord).</div>
+            </div>
+          ` : ''}
+        </div>
+
+        ${p.notatka_biograficzna ? `
+          <div class="modal-section">
+            <div class="modal-section-title">Notatka biograficzna i rola historyczna</div>
+            <div style="font-size:0.92rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(p.notatka_biograficzna)}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="modal-section">
+          <div class="modal-section-title">Poświadczenia źródłowe w jednostce (kliknij skan aby otworzyć)</div>
+          ${occsHtml}
+        </div>
+      `;
+
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    function switchModalTab(tabKey) {
+      const tabs = ['meta', 'trans', 'link'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const pane = document.getElementById('modalTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (btn) btn.classList.toggle('active', t === tabKey);
+        if (pane) pane.style.display = (t === tabKey) ? 'block' : 'none';
+      });
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+      currentModalScan = null;
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detailModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+
+    function copyTranscription() {
+      if (!currentModalScan || !currentModalScan.transkrypcja) return;
+      navigator.clipboard.writeText(currentModalScan.transkrypcja).then(() => {
+        const btn = document.querySelector('.btn-copy-trans');
+        if (btn) {
+          const orig = btn.innerText;
+          btn.innerText = '✅ Skopiowano do schowka!';
+          setTimeout(() => { btn.innerText = orig; }, 2000);
+        }
+      }).catch(err => {
+        console.error('Błąd kopiowania:', err);
+      });
+    }
+
+    function downloadBlob(content, filename, contentType) {
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const pom = document.createElement('a');
+      pom.href = url;
+      pom.setAttribute('download', filename);
+      pom.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMainCSV() {
+      const headers = ['Nr skanu', 'Paginacja', 'Datacja', 'Kategoria', 'Opis / Regest', 'Osoby / Podmioty', 'Kwoty / Miary'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredMain.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+          .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_indeks_skanow.csv', 'text/csv;charset=utf-8;');
+    }
+
+    function exportGenCSV() {
+      const headers = ['Lp', 'Nazwisko', 'Imię', 'Miejsce', 'Funkcja społeczna / zawód', 'Skany źródłowe', 'Zakres lat', 'Liczba wzmianek', 'Warianty nazwiska'];
+      let csv = "\ufeff" + headers.join(';') + "\r\n";
+      filteredGen.forEach(p => {
+        const row = [
+          p.lp,
+          p.nazwisko,
+          p.imie,
+          p.miejsce,
+          p.funkcja || '',
+          p.skany_roboczo || '',
+          p.zakres_lat,
+          p.liczba_wystapien || 1,
+          p.wariant_nazwiska || ''
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\r\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_slownik_genealogiczny.csv', 'text/csv;charset=utf-8;');
+    }
+
+    // DYNAMIC COUNTERS & INITIAL RENDER
+    if (document.getElementById('mainTabBadge')) document.getElementById('mainTabBadge').innerText = mainData.length;
+    if (document.getElementById('kpiMainCount')) document.getElementById('kpiMainCount').innerText = mainData.length;
+    if (document.getElementById('genTabBadge')) document.getElementById('genTabBadge').innerText = genData.length;
+    if (document.getElementById('kpiGenCount')) document.getElementById('kpiGenCount').innerText = genData.length;
+    if (document.getElementById('genStatCount')) document.getElementById('genStatCount').innerText = genData.length;
+    const totalMentionsCalc = genData.reduce((acc, p) => acc + (p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1)), 0);
+    if (document.getElementById('genMentionsCount')) document.getElementById('genMentionsCount').innerText = totalMentionsCalc;
+
+    const catSelect = document.getElementById('mainCategoryFilter');
+    if (catSelect) {
+      const categories = [...new Set(mainData.map(d => d.kategoria))].filter(Boolean).sort();
+      categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.innerText = cat;
+        catSelect.appendChild(opt);
+      });
+    }
+
+    const roleSelect = document.getElementById('genRoleFilter');
+    if (roleSelect) {
+      const roles = [...new Set(genData.map(d => d.funkcja))].filter(Boolean).sort();
+      roles.forEach(role => {
+        const opt = document.createElement('option');
+        opt.value = role;
+        opt.innerText = role;
+        roleSelect.appendChild(opt);
+      });
+    }
+
+    const distSelect = document.getElementById('genDistrictFilter');
+    if (distSelect) {
+      const dists = [...new Set(genData.map(d => d.miejsce))].filter(Boolean).sort();
+      dists.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.innerText = d;
+        distSelect.appendChild(opt);
+      });
+    }
+
+    renderMainTable();
+    renderGenTable();
+  </script>
+</body>
+</html>
