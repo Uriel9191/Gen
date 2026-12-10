@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Jednostka 30 – Dekreta, Manifesta, Wizje i Regestra Miasta Kraśnika (1733–1752) | Cyfrowe Kompendium Źródłowe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --bg-tertiary: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --gold-primary: #f59e0b;
+      --gold-glow: rgba(245, 158, 11, 0.25);
+      --purple-accent: #8b5cf6;
+      --accent-cyan: #06b6d4;
+      --border: #334155;
+      --card-bg: rgba(30, 41, 59, 0.85);
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.5rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .portal-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--gold-primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      transition: all 0.2s;
+    }
+    .portal-back-link:hover {
+      background: rgba(245, 158, 11, 0.2);
+      transform: translateY(-1px);
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* NAV TABS */
+    .tabs-nav {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      color: #fff;
+      background: var(--bg-tertiary);
+      border-color: var(--border);
+    }
+
+    .tab-btn.gold-tab.active {
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold-primary);
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.15rem 0.45rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* KONTENER GŁÓWNY I ZAKŁADKI */
+    .container {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* KARTY KPI */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card.gold { border-top: 3px solid var(--gold-primary); }
+    .stat-card.purple { border-top: 3px solid var(--purple-accent); }
+    .stat-card.cyan { border-top: 3px solid var(--accent-cyan); }
+    .stat-card.success { border-top: 3px solid var(--success); }
+
+    .stat-title {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      font-weight: 500;
+    }
+    .stat-value {
+      font-size: 1.8rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .stat-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .info-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* KONTROLKI, WYSZUKIWARKA, PRZYCISKI */
+    .controls-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+      min-width: 200px;
+    }
+    .control-group.wide {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    input[type="text"], input[type="number"], select {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 0.6rem 0.85rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+      border-color: var(--gold-primary);
+    }
+
+    /* UNIFIED PAGINATION BAR STYLES */
+    .pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .pagination-info { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }
+    .pagination-controls { display: flex; align-items: center; gap: 0.4rem; }
+    .page-indicator { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 600; padding: 0 0.5rem; color: #fff; }
+    .page-jump { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem; }
+    .page-jump input { width: 65px; padding: 0.35rem 0.5rem; background: var(--bg-primary); border: 1px solid var(--border); color: #fff; border-radius: 4px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+    .page-btn { background: var(--bg-tertiary); border: 1px solid var(--border); color: #fff; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }
+    .page-btn:hover:not(:disabled) { background: #475569; border-color: var(--gold-primary); color: var(--gold-primary); }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* TABELA I KONTENER TABLE-WRAPPER */
+    .table-wrapper {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    thead th:hover { color: #fff; }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+      transition: background 0.15s;
+      cursor: pointer;
+    }
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    tbody td {
+      padding: 0.85rem 1rem;
+      vertical-align: middle;
+    }
+
+    .badge-scan {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--gold-primary);
+      background: rgba(245, 158, 11, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      display: inline-block;
+    }
+
+    .badge-district {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: rgba(139, 92, 246, 0.15);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      margin: 0.1rem;
+    }
+
+    .badge-variant {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      margin-top: 2px;
+      display: inline-block;
+      padding: 1px 5px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 3px;
+      border: 1px solid #334155;
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-content {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 900px;
+      width: 90%;
+      max-height: 85vh;
+      margin: 5vh auto;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.5);
+    }
+
+    .modal-header h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-close:hover { color: #fff; }
+
+    .modal-tabs-bar {
+      display: flex;
+      background: rgba(15, 23, 42, 0.75);
+      border-bottom: 1px solid var(--border);
+      padding: 0 1rem;
+    }
+
+    .modal-tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .modal-tab-btn:hover { color: #fff; }
+    .modal-tab-btn.active {
+      color: var(--gold-primary);
+      border-bottom-color: var(--gold-primary);
+    }
+
+    .modal-body {
+      padding: 1.5rem;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .transcription-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    .swa-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .swa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold-primary);
+      color: #000;
+      font-weight: 700;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.2s;
+    }
+    .swa-btn:hover {
+      background: #d97706;
+      transform: translateY(-1px);
+    }
+
+    .occs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    .occs-table th, .occs-table td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .occs-table th {
+      background: rgba(15, 23, 42, 0.5);
+      color: var(--text-muted);
+      text-align: left;
+    }
+
+    /* MONOGRAFIA I KARTY */
+    .monograph-content, .analytics-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .monograph-chapter, .analytic-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .analytic-card {
+      border-left: 4px solid var(--gold-primary);
+    }
+
+    .chapter-title, .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: var(--gold-primary);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding-bottom: 0.5rem;
+    }
+
+    .chapter-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    .monograph-content p, .analytics-content p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 1.6rem; }
+      .container { padding: 0.75rem; }
+      .tabs-nav { padding: 0.5rem; }
+      .tab-btn { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+      .controls-panel { flex-direction: column; }
+      .control-group { width: 100%; }
+      .pagination-bar { flex-direction: column; align-items: stretch; }
+    }
+  
+    /* UNIFIED MODAL SECTION & BUTTON STYLES */
+    .modal-section {
+      margin-bottom: 1.25rem;
+    }
+    .modal-section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-primary);
+      margin-bottom: 0.4rem;
+    }
+    .btn-copy-trans {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--gold-primary);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-copy-trans:hover {
+      background: var(--gold-primary);
+      color: #0f172a;
+    }
+
+
+    .btn {
+      background: var(--bg-tertiary);
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+    }
+    .btn:hover { background: #475569; }
+    .btn-gold {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(245, 158, 11, 0.4);
+      color: var(--gold-primary);
+    }
+    .btn-gold:hover { background: rgba(245, 158, 11, 0.25); }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      width: 100%;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+    <a href="index.html" class="portal-back-link">← Powrót do Portalu Głównego Kompendiów</a>
+    <div style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:#94a3b8;">
+      AP Lublin • Zespół 35/40/0 • Sygn. 35/40/0/1/30 (dawna sygn. 14 / mikr. 110363) [1733–1752]
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <h1>Akta Miasta Kraśnika – Dekreta, Manifesta, Wizje i Regestra (J30)</h1>
+    <div class="subtitle">[Księga ogólna burmistrzowsko-radziecka] / Dekreta, Manifesta, Wizje, Regestra i Symplowe (1733–1752) • Partia 1 (skany 1–25 z 176) • Sygn. 35/40/0/1/30</div>
+  </header>
+
+  <!-- PŁASKI PASEK GŁÓWNYCH ZAKŁADEK (DOKŁADNIE 4 ZAKŁADKI) -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" onclick="switchTab('main-tab', this)">
+      <span>📊 Tabela Indeksowa Skanów</span>
+      <span class="tab-badge" id="mainTabBadge">25</span>
+    </button>
+    <button class="tab-btn gold-tab" onclick="switchTab('genealogy-tab', this)">
+      <span>👥 Słownik Genealogiczny Mieszkańców</span>
+      <span class="tab-badge" id="genTabBadge">101</span>
+    </button>
+    <button class="tab-btn cyan-tab" onclick="switchTab('monograph-tab', this)">
+      <span>📜 Monografia Historyczna i Kancelaria</span>
+      <span class="tab-badge">Rozdziały I–IV (Partia 1)</span>
+    </button>
+    <button class="tab-btn purple-tab" onclick="switchTab('analytics-tab', this)">
+      <span>💡 Karty Analityczne i Odkrycia</span>
+      <span class="tab-badge">Karty 1–4 (Partia 1)</span>
+    </button>
+  </nav>
+
+  <main class="container">
+
+    <!-- SEKCJA 1: TABELA GŁÓWNA SKANÓW -->
+    <section id="main-tab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card primary">
+          <div class="stat-title">Postęp Indeksacji Jednostki 30</div>
+          <div class="stat-value" id="kpiMainCount">25</div>
+          <div class="stat-desc">Partia 1: 25 / 176 skanów (metryki, oprawa, pag. 1–10) • AP Lublin</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-title">Zindeksowani Mieszkańcy</div>
+          <div class="stat-value" id="kpiGenCount">101</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Transkrypcje In Extenso</div>
+          <div class="stat-value">100% PASS</div>
+          <div class="stat-desc">Pełny odczyt całych kart, dublety mikrofilmowe, warianty [?]</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Ramy Chronologiczne Jednostki</div>
+          <div class="stat-value">1708–1768 r.</div>
+          <div class="stat-desc">4 karty analityczne • 4 rozdziały syntezy</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="mainSearchInput">Szukaj w rejestrze czynności sądowych:</label>
+          <input type="text" id="mainSearchInput" placeholder="Szukaj osoby, paginy, kategorii, opisu sprawy, kwoty lub fragmentu transkrypcji..." oninput="filterMainData()">
+        </div>
+        <div class="control-group">
+          <label for="mainCategoryFilter">Kategoria:</label>
+          <select id="mainCategoryFilter" onchange="filterMainData()">
+            <option value="">Wszystkie kategorie akt</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="mainCenturyFilter">Okres / Rok:</label>
+          <select id="mainCenturyFilter" onchange="filterMainData()">
+            <option value="">Wszystkie lata / okresy</option>
+            <option value="1700">Rok 1700</option>
+            <option value="1701">Rok 1701</option>
+            <option value="1959">Metryki 1959</option>
+            
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetMainFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportMainCSV()" style="white-space:nowrap;">📥 Eksportuj Indeks CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA REJESTRU -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="mainPaginationInfo">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtn" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicator">1 / 1</span>
+          <button class="page-btn" id="mainNextBtn" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInput" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GŁÓWNA (DOKŁADNIE 7 KOLUMN KANONU J40) -->
+      <div class="table-wrapper">
+        <table id="mainTable">
+          <thead>
+            <tr>
+              <th onclick="sortMainTable('nr_skanu')" style="width: 7%;">Skan ↕</th>
+              <th onclick="sortMainTable('strona_pagina')" style="width: 13%;">Pagina ↕</th>
+              <th onclick="sortMainTable('data_rok')" style="width: 10%;">Rok ↕</th>
+              <th style="width: 24%;">Osoby i Podmioty</th>
+              <th onclick="sortMainTable('kategoria')" style="width: 14%;">Kategoria ↕</th>
+              <th style="width: 22%;">Opis Sprawy / Treść Aktu</th>
+              <th style="width: 10%;">Kwoty / Podatki</th>
+            </tr>
+          </thead>
+          <tbody id="mainTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA REJESTRU -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="mainPaginationInfoBot">Pokazywanie pozycji...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="mainPrevBtnBot" onclick="prevMainPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="mainPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="mainNextBtnBot" onclick="nextMainPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="mainJumpInputBot" min="1" value="1" onchange="jumpMainPage(this.value)">
+            <button class="page-btn" onclick="jumpMainPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: SŁOWNIK GENEALOGICZNY -->
+    <section id="genealogy-tab" class="tab-content">
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-title">Mieszkańcy Kraśnika (unikalne profile)</div>
+          <div class="stat-value" id="genStatCount">101</div>
+          <div class="stat-desc">Wariant 2 • 0 duplikatów tożsamości</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-title">Łączna Liczba Wzmianek</div>
+          <div class="stat-value" id="genMentionsCount">166</div>
+          <div class="stat-desc">Zeznania, dekrety, transakcje, asysty</div>
+        </div>
+        <div class="stat-card cyan">
+          <div class="stat-title">De-duplikacja Tożsamości</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-desc">1 osoba fizyczna = 1 rekord</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-title">Format Danych</div>
+          <div class="stat-value">CSV + HTML</div>
+          <div class="stat-desc">Eksport UTF-8-SIG • 9 kolumn relacyjnych</div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="control-group wide">
+          <label for="genSearchInput">Szukaj mieszkańca (nazwisko, imię, wariant, przedmieście, rola):</label>
+          <input type="text" id="genSearchInput" placeholder="Szukaj po nazwisku, imieniu, roli, wariancie, numerze skanu..." oninput="filterGenData()">
+        </div>
+        <div class="control-group">
+          <label for="genRoleFilter">Funkcja / Rola:</label>
+          <select id="genRoleFilter" onchange="filterGenData()">
+            <option value="">Wszystkie role i urzędy</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="genDistrictFilter">Miejsce:</label>
+          <select id="genDistrictFilter" onchange="filterGenData()">
+            <option value="">Wszystkie dzielnice / przedmieścia</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:0 0 auto; display:flex; flex-direction:row; gap:0.5rem; align-items:flex-end;">
+          <button class="btn" onclick="resetGenFilters()">Resetuj filtry</button>
+          <button class="btn btn-gold" onclick="exportGenCSV()" style="white-space:nowrap;">📥 Eksportuj Słownik CSV</button>
+        </div>
+      </div>
+
+      <!-- PAGINACJA GÓRNA DLA GENEALOGII -->
+      <div class="pagination-bar">
+        <div class="pagination-info" id="genPaginationInfo">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtn" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicator">1 / 1</span>
+          <button class="page-btn" id="genNextBtn" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInput" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABELA GENEALOGICZNA (DOKŁADNIE 7 KOLUMN) -->
+      <div class="table-wrapper">
+        <table id="genTable">
+          <thead>
+            <tr>
+              <th onclick="sortGenTable('lp')" style="width: 5%;">Lp. ↕</th>
+              <th onclick="sortGenTable('nazwisko')" style="width: 18%;">Nazwisko ↕</th>
+              <th onclick="sortGenTable('imie')" style="width: 15%;">Imię ↕</th>
+              <th onclick="sortGenTable('miejsce')" style="width: 18%;">Miejsce zamieszkania ↕</th>
+              <th onclick="sortGenTable('funkcja')" style="width: 16%;">Funkcja społeczna ↕</th>
+              <th style="width: 16%;">Roboczo: Nr skanów ↕</th>
+              <th onclick="sortGenTable('zakres_lat')" style="width: 12%;">Zakres lat ↕</th>
+            </tr>
+          </thead>
+          <tbody id="genTableBody">
+            <!-- Renderowane dynamicznie przez JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINACJA DOLNA DLA GENEALOGII -->
+      <div class="pagination-bar" style="margin-top: 1rem;">
+        <div class="pagination-info" id="genPaginationInfoBot">Pokazywanie profili...</div>
+        <div class="pagination-controls">
+          <button class="page-btn" id="genPrevBtnBot" onclick="prevGenPage()">‹ Poprzednia</button>
+          <span class="page-indicator" id="genPageIndicatorBot">1 / 1</span>
+          <button class="page-btn" id="genNextBtnBot" onclick="nextGenPage()">Następna ›</button>
+          <div class="page-jump">
+            <span>Skocz do:</span>
+            <input type="number" id="genJumpInputBot" min="1" value="1" onchange="jumpGenPage(this.value)">
+            <button class="page-btn" onclick="jumpGenPage()">Idź</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: PEŁNA SYNTEZA MONOGRAFICZNA -->
+    <section id="monograph-tab" class="tab-content">
+      <div class="monograph-content">
+        <article id="rozdzial-1" class="chapter-card">
+          <h3>Rozdział I. Kodykologia Księgi Nr 14 i Elekcja Władz Kraśnika z 1733 r. (#1–#8)</h3>
+          <p>Jednostka archiwalna <strong>35/40/0/1/30</strong> (dawna sygnatura <strong>14</strong>, rosyjska sygnatura inwentarzowa <code>по описи N. 460</code>, mikrofilm AP Lublin nr <code>110363</code> z <code>12 IX 1959 r.</code>, przygotowana <code>2 IV 1959 r.</code>, wymiary <code>33 × 21 cm</code>, <code>176</code> skanów wobec <code>168</code> zdjęć zadeklarowanych na karcie informacyjnej) nosi w Szukaj w Archiwach tytuł <em>[Księga ogólna burmistrzowsko-radziecka (czystopis)]</em> (<code>1733–1752</code>), a na nalepce okładkowej (#4): <em>Miasto Krasnik. Dekreta, Manifesta, Wizye, Regestra, tudzież Symplowe na Miasto i Przedmieścia Od Roku 1733. do 1750. Nr 14</em>. Karta informacyjna (#3) odnotowuje osiem stron pustych niefilmowanych: <code>39v, 40v, 43v, 44v, 45v, 51v, 53v, 88v</code>, a karta ochronna (#6) zawiera drobny rachunek z <code>6 zł</code> pozostałymi u <strong>Grzegorza Jarzlicy</strong>.</p>
+          <p>Właściwy tekst akt otwiera na <code>pag. 1</code> (#7) uroczysta <em>Electio Solennis et Laudabilis</em> z czwartku po Narodzeniu NMP <strong>1733 r.</strong>: wójtem obrano <strong>Wawrzyńca Pilaszkiewicza</strong>, konsulami zostali <strong>Szymon Frankiewicz</strong>, <strong>Adam Wilczyński</strong>, <strong>Szymon Marszałek</strong> i <strong>Andrzej Zdybiowicz</strong>, ławnikami <strong>Albert Tokarz</strong>, <strong>Jakub Zysko</strong>, <strong>Mikołaj Okun</strong>, <strong>Franciszek Wietrzycki</strong>, <strong>Franciszek Kosidło</strong> i <strong>Józef Łaszkowicz</strong>. Odnotowano także cechmistrzów (m.in. <strong>Jana Morela</strong> u tkaczy) oraz wójtów przedmiejskich z Piasku (<strong>Sebastian Bartoszek</strong>), Zarzecza (<strong>Paweł Wiatrek</strong>) i Gór z Podlesiem (<strong>Tomasz Młynarczyk</strong>). Na <code>pag. 1v</code> (#8) wpisano proces <strong>IchMć Panów Sczuckich</strong> przeciwko <strong>Pawłowi Kępie</strong> o przechowanie rzeczy szlacheckich przez jego córkę (kara <code>50</code> plag).</p>
+        </article>
+        <article id="rozdzial-2" class="chapter-card">
+          <h3>Rozdział II. Sprawy obyczajowe, dyspartyment ordynacki 1734 r. i głośny proces Pilaszkiewiczów (#9–#17)</h3>
+          <p>Na <code>pag. 2–2v</code> (#9–#10) zapisano dekret na żonę <strong>Jędrzeja Smeleckiego</strong>, zbiegłą z więzienia z <strong>Michołem z Wyżnicy</strong> (grzywny dla Bractwa Różańcowego i Sądu), oraz zatarg sąsiedzki <strong>Antoniego Wilgockiego</strong> z żoną przeciw <strong>Kazimierzowej Chmarowiczowej</strong>, <strong>Kazimierzowej Tokarczykowej</strong> i <strong>Jędrzejowej Synkowiczowej</strong> o obmowy i wyłamanie chlewa na szkodę <strong>Franciszka Kosidły</strong>.</p>
+          <p>Na <code>pag. 3–3v</code> (#11–#12) oblatowano uniwersał ordynacki na <strong>1734 r.</strong> nakazujący dostawy słoniny, sadła i masła do magazynu (kompensowane z podatków grobelnego i parkannego, z osobnym wymiarem dla miasta i Żydów), rotacje prezydencji burmistrzowskiej (<strong>Szymon Frankiewicz</strong> → <strong>Adam Wilczyński</strong> → <strong>Szymon Marszałek</strong>), zeznanie <strong>Mikołaja Biegi</strong> w ugodzie <strong>Matyasza Frugi</strong> z <strong>Rochlą</strong> (<code>8 zł</code>) oraz przysiężoną asekurację <strong>Sebastiana Wietrzyckiego</strong> dla Rotmistrza.</p>
+          <p>Wątki z <code>pag. 4–6</code> (#13–#17) zdominowała ostra protestacja i proces <strong>Grzegorza Pilaszkiewicza</strong> wraz z córką (żoną <strong>Antoniego Wilgockiego</strong>) przeciw <strong>Franciszkowi Wietrzyckiemu</strong> i <strong>Wojciechowi Rejkowi</strong> o publiczne zniesławienia rzucane w obecności administratora <strong>Jana Borzęckiego</strong>, zakończone karą <code>30</code> plag dla Rejka, tygodniem więzienia i deprekacją Wietrzyckiego. W międzyczasie (#14–#15) odnotowano spór handlowy <strong>Herszka Leybusiowicza</strong> z <strong>Moskiem Hoplikowiczem</strong>, taksę kontusza przez <strong>Leybusa Boruchowicza</strong> (<code>11 zł / 5 zł</code>), wizję studni przy winiarni z powodu wlanego dziegciu (#15) oraz skargę <strong>Pana Chodajowskiego</strong> na <strong>Antoniego Nowackiego</strong> o grabież pierzyny (<code>24 zł</code>).</p>
+        </article>
+        <article id="rozdzial-3" class="chapter-card">
+          <h3>Rozdział III. Konflikt cechu szewskiego z mieszczanami Urzędowa i sprawa wianka cebuli (#17–#21)</h3>
+          <p>Od <code>pag. 6</code> (#17–#19) toczy się proces jarmarczny mieszczanina i szewca urzędowskiego <strong>Matyasza (Macieja) Kapalskiego</strong> przeciwko młodszym cechu szewskiego w Kraśniku: <strong>Adamowi</strong> i <strong>Michałowi Sołoniakom</strong>, <strong>Antoniemu Szulcińskiemu</strong> i <strong>Szymonowi Dudkowi</strong>, którzy zażądali dodatkowych <code>6 gr</code>, zrzucili jego obuwie w błoto i pobili go (zeznania świadków <strong>Jana Jaśkowskiego</strong>, <strong>Kazimierza Ambrozka</strong> i <strong>Łukaszowej Więcorkowej</strong> na #18). Dekret (#19) skazał winnych na grzywny, <code>3</code> dni więzienia, zwrot pary trzewików i publiczną deprekację.</p>
+          <p>Równolegle na <code>pag. 7–8</code> (#19–#21) rozegrała się sprawa o zarzut kradzieży wianka cebuli rzucony przez <strong>Szymona Dudkowicza (Dudka)</strong> na urzędowskiego cechmistrza <strong>Kazimierza Ambrozka</strong>. Po rękojemstwie <strong>Franciszka Kosidły</strong> i <strong>Andrzeja Synkowicza</strong> (#20) Dudek odwołał zarzut, wskazując na <strong>Kazimierza Wysockiego</strong>, a sprawę ugodzili komplanatorzy (<strong>F. Kosidło</strong>, <strong>J. Łaszkowicz</strong>, <strong>J. Morel</strong>, <strong>M. Grzymek</strong>) w obecności deputatów z Urzędowa (<strong>Tomasz Marszałek</strong>, <strong>Franciszek Ilinkowicz</strong>, <strong>Kazimierz Ambrozek</strong>, #21) na sumę <code>3 zł 15 gr</code>.</p>
+        </article>
+        <article id="rozdzial-4" class="chapter-card">
+          <h3>Rozdział IV. Proces Piotrowczyka z Kiliankiem, kradzież chust i początek akt 1734 r. (#22–#25)</h3>
+          <p>Na <code>pag. 8v–9</code> (#22–#23) rozpatrzono w dzień św. Barbary (4 XII 1733 r.) podwójny spór <strong>Augustyna Piotrowczyka</strong> ze <strong>Stanisławem Kiliankiem</strong> o rzekome zatłuczenie świni oraz pobicie pijanego aktora w sadzie; wobec kary grzywien i przeprosin przed Sądem Wójtowskim Kilianek wniósł apelację do ekonoma generalnego Ordynacji Zamoyskiej <strong>Samuela Wierzbowskiego</strong>.</p>
+          <p>Następnie (#23–#24) <strong>Mikołaj Przepada</strong> ze wsi Budzynia i <strong>Adam Sołoniak</strong> odzyskali od <strong>Grzegorza Kępy</strong> <code>7</code> skradzionych chust i koszul (kwitacja własnoręcznymi krzyżykami na <code>pag. 9v</code>). Ostatnie skany Partii 1 (#24–#25, styczeń 1734 r.) przynoszą ponowną protestację <strong>Kazimierza Ambrozka</strong> przeciw <strong>Szymonowi Dudkowskiemu</strong> o sekwestr <code>3 zł 15 gr</code> do czasu oczyszczenia się <strong>Kazimierza Wysockiego</strong>, kontumację <strong>Kazimierza Barankowicza</strong> za znieważenie leśnych strzelców oraz początek procesu cechowego <strong>Mikołaja Okunia</strong> z <strong>Michałem Grymutą</strong> (#25).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEKCJA 4: KLUCZOWE ODKRYCIA I PRZEŁOMY -->
+    <section id="analytics-tab" class="tab-content">
+      <div class="analytics-content">
+        <div class="card">
+            <div class="card-header"><span>Karta 1 • Skany #1–#8 (1733; 1959)</span><span class="tag">Kodykologia / Elekcja 1733</span></div>
+            <p><strong>Zakres:</strong> metryki mikrofilmu <code>110363</code> z 1959 r., nalepka okładkowa nr 14 (1733–1750), karta ochronna z rachunkiem (<code>49 zł 25 gr / 6 zł</code>) oraz <code>pag. 1–1v</code>. Elekcja wójta W. Pilaszkiewicza, 4 konsulów, 6 ławników, cechmistrzów i 3 wójtów przedmiejskich oraz proces Sczuckich przeciw P. Kępie (<code>50</code> plag).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 2 • Skany #9–#17 (1733–1734)</span><span class="tag">Dekrety / Ordynacja / Procesy</span></div>
+            <p><strong>Zakres:</strong> <code>pag. 2–6</code>. Sprawa żony J. Smeleckiego i Michoła z Wyżnicy, dyspartyment ordynacki na słoninę, sadło i masło (1734), taksa kontusza S. Grasia (<code>11 zł / 5 zł</code>), wizja studni przy winiarni (dziegieć), grabież pierzyny Chodajowskiego (<code>24 zł</code>) oraz wyrok w sporze Pilaszkiewiczów i Wilgockiego z F. Wietrzyckim i W. Rejkiem (podpis Jana Borzęckiego Adm.).</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 3 • Skany #17–#21 (1733)</span><span class="tag">Cech szewski / Urzędów</span></div>
+            <p><strong>Zakres:</strong> <code>pag. 6–8</code>. Proces jarmarczny szewca urzędowskiego Matyasza Kapalskiego przeciw braciom Sołoniakom, A. Szulcińskiemu i Sz. Dudkowi (3 zeznania świadków, grzywny i 3 dni więzienia) oraz komplanacja o wianek cebuli między Szymonem Dudkowiczem a Kazimierzem Ambrozkiem z Urzędowa na <code>3 zł 15 gr</code>.</p>
+        </div>
+        <div class="card">
+            <div class="card-header"><span>Karta 4 • Skany #22–#25 (1733–1734)</span><span class="tag">Apelacja / Kradzież / Kontumacja</span></div>
+            <p><strong>Zakres:</strong> <code>pag. 8v–10</code>. Proces A. Piotrowczyka ze S. Kiliankiem z apelacją do ekonoma S. Wierzbowskiego, zwrot <code>7</code> chust M. Przepadowi z Budzynia i A. Sołoniakowi od G. Kępy, sekwestr w sprawie K. Wysockiego, kara dla K. Barankowicza za zniewagę strzelców leśnych oraz dylacja w sporze M. Okunia z M. Grymutą.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL SZCZEGÓŁÓW (3 ZAKŁADKI KANONU J40 DLA SKANU / MODAL DLA GENEALOGII) -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">SZCZEGÓŁY</h3>
+        <button class="modal-close" onclick="closeModal()">×</button>
+      </div>
+
+      <!-- Pasek 3 zakładek modalu skanu (ukrywany w modalu osoby) -->
+      <div id="modalTabsBar" class="modal-tabs-bar" style="display: none;">
+        <button class="modal-tab-btn active" id="tabBtnMeta" onclick="switchModalTab('meta')">📋 Opis i metadane</button>
+        <button class="modal-tab-btn" id="tabBtnTrans" onclick="switchModalTab('trans')">📜 Transkrypcja</button>
+        <button class="modal-tab-btn" id="tabBtnLink" onclick="switchModalTab('link')">🔗 Link do oryginału</button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Zawartość wstrzykiwana przez JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DANE ŹRÓDŁOWE J19
+    const mainData = [{"nr_skanu": "1", "pagina": "Metryka początkowa", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — metryka mikrofilmu WAP Lublin]", "kategoria": "Metryka archiwalna", "opis_sprawy": "Karta tytułowa mikrofilmu nr 110363 Wojewódzkiego Archiwum Państwowego w Lublinie (Akta Miasta Kraśnika, nr tomu 14), sporządzona w Laboratorium Mikrofilmowym Archiwum Dokumentacji Mechanicznej dnia 12 IX 1959 r.", "kwoty_i_podatki": "brak", "transkrypcja": "WOJEWÓDZKIE ARCHIWUM PAŃSTWOWE LUBLIN\nAKTA MIASTA: KRAŚNIKA\nNR TOMU 14\nNR MIKROFILMU 110363\nLAB. MIKROFILM. ARCH. DOKUM. MECHANICZNEJ\nPOCZĄTEK\nDN. 12 M-C 9 ROK 1959 r.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "2", "pagina": "Metryka mikrofilmu", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — metryczka mikrofilmowa]", "kategoria": "Metryka archiwalna", "opis_sprawy": "Metryczka archiwalna przygotowania akt do mikrofilmowania z 2 IV 1959 r. (Księga m. Kraśnika Dekreta, Manifesta, Wizje, sygnatura archiwalna 14, ilość zdjęć 168, nr książki kontrolnej 110363).", "kwoty_i_podatki": "brak", "transkrypcja": "Wojewódzkie Archiwum Państwowe w Lublinie\nMETRYKA AKT\n1. Nazwa Archiwum: [...]\n2. Nazwa zespołu lub zbioru: Księga m. Kraśnika Dekreta, Manifesta, Wizje\n3. Sygnatura archiwalna: 14\n4. Data przygotowania akt do mikrofilmowania: 2.IV.1959 r.\n5. Ilość zdjęć: 168\n6. Ilość klatek: [...]\n7. Uwagi: [...]\n8. Podpis sporządzającego: [...]\n9. Nr książki kontrolnej mikrofilmów: 110363", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "3", "pagina": "Karta informacyjna", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — karta informacyjna mikrofilmu]", "kategoria": "Kodykologia", "opis_sprawy": "Karta informacyjna dla księgi m. Kraśnika nr 14 (168 zdjęć, wymiary 33 × 21 cm) z wykazem stron pustych niefilmowanych (39v, 40v, 43v, 44v, 45v, 51v, 53v, 88v).", "kwoty_i_podatki": "brak", "transkrypcja": "KARTA INFORMACYJNA\nWojewódzkie Archiwum Państwowe w Lublinie\nZespół: Kraśnik\nSygnatura: 14\nŁączna ilość zdjęć: 168\nWykaz stron pustych niefilmowanych: 39v, 40v, 43v, 44v, 45v, 51v, 53v, 88v\nWymiary: 33 x 21 cm", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "4", "pagina": "Okładka przednia", "data_rok": "1733–1750", "osoby_i_podmioty": "[Brak podmiotów osobowych — oprawa księgi]", "kategoria": "Kodykologia", "opis_sprawy": "Przednia okładka księgi nr 14 z nalepką tytułową w języku polskim i dopiskiem rosyjskim: Dekreta, Manifesta, Wizje, Regestra tudzież Symplowe na Miasto i Przedmieścia od roku 1733 do 1750.", "kwoty_i_podatki": "brak", "transkrypcja": "Miasto Krasnik.\nDekreta, Manifesta, Wizye\nRegestra, tudzież Symplowe na Miasto\ni Przedmieścia Od Roku 1733. do 1750.\nNr 14.\nпо описи N. 460.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "5", "pagina": "Wyklejka przednia", "data_rok": "1959", "osoby_i_podmioty": "[Brak podmiotów osobowych — karta korzystania NDAP-0-16]", "kategoria": "Kodykologia", "opis_sprawy": "Karta korzystania z jednostki archiwalnej NDAP-0-16 wklejona na wyklejkę przednią (m. Kraśnika Nr 14, lata 1733–1750).", "kwoty_i_podatki": "brak", "transkrypcja": "KARTA KORZYSTANIA Z JEDNOSTKI ARCHIWALNEJ\nNDAP-0-16\nNazwa zespołu: m. Kraśnika\nSygnatura: Nr 14 (1733–1750)", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "6", "pagina": "Karta ochronna", "data_rok": "1733–1750", "osoby_i_podmioty": "Grzegorz Jarzlica [Jarzlica?]", "kategoria": "Kodykologia / Rachunek", "opis_sprawy": "Karta przedtytułowa z luźnymi notatkami ołówkiem/atramentem („Hon... Pisarz Sąd...”) oraz krótkim rachunkiem pieniężnym u dołu karty dotyczącym Grzegorza Jarzlicy.", "kwoty_i_podatki": "49 zł 25 gr (wybrano); 43 zł 26 gr (ekspensowano); 6 zł (pozostało u Grzegorza Jarzlicy)", "transkrypcja": "Hon[...] Pisarz Sąd[...]\n[...]\nWybrał złotych 49 / 25\nExpersował zł 43. 26\nu Grzegorza Jarzlica [?] zostało zł 6", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "7", "pagina": "pag. 1", "data_rok": "1733", "osoby_i_podmioty": "Wawrzyniec Pilaszkiewicz [Laurentius Pilaszkiewicz] (wójt); Szymon Frankiewicz (konsul); Adam Wilczyński (konsul); Szymon Marszałek (konsul); Andrzej Zdybiowicz (konsul, cechmistrz kuśnierski); Albert Tokarz (ławnik); Jakub Zysko (ławnik); Mikołaj Okun [Mikołaj Okun] (ławnik); Franciszek Wietrzycki (ławnik); Franciszek Kosidło (ławnik, cechmistrz kowalski); Józef Laszkowicz [Józef Łaszkowicz] (ławnik); Mikołaj [Nicolaus] (cechmistrz szewski); Jan Morel [Joannes Morel] (cechmistrz tkacki); Sebastian Bartoszek [Sebestyan Bartoszek] (wójt z Piasku); Paweł Wiatrek (wójt z Zarzecza); Tomasz Młynarczyk (wójt na Górach i Podlesiu); J. Dolinowski [J. Dolinowski?] (pisarz/urzędnik XIX w.)", "kategoria": "Elekcja władz miejskich", "opis_sprawy": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Podlesia) w czwartek po święcie Narodzenia NMP 1733 r., z XIX-wieczną adnotacją atestacyjną u dołu.", "kwoty_i_podatki": "brak", "transkrypcja": "1.\nELECTIO SOLENNIS et LAUDABILIS\nCoram Actis et Officio Composito Jurato Crasnicensi\nFeria 5ta post Festum Nativitatis Mariae Virginis 1733 Anno\nAdvocatus: Laurentius Pilaszkiewicz.\nConsules: Szymon Frankiewicz, Adam Wilczyński, Szymon Marszałek, Andrzej Zdybiowicz.\nScabini: Albert Tokarz, Jakub Zysko, Mikołaj Okun, Franciszek Wietrzycki, Franciszek Kosidło, Józef Laszkowicz.\nArchimagistri seu Cech Magistri:\nPellionum: Andrzej Zdybiowicz.\nSutorum: Nicolaus [...].\nSartorum: [...].\nFabrorum: Franciszek Kosidło.\nTextorum: Joannes Morel.\nWoytowie Przedmieyscy:\nZ Piasku: Sebestyan Bartoszek.\nZ Zarzecza: Paweł Wiatrek.\nNa Górach y Podlesiu: Tomasz Młynarczyk.\n[Dopis XIX w. u dołu:] J. Dolinowski [?] S. P. P. Kras.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "8", "pagina": "pag. 1v", "data_rok": "1733", "osoby_i_podmioty": "Panowie Sczucki [IchMć Panowie Sczucki] (aktorowie); Paweł Kępa (pozwany); Córka Pawła Kępy; Sebastian Łaciński [Sebestyan Łaciński] (aktor); Franciszek Jazdyk [Franciszek Jazdykiewicz?] (pozwany); Marcin Russowski (pozwany); Antoni Winiarz (aktor); Młynarka podmiejska (pozwana)", "kategoria": "Dekret / Przechowanie rzeczy / Dylacja", "opis_sprawy": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyniesionych przez służebną do jego chałupy (nakaz przysięgi dla pozwanego i 50 plag dla córki); 2) Sebastian Łaciński przeciw Franciszkowi Jazdykowi i Marcinowi Russowskiemu o odegnanie trzody; 3) Antoni Winiarz przeciw młynarce podmiejskiej o świadków.", "kwoty_i_podatki": "50 plag (kara dla córki Pawła Kępy); grzywny sądowe", "transkrypcja": "1v\nIn Nomine Domini Amen\nActum Crasnicij Coram Officio Consulari Jurato Crasnicensi\nFeria 6ta post Festum Nativitatis Mariae Virginis 1733 Anno\nW Sprawie y Akcyey między Imcią Panem Sczuckim y Imością Jego Aktorami a Pozwanym Uczciwym Pawłem Kępą ato ratio[ne] przechowania roznych rzeczy które wyniosła Służebna do pozwanego Chałupy, do ktorych rzeczy wyniesionych przyznała się Corka pozwanego y wydała te rzeczy IchMciom Panom Sczuckim. Będąc zas pytanym pozwany czy wiedział o tych rzeczach czy nie, powiedział że nie wiedział o tych rzeczach. Sąd Ninieyszy Sprawy między Stronami przesłuchawszy nakazuie pozwanemu aby we srodę blisko przyszłą przysiągł in hanc Juramenti rotham, iż o tych rzeczach nie wiedział aby w depozycie były w Jego Chałupie y żony tych rzeczy nie partycypował ani wie o takowym ktoby kolwiek miał ukraść IchMciom, po wykonanym Juramencie aby pozwany plag dał Nro 50 Swey Corce za to że się ważyła rzeczy służebney szlacheckiey przechowywać. Ażema ma pozwany iść do Więzienia ktorego nie wynidzie aż się zaręczy jako ma dać Grzywnę Sądowi y na termin naznaczony do Juramentu z Corką stawać.\nSub Eodem Actu\nW Sprawie między Sebestyanem Łacińskim Aktorem a między Franciszkiem Jazdykiem y Marcinem Russowskim ato ratio[ne] odegnania trzody od trzody ktorzy wiedli. Więc na to mają się świadectwo stawić na Piątek blisko przyszły a choć y przystępny aby stawili a sami bez pozwu pod temi terminami stawali.\nSub Eodem Actu\nMiędzy Antonim Winiarzem y Młynarką podmieyską daie się dylacyą do Piątku blisko przyszłego aby świadectwo stawili y bez pozwu pod temi terminami stawali.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "9", "pagina": "pag. 2", "data_rok": "1733", "osoby_i_podmioty": "Jędrzej Smelecki [Jędrzej Smęlecki?]; Małżonka Jędrzeja Smeleckiego; Michał z Wyżnicy [Michoł z Wyżnicy]; Pan Administrator Wyżnicki; Jmć Ksiądz Proboszcz Kraśnicki [Jmć Xiądz Proboszcz]", "kategoria": "Dekret kryminalno-obyczajowy", "opis_sprawy": "Dekret na małżonkę uczciwego Jędrzeja Smeleckiego złapaną na cudzołóstwie i zbiegłą z więzienia wraz z Michołem z Wyżnicy (który został już ukarany przez Administratora Wyżnickiego). Nakaz oddania dwóch grzywien (jednej do Bractwa Różańcowego na ręce Proboszcza, drugiej Sądowi) pod rygorem pręgierza i wygnania z miasta w razie recydywy.", "kwoty_i_podatki": "2 grzywny (1 do Bractwa Różańcowego, 1 Sądowi)", "transkrypcja": "2.\nActum Crasnicij Coram Officio Consulari Feria 6ta ante Festum Sancti Francisci Confessoris 1733.\nBędąc wiadomo nie tylko Urzędowi ale y innym o złych Akcyach Małżonki Uczciwego Jędrzeja Smeleckiego calea się sprawowała za co powinna byc karana, że innym daie do występku złego początek. Na ktorą to Małżonkę pomienionego Jędrzeja pokazało już dwa razy że się miała łączyć z Inszemi maiąc Męża, ale że zaś pierwszego dokumentu nie było lubo była złapana na tym Uczynku że się zwabiwszy z Innym człowiekiem żonę maiącego y Osadzona była w Więzieniu z Michołem z Wyżnicy ktorzy Więzienie popsowawszy nocnym sposobem uciekli. Za ktorą parę jedno według złych Akcyi z schadzania się z sobą, a druga będąc w kupie Osadzonemi uciekli, za ktorą parę otrzymał ten Michoł swoy karę na Wyżnicy od Pana Administratora Wyżnickiego. Na Małżonkę zaś Jędrzeja tutejszy Urząd nakłada aby bez żadney wymowy realiter oddał Grzywnę dwie Jmci Xięndzu Proboszczowi do rąk Jego do Bractwa Matki Nayswiętszey Rożańcowej, drugą Sądowi za Ich Omieszkania y Więzienia zepsowanie także dwie a inquantum by zaś miała na potym miastow [...] występki czynić publice pod pręgą będzie karana y z Miasta wypędzona.\nActum Crasnicij Coram Officio Consulari Jurato Crasnicensi Feria 6ta post Festum Sancti Francisci Confessoris Proxo 1733 A[nn]o", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "10", "pagina": "pag. 2v", "data_rok": "1733", "osoby_i_podmioty": "Antoni Wilgocki (aktor); Małżonka Antoniego Wilgockiego (aktorka); Kazimierz Chmarowicz [Kazimierz Chmaro] (pozwany); Kazimierzowa Tokarczykowa (pozwana); Jędrzejowa Synkowiczowa (pozwana); Franciszek Kosidło (poszkodowany); Małżonka Franciszka Kosidły; Zipcio [Lipcio?] (ojciec aktorki); Antoni Szulciński [Antoni Szuleciński]", "kategoria": "Dekret / Zatarg sąsiedzki", "opis_sprawy": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o wzajemne obmowy oraz wyłamanie drzwi chlewa i wypuszczenie świń w warzywo Franciszka Kosidły. Sąd skazuje białogłowy na dzień i noc więzienia oraz publiczne przeprosiny, z zastrzeżeniem vadium 10 grzywien i 2 niedziel więzienia.", "kwoty_i_podatki": "vadium 10 grzywien (po połowie stronie i Sądowi)", "transkrypcja": "2v\nW Sprawie y Akcyey między Panem Antonim Wilgockim y Małżonką Jego Aktorami a Pozwanemi Kazimierzową Chmarowiczową, Kazimierzową Tokarczykową, y Jędrzejową Synkowiczową z ktorych wyszło to jako by się Aktorka będąc Panną źle sprawowała y przed ludźmi opowiedziały jako to przed Sław: Franciszkową Kosidłową. A że zaś szkoda stanęła się w Warzywie Franciszkowi Kosidłowi y Małżonce Jego teyże szkody zaszli świnie Aktorow. Aktorka w tym źle uczyniła że świnie siekierą z chlewa wyrąbawszy drzwi wypuściła gdyż się powinna była Gospodarzowi albo Gospodyni oto prosić aby tey świnie wypuszczone były. Z czego się między niemi hałas stanął y publika. Jakoż się pokazało że ta publika z pomienionych białychgłów wyszła a teraz się popierały y żadnego dokumentu nie masz aby Aktorkę miano rąbać na jakiem złym uczynku. Sąd tedy między Stronami zważywszy nakazuie aby te pomienione białegłowy po wyściu z więzienia publiczną deprekacyą uczyniły primarię Oycu Zipciowi y Corce w ktorym więzieniu maią dzień y noc siedzieć. Pozwani zaś maią przeprosić tak Oyca jako y Aktorow publice przy Urzędzie y koszta prawne aby Aktorom wrócili, salua zaś zostawuie się o szkodę aby pozwani dali Ucz: Antoniemu Szulcińskiemu na przyszły Piątek pozew, a pozwani y Aktorowie aby bez pozwow pod temi terminami stawali. Vadia na potym ktoraby Strona Stronie miała jakie publiki zadawać ta Strona ma dać Grzywno Nro 10 per medium parti et Judicio y więzienia Niedziel dwie siedzieć za kłótnię.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "11", "pagina": "pag. 3", "data_rok": "1734", "osoby_i_podmioty": "Stanisław Sidaczyk [Stanisław Sidak] (aktor); Marcin Łaszkowicz Młodszy (pozwany); Szymon Frankiewicz (burmistrz ustępujący); Adam Wilczyński (burmistrz obejmujący)", "kategoria": "Dylacja / Elekcja prezydencji / Zarządzenie ordynackie", "opis_sprawy": "Trzy wpisy ze stycznia 1734 r.: 1) dylacja w sprawie pobicia między Stanisławem Sidaczykiem a Marcinem Łaszkowiczem Młodszym; 2) przekazanie prezydencji burmistrzowskiej przez Szymona Frankiewicza Adamowi Wilczyńskiemu na 4 niedziele (26 I 1734); 3) dyspartyment Ordynacji Zamoyskiej na dostawę sadła i masła do magazynu z kompensacją z podatków grobelnego i parkannego (na miasto poza Żydami 5 kamieni sadła, na Żydów 2 faski masła).", "kwoty_i_podatki": "podatek grobelny i parkanny; na Miasto (excepto Żydów) 5 [?] sadło jedno, na Żydów fajek masła dwie", "transkrypcja": "3.\nActum Crasnicij Coram Officio Composito Jurato Crasnicensi Feria 2da ante Festum San: Agnetis Virginis et Martiris 1734 A[nn]o\nW Sprawie y Akcyey między Sław: Stanisławem Sidaczykiem a Pozwanym Marcinem Łaszkowiczem Młodszym ato ratione pobicia się między sobą daie się dylacyą do Piątku blisko przyszłego aby bez pozwow pod temi terminami stawali.\nSub Actu et Die 26 Januarij 1734to Anno\nOddał Prezydencyą Sław: Szymon Frankiewicz Sławetnemu Adamowi Wilczyńskiemu na niedziel Cztery.\nPonieważ Podatki Grobelne y Parkanne zdawna do Skarbu mego należące w Roku teraznieyszym 1734tym na Miasto y Wsi teyże takie do importowania przypadły, Ale maiąc wzgląd na nieszczęśliwe w Oyczyźnie zamieszanie w tym poddanym moim nie czynię ciężkości y w dalszą podatku importancyą puszczam, tylko że dla ludzi moich potrzebne są do magazynu poćcie Słoniny Sadła y Masła. Tedy Wszystkim Magistratom po Miastach Gromadom po Wsiach Ordynacyi moiey Zamoyskiey zalecam y surowo przykazuię, aby według ułożonego Dyspartymentu niżey specyfikowanego poćcie Sadła Masła zaraz po obwieszczeniu tego dyspartymentu przez ludzi przysięgłych Odsyłali y Odwozili pod surową exekucyą, ktore to poćcie Sadła y Masła z podatkowych pieniędzy Grobelnego y Parkanowego co będą kosztować kompensować y przyiąć do Skarbu mojego deklaruię. poćcie Słoniny na Miasto excepto Żydow pięć, Sadło jedno, na Żydow fajek masła dwie.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "12", "pagina": "pag. 3v", "data_rok": "1734", "osoby_i_podmioty": "Matyjasz Fruga [Matyasz Fruga] (wnioskodawca); Mikołaj Biega (świadek); Rochla [Rochla?] (strona ugody); Benedykt Strzałkowski (świadek); Józef Łaszkowicz (świadek); Franciszek Kowal (świadek); Mikołaj Smyk (świadek); Adam Wilczyński (burmistrz ustępujący); Szymon Marszałek (burmistrz obejmujący); Sebastian Wietrzycki [Sobestian Wietrzicki]; Jmć Pan Rotmistrz", "kategoria": "Inkwizycja / Elekcja prezydencji / Asekuracja", "opis_sprawy": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedykta Strzałkowskiego, Józefa Łaszkowicza, Franciszka Kowala i Mikołaja Smyka); 2) przekazanie prezydencji przez Adama Wilczyńskiego Szymonowi Marszałkowi (22 II 1734); 3) przysiężona asekuracja Sebastiana Wietrzyckiego na wierną służbę u Jmć Pana Rotmistrza (24 II 1734).", "kwoty_i_podatki": "8 zł (za koszule w ugodzie Matyasza Frugi z Rochlą)", "transkrypcja": "3v\nActum Crasnicij Coram Officio Consulari Feria 6ta post Festum Sancti Valentini Martiris 1734to Anno\nNa affektacyą Uczciwego Matyasza Frugi wysłuchana iest Inkwizycya ktorey Inkwizycyi iest tenor takowy\nPrimus Uczciwy Mikołay Biega tacto pectore zeznał że ja będąc proszonym Testis od Matyasza Frugi na ugodę do Rochli było także siła ludzi jako to byli Benedykt Strzałkowski, Jozef Łaszkowicz, Franciszek Kowal, Mikołay Smyk przy ktorych Osobach zagodził Matyasz Fruga Rochlę za złotych 8 za Jey koszule ktore miała co wódkę z studni wylewali y taż Rochla mowiła że ja się z tobą zgodzę ani prawować nie będę ani skarżyć byle wódka udawała się.\nDnia 22 Lutego Oddał Sławetny Adam Wilczyński Prezydencyą Sławetnemu Szymonowi Marszałkowi na Niedziel Cztery.\nDnia 24 Lutego 1734. Niżey na podpisie Wyrażony daię na siebie takową Assekuracyą na Swe życie jako już więcej uciekać nie będę y owszem wiernie y podciwie Swego czasu dosługiwać będę JMCi Panu Rotmistrzowi na co Jurament wykonany w tym niżey Opisany sposob: Ja Sobestyan przysięgam Panu Bogu Wszechmogącemu w Trójcy Św. Jedynemu iż uciekać nie będę a gdyby[m] uciekł a złapano mnie bez żadnego Dekretu wolno będzie ze mną co chcieć czynić na co się podpisuię Sobestian Wietrzicki.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "13", "pagina": "pag. 4", "data_rok": "1733", "osoby_i_podmioty": "Stanisław Sidaczyk [Stanisław Sidacki] (aktor); Szymon Synkowicz (pozwany); Małżonka Szymona Synkowicza (pozwana); Grzegorz Pilaszkiewicz (protestujący); Małżonka Antoniego Wilgockiego (córka Grzegorza Pilaszkiewicza); Franciszek Wietrzycki (pozwany)", "kategoria": "Dekret / Protestacja", "opis_sprawy": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego żoną (grzywny Sądowi, do Bractwa Różańcowego i Braci w Cechu oraz publiczne przeprosiny); 2) początek protestacji Grzegorza Pilaszkiewicza i jego córki (żony Antoniego Wilgockiego) przeciwko Franciszkowi Wietrzyckiemu (sobota po św. Franciszku 1733 r.).", "kwoty_i_podatki": "1 grzywna Sądowi od aktora; 2 grzywny od pozwanego (1 do Bractwa Różańcowego, 1 Braci w Cechu); vadium 20 grzywien i 2 niedziele więzienia", "transkrypcja": "4.\nSub Eodem Actu\nW Sprawie y Akcyey między Uczciwym Stanisławem Sidackim Aktorem a Pozwanym Uczciwym Szymonem Synkowiczem y Pozwaną Małżonką Jego ato ratione pobicia się między sobą y zadania Aktorowi bękartowa a ponieważ się pokazało z Inkwizycyi że obiedwie Strony winne są tak Aktorowa jako y Pozwana lubo Aktor miał do pozwanego Małżonki pretensyą o płótno ktore dał uszyć spodni o ktore Aktor kilka razy upominał się a pozwana Oddać nie chciała ani zapłacić. Sąd między Stronami Sprawy zważywszy nakazuie winny czyniąc Aktora za to że pozwanego Małżonkę rozbił o ziemię y rozczopił a nie rozsądził się lub w Cechu lub w Urzędzie o to płótno za to ma dać grzywnę Sądowi. Pozwana ma zaś dać Grzywien dwie jedną do Bractwa Matki Nayswiętszey Rożańcowej a drugą Braci w Cechu y publice w Cechu przy braci wszystkich Cechowych deprekacyą uczynili pozwani Aktorom lubo by zaś większey grzywny zasłużył pozwany dać jako są Vadia dawne zapisane pod Grzywnami Nro 20 y Więzienia Niedziel dwie za kłótnię siedzieć, ale uważa Sąd że tego nie wymawiał sam pozwany tylko pozwana a do tego sprawa po pijanemu była, ktore Grzywny y więzienie nie minie gdyby na potym kto miał zadać.\nActum Crasnicij Coram Officio Consulari die: Sabbathi post Festum Sancti Francisci 1733\nPrzed tenże Urząd personaliter stanąwszy Pan Grzegorz Pilaszkiewicz z Corką Swoią Pana Antoniego Wilgockiego Małżonką solennie się protestował przeciw Sław: Franciszkowi", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "14", "pagina": "pag. 4v", "data_rok": "1733", "osoby_i_podmioty": "Franciszek Wietrzycki; Grzegorz Pilaszkiewicz; Córka Grzegorza Pilaszkiewicza; Herszko Leybusiowicz (manifestant); Mosko Hoplikowicz [Mosko Hoplikowicz] (obywatel kraśnicki); Leybus Boruchowicz (starozakonny); Stanisław Graś Winiarz; Tomasz Tyrawski", "kategoria": "Protestacja / Manifest / Taksa", "opis_sprawy": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesławienie; 2) manifestacja Herszka Leybusiowicza przeciw Moskowi Hoplikowiczowi o asekurację przed wyjazdem do Warszawy i przywóz towaru; 3) taksa urzędowa granatowego kontusza z sukna ślisowskiego Stanisława Grasia Winiarza (pierwotnie Tomasza Tyrawskiego), zaprezentowanego przez Leybusa Boruchowicza (11 zł obniżone z powodu dziur do 5 zł).", "kwoty_i_podatki": "11 zł (pierwotna taksa kontusza) / 5 zł (taksa końcowa po uwzględnieniu dziur)", "transkrypcja": "4v\nWietrzyckiemu ktory protestancie zadał po dekrecie słowa niesłuszne żeś z tobą razy Nro 30 spał y gdzieś tego bękarta podział com ci go zrobił. Na co protestant z Corką swoią maią świadectwo.\nActum Crasnicij Coram Officio Consulari Feria 4ta ante Festum Hedvigis et Teressae Proxima 1733\nPrzed tymże Urzędem personaliter stanąwszy Niewierny Herszko Leybusiowicz omanifestował się przeciw Niewiernemu Moskowi Hoplikowiczowi Obywatelowi Kraśnickiemu ktory to manifestant wyjeżdżając w drogę do Warszawy dał na siebie pomienionemu Hoplikowiczowi Assekuracyą takową że jak prędko z Warszawy powróci to się z tobą w ktorymkolwiek Prawie rozprawię. A że zaś protestantowi konie zabrano w Warszawie lubo iednak zamałą kwotę musiał posłać nie tak za pieniądze jako z przymusu y nie prędko się z Warszawy powrócił tegoż pomienionego Hoplika powróciwszy w Kraśniku nie zastał. A ponieważ niew[ierny] manifestant powrócił się z Warszawy to się powinien był upomnieć Manifestantowey Małżonce o Summę czyli wszelką by była Oddała czyli nie, ale nieupomniawszy w drogę pojechał a nie wie Manifestant dokąd pojechał Hoplik, co Manifestant nazad swoy towar prawie wszytek przywiozł do Kraśnika mało co przedał w Warszawie.\nActum Crasnicij Coram Officio Consulari Feria 4ta Ipso Festo Sanctae Ursulae 1733 A[nn]o\nPrzed tymże Urzędem prezentował Starozakonny Leybus Boruchowicz y do taxy przyniósł Kontusz Granatowy z Szmurem złotem sukna ślisowskiego Stanisława Grasia Winiarza otaxowany Zło: Nro 11, kotuch dużo przechodzony y naprawiany w każdym na swoim mieyscu otaxowany zło: 5 ten kotuch był Tomasza Tyrawskiego.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "15", "pagina": "pag. 5", "data_rok": "1733", "osoby_i_podmioty": "Szyjowa Moskowiczowa [Niewierna Szyjowa Moskowiczowa]; Szymon Frankiewicz (burmistrz); Andrzej Sadowski (pisarz); Szymonowa Synkowiczowa; Frudzyna [Frudzyna?] (dziewczyna); Maciek; Matyasz Fruga (świadek); Pan Chodajowski [Pan Chodejowski?] (protestujący); Antoni Nowacki (pozwany); Małżonka Pana Chodajowskiego", "kategoria": "Wizja urzędowa / Protestacja", "opis_sprawy": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dziegciu (zeznania Szymonowej Synkowiczowej o kwaterku dziegciu dla Maćka na smarowanie trzewików oraz Matyasza Frugi); 2) protestacja Pana Chodajowskiego przeciw Antoniemu Nowackiemu o najście domu, pobicie żony i zabranie pierzyny zastawionej na 24 zł (za rzekomy dług 12 zł).", "kwoty_i_podatki": "12 zł (dług); 24 zł (zastaw pierzyny)", "transkrypcja": "5.\nActum Crasnicij Coram Officio Consulari die Sabbathi ante Festum Omnium Sanctorum Proximo 1733 Anno\nPersonaliter przed tymże Urzędem stanąwszy Niewierna Szyjowa Moskowiczowa żądała od Urzędu o Wizyą do Studni przy Winiarni w ktorą Studnią dziegdziu wlano. Na ktorey Wizyi byli Sławetny Szymon Frankiewicz B: K: i Andrzej Sadowski Pisarz ktorzy widzieli pod przysięgą na Urząd swoy że dziegiedz na wodzie w Studni był y wyciągać kazali to woda dziegdziem śmierdziała. Winiarz się dowiaduje kto by taki uczynił. Szymonowa Synkowiczowa zeznała że ma iż dała Frudzynej dziewczynie z pół kwaterka dziegdziu co dziewczyna prosiła od Maćka na smarowanie trzewikow będąc pytana taż Frudzyna gdzie ten dziegiedz podziała co dziewczyna wzięła powiedziała że stoi na oknie w szklance, kiedy widzi że do Winiarni idą pomienieni mężowie powiada że się wylał z okna na lod piwny co dobrze okno ścianę y na ziemi upatrowali ale nie było wylanego y po izbie nie było nic czuć dziegdziu choć w gorącości jako y sam Matyasz Fruga zaglądał do Studni y przyznał że o tym nie wiem y nie widziałem dziegdziu w Winiarni na com gotow sumieniem się poprawić gdyż się inaczej odwieść nie mogę jakom tego nie jest uczynił anim rozkazywał lać dziegdziu w studnią.\nActum Crasnicij Coram Officio Consulari Feria 6ta Commemorationis Omnium Fidelium Defunctorum 1733 A[nn]o\nPrzed tymże Urzędem z wielkim żalem stawiwszy się Pan Chodajowski solennie się protestował przeciw Uczciwemu Antoniemu Nowackiemu iż on przyszedłszy do domu protestanta bez bytności Jego żonę grabiąc ktora się wymawiała że jak moy mąż przyjedzie awprędce to odda. Ktory to protestant winien był Nowackiemu kochanego zł 12 a zagrabiwszy pierzynę zastawił w zł 24.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "16", "pagina": "pag. 5v", "data_rok": "1733", "osoby_i_podmioty": "Pan Chodajowski; Małżonka Pana Chodajowskiego; Antoni Nowacki; Franciszek Wietrzycki; Antoni Wilgocki; Jmć Pan Administrator Klucza Kraśnickiego; Wojciech Rejek [Wojciech Rojek]; Grzegorz Pilaszkiewicz; Córka Grzegorza Pilaszkiewicza", "kategoria": "Dekret / Zniesławienie", "opis_sprawy": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilaszkiewicza i jego córki (żony Antoniego Wilgockiego) przeciwko Franciszkowi Wietrzyckiemu i Wojciechowi Rejkowi o obelgi słowne rzucane nawet przed obliczem Administratora Klucza Kraśnickiego i przy stole urzędowym.", "kwoty_i_podatki": "kary plag (odnoszone w dekrecie)", "transkrypcja": "5v\n[...] swoy pierzyny tak [...], dwa razy żonę popychał iż się do piera z [...] jednego nie puściła.\nSub Eodem Actu\nA ponieważ już prawie po finalnym dekrecie Urzędowym śmiał na pomówić Sław: Franciszek Wietrzycki że On po nieuczciwem [...] do prawa zaczął publikować a ponieważ to się z Inkwizycyi nie pokazało ani żadnego dokumentu z boiazni Bożey nie maią y Indycyali ten Franciszek Wietrzycki do czego się nie zna ani też Antoniowej Wilgockiey żadnego honoru nie brał lecz przy zasiadającym Osoblnego Urzędu Ludności Jmć Pana Administratora Klucza Kraśnickiego na ten czas w Kraśniku będącego. Chociaż by z [...] jakiego lub też podpiłey sprawy miał co przeciwko Antoniowej Wilgockiey wymówić w uszczerbieniu honoru. Teraz Sąd Ninieyszy sprawy z Ich Okoliczności wyrozumiawszy tudzież z ludzi wyrozumiawszy a ponieważ Opatrzny Woyciech Rejek którego ust wszelka wszczęta się okazyą y do Prawa ta akcya wynoryta się, ktory to jest Franciszek Wietrzycki y Rejek na ten czas mogli być pijanemi ktorych Sąd uwalnia od Obrazu Bożey gdyż strony obiedwie z Inkwizycyi jak strona aktorowa tak y pozwana słowami nieuczciwemi lżyły się publice nie tylko na ustroniu ale y przy urzędzie stante na stole Ukonorowanego Chrystusa Pana. Więc Rejkowi za niedowód Inkwizycyi to jest obmówienie naznacza się plag Nro 30. Panu Pilaszkiewiczowi za uczynienie Solenney protestacyi a niedowiedzenie y podczas kończenia tego sądu felkowanie pomienionego Franciszka Wietrzyckiego na ustępie będącego y przy sądzie corką Jego ktora trzewik zdjąwszy chciała mowiąc że o pysk biję. Tak tedy dyffamacye ażetamuje na ten Sąd...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "17", "pagina": "pag. 6", "data_rok": "1733", "osoby_i_podmioty": "Grzegorz Pilaszkiewicz; Córka Grzegorza Pilaszkiewicza; Antoni Wilgocki; Franciszek Wietrzycki; Jan Borzęcki (administrator); Maciej Kapalski [Matyasz Kapalski] (mieszczanin urzędowski, aktor); Adam Sołoniak [Adam Sotsoniak?]; Antoni Szulciński [Antoni Szuleciński]; Szymon Dudek; Michał Sołoniak [Michał Sotsoniak?]", "kategoria": "Dekret / Protestacja cechowa", "opis_sprawy": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia, publiczna deprekacja przy urzędzie oraz vadium po 4 grzywny i 4 niedziele więzienia, podpis administratora Jana Borzęckiego). Następnie protestacja Macieja Kapalskiego (szewca z Urzędowa) przeciw czeladnikom/młodszym kunsztu szewskiego kraśnickiego (Adamowi Sołoniakowi, Antoniemu Szulcińskiemu, Szymonowi Dudkowi i Michałowi Sołoniakowi) o zrzucenie obuwia w błoto na jarmarku, zabranie pary trzewików i pobicie.", "kwoty_i_podatki": "2 grzywny od Pilaszkiewicza i córki + tydzień więzienia; 2 grzywny od Wietrzyckiego; vadium: 4 grzywny Dworowi, 4 stronie, 4 Sądowi i 4 niedziele więzienia; 6 gr (cena za obuwie)", "transkrypcja": "6.\n[...] aby Pan Grzegorz z Corką swoją dał grzywien dwie Sądowi co in[...] na samok skazani grzywien dwie y więzienia tydzień siedzieć ktorego więzienia nie wynidą poki satysfakcyi w grzywnach nie uczyni tak Dworowi jako Sądowi. Totidem Franciszek Wietrzycki ma dać tak grzywien tak y więzienia siedzieć a po wyjściu z więzienia lub co instanter aby publiczną przy Urzędzie deprekacyą uczynił Panu Pilaszkiewiczowi primo Oycu y stryiom tudzież y mężowi wespól z Małżonką Antoniego Wilgockiego. Vadia zaś na potym któraby strona stronie okazyą dać miała ta strona ma dać grzywien nieodpuszczonych per tertiam partem Dworowi 4 Parti 4 Sądowi 4 y więzienia za szkodę Niedziel 4 siedzieć.\nTen dekret ręką swoią dla wiary podpisuię ja Jan Borzęcki Adm.\nActum Crasnicij Coram Officio Consulari Feria 6ta post Festum Sancti Martini Episcopi 1733 Anno\nPrzed tenże Urząd personaliter stanąwszy Uczciwy Maciej Kapalski solennie się protestował przeciw młodszym kunsztu szewskiego ktory to pomieniony Maciej Kapalski od swego towaru dał gr 6. Ciż młodsi pretendując więcey od tego wozu pomienionemu Kapalskiemu towar Jego w błoto zrzucili z głowy włosy obdarli przy ktorym hałasie zginęło par trzewikow dwie Jemu, czapkę z głowy zdarli celowano towar y głowę zbili a Michał Sołoniak butami w głowę bił y o robotę swoię własną pomieniony Kapalski w Cechu dla znania roboty złożył ktory to protestant iterum atque iterum protestował się że ciż pomienieni młodsi to jest Adam Sołoniak, Antoni Szulciński i Szymon Dudek y Michał Sołoniak w Jarmarku pozbawili y do szkody omieszkania konfuzyi ciężkiey jako złoczyńcę jakiego przyprowadzili na co protestant świadectwo ma.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "18", "pagina": "pag. 6v", "data_rok": "1733", "osoby_i_podmioty": "Matyjasz Kapalski [Kazimierz Kapalski / Maciej Kapalski]; Jan Jaśkowski [Jan Szałkowski?] (świadek); Kazimierz Ambrozek (świadek); Łukaszowa Więcorkowa (świadek); Adam Sołoniak; Michał Sołoniak; Jmć Pan Administrator; Urzędowianie; Bracia Kunsztu Szewskiego Kraśnickiego", "kategoria": "Inkwizycja / Dylacja", "opis_sprawy": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za głowę, urwaniu pary trzewików i biciu przez Adama Sołoniaka; 2) Kazimierz Ambrozek potwierdził zrzucenie roboty w błoto i skargę przed Administratorem o czapkę; 3) Łukaszowa Więcorkowa zeznała o targaniu za czuprynę przez obu Sołoniaków i zniknięciu pary trzewików. Na końcu dylacja w sporze między mieszczanami urzędowskimi a cechem kraśnickim.", "kwoty_i_podatki": "6 gr (zapłacone przez Kapalskiego)", "transkrypcja": "6v\nSub Eodem Actu Mio: Urz:\nNa Instancyą Uczciwego Matyasza Kapalskiego wysłuchana jest Inkwizycya. 1mus Uczciwy Jan Jaśkowski sub Juramento pectorali recognovit: mając robotę alias szewską oddałem przeszchowe do Cechu y inszą powinność także y brat moy oddał, przyszedłszy do Matyaszka Kapalskiego także y On oddał gr 6 a Oni się upominali o drugie gr 6 co tenże Kapalski exkurował się że nie mam niczego przy sobie tylko moia robota, wtym nieczekając na Jego wymowę urwali mu parę trzewikow co On oddawszy gr 6 poszedł za trzewiki wtym Oni szarpając się zrzucili Kapalskiemu robotę z drążkiem y czapkę z głowy zrucili Jemuż y po jarmarku bez czapki chodził y tom widział że Adam Sołoniak czeladnik po ramię bił.\n2dus Testis Uczciwy Kazimierz Ambrozek sub Juramento pectorali recognovit haec formalia co y Uczciwy Jan Jaśkowski jako zrzucono robotę z drążka w błoto skalano y bez czapki chodził jako jaki złoczyńca. Uczciwy Kazimierz Kapalski y przed Jmć Panem Administratorem uskarżali się o zgubę czapki y o towar wziąwszy Sołoniakowi czapkę y oddał Kapalskiemu mowiąc aby poty nosił poki wieczora jego nie będzie wyszedłszy od Pana Administratora wydarł czapkę Sołoniak a Jego czapkę wynalazszy oddali.\n3tia Uczciwa Łukaszowa Więcorkowa recognovit że widziała Sołoniaków obydwóch co za czuprynę targali y Michał butami bił y w tym hałasie trzewików zginęła mi para trzewikow.\nSub Eodem Actu\nRatione pobicia szkody Panów Mieszczanów Urzędowskich z Bracią Kunsztu Szewskiego Kraśnickiego daie się dylacyą do Piątku blisko przyszłego aby strony obiedwie bez żadnych dylacyi Sądu z gotowością stawali ktora strona ma dowody [...] y aby pod temi terminami bez pozwow obiedwie strony stawały.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "19", "pagina": "pag. 7", "data_rok": "1733", "osoby_i_podmioty": "Kazimierz Ambrozek (protestujący); Szymon Dudkowski [Szymon Dudek] (pozwany); Matyjasz Kapalski (aktor); Adam Sołoniak; Michał Sołoniak; Antoni Szuleciński", "kategoria": "Protestacja / Dekret cechowy", "opis_sprawy": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszustwa przy sprzedaży cebuli, co obrażało cały Cech Szewski; 2) dekret w sprawie Matyasza Kapalskiego przeciw braciom kunsztu szewskiego kraśnickiego (Adamowi i Michałowi Sołoniakom, Antoniemu Szulecińskiemu i Szymonowi Dudkowi) — grzywny dla aktora, Sądu i Dworu, 3 dni więzienia, zwrot pary trzewików oraz deprekacja.", "kwoty_i_podatki": "Adam Sołoniak: po 2 grzywny akt. i Sądowi; Michał Sołoniak: po 2 grzywny akt., Sądowi i Dworowi; Antoni Szuleciński: 1 grzywna akt. i Sądowi; Szymon Dudek: 1 grzywna", "transkrypcja": "7.\nSub Eodem Actu\nIterum uczynił Uczciwy Kazimierz Ambrozek solenną protestacyą przeciw Uczciwemu Szymonowi Dudkowskiemu który to protestanto[wi] zadał przy Urzędzie Kraśnickim jako w marnym wianku cebuli sadził y publice wybierał zwijacz oberwany [...] robotę cybularzow y jakoby miał przepraszać Cech Urzędowski Kunsztu Szewskiego tudzież Urząd [...] do dziecka Urzędowskiego y solenniter przepraszać.\nActum Crasnicij Coram Officio Composito Jurato Crasnicensi Feria 6ta post Festum Sancti Martini Episcopi 1733 Anno\nW Sprawie y Akcyey między między Mieszczaninem Urzędowskim to jest Uczciwym Matyaszem Kapalskim Aktorem a Pozwanemi Uczciwemi Bracią Kunsztu Szewskiego to jest Bracią Osobami Sołoniakami y Antonim Szulecińskim a ponieważ się pokazało z Inkwizycyi y Juramentu przy Braci Kunsztu Szewskiego Kraśnickiego Sąd tedy między stronami zważywszy ich tak pobicie Aktora szkodę jak też omieszkania y nie przedanie towaru swego przez pozwanych to nakazuie aby pozwani Aktorowi dali każdy z swey strony Adam Sołoniak aby dał Stronie Aktorowey Grzywien Nro 2 Sądowi Grzywien Nro 2 Michał Sołoniak aby dał Aktorowi Grzywien Nro 2 Dworowi też Grzywien Nro 2 Sądowi też Grzywien Nro 2, Antoni Szuleciński ma dać Grzywnę jedną Aktorowi Sądowi 1, a Sołoniacy zaś mają zaś trzewiki Aktorowi oddać parę iedną. Więzienia maią siedzieć po trzy dni aby jarmarku nie rozpraszali y owszem aby zagodzili z którego więzienia nie wynidą poty nie oddadzą tak Aktorowi jak y Sądowi. Szymon Dudek ma także dać Grzywnę jedną per medium Parti et Judicio wyszedłszy z więzienia aby deprekacyą Aktorowi przy Urzędzie solenną uczynili.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "20", "pagina": "pag. 7v", "data_rok": "1733", "osoby_i_podmioty": "Franciszek Kosidło (rękojemca); Andrzej Synkowicz (rękojemca); Szymon Dudek [Szymon Dudkowicz] (pozwany); Tomasz Marszałek (radca stary, mieszczanin urzędowski); Kazimierz Ambrozek (cechmistrz urzędowski); Franciszek Ilinkowicz [Franciszek Ilnikiewicz / Jelinkiewicz] (brat szewski urzędowski); Kazimierz Wysocki; Andrzej Niedoszewa (mieszczanin urzędowski)", "kategoria": "Rękojemstwo / Deprekacja i ugoda", "opis_sprawy": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzienia w sprawie o wianek cebuli; 2) uroczysta deprekacja Szymona Dudkowicza wobec Kazimierza Ambrozka (w obecności deputowanych z Urzędowa: Tomasza Marszałka i Franciszka Ilinkowicza), w której przyznał się do pomyłki, wskazując na Kazimierza Wysockiego jako winnego, i zobowiązał się zapłacić 3 zł 15 gr kosztów.", "kwoty_i_podatki": "3 zł 15 gr (półczwarta złotego za koszta i fatygę)", "transkrypcja": "7v\nActum Crasnicij Coram Officio Consulari Feria 2da post Festum Sancti Stanislai Kostka 1733 Anno\nPrzy tymże Urzędzie dwóch Mężow Stanowszy Sławetni Franciszek Kosidło Ławnik Andrzej Synkowicz ktorzy wyręczyli Uczciwego Szymona Dudka z więzienia y jako Onegoż maią stawić pomienionego Szymona Dudka do sprawy o zadanie złodziejstwa wianka cebuli Mieszczaninowi Urzędowskiemu którego to inquantum gdyby nie stawili to się sami więzienie osiadać maią pomienieni ktorzy ręczyli.\nActum Crasnicij Coram Officio Consulari Jurato Crasnicensi Feria 2da post Festum Sancti Stanislai Kostka 1733 A[nn]o\nPrzed tymże Urzędem Przysięgłym Kraśnickim przy prezencyi Sławetnych Panów primario Tomasza Marszałka Radcy Starego y Mieszczanina Miasta Urzędowa tudzież przy Sławetnych Kazimierzu Ambrozku, Franciszku Ilinkowiczu Braci Kunsztu Szewskiego solenną deprekacyą uczynił Uczciwy Szymon Dudkowicz Sław: Kazimierzowi Ambrozkowi quondam Cechmistrzowi o zadanie wianka cebuli wybierania z rzeczą przez parobków cybularskich, a że zaś pomieniony Szymon Dudkowicz omylił się że zadał pomienionemu Sław: Ambrozkowi którego to cebuli ukradzenie wianka na Niego się nie pokazało (gdyż się omylił) ale na U: Kazimierza Wysockiego ten wianek cebuli [...] że jego z koni widział także And[rzej] Niedoszewa Mieszczanin Urzędowski jako wytężano wianek cebuli. Z czego przy pomienionym Urzędzie U: Szymon Dudek publiczną deprekacyą uczynił jako już wszyscy wyrażono. Co pomienieni dwaj odebrali per medium za koszta y fatygę pierwszą a drugą deklarował oddać nazajutrz po świcie SSS Trzech Królów zło 3/15 excepto innych kosztów ktore miał przy komplanacyi darować.", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "21", "pagina": "pag. 8", "data_rok": "1733", "osoby_i_podmioty": "Franciszek Kosidło (ławnik, komplanator); Józef Łaszkowicz (ławnik, komplanator); Jan Morel (ławnik, komplanator); Mikołaj Grzymek (szafarz, komplanator); Tomasz Marszałek (deputat z Urzędowa); Franciszek Ilinkowicz (deputat z Urzędowa); Kazimierz Ambrozek (deputat z Urzędowa); Szymon Dudek; Andrzej Zdybiowicz (burmistrz obejmujący); Szymon Marszałek (burmistrz ustępujący); Andrzej Sadowski (pisarz); Józef Jasek [Józef Jasiek?]; Stanisław Bielanek [Stanisław Bielan?]", "kategoria": "Komplanacja / Elekcja prezydencji / Protestacja", "opis_sprawy": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) oraz znakami krzyża deputowanych z Urzędowa (T. Marszałek, F. Ilinkowicz, K. Ambrozek). Następnie dopisek o przekazaniu prezydencji Andrzejowi Zdybiowiczowi przez Szymona Marszałka (29 XI 1733) oraz wyblakła protestacja Andrzeja Sadowskiego i Józefa Jaska przeciw Stanisławowi Bielankowi (przed św. Mikołajem 1733).", "kwoty_i_podatki": "2 grzywny Sądowi i 3 dni więzienia; 3 zł 15 gr (zapisane w kwitacji)", "transkrypcja": "8.\n[...] na którą komplanacyą zasiadało czterech Mężow Sław. Franciszek Kosidło, Jozef Łaszkowicz Ławnicy, Jan Morel Ławnik y Mikołay Grzymek Szafarz, grzywnę dwie Sądowi y więzienia trzy dni siedzieć.\nNa co jako tę sprawę między pomienionym Ambrozkiem [...] zagodzili będąc komplanatorami na to się podpisuiemy:\nFranciszek Kosidło Ław:\nJozef Łaszkowicz Ław:\nJan Morel\nMikołay Grzymek\nMy zaś będąc deputowani z Miasta Urzędowa podpisuiemy swemi rękami znaki krzyża świętego jako nam się stało zadość w deprekacyi y zaręczeniu Sław: jako zaś odda Szymon Dudek zło: Nro 3/15 po SSS Trzech Królach a osobliwie Kazimierz Ambrozek kwitować ze wszystkich pretensyi powinien Jego.\nTomasz Marszałek (+)\nFranciszek Ilinkowicz (+)\nKazimierz Ambrozek (+)\nDnia 29 9bris Odebrał Sławetny Andrzej Zdybiowicz Prezydencyą od Sławetnego Szymona Marszałka.\nEodem Die et Anno Sub Actu Feria 4ta ante Festum Sancti Nicolai Episcopi 1733 Anno\nPrzed tenże Urząd personaliter stanąwszy Sławetny [...] Andrzej Sadowski [...] Józef Jasek [...] solennie się protestowali przeciw Uczciwemu Stanisławowi Bielankowi [...]", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "22", "pagina": "pag. 8v", "data_rok": "1733", "osoby_i_podmioty": "Pan Wietrzycki; Ławnicy; Augustyn Piotrowczyk (aktor); Stanisław Kilianek [Stanisław Jelianek / Lelianek] (pozwany); Małżonka Stanisława Kilianka; Pan Wójt", "kategoria": "Dekret / Zatarg i pobicie", "opis_sprawy": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kiliankiem o zabicie świni (brak dowodu na pobicie świni — potwierdzone wizją wójtowską) oraz o pobicie pijanego Piotrowczyka w sadzie przez Kilianka. Sąd nakazuje Piotrowczykowi 3 zł i 2 grzywny za tłuczenie świni na podwórzu, a Kiliankowi 3 zł dla Piotrowczyka za pobicie i grzywny do Zakrystii oraz Bractwa.", "kwoty_i_podatki": "3 zł (Piotrowczyk Kiliankowi) + 2 grzywny; 3 zł (Kilianek Piotrowczykowi) + 1 grzywna do Zakrystii i Bractwa + 2 grzywny Sądowi", "transkrypcja": "8v\n[Wpis wyblakły u góry:] [...] y przy [...] swojej jako [...] nie [...] podstępem [...] Pan Wietrzycki y Ławnicy [...] słusznie osądzą y nie [...] oglądał się [...] na co świadectwo maią.\nActum Crasnicij Coram Officio Consulari Feria 6ta Ipso Festo Sanctae Barbarae V: et Mar: 1733\nW Sprawie y Akcyey między Uczciwym Augustynem Piotrowczykiem Aktorem a Pozwanym Stanisławem Kiliankiem z stron obydwoch będąc pozwanym z iedney strony od U: Augustyna Piotrowczyka z drugiey strony od Urzędu Woytowskiego o zatłuczenie świni albo zafasowanie co się z Inkwizycyi nie pokazało aby miał Piotrowczyka bić tylko posowat [...] ktorych to świni było kilkoro w kupie. Z czego Sąd nie maiąc dokumentu należytego z czego ta świnia miała ochronę gdyż iż Wizya Urzędna z Woytowskiego Urzędu oglądali w ktorey świni żadnego razu potykanego nie widzieli. Sąd unikając obrazy Bożey Kilianka y Małżonki Jego aby nie przysięgali nakazuie że aby dał Augustyn Piotrowczyk zło: 3 Kiliankowi. Kilianek zaś ma dać za to że się ważył zautować świnię na podwórzu Augustyna Piotrowczyka ma dać co instanter grzywien dwie.\nZa pobicie zaś Aktora pijanego napadłszy w sadzie [...] zamiast wyjścia do chałupy jako sąsiada plecy zbili jako iest w obdukcyi zapisano jako się sami dobrowolnie przyznali żeśmy Augustyna Piotrowczyka mogli uderzyć zechowa albo trzy razy. Za ktore pobicie y koszta cierpliwości maią dać U: Augustynowi grzywien 3 to iest Kilianek...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "23", "pagina": "pag. 9", "data_rok": "1733", "osoby_i_podmioty": "Stanisław Kilianek; Małżonka Stanisława Kilianka; Augustyn Piotrowczyk; Pan Wójt; Samuel Wierzbowski (ekonom generalny Ordynacji Zamoyskiej); Mikołaj Przepada [Pracowity Mikołaj Przepada] (mieszkaniec wsi Budzynia, aktor); Małżonka Mikołaja Przepady; Adam Sołoniak (aktor); Małżonka Adama Sołoniaka; Grzegorz Kępa (pozwany)", "kategoria": "Dekret / Apelacja / Sprawa o kradzież", "opis_sprawy": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu Wójtowi i apelacja Kilianka do Samuela Wierzbowskiego, ekonoma generalnego Ordynacji Zamoyskiej). Następnie sprawa Mikołaja Przepady ze wsi Budzynia i Adama Sołoniaka z małżonkami przeciw Grzegorzowi Kępie o chusty pokradzione, które odnalazły się u pozwanego.", "kwoty_i_podatki": "1 grzywna do Zakrystii i Bractwa; 2 grzywny nieodpuszczone; tydzień więzienia w ratuszu", "transkrypcja": "9.\n[...] i grzywnę do Zakrystyi y Bractwa grzywnę jedną Sądowi ma dać na koniec grzywien dwie nieodpuszczonych. Za to zaś że się wymówił z ktorey że rałożyć go miał [...] Sąd Woytowski z [...] na niego posyłał Pan Woyt y wymowił się słowy takowemi że mnie nie słusznie sądziliście y inne słowa jakoż y Inkwizycya pokazała nakazujemy Ninieyszym dekretem aby dał Kilianek grzywnę jedną y deprekacyą Woytowskiemu Sądowi y ławie uczynić ma w Ratuszu a inquantum by zaś miał być upartym temu dekretowi zadość nie chciał uczynić ma siedzieć Więzienia tydzień za kłótnię dotąd poki się nie zaręczy jako zadość Dekretowi uczyni. Salua zaś złodziejstwa ktore zadała Jego Małżonka Kiliankowa Augustynowi maią mu słowem przy ludziach godnych w domu Aktorow pozwani wrócić. Tym Dekretem strona pozwana nie kontentowała się ale sobie appellowała do Wielmożnego Jmci Pana Samuela Wierzbowskiego Ekonoma Generalnego Ordynacyi Zamoyskiey. Aktor zaś kontentował się aby in loco loci ta sprawa zagodziła się była.\nActum Crasnicij Coram Officio Consulari Feria 6ta ante Festum Sanctae Luciae Proxima 1733 Anno\nW Sprawie y Akcyey między Pracowitym Mikołajem Przepadow ze Wsi Budzynia y Małżonką Jego wespoł z Adamem Sołoniakiem y Małżonką Jego. Według Inkwizycyi opisanych ratio[ne] chust pokradzionych Adamowi Sołoniakowi ktore chusty za Inkwizycyami jakoby się miały znajdować u Grzegorza Kępy. Więc Sąd niechcąc do Juramentu przywodzić Stron obydwoch nakazuiemy Ninieyszym dekretem aby Grzegorz Kępa...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "24", "pagina": "pag. 9v", "data_rok": "1733–1734", "osoby_i_podmioty": "Grzegorz Kępa; Jadwiga [Pracowita Jadwiga]; Mikołaj Przepada; Adam Sołoniak; Szymon Frankiewicz (burmistrz obejmujący); Andrzej Zdybiowicz (burmistrz ustępujący); Kazimierz Ambrozek (mieszczanin urzędowski, protestujący); Synowie Kazimierza Ambrozka; Szymon Dudkowski [Szymon Dudek] (pozwany)", "kategoria": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "opis_sprawy": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzywny Sądowi, z zachowaniem pretensji do pracowitej Jadwigi; 2) kwitacja odbioru 7 chust podpisana krzyżykami przez Mikołaja Przepada i Adama Sołoniaka; 3) objęcie prezydencji przez Szymona Frankiewicza od Andrzeja Zdybiowicza (31 XII 1733); 4) protestacja Kazimierza Ambrozka (z Urzędowa) przeciw Szymonowi Dudkowskiemu o złożenie 3 zł 15 gr z komplanacji do sekwestru zamiast oddania bezpośrednio.", "kwoty_i_podatki": "2 grzywny Sądowi od Grzegorza Kępy; 7 chust; 3 zł 15 gr (półczwarta złotego w sekwestrze)", "transkrypcja": "9v\n[...] według pomienionego spisu chust y do więzienia tego dnia [...] aby oddał za chusty y koszule ktorych siedm oddał mówi Sołoniakowi niechcąc obrazy Bożey czynić między obiema stronami aby będąc młodemi ludźmi y krewnemi swemi podeyrzanemi nie byli, ktoremu to Grzegorzowi salua się zostawia Jadwigą Pracowitą ktorego to Grzegorza czyli winna czyli nie obwiniła. Sądowi zaś tenże Grzegorz ma dać Grzywien dwie co instanter y Aktorow aby instanter oddał co jest w dekrecie naznaczone y przeprosić powinien Aktorow a inquantum by zaś zadość nie uczynił zadość kończenia ma siedzieć poty poko nie odda tak Sądowi tudzież y Aktorom.\nSub Eodem Actu\nStało się zadość z życiem moim według dekretu naznaczonego com odebrał ktorych siedm na co się podpisuiemy jako pisać nieumiejący kładę znak krzyża świętego:\nMikołay Przepad (+)\nAdam Sołoniak (+)\nDnia Ostatniego Grudnia Odebrał Sław Pan Szymon Frankiewicz Prezydencyą Odebrał od Sław: Andrzeja Zdybiowicza na Niedziel 4.\nActum Crasnicij Coram Officio Consulari Feria 3tia post Epiphanias Proxima 1734 Anno\nPrzed tymże Urzędem personaliter stanąwszy Sławetny Kazimierz Ambrozek Mieszczanin Urzędowski Kunsztu Szewskiego z Bracią tegoż Kunsztu y synami swemi solennie się protestował przeciw Uczciwemu Szymonowi Dudkowskiemu Mieszczaninowi Kraśnickiemu kunsztu także szewskiego iż On według Complanacyi zadość w Kraśniku uczynioney zadość nie uczynił w Oddaniu półczwarta złotych ale je do sekwestru Urzędowego oddał...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}, {"nr_skanu": "25", "pagina": "pag. 10", "data_rok": "1734", "osoby_i_podmioty": "Kazimierz Wysocki; Kazimierz Ambrozek; Jmć Pan Administrator Klucza Kraśnickiego (manifestant); Kazimierz Barankowicz (pozwany); Mikołaj Okun [Mikołaj Okun] (aktor); Michał Grymuta (pozwany); Stanisław Sidaczyk [Stanisław Sidacki] (świadek)", "kategoria": "Protestacja / Kontumacja / Dylacja / Inkwizycja", "opis_sprawy": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka cebuli; 2) manifestacja Administratora Klucza Kraśnickiego przeciw Kazimierzowi Barankowiczowi za niestawiennictwo i zniewagę strzelców leśnych (kara 2 grzywien i 2 dni więzienia); 3) dylacja w procesie Mikołaja Okunia przeciw Michałowi Grymucie o zadanie złodziejstwa i zwołanie wszystkich braci kunsztu szewskiego; 4) początek zeznania na instancję Michała Grymuty o słowach Mikołaja Okunia wypowiedzianych przed pustą kamienicą w obecności Stanisława Sidaczyka.", "kwoty_i_podatki": "2 grzywny (paenas duas marcarum per medium Parti et Judicio) i 2 dni więzienia", "transkrypcja": "10.\n[...] ktore półczwarta złotych do rąk będą poki się w Cechu nie oczyści z ukradzenia wianka cebuli Uczciwy Kazimierz Wysocki w Cechu Kunsztu Szewskiego y jaki dekret potka tegoż Wysockiego Cechowy. Oto się iterum atque iterum protestował o swe niewinne koszta y omieszkania przez Uczciwego pomienionego Kazimierza Wysockiego.\nActum Crasnicij Coram Officio Consulari Feria 2da post Dominicam 2dam Epiphaniarum 1734\nPrzed tymże Urzędem Jmć Pan Administrator Klucza Kraśnickiego Manifestował się przeciw Uczciwemu Kazimierzowi Barankowiczowi iż on za dwoma pozwami nie stanął do sądu o zniewagę leśnych strzelców do niego na exekucyą zesłanych ktorym zamiast oddania tego nie tylko w domu ale y na publicznych mieyscach słowy nieuczciwemi beształ na co świadectwo jest. In cujus contumaciam decernitur paenas duas marcarum per medium Parti et Judicio y więzienia dwa dni siedzieć.\nSub Eodem Actu\nW Sprawie y Akcyey między Sławetnym Mikołajem Okuniem a między Sław: Michałem Grymutą ato ratione różnych pretensyi y zadania złodziejstwa w stęwach Grymucie zadanych Sąd daie dyllacyą do dnia jutrzejszego aby wszyscy Bracia Kunsztu Szewskiego stawali z rana po mszu przy ktorych braci aby był porachunek co ktorzy został winien tak Sław Mikołay Okun jako Michał Grymuta pod temi terminami aby bez pozwow stawali z dokumentami przy braci prezentowanemi ktorym braci aby posłał Pan Cechmistrz cechę aby się zeszli do Ratusza Starego.\nSub Eodem Actu\nNa instancyą Sławetnego Michała Grymuty wysłuchana iest Inkwizycya że idąc do kościoła przed kamienicą pustą powiedział Sław Mikołay Okun przed Sław Stanisławem Sidaczykiem...", "link_swa": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251"}];
+    const genData = [{"lp": 1, "imie": "Mikołaj", "nazwisko": "[Cechmistrz szewski]", "wariant_nazwiska": "Nicolaus, Mikołaj", "miejsce": "Kraśnik", "funkcja": "Cechmistrz szewski", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "cechmistrz szewski", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 2, "imie": "Małżonka", "nazwisko": "Adama Sołoniaka", "wariant_nazwiska": "Małżonka Adama Sołoniaka", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Apelacja / Sprawa o kradzież", "skany_list": [23], "skany_roboczo": "#23", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1733", "rola": "Dekret / Apelacja / Sprawa o kradzież", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 3, "imie": "Jmć Pan", "nazwisko": "Administrator", "wariant_nazwiska": "Jmć Pan Administrator", "miejsce": "Kraśnik (z akt)", "funkcja": "Inkwizycja / Dylacja", "skany_list": [18], "skany_roboczo": "#18", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1733", "rola": "Inkwizycja / Dylacja", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}]}, {"lp": 4, "imie": "Kazimierz", "nazwisko": "Ambrozek", "wariant_nazwiska": "Kazimierz Ambrozek", "miejsce": "Urzędów", "funkcja": "Cechmistrz / deputat szewski z Urzędowa", "skany_list": [18, 19, 20, 21, 24, 25], "skany_roboczo": "#18, #19, #20, #21, #24, #25", "zakres_lat": "1733–1734", "liczba_wystapien": 6, "wystapienia": [{"skan": 18, "rok": "1733", "rola": "świadek", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}, {"skan": 19, "rok": "1733", "rola": "protestujący", "opis": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszus..."}, {"skan": 20, "rok": "1733", "rola": "cechmistrz urzędowski", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}, {"skan": 21, "rok": "1733", "rola": "deputat z Urzędowa", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}, {"skan": 24, "rok": "1733", "rola": "mieszczanin urzędowski, protestujący", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}, {"skan": 25, "rok": "1734", "rola": "Protestacja / Kontumacja / Dylacja / Inkwizycja", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 5, "imie": "Kazimierz", "nazwisko": "Barankowicz", "wariant_nazwiska": "Kazimierz Barankowicz", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [25], "skany_roboczo": "#25", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 25, "rok": "1734", "rola": "pozwany", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 6, "imie": "Sebastian", "nazwisko": "Bartoszek", "wariant_nazwiska": "Sebestyan Bartoszek, Sebastian Bartoszek", "miejsce": "Przedmieście Piasek (Kraśnik)", "funkcja": "Wójt przedmiejski z Piasku", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "wójt z Piasku", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 7, "imie": "Mikołaj", "nazwisko": "Biega", "wariant_nazwiska": "Mikołaj Biega", "miejsce": "Kraśnik (z akt)", "funkcja": "świadek", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "świadek", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 8, "imie": "Stanisław", "nazwisko": "Bielanek", "wariant_nazwiska": "Stanisław Bielanek, Stanisław Bielan?", "miejsce": "Kraśnik (z akt)", "funkcja": "Komplanacja / Elekcja prezydencji / Protestacja", "skany_list": [21], "skany_roboczo": "#21", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1733", "rola": "Komplanacja / Elekcja prezydencji / Protestacja", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 9, "imie": "Leybus", "nazwisko": "Boruchowicz", "wariant_nazwiska": "Leybus Boruchowicz", "miejsce": "Kraśnik (z akt)", "funkcja": "starozakonny", "skany_list": [14], "skany_roboczo": "#14", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1733", "rola": "starozakonny", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}]}, {"lp": 10, "imie": "Jan", "nazwisko": "Borzęcki", "wariant_nazwiska": "Jmć Pan Administrator Klucza Kraśnickiego, Jan Borzęcki, Jan Borzęcki Adm.", "miejsce": "Kraśnik / Klucz Kraśnicki", "funkcja": "Administrator Klucza Kraśnickiego", "skany_list": [16, 17, 25], "skany_roboczo": "#16, #17, #25", "zakres_lat": "1733–1734", "liczba_wystapien": 3, "wystapienia": [{"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}, {"skan": 17, "rok": "1733", "rola": "administrator", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}, {"skan": 25, "rok": "1734", "rola": "manifestant", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 11, "imie": "Kazimierz", "nazwisko": "Chmarowicz", "wariant_nazwiska": "Kazimierz Chmarowicz, Kazimierz Chmaro", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [10], "skany_roboczo": "#10", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "pozwany", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}]}, {"lp": 12, "imie": "Pan", "nazwisko": "Chodajowski", "wariant_nazwiska": "Pan Chodajowski, Pan Chodejowski?", "miejsce": "Kraśnik (z akt)", "funkcja": "protestujący; Dekret / Zniesławienie", "skany_list": [15, 16], "skany_roboczo": "#15, #16", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "protestujący", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}]}, {"lp": 13, "imie": "J.", "nazwisko": "Dolinowski", "wariant_nazwiska": "J. Dolinowski?, J. Dolinowski", "miejsce": "Kraśnik", "funkcja": "Urzędnik sądowy XIX w. (atestacja)", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "pisarz/urzędnik XIX w.", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 14, "imie": "Szymon", "nazwisko": "Dudkowski", "wariant_nazwiska": "Szymon Dudek, Szymon Dudkowicz, Szymon Dudkowski", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki / brat szewski", "skany_list": [17, 19, 20, 21, 24], "skany_roboczo": "#17, #19, #20, #21, #24", "zakres_lat": "1733", "liczba_wystapien": 5, "wystapienia": [{"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}, {"skan": 19, "rok": "1733", "rola": "pozwany", "opis": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszus..."}, {"skan": 20, "rok": "1733", "rola": "pozwany", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}, {"skan": 21, "rok": "1733", "rola": "Komplanacja / Elekcja prezydencji / Protestacja", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}, {"skan": 24, "rok": "1733", "rola": "pozwany", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 15, "imie": "Małżonka", "nazwisko": "Franciszka Kosidły", "wariant_nazwiska": "Małżonka Franciszka Kosidły", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Zatarg sąsiedzki", "skany_list": [10], "skany_roboczo": "#10", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "Dekret / Zatarg sąsiedzki", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}]}, {"lp": 16, "imie": "Szymon", "nazwisko": "Frankiewicz", "wariant_nazwiska": "Szymon Frankiewicz", "miejsce": "Kraśnik", "funkcja": "Konsul / burmistrz kraśnicki", "skany_list": [7, 11, 15, 24], "skany_roboczo": "#7, #11, #15, #24", "zakres_lat": "1733–1734", "liczba_wystapien": 4, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "konsul", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 11, "rok": "1734", "rola": "burmistrz ustępujący", "opis": "Trzy wpisy ze stycznia 1734 r.: 1) dylacja w sprawie pobicia między Stanisławem Sidaczykiem a Marcinem Łaszkowiczem Młodszym; 2) przekazanie..."}, {"skan": 15, "rok": "1733", "rola": "burmistrz", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}, {"skan": 24, "rok": "1733", "rola": "burmistrz obejmujący", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 17, "imie": "", "nazwisko": "Frudzyna", "wariant_nazwiska": "Frudzyna, Frudzyna?", "miejsce": "Kraśnik (z akt)", "funkcja": "dziewczyna", "skany_list": [15], "skany_roboczo": "#15", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "dziewczyna", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}]}, {"lp": 18, "imie": "Matyjasz", "nazwisko": "Fruga", "wariant_nazwiska": "Matyasz Fruga, Matyjasz Fruga", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki", "skany_list": [12, 15], "skany_roboczo": "#12, #15", "zakres_lat": "1733–1734", "liczba_wystapien": 2, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "wnioskodawca", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}, {"skan": 15, "rok": "1733", "rola": "świadek", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}]}, {"lp": 19, "imie": "Stanisław", "nazwisko": "Graś Winiarz", "wariant_nazwiska": "Stanisław Graś Winiarz", "miejsce": "Kraśnik (z akt)", "funkcja": "Protestacja / Manifest / Taksa", "skany_list": [14], "skany_roboczo": "#14", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1733", "rola": "Protestacja / Manifest / Taksa", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}]}, {"lp": 20, "imie": "Michał", "nazwisko": "Grymuta", "wariant_nazwiska": "Michał Grymuta", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [25], "skany_roboczo": "#25", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 25, "rok": "1734", "rola": "pozwany", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 21, "imie": "Mikołaj", "nazwisko": "Grzymek", "wariant_nazwiska": "Mikołaj Grzymek", "miejsce": "Kraśnik", "funkcja": "Szafarz miejski / komplanator", "skany_list": [21], "skany_roboczo": "#21", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1733", "rola": "szafarz, komplanator", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 22, "imie": "Mosko", "nazwisko": "Hoplikowicz", "wariant_nazwiska": "Mosko Hoplikowicz", "miejsce": "Kraśnik (z akt)", "funkcja": "obywatel kraśnicki", "skany_list": [14], "skany_roboczo": "#14", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1733", "rola": "obywatel kraśnicki", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}]}, {"lp": 23, "imie": "Franciszek", "nazwisko": "Ilinkowicz", "wariant_nazwiska": "Franciszek Ilnikiewicz, Jelinkiewicz, Franciszek Ilinkowicz", "miejsce": "Urzędów", "funkcja": "Brat szewski / deputat z Urzędowa", "skany_list": [20, 21], "skany_roboczo": "#20, #21", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 20, "rok": "1733", "rola": "brat szewski urzędowski", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}, {"skan": 21, "rok": "1733", "rola": "deputat z Urzędowa", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 24, "imie": "", "nazwisko": "Jadwiga", "wariant_nazwiska": "Jadwiga, Pracowita Jadwiga", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "skany_list": [24], "skany_roboczo": "#24", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 24, "rok": "1733", "rola": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 25, "imie": "Grzegorz", "nazwisko": "Jarzlica", "wariant_nazwiska": "Grzegorz Jarzlica, Jarzlica?", "miejsce": "Kraśnik (z akt)", "funkcja": "Kodykologia / Rachunek", "skany_list": [6], "skany_roboczo": "#6", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 6, "rok": "1733", "rola": "Kodykologia / Rachunek", "opis": "Karta przedtytułowa z luźnymi notatkami ołówkiem/atramentem („Hon... Pisarz Sąd...”) oraz krótkim rachunkiem pieniężnym u dołu karty dotyczą..."}]}, {"lp": 26, "imie": "Józef", "nazwisko": "Jasek", "wariant_nazwiska": "Józef Jasek, Józef Jasiek?", "miejsce": "Kraśnik (z akt)", "funkcja": "Komplanacja / Elekcja prezydencji / Protestacja", "skany_list": [21], "skany_roboczo": "#21", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 21, "rok": "1733", "rola": "Komplanacja / Elekcja prezydencji / Protestacja", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 27, "imie": "Franciszek", "nazwisko": "Jazdyk", "wariant_nazwiska": "Franciszek Jazdyk, Franciszek Jazdykiewicz?", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "pozwany", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 28, "imie": "Jan", "nazwisko": "Jaśkowski", "wariant_nazwiska": "Jan Jaśkowski, Jan Szałkowski?", "miejsce": "Kraśnik (z akt)", "funkcja": "świadek", "skany_list": [18], "skany_roboczo": "#18", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1733", "rola": "świadek", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}]}, {"lp": 29, "imie": "Małżonka", "nazwisko": "Jędrzeja Smeleckiego", "wariant_nazwiska": "Małżonka Jędrzeja Smeleckiego", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret kryminalno-obyczajowy", "skany_list": [9], "skany_roboczo": "#9", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1733", "rola": "Dekret kryminalno-obyczajowy", "opis": "Dekret na małżonkę uczciwego Jędrzeja Smeleckiego złapaną na cudzołóstwie i zbiegłą z więzienia wraz z Michołem z Wyżnicy (który został już ..."}]}, {"lp": 30, "imie": "Matyjasz", "nazwisko": "Kapalski", "wariant_nazwiska": "Maciej Kapalski, Kazimierz Kapalski, Matyjasz Kapalski, Matyasz Kapalski", "miejsce": "Urzędów", "funkcja": "Mieszczanin i szewc urzędowski", "skany_list": [17, 18, 19], "skany_roboczo": "#17, #18, #19", "zakres_lat": "1733", "liczba_wystapien": 3, "wystapienia": [{"skan": 17, "rok": "1733", "rola": "mieszczanin urzędowski, aktor", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}, {"skan": 18, "rok": "1733", "rola": "Inkwizycja / Dylacja", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}, {"skan": 19, "rok": "1733", "rola": "aktor", "opis": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszus..."}]}, {"lp": 31, "imie": "Synowie", "nazwisko": "Kazimierza Ambrozka", "wariant_nazwiska": "Synowie Kazimierza Ambrozka", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "skany_list": [24], "skany_roboczo": "#24", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 24, "rok": "1733", "rola": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 32, "imie": "Stanisław", "nazwisko": "Kilianek", "wariant_nazwiska": "Stanisław Jelianek, Stanisław Lelianek, Stanisław Kilianek, Lelianek", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki / pozwany", "skany_list": [22, 23], "skany_roboczo": "#22, #23", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 22, "rok": "1733", "rola": "pozwany", "opis": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kil..."}, {"skan": 23, "rok": "1733", "rola": "Dekret / Apelacja / Sprawa o kradzież", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 33, "imie": "Franciszek", "nazwisko": "Kosidło", "wariant_nazwiska": "Franciszek Kosidło", "miejsce": "Kraśnik", "funkcja": "Ławnik / cechmistrz kowalski / komplanator", "skany_list": [7, 10, 20, 21], "skany_roboczo": "#7, #10, #20, #21", "zakres_lat": "1733", "liczba_wystapien": 4, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "ławnik, cechmistrz kowalski", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 10, "rok": "1733", "rola": "poszkodowany", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}, {"skan": 20, "rok": "1733", "rola": "rękojemca", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}, {"skan": 21, "rok": "1733", "rola": "ławnik, komplanator", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 34, "imie": "Franciszek", "nazwisko": "Kowal", "wariant_nazwiska": "Franciszek Kowal", "miejsce": "Kraśnik (z akt)", "funkcja": "świadek", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "świadek", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 35, "imie": "Jmć Ksiądz Proboszcz", "nazwisko": "Kraśnicki", "wariant_nazwiska": "Jmć Ksiądz Proboszcz Kraśnicki, Jmć Xiądz Proboszcz", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret kryminalno-obyczajowy", "skany_list": [9], "skany_roboczo": "#9", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1733", "rola": "Dekret kryminalno-obyczajowy", "opis": "Dekret na małżonkę uczciwego Jędrzeja Smeleckiego złapaną na cudzołóstwie i zbiegłą z więzienia wraz z Michołem z Wyżnicy (który został już ..."}]}, {"lp": 36, "imie": "Bracia", "nazwisko": "Kunsztu Szewskiego Kraśnickiego", "wariant_nazwiska": "Bracia Kunsztu Szewskiego Kraśnickiego", "miejsce": "Kraśnik (z akt)", "funkcja": "Inkwizycja / Dylacja", "skany_list": [18], "skany_roboczo": "#18", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1733", "rola": "Inkwizycja / Dylacja", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}]}, {"lp": 37, "imie": "Grzegorz", "nazwisko": "Kępa", "wariant_nazwiska": "Grzegorz Kępa", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki / pozwany", "skany_list": [23, 24], "skany_roboczo": "#23, #24", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 23, "rok": "1733", "rola": "pozwany", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}, {"skan": 24, "rok": "1733", "rola": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 38, "imie": "Paweł", "nazwisko": "Kępa", "wariant_nazwiska": "Paweł Kępa", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki / pozwany", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "pozwany", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 39, "imie": "Herszko", "nazwisko": "Leybusiowicz", "wariant_nazwiska": "Herszko Leybusiowicz", "miejsce": "Kraśnik (z akt)", "funkcja": "manifestant", "skany_list": [14], "skany_roboczo": "#14", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1733", "rola": "manifestant", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}]}, {"lp": 40, "imie": "", "nazwisko": "Maciek", "wariant_nazwiska": "Maciek", "miejsce": "Kraśnik (z akt)", "funkcja": "Wizja urzędowa / Protestacja", "skany_list": [15], "skany_roboczo": "#15", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "Wizja urzędowa / Protestacja", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}]}, {"lp": 41, "imie": "Szymon", "nazwisko": "Marszałek", "wariant_nazwiska": "Szymon Marszałek", "miejsce": "Kraśnik", "funkcja": "Konsul / burmistrz kraśnicki", "skany_list": [7, 12, 21], "skany_roboczo": "#7, #12, #21", "zakres_lat": "1733–1734", "liczba_wystapien": 3, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "konsul", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 12, "rok": "1734", "rola": "burmistrz obejmujący", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}, {"skan": 21, "rok": "1733", "rola": "burmistrz ustępujący", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 42, "imie": "Tomasz", "nazwisko": "Marszałek", "wariant_nazwiska": "Tomasz Marszałek", "miejsce": "Urzędów", "funkcja": "Radca stary i deputat z Urzędowa", "skany_list": [20, 21], "skany_roboczo": "#20, #21", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 20, "rok": "1733", "rola": "radca stary, mieszczanin urzędowski", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}, {"skan": 21, "rok": "1733", "rola": "deputat z Urzędowa", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 43, "imie": "Małżonka", "nazwisko": "Mikołaja Przepady", "wariant_nazwiska": "Małżonka Mikołaja Przepady", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Apelacja / Sprawa o kradzież", "skany_list": [23], "skany_roboczo": "#23", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1733", "rola": "Dekret / Apelacja / Sprawa o kradzież", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 44, "imie": "Jan", "nazwisko": "Morel", "wariant_nazwiska": "Joannes Morel, Jan Morel", "miejsce": "Kraśnik", "funkcja": "Cechmistrz tkacki / ławnik / komplanator", "skany_list": [7, 21], "skany_roboczo": "#7, #21", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "cechmistrz tkacki", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 21, "rok": "1733", "rola": "ławnik, komplanator", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 45, "imie": "Szyjowa", "nazwisko": "Moskowiczowa", "wariant_nazwiska": "Szyjowa Moskowiczowa, Niewierna Szyjowa Moskowiczowa", "miejsce": "Kraśnik (z akt)", "funkcja": "Wizja urzędowa / Protestacja", "skany_list": [15], "skany_roboczo": "#15", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "Wizja urzędowa / Protestacja", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}]}, {"lp": 46, "imie": "Tomasz", "nazwisko": "Młynarczyk", "wariant_nazwiska": "Tomasz Młynarczyk", "miejsce": "Góry i Podlesie (Kraśnik)", "funkcja": "Wójt przedmiejski na Górach i Podlesiu", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "wójt na Górach i Podlesiu", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 47, "imie": "Andrzej", "nazwisko": "Niedoszewa", "wariant_nazwiska": "Andrzej Niedoszewa", "miejsce": "Urzędów", "funkcja": "mieszczanin urzędowski", "skany_list": [20], "skany_roboczo": "#20", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1733", "rola": "mieszczanin urzędowski", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}]}, {"lp": 48, "imie": "Antoni", "nazwisko": "Nowacki", "wariant_nazwiska": "Antoni Nowacki", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany; Dekret / Zniesławienie", "skany_list": [15, 16], "skany_roboczo": "#15, #16", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "pozwany", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}]}, {"lp": 49, "imie": "Mikołaj", "nazwisko": "Okun", "wariant_nazwiska": "Mikołaj Okun", "miejsce": "Kraśnik", "funkcja": "Ławnik kraśnicki / cechmistrz", "skany_list": [7, 25], "skany_roboczo": "#7, #25", "zakres_lat": "1733–1734", "liczba_wystapien": 2, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "ławnik", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 25, "rok": "1734", "rola": "aktor", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 50, "imie": "Małżonka", "nazwisko": "Pana Chodajowskiego", "wariant_nazwiska": "Małżonka Pana Chodajowskiego", "miejsce": "Kraśnik (z akt)", "funkcja": "Wizja urzędowa / Protestacja; Dekret / Zniesławienie", "skany_list": [15, 16], "skany_roboczo": "#15, #16", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "Wizja urzędowa / Protestacja", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}]}, {"lp": 51, "imie": "Córka", "nazwisko": "Pawła Kępy", "wariant_nazwiska": "Córka Pawła Kępy", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Przechowanie rzeczy / Dylacja", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "Dekret / Przechowanie rzeczy / Dylacja", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 52, "imie": "Grzegorz", "nazwisko": "Pilaszkiewicz", "wariant_nazwiska": "Grzegorz Pilaszkiewicz", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki", "skany_list": [13, 14, 16, 17], "skany_roboczo": "#13, #14, #16, #17", "zakres_lat": "1733", "liczba_wystapien": 4, "wystapienia": [{"skan": 13, "rok": "1733", "rola": "protestujący", "opis": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego..."}, {"skan": 14, "rok": "1733", "rola": "Protestacja / Manifest / Taksa", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}, {"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}]}, {"lp": 53, "imie": "Wawrzyniec", "nazwisko": "Pilaszkiewicz", "wariant_nazwiska": "Laurentius Pilaszkiewicz, Wawrzyniec Pilaszkiewicz", "miejsce": "Kraśnik", "funkcja": "Wójt kraśnicki", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "wójt", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 54, "imie": "Córka Grzegorza", "nazwisko": "Pilaszkiewicza", "wariant_nazwiska": "Małżonka Antoniego Wilgockiego, Córka Grzegorza Pilaszkiewicza", "miejsce": "Kraśnik", "funkcja": "Mieszczka kraśnicka", "skany_list": [10, 13, 14, 16, 17], "skany_roboczo": "#10, #13, #14, #16, #17", "zakres_lat": "1733", "liczba_wystapien": 5, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "aktorka", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}, {"skan": 13, "rok": "1733", "rola": "córka Grzegorza Pilaszkiewicza", "opis": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego..."}, {"skan": 14, "rok": "1733", "rola": "Protestacja / Manifest / Taksa", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}, {"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}]}, {"lp": 55, "imie": "Augustyn", "nazwisko": "Piotrowczyk", "wariant_nazwiska": "Augustyn Piotrowczyk", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki / aktor", "skany_list": [22, 23], "skany_roboczo": "#22, #23", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 22, "rok": "1733", "rola": "aktor", "opis": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kil..."}, {"skan": 23, "rok": "1733", "rola": "Dekret / Apelacja / Sprawa o kradzież", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 56, "imie": "Młynarka", "nazwisko": "podmiejska", "wariant_nazwiska": "Młynarka podmiejska", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwana", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "pozwana", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 57, "imie": "Mikołaj", "nazwisko": "Przepada", "wariant_nazwiska": "Pracowity Mikołaj Przepada, Mikołaj Przepada", "miejsce": "Budzyń", "funkcja": "Chłop ze wsi Budzynia", "skany_list": [23, 24], "skany_roboczo": "#23, #24", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 23, "rok": "1733", "rola": "mieszkaniec wsi Budzynia, aktor", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}, {"skan": 24, "rok": "1733", "rola": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 58, "imie": "Wojciech", "nazwisko": "Rejek", "wariant_nazwiska": "Wojciech Rejek, Wojciech Rojek", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Zniesławienie", "skany_list": [16], "skany_roboczo": "#16", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}]}, {"lp": 59, "imie": "", "nazwisko": "Rochla", "wariant_nazwiska": "Rochla, Rochla?", "miejsce": "Kraśnik (z akt)", "funkcja": "strona ugody", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "strona ugody", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 60, "imie": "Jmć Pan", "nazwisko": "Rotmistrz", "wariant_nazwiska": "Jmć Pan Rotmistrz", "miejsce": "Kraśnik (z akt)", "funkcja": "Inkwizycja / Elekcja prezydencji / Asekuracja", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "Inkwizycja / Elekcja prezydencji / Asekuracja", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 61, "imie": "Marcin", "nazwisko": "Russowski", "wariant_nazwiska": "Marcin Russowski", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "pozwany", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 62, "imie": "Andrzej", "nazwisko": "Sadowski", "wariant_nazwiska": "Andrzej Sadowski", "miejsce": "Kraśnik", "funkcja": "Pisarz miejski kraśnicki", "skany_list": [15, 21], "skany_roboczo": "#15, #21", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "pisarz", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}, {"skan": 21, "rok": "1733", "rola": "pisarz", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 63, "imie": "Panowie", "nazwisko": "Sczucki", "wariant_nazwiska": "Panowie Sczucki, IchMć Panowie Sczucki", "miejsce": "Kraśnik (z akt)", "funkcja": "aktorowie", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "aktorowie", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 64, "imie": "Stanisław", "nazwisko": "Sidaczyk", "wariant_nazwiska": "Stanisław Sidak, Stanisław Sidacki, Stanisław Sidaczyk", "miejsce": "Kraśnik", "funkcja": "Mieszczanin / świadek / aktor", "skany_list": [11, 13, 25], "skany_roboczo": "#11, #13, #25", "zakres_lat": "1733–1734", "liczba_wystapien": 3, "wystapienia": [{"skan": 11, "rok": "1734", "rola": "aktor", "opis": "Trzy wpisy ze stycznia 1734 r.: 1) dylacja w sprawie pobicia między Stanisławem Sidaczykiem a Marcinem Łaszkowiczem Młodszym; 2) przekazanie..."}, {"skan": 13, "rok": "1733", "rola": "aktor", "opis": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego..."}, {"skan": 25, "rok": "1734", "rola": "świadek", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 65, "imie": "Jędrzej", "nazwisko": "Smelecki", "wariant_nazwiska": "Jędrzej Smelecki, Jędrzej Smęlecki?", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret kryminalno-obyczajowy", "skany_list": [9], "skany_roboczo": "#9", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1733", "rola": "Dekret kryminalno-obyczajowy", "opis": "Dekret na małżonkę uczciwego Jędrzeja Smeleckiego złapaną na cudzołóstwie i zbiegłą z więzienia wraz z Michołem z Wyżnicy (który został już ..."}]}, {"lp": 66, "imie": "Mikołaj", "nazwisko": "Smyk", "wariant_nazwiska": "Mikołaj Smyk", "miejsce": "Kraśnik (z akt)", "funkcja": "świadek", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "świadek", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 67, "imie": "Adam", "nazwisko": "Sołoniak", "wariant_nazwiska": "Adam Sotsoniak?, Adam Sołoniak", "miejsce": "Kraśnik", "funkcja": "Brat kunsztu szewskiego / aktor", "skany_list": [17, 18, 19, 23, 24], "skany_roboczo": "#17, #18, #19, #23, #24", "zakres_lat": "1733", "liczba_wystapien": 5, "wystapienia": [{"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}, {"skan": 18, "rok": "1733", "rola": "Inkwizycja / Dylacja", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}, {"skan": 19, "rok": "1733", "rola": "Protestacja / Dekret cechowy", "opis": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszus..."}, {"skan": 23, "rok": "1733", "rola": "aktor", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}, {"skan": 24, "rok": "1733", "rola": "Dekret / Kwitacja / Elekcja prezydencji / Protestacja", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 68, "imie": "Michał", "nazwisko": "Sołoniak", "wariant_nazwiska": "Michał Sotsoniak?, Michał Sołoniak", "miejsce": "Kraśnik", "funkcja": "Brat kunsztu szewskiego", "skany_list": [17, 18, 19], "skany_roboczo": "#17, #18, #19", "zakres_lat": "1733", "liczba_wystapien": 3, "wystapienia": [{"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}, {"skan": 18, "rok": "1733", "rola": "Inkwizycja / Dylacja", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}, {"skan": 19, "rok": "1733", "rola": "Protestacja / Dekret cechowy", "opis": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszus..."}]}, {"lp": 69, "imie": "Małżonka", "nazwisko": "Stanisława Kilianka", "wariant_nazwiska": "Małżonka Stanisława Kilianka", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Zatarg i pobicie; Dekret / Apelacja / Sprawa o kradzież", "skany_list": [22, 23], "skany_roboczo": "#22, #23", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 22, "rok": "1733", "rola": "Dekret / Zatarg i pobicie", "opis": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kil..."}, {"skan": 23, "rok": "1733", "rola": "Dekret / Apelacja / Sprawa o kradzież", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 70, "imie": "Benedykt", "nazwisko": "Strzałkowski", "wariant_nazwiska": "Benedykt Strzałkowski", "miejsce": "Kraśnik (z akt)", "funkcja": "świadek", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "świadek", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 71, "imie": "Andrzej", "nazwisko": "Synkowicz", "wariant_nazwiska": "Andrzej Synkowicz", "miejsce": "Kraśnik (z akt)", "funkcja": "rękojemca", "skany_list": [20], "skany_roboczo": "#20", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 20, "rok": "1733", "rola": "rękojemca", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}]}, {"lp": 72, "imie": "Szymon", "nazwisko": "Synkowicz", "wariant_nazwiska": "Szymon Synkowicz", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [13], "skany_roboczo": "#13", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1733", "rola": "pozwany", "opis": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego..."}]}, {"lp": 73, "imie": "Jędrzejowa", "nazwisko": "Synkowiczowa", "wariant_nazwiska": "Jędrzejowa Synkowiczowa", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwana", "skany_list": [10], "skany_roboczo": "#10", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "pozwana", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}]}, {"lp": 74, "imie": "Szymonowa", "nazwisko": "Synkowiczowa", "wariant_nazwiska": "Szymonowa Synkowiczowa", "miejsce": "Kraśnik (z akt)", "funkcja": "Wizja urzędowa / Protestacja", "skany_list": [15], "skany_roboczo": "#15", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 15, "rok": "1733", "rola": "Wizja urzędowa / Protestacja", "opis": "Dwa wpisy z przełomu października i listopada 1733 r.: 1) wizja studni przy winiarni na żądanie Szyjowej Moskowiczowej w sprawie wlanego dzi..."}]}, {"lp": 75, "imie": "Antoni", "nazwisko": "Szulciński", "wariant_nazwiska": "Antoni Szuleciński, Antoni Szulciński", "miejsce": "Kraśnik", "funkcja": "Brat kunsztu szewskiego", "skany_list": [10, 17], "skany_roboczo": "#10, #17", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "Dekret / Zatarg sąsiedzki", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}, {"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}]}, {"lp": 76, "imie": "Antoni", "nazwisko": "Szuleciński", "wariant_nazwiska": "Antoni Szuleciński", "miejsce": "Kraśnik (z akt)", "funkcja": "Protestacja / Dekret cechowy", "skany_list": [19], "skany_roboczo": "#19", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 19, "rok": "1733", "rola": "Protestacja / Dekret cechowy", "opis": "Dwa wpisy z listopada 1733 r.: 1) protestacja Kazimierza Ambrozka przeciw Szymonowi Dudkowskiemu za publiczne zarzucenie przy urzędzie oszus..."}]}, {"lp": 77, "imie": "Małżonka", "nazwisko": "Szymona Synkowicza", "wariant_nazwiska": "Małżonka Szymona Synkowicza", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwana", "skany_list": [13], "skany_roboczo": "#13", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 13, "rok": "1733", "rola": "pozwana", "opis": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego..."}]}, {"lp": 78, "imie": "Kazimierzowa", "nazwisko": "Tokarczykowa", "wariant_nazwiska": "Kazimierzowa Tokarczykowa", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwana", "skany_list": [10], "skany_roboczo": "#10", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "pozwana", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}]}, {"lp": 79, "imie": "Albert", "nazwisko": "Tokarz", "wariant_nazwiska": "Albert Tokarz", "miejsce": "Kraśnik", "funkcja": "Ławnik kraśnicki", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "ławnik", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 80, "imie": "Tomasz", "nazwisko": "Tyrawski", "wariant_nazwiska": "Tomasz Tyrawski", "miejsce": "Kraśnik (z akt)", "funkcja": "Protestacja / Manifest / Taksa", "skany_list": [14], "skany_roboczo": "#14", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 14, "rok": "1733", "rola": "Protestacja / Manifest / Taksa", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}]}, {"lp": 81, "imie": "", "nazwisko": "Urzędowianie", "wariant_nazwiska": "Urzędowianie", "miejsce": "Kraśnik (z akt)", "funkcja": "Inkwizycja / Dylacja", "skany_list": [18], "skany_roboczo": "#18", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1733", "rola": "Inkwizycja / Dylacja", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}]}, {"lp": 82, "imie": "Paweł", "nazwisko": "Wiatrek", "wariant_nazwiska": "Paweł Wiatrek", "miejsce": "Przedmieście Zarzecze (Kraśnik)", "funkcja": "Wójt przedmiejski z Zarzecza", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "wójt z Zarzecza", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 83, "imie": "Samuel", "nazwisko": "Wierzbowski", "wariant_nazwiska": "Samuel Wierzbowski", "miejsce": "Ordynacja Zamoyska", "funkcja": "Ekonom Generalny Ordynacji Zamoyskiej", "skany_list": [23], "skany_roboczo": "#23", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 23, "rok": "1733", "rola": "ekonom generalny Ordynacji Zamoyskiej", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 84, "imie": "Franciszek", "nazwisko": "Wietrzycki", "wariant_nazwiska": "Franciszek Wietrzycki", "miejsce": "Kraśnik", "funkcja": "Ławnik kraśnicki / pozwany", "skany_list": [7, 13, 14, 16, 17], "skany_roboczo": "#7, #13, #14, #16, #17", "zakres_lat": "1733", "liczba_wystapien": 5, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "ławnik", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 13, "rok": "1733", "rola": "pozwany", "opis": "Dwa wpisy na pag. 4: 1) dekret w sprawie pobicia oraz sporu o opłatę za spodnie między Stanisławem Sidaczykiem a Szymonem Synkowiczem i jego..."}, {"skan": 14, "rok": "1733", "rola": "Protestacja / Manifest / Taksa", "opis": "Trzy wpisy z października 1733 r.: 1) dokończenie protestacji Grzegorza Pilaszkiewicza i córki przeciw Franciszkowi Wietrzyckiemu o zniesław..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}, {"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}]}, {"lp": 85, "imie": "Pan", "nazwisko": "Wietrzycki", "wariant_nazwiska": "Pan Wietrzycki", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Zatarg i pobicie", "skany_list": [22], "skany_roboczo": "#22", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1733", "rola": "Dekret / Zatarg i pobicie", "opis": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kil..."}]}, {"lp": 86, "imie": "Sebastian", "nazwisko": "Wietrzycki", "wariant_nazwiska": "Sebastian Wietrzycki, Sobestian Wietrzicki", "miejsce": "Kraśnik (z akt)", "funkcja": "Inkwizycja / Elekcja prezydencji / Asekuracja", "skany_list": [12], "skany_roboczo": "#12", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 12, "rok": "1734", "rola": "Inkwizycja / Elekcja prezydencji / Asekuracja", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 87, "imie": "Adam", "nazwisko": "Wilczyński", "wariant_nazwiska": "Adam Wilczyński", "miejsce": "Kraśnik", "funkcja": "Konsul / burmistrz kraśnicki", "skany_list": [7, 11, 12], "skany_roboczo": "#7, #11, #12", "zakres_lat": "1733–1734", "liczba_wystapien": 3, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "konsul", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 11, "rok": "1734", "rola": "burmistrz obejmujący", "opis": "Trzy wpisy ze stycznia 1734 r.: 1) dylacja w sprawie pobicia między Stanisławem Sidaczykiem a Marcinem Łaszkowiczem Młodszym; 2) przekazanie..."}, {"skan": 12, "rok": "1734", "rola": "burmistrz ustępujący", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}]}, {"lp": 88, "imie": "Antoni", "nazwisko": "Wilgocki", "wariant_nazwiska": "Antoni Wilgocki", "miejsce": "Kraśnik", "funkcja": "Mieszczanin kraśnicki", "skany_list": [10, 16, 17], "skany_roboczo": "#10, #16, #17", "zakres_lat": "1733", "liczba_wystapien": 3, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "aktor", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}, {"skan": 16, "rok": "1733", "rola": "Dekret / Zniesławienie", "opis": "Dokończenie protestacji Pana Chodajowskiego (popychanie żony i rozerwanie pierzyny) oraz obszerny wywód dekretowy w procesie Grzegorza Pilas..."}, {"skan": 17, "rok": "1733", "rola": "Dekret / Protestacja cechowa", "opis": "Dokończenie dekretu w sprawie Pilaszkiewiczów i Wilgockiego przeciw Franciszkowi Wietrzyckiemu (grzywny Sądowi i Dworowi, tydzień więzienia,..."}]}, {"lp": 89, "imie": "Antoni", "nazwisko": "Winiarz", "wariant_nazwiska": "Antoni Winiarz", "miejsce": "Kraśnik (z akt)", "funkcja": "aktor", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "aktor", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 90, "imie": "Łukaszowa", "nazwisko": "Więcorkowa", "wariant_nazwiska": "Łukaszowa Więcorkowa", "miejsce": "Kraśnik (z akt)", "funkcja": "świadek", "skany_list": [18], "skany_roboczo": "#18", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 18, "rok": "1733", "rola": "świadek", "opis": "Trzy zaprzysiężone zeznania świadków na żądanie Matyasza Kapalskiego (mieszczanina urzędowskiego): 1) Jan Jaśkowski zeznał o szarpaniu za gł..."}]}, {"lp": 91, "imie": "Kazimierz", "nazwisko": "Wysocki", "wariant_nazwiska": "Kazimierz Wysocki", "miejsce": "Kraśnik (z akt)", "funkcja": "Rękojemstwo / Deprekacja i ugoda; Protestacja / Kontumacja / Dylacja / Inkwizycja", "skany_list": [20, 25], "skany_roboczo": "#20, #25", "zakres_lat": "1733–1734", "liczba_wystapien": 2, "wystapienia": [{"skan": 20, "rok": "1733", "rola": "Rękojemstwo / Deprekacja i ugoda", "opis": "Dwa wpisy z poniedziałku po św. Stanisławie Kostce 1733 r.: 1) rękojemstwo Franciszka Kosidły i Andrzeja Synkowicza za Szymona Dudka z więzi..."}, {"skan": 25, "rok": "1734", "rola": "Protestacja / Kontumacja / Dylacja / Inkwizycja", "opis": "Cztery wpisy ze stycznia 1734 r.: 1) dokończenie protestacji w sprawie sekwestru i oczyszczenia się w cechu Kazimierza Wysockiego z wianka c..."}]}, {"lp": 92, "imie": "Pan Administrator", "nazwisko": "Wyżnicki", "wariant_nazwiska": "Pan Administrator Wyżnicki", "miejsce": "Wyżnica", "funkcja": "Dekret kryminalno-obyczajowy", "skany_list": [9], "skany_roboczo": "#9", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1733", "rola": "Dekret kryminalno-obyczajowy", "opis": "Dekret na małżonkę uczciwego Jędrzeja Smeleckiego złapaną na cudzołóstwie i zbiegłą z więzienia wraz z Michołem z Wyżnicy (który został już ..."}]}, {"lp": 93, "imie": "Pan", "nazwisko": "Wójt", "wariant_nazwiska": "Pan Wójt", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Zatarg i pobicie; Dekret / Apelacja / Sprawa o kradzież", "skany_list": [22, 23], "skany_roboczo": "#22, #23", "zakres_lat": "1733", "liczba_wystapien": 2, "wystapienia": [{"skan": 22, "rok": "1733", "rola": "Dekret / Zatarg i pobicie", "opis": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kil..."}, {"skan": 23, "rok": "1733", "rola": "Dekret / Apelacja / Sprawa o kradzież", "opis": "Dokończenie dekretu w sprawie Piotrowczyka z Kiliankiem (nakaz grzywny do Zakrystii i Bractwa oraz Sądowi, przeprosiny za słowa przeciw Panu..."}]}, {"lp": 94, "imie": "Michał", "nazwisko": "z Wyżnicy", "wariant_nazwiska": "Michał z Wyżnicy, Michoł z Wyżnicy", "miejsce": "Wyżnica", "funkcja": "Dekret kryminalno-obyczajowy", "skany_list": [9], "skany_roboczo": "#9", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 9, "rok": "1733", "rola": "Dekret kryminalno-obyczajowy", "opis": "Dekret na małżonkę uczciwego Jędrzeja Smeleckiego złapaną na cudzołóstwie i zbiegłą z więzienia wraz z Michołem z Wyżnicy (który został już ..."}]}, {"lp": 95, "imie": "Andrzej", "nazwisko": "Zdybiowicz", "wariant_nazwiska": "Andrzej Zdybiowicz", "miejsce": "Kraśnik", "funkcja": "Konsul / burmistrz / cechmistrz kuśnierski", "skany_list": [7, 21, 24], "skany_roboczo": "#7, #21, #24", "zakres_lat": "1733", "liczba_wystapien": 3, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "konsul, cechmistrz kuśnierski", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 21, "rok": "1733", "rola": "burmistrz obejmujący", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}, {"skan": 24, "rok": "1733", "rola": "burmistrz ustępujący", "opis": "Cztery wpisy z grudnia 1733 r. i stycznia 1734 r.: 1) dokończenie dekretu nakazującego Grzegorzowi Kępie oddać 7 chust oraz zapłacić 2 grzyw..."}]}, {"lp": 96, "imie": "", "nazwisko": "Zipcio", "wariant_nazwiska": "Zipcio, Lipcio?", "miejsce": "Kraśnik (z akt)", "funkcja": "ojciec aktorki", "skany_list": [10], "skany_roboczo": "#10", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 10, "rok": "1733", "rola": "ojciec aktorki", "opis": "Sprawa Antoniego Wilgockiego i jego małżonki przeciw Kazimierzowej Chmarowiczowej, Kazimierzowej Tokarczykowej i Jędrzejowej Synkowiczowej o..."}]}, {"lp": 97, "imie": "Jakub", "nazwisko": "Zysko", "wariant_nazwiska": "Jakub Zysko", "miejsce": "Kraśnik", "funkcja": "Ławnik kraśnicki", "skany_list": [7], "skany_roboczo": "#7", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "ławnik", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}]}, {"lp": 98, "imie": "Sebastian", "nazwisko": "Łaciński", "wariant_nazwiska": "Sebastian Łaciński, Sebestyan Łaciński", "miejsce": "Kraśnik (z akt)", "funkcja": "aktor", "skany_list": [8], "skany_roboczo": "#8", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 8, "rok": "1733", "rola": "aktor", "opis": "Trzy sprawy z piątku po Narodzeniu NMP 1733 r.: 1) proces IchMć Panów Sczuckich przeciw Pawłowi Kępie o przechowanie rzeczy szlacheckich wyn..."}]}, {"lp": 99, "imie": "Józef", "nazwisko": "Łaszkowicz", "wariant_nazwiska": "Józef Laszkowicz, Józef Łaszkowicz", "miejsce": "Kraśnik", "funkcja": "Ławnik kraśnicki / komplanator", "skany_list": [7, 12, 21], "skany_roboczo": "#7, #12, #21", "zakres_lat": "1733–1734", "liczba_wystapien": 3, "wystapienia": [{"skan": 7, "rok": "1733", "rola": "ławnik", "opis": "Uroczysta elekcja władz miejskich Kraśnika (wójta, konsulów, ławników, cechmistrzów oraz wójtów przedmiejskich z Piasku, Zarzecza, Gór i Pod..."}, {"skan": 12, "rok": "1734", "rola": "świadek", "opis": "Trzy wpisy z lutego 1734 r.: 1) zeznanie świadka Mikołaja Biegi na rzecz Matyasza Frugi w sprawie ugody z Rochlą za 8 zł (w obecności Benedy..."}, {"skan": 21, "rok": "1733", "rola": "ławnik, komplanator", "opis": "Dokończenie komplanacji w sprawie urzędowskiej z własnoręcznymi podpisami komplanatorów (F. Kosidło, J. Łaszkowicz, J. Morel, M. Grzymek) or..."}]}, {"lp": 100, "imie": "Marcin", "nazwisko": "Łaszkowicz Młodszy", "wariant_nazwiska": "Marcin Łaszkowicz Młodszy", "miejsce": "Kraśnik (z akt)", "funkcja": "pozwany", "skany_list": [11], "skany_roboczo": "#11", "zakres_lat": "1734", "liczba_wystapien": 1, "wystapienia": [{"skan": 11, "rok": "1734", "rola": "pozwany", "opis": "Trzy wpisy ze stycznia 1734 r.: 1) dylacja w sprawie pobicia między Stanisławem Sidaczykiem a Marcinem Łaszkowiczem Młodszym; 2) przekazanie..."}]}, {"lp": 101, "imie": "", "nazwisko": "Ławnicy", "wariant_nazwiska": "Ławnicy", "miejsce": "Kraśnik (z akt)", "funkcja": "Dekret / Zatarg i pobicie", "skany_list": [22], "skany_roboczo": "#22", "zakres_lat": "1733", "liczba_wystapien": 1, "wystapienia": [{"skan": 22, "rok": "1733", "rola": "Dekret / Zatarg i pobicie", "opis": "Dokończenie wyblakłego wpisu z pag. 8 oraz dekret z 4 XII 1733 r. (św. Barbary) w sprawie między Augustynem Piotrowczykiem a Stanisławem Kil..."}]}];
+
+    let filteredMain = [...mainData];
+    let filteredGen = [...genData];
+
+    let mainCurrentPage = 1;
+    const mainPageSize = 25;
+    let mainSortCol = 'nr_skanu';
+    let mainSortAsc = true;
+
+    let genCurrentPage = 1;
+    const genPageSize = 25;
+    let genSortCol = 'lp';
+    let genSortAsc = true;
+
+    let currentModalScan = null;
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '';
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'main-tab') renderMainTable();
+      if (tabId === 'genealogy-tab') renderGenTable();
+      if (typeof window.scrollTo === 'function') window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GŁÓWNEJ
+    function filterMainData() {
+      const q = (document.getElementById('mainSearchInput').value || '').toLowerCase().trim();
+      const cat = document.getElementById('mainCategoryFilter').value;
+      const cent = document.getElementById('mainCenturyFilter').value;
+
+      filteredMain = mainData.filter(d => {
+        if (cat && d.kategoria !== cat) return false;
+        if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
+        if (!q) return true;
+        const opis = d.opis_pozycji || d.opis_sprawy || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        return (
+          String(d.nr_skanu).includes(q) ||
+          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
+          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
+          opis.toLowerCase().includes(q) ||
+          kwoty.toLowerCase().includes(q) ||
+          (d.transkrypcja && d.transkrypcja.toLowerCase().includes(q))
+        );
+      });
+
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function resetMainFilters() {
+      document.getElementById('mainSearchInput').value = '';
+      document.getElementById('mainCategoryFilter').value = '';
+      document.getElementById('mainCenturyFilter').value = '';
+      filteredMain = [...mainData];
+      mainCurrentPage = 1;
+      renderMainTable();
+    }
+
+    function sortMainTable(col) {
+      if (mainSortCol === col) {
+        mainSortAsc = !mainSortAsc;
+      } else {
+        mainSortCol = col;
+        mainSortAsc = true;
+      }
+      filteredMain.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'nr_skanu') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return mainSortAsc ? -1 : 1;
+        if (vA > vB) return mainSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderMainTable();
+    }
+
+    function renderMainTable() {
+      const tbody = document.getElementById('mainTableBody');
+      if (!tbody) return;
+      const total = filteredMain.length;
+      const totalPages = Math.ceil(total / mainPageSize) || 1;
+      if (mainCurrentPage > totalPages) mainCurrentPage = totalPages;
+
+      const start = (mainCurrentPage - 1) * mainPageSize;
+      const end = Math.min(start + mainPageSize, total);
+      const pageData = filteredMain.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} wpisów (Strona ${mainCurrentPage} z ${totalPages})`
+        : 'Brak wyników wyszukiwania';
+      const pageText = `${mainCurrentPage} / ${totalPages}`;
+
+      ['mainPaginationInfo', 'mainPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['mainPageIndicator', 'mainPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['mainJumpInput', 'mainJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = mainCurrentPage; }
+      });
+      ['mainPrevBtn', 'mainPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage <= 1);
+      });
+      ['mainNextBtn', 'mainNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (mainCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        html += `
+          <tr onclick="openMainModal(${r.nr_skanu})">
+            <td><span class="badge-scan">#${r.nr_skanu}</span></td>
+            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
+            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
+            <td>${escapeHtml(opis)}</td>
+            <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevMainPage() { if (mainCurrentPage > 1) { mainCurrentPage--; renderMainTable(); } }
+    function nextMainPage() { const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1; if (mainCurrentPage < totalPages) { mainCurrentPage++; renderMainTable(); } }
+    function jumpMainPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('mainJumpInput') || document.getElementById('mainJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredMain.length / mainPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        mainCurrentPage = p;
+        renderMainTable();
+      }
+    }
+
+    // FILTROWANIE I RENDEROWANIE TABELI GENEALOGICZNEJ
+    function filterGenData() {
+      const q = (document.getElementById('genSearchInput').value || '').toLowerCase().trim();
+      const role = document.getElementById('genRoleFilter').value;
+      const dist = document.getElementById('genDistrictFilter').value;
+
+      filteredGen = genData.filter(d => {
+        if (role && (!d.funkcja || !d.funkcja.includes(role))) return false;
+        if (dist && (!d.miejsce || !d.miejsce.includes(dist))) return false;
+        if (!q) return true;
+        return (
+          (d.nazwisko && d.nazwisko.toLowerCase().includes(q)) ||
+          (d.imie && d.imie.toLowerCase().includes(q)) ||
+          (d.wariant_nazwiska && d.wariant_nazwiska.toLowerCase().includes(q)) ||
+          (d.miejsce && d.miejsce.toLowerCase().includes(q)) ||
+          (d.funkcja && d.funkcja.toLowerCase().includes(q)) ||
+          (d.skany_roboczo && d.skany_roboczo.toLowerCase().includes(q))
+        );
+      });
+
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function resetGenFilters() {
+      document.getElementById('genSearchInput').value = '';
+      document.getElementById('genRoleFilter').value = '';
+      document.getElementById('genDistrictFilter').value = '';
+      filteredGen = [...genData];
+      genCurrentPage = 1;
+      renderGenTable();
+    }
+
+    function sortGenTable(col) {
+      if (genSortCol === col) {
+        genSortAsc = !genSortAsc;
+      } else {
+        genSortCol = col;
+        genSortAsc = true;
+      }
+      filteredGen.sort((a, b) => {
+        let vA = a[col], vB = b[col];
+        if (col === 'lp') {
+          vA = parseInt(vA) || 0;
+          vB = parseInt(vB) || 0;
+        } else {
+          vA = String(vA || '').toLowerCase();
+          vB = String(vB || '').toLowerCase();
+        }
+        if (vA < vB) return genSortAsc ? -1 : 1;
+        if (vA > vB) return genSortAsc ? 1 : -1;
+        return 0;
+      });
+      renderGenTable();
+    }
+
+    function renderGenTable() {
+      const tbody = document.getElementById('genTableBody');
+      if (!tbody) return;
+      const total = filteredGen.length;
+      const totalPages = Math.ceil(total / genPageSize) || 1;
+      if (genCurrentPage > totalPages) genCurrentPage = totalPages;
+
+      const start = (genCurrentPage - 1) * genPageSize;
+      const end = Math.min(start + genPageSize, total);
+      const pageData = filteredGen.slice(start, end);
+
+      const infoText = total > 0
+        ? `Wyświetlanie ${start + 1}–${end} z ${total} profili (Strona ${genCurrentPage} z ${totalPages})`
+        : 'Brak wyników w słowniku';
+      const pageText = `${genCurrentPage} / ${totalPages}`;
+
+      ['genPaginationInfo', 'genPaginationInfoBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = infoText;
+      });
+      ['genPageIndicator', 'genPageIndicatorBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerText = pageText;
+      });
+      ['genJumpInput', 'genJumpInputBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.max = totalPages; el.value = genCurrentPage; }
+      });
+      ['genPrevBtn', 'genPrevBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage <= 1);
+      });
+      ['genNextBtn', 'genNextBtnBot'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = (genCurrentPage >= totalPages);
+      });
+
+      if (pageData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">Brak wyników spełniających kryteria.</td></tr>';
+        return;
+      }
+
+      let html = '';
+      pageData.forEach(p => {
+        let surnameDisplay = `<strong>${escapeHtml(p.nazwisko)}</strong>`;
+        if (p.wariant_nazwiska) {
+          surnameDisplay += `<br/><span class="badge-variant">wariant: ${escapeHtml(p.wariant_nazwiska)}</span>`;
+        }
+
+        html += `
+          <tr onclick="openGenModal(${p.lp})">
+            <td style="font-family:'JetBrains Mono', monospace; color:var(--text-muted);">${p.lp}</td>
+            <td>${surnameDisplay}</td>
+            <td>${escapeHtml(p.imie || '—')}</td>
+            <td><span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span></td>
+            <td>${escapeHtml(p.funkcja || 'Mieszkaniec')}</td>
+            <td><span class="badge-scan">${escapeHtml(p.skany_roboczo)}</span></td>
+            <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(p.zakres_lat || '')}</td>
+          </tr>
+        `;
+      });
+      tbody.innerHTML = html;
+    }
+
+    function prevGenPage() { if (genCurrentPage > 1) { genCurrentPage--; renderGenTable(); } }
+    function nextGenPage() { const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1; if (genCurrentPage < totalPages) { genCurrentPage++; renderGenTable(); } }
+    function jumpGenPage(val) {
+      let p = parseInt(val, 10);
+      if (isNaN(p)) {
+        const el = document.getElementById('genJumpInput') || document.getElementById('genJumpInputBot');
+        if (el) p = parseInt(el.value, 10);
+      }
+      const totalPages = Math.ceil(filteredGen.length / genPageSize) || 1;
+      if (p >= 1 && p <= totalPages) {
+        genCurrentPage = p;
+        renderGenTable();
+      }
+    }
+
+    // MODAL SKANU (3 ZAKŁADKI KANONU J40 — IDENTYCZNY Z J16)
+    function openMainModal(scanNr) {
+      const item = mainData.find(d => parseInt(d.nr_skanu) === parseInt(scanNr));
+      if (!item) return;
+
+      currentModalScan = item;
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'flex';
+
+      const transFormatted = item.transkrypcja
+        ? escapeHtml(item.transkrypcja)
+        : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
+      const opis = item.opis_pozycji || item.opis_sprawy || '—';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990251';
+
+      document.getElementById('modalBody').innerHTML = `
+        <div id="modalTabContentMeta" class="modal-tab-content">
+          <div class="modal-section">
+            <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
+            <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Regest i opis historyczno-dyplomatyczny</div>
+            <div style="font-size:0.95rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(opis)}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
+            <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
+              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="modal-section-title">Wymiary finansowe, taksy i jednostki monetarne</div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.9rem; color:var(--gold-primary);">
+              ${escapeHtml(kwoty)}
+            </div>
+          </div>
+        </div>
+
+        <div id="modalTabContentTrans" class="modal-tab-content" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">Transkrypcja dyplomatyczna in extenso z aparatem krytycznym i kodykologicznym</span>
+            ${item.transkrypcja ? '<button class="btn-copy-trans" onclick="copyTranscription()">📋 Kopiuj transkrypcję</button>' : ''}
+          </div>
+          <div class="transcription-box" id="transcriptionText">${transFormatted}</div>
+        </div>
+
+        <div id="modalTabContentLink" class="modal-tab-content" style="display:none;">
+          <div class="modal-section">
+            <div class="modal-section-title">Dostęp do skanu cyfrowego w zasobie Archiwum Państwowego</div>
+            <p style="color:#cbd5e1; font-size:0.9rem; margin-bottom:1rem;">
+              Oryginalny skan w pełnej rozdzielczości dostępny jest w państwowym portalu <strong>SzukajwArchiwach.gov.pl</strong> w zespole <em>35/40/0 Akta miasta Kraśnika</em>.
+            </p>
+            <div style="background:#0f172a; padding:1rem; border-radius:6px; border:1px solid var(--border); word-break:break-all; font-family:'JetBrains Mono', monospace; font-size:0.85rem; margin-bottom:1rem; font-weight:700; color:#f8fafc;">
+              ${escapeHtml(linkUrl)}
+            </div>
+            <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:1rem;">
+              Instrukcja: Aby wyświetlić skan #${item.nr_skanu}, kliknij poniższy przycisk, przejdź do zakładki <strong>„Skany”</strong> w serwisie archiwalnym i wybierz skan numer <strong>${item.nr_skanu}</strong>.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="${escapeHtml(linkUrl)}" target="_blank" rel="noopener" class="btn btn-gold" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.25rem; font-weight:700;">
+                🌐 Otwórz Skan #${item.nr_skanu} w Szukaj w Archiwach
+              </a>
+              <a href="https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/1890" target="_blank" rel="noopener" class="btn" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; padding:0.65rem 1.1rem; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:#e2e8f0;">
+                📁 Zespół 35/40/0 (Akta m. Kraśnika)
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      switchModalTab('meta');
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    // MODAL GENEALOGICZNY (PROFIL MIESZKAŃCA — IDENTYCZNY Z J16)
+    function openGenModal(lp) {
+      currentModalScan = null;
+      const tabsBar = document.getElementById('modalTabsBar');
+      if (tabsBar) tabsBar.style.display = 'none';
+
+      const p = genData.find(d => parseInt(d.lp) === parseInt(lp));
+      if (!p) return;
+
+      const imieStr = p.imie || '';
+      const funkcjaStr = p.funkcja || 'Mieszkaniec';
+      const isWidow = imieStr.endsWith('owa') || imieStr.includes('Wdowa') || funkcjaStr.toLowerCase().includes('wdowa');
+      const mentions = p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1);
+
+      let occsHtml = '';
+      if (p.wystapienia && p.wystapienia.length > 0) {
+        occsHtml = `
+          <table class="occs-table">
+            <thead>
+              <tr>
+                <th style="width:14%;">Skan</th>
+                <th style="width:16%;">Rok</th>
+                <th style="width:34%;">Zapis w rękopisie</th>
+                <th style="width:36%;">Podatek / Rola / Kontekst</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${p.wystapienia.map(o => `
+                <tr>
+                  <td style="font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--gold-primary);"><a href="javascript:void(0)" onclick="closeModal(); setTimeout(() => openMainModal(${parseInt(o.skan)}), 150);" class="badge-scan" style="text-decoration:none; cursor:pointer;">#${o.skan}</a></td>
+                  <td style="font-family:'JetBrains Mono', monospace;">${escapeHtml(o.rok)}</td>
+                  <td style="font-style:italic;"><strong>${escapeHtml(o.zapis_oryginalny || (imieStr + ' ' + p.nazwisko))}</strong></td>
+                  <td>${escapeHtml(o.kwota_ctx || o.rola || '—')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('modalTitle').innerText = `${imieStr} ${p.nazwisko} (${p.miejsce || 'Kraśnik'})`.toUpperCase();
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-section">
+          <div class="modal-section-title">Dane biograficzne i status społeczno-prawny</div>
+          <div style="font-size:1.05rem; margin-bottom:0.5rem;">
+            <strong>${escapeHtml(imieStr)} ${escapeHtml(p.nazwisko)}</strong>
+            &nbsp;•&nbsp; <span class="badge-district">${escapeHtml(p.miejsce || 'Kraśnik')}</span>
+            &nbsp;•&nbsp; <span class="badge-role ${isWidow ? 'badge-widow' : ''}">${escapeHtml(funkcjaStr)}</span>
+          </div>
+          <div style="font-size:0.88rem; color:var(--text-muted);">
+            Zakres poświadczeń w księdze: <strong>${escapeHtml(p.zakres_lat || '—')}</strong> &nbsp;|&nbsp; Łączna liczba wzmianek źródłowych: <strong>${mentions}</strong>
+          </div>
+          ${p.wariant_nazwiska ? `
+            <div style="background:#1e293b; border-left:3px solid var(--gold-primary); padding:0.6rem 0.85rem; border-radius:4px; margin-top:0.75rem; font-size:0.88rem; color:#e2e8f0;">
+              <strong style="color:var(--gold-primary);">💡 Lekcje i warianty zapisu w rękopisie:</strong> ${escapeHtml(p.wariant_nazwiska)}
+              <div style="font-size:0.78rem; color:#94a3b8; margin-top:3px;">Wpisanie dowolnej z tych form w wyszukiwarce natychmiast filtruje ten profil (zasada 1 osoba = 1 rekord).</div>
+            </div>
+          ` : ''}
+        </div>
+
+        ${p.notatka_biograficzna ? `
+          <div class="modal-section">
+            <div class="modal-section-title">Notatka biograficzna i rola historyczna</div>
+            <div style="font-size:0.92rem; line-height:1.6; color:#e2e8f0; background:#0f172a; padding:0.85rem; border-radius:6px; border:1px solid var(--border);">
+              ${escapeHtml(p.notatka_biograficzna)}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="modal-section">
+          <div class="modal-section-title">Poświadczenia źródłowe w jednostce (kliknij skan aby otworzyć)</div>
+          ${occsHtml}
+        </div>
+      `;
+
+      document.getElementById('detailModal').style.display = 'block';
+    }
+
+    function switchModalTab(tabKey) {
+      const tabs = ['meta', 'trans', 'link'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const pane = document.getElementById('modalTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (btn) btn.classList.toggle('active', t === tabKey);
+        if (pane) pane.style.display = (t === tabKey) ? 'block' : 'none';
+      });
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').style.display = 'none';
+      currentModalScan = null;
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detailModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    };
+
+    function copyTranscription() {
+      if (!currentModalScan || !currentModalScan.transkrypcja) return;
+      navigator.clipboard.writeText(currentModalScan.transkrypcja).then(() => {
+        const btn = document.querySelector('.btn-copy-trans');
+        if (btn) {
+          const orig = btn.innerText;
+          btn.innerText = '✅ Skopiowano do schowka!';
+          setTimeout(() => { btn.innerText = orig; }, 2000);
+        }
+      }).catch(err => {
+        console.error('Błąd kopiowania:', err);
+      });
+    }
+
+    function downloadBlob(content, filename, contentType) {
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const pom = document.createElement('a');
+      pom.href = url;
+      pom.setAttribute('download', filename);
+      pom.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMainCSV() {
+      const headers = ['Nr skanu', 'Paginacja', 'Datacja', 'Kategoria', 'Opis / Regest', 'Osoby / Podmioty', 'Kwoty / Miary'];
+      let csv = "\\ufeff" + headers.join(';') + "\\r\\n";
+      filteredMain.forEach(r => {
+        const opis = r.opis_pozycji || r.opis_sprawy || '';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+          .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\\r\\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_indeks_skanow.csv', 'text/csv;charset=utf-8;');
+    }
+
+    function exportGenCSV() {
+      const headers = ['Lp', 'Nazwisko', 'Imię', 'Miejsce', 'Funkcja społeczna / zawód', 'Skany źródłowe', 'Zakres lat', 'Liczba wzmianek', 'Warianty nazwiska'];
+      let csv = "\\ufeff" + headers.join(';') + "\\r\\n";
+      filteredGen.forEach(p => {
+        const row = [
+          p.lp,
+          p.nazwisko,
+          p.imie,
+          p.miejsce,
+          p.funkcja || '',
+          p.skany_roboczo || '',
+          p.zakres_lat,
+          p.liczba_wystapien || 1,
+          p.wariant_nazwiska || ''
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`)
+          .join(';');
+        csv += row + "\\r\\n";
+      });
+      downloadBlob(csv, 'krasnik_j25_slownik_genealogiczny.csv', 'text/csv;charset=utf-8;');
+    }
+
+    // DYNAMIC COUNTERS & INITIAL RENDER
+    if (document.getElementById('mainTabBadge')) document.getElementById('mainTabBadge').innerText = mainData.length;
+    if (document.getElementById('kpiMainCount')) document.getElementById('kpiMainCount').innerText = mainData.length;
+    if (document.getElementById('genTabBadge')) document.getElementById('genTabBadge').innerText = genData.length;
+    if (document.getElementById('kpiGenCount')) document.getElementById('kpiGenCount').innerText = genData.length;
+    if (document.getElementById('genStatCount')) document.getElementById('genStatCount').innerText = genData.length;
+    const totalMentionsCalc = genData.reduce((acc, p) => acc + (p.liczba_wystapien || (p.wystapienia ? p.wystapienia.length : 1)), 0);
+    if (document.getElementById('genMentionsCount')) document.getElementById('genMentionsCount').innerText = totalMentionsCalc;
+
+    const catSelect = document.getElementById('mainCategoryFilter');
+    if (catSelect) {
+      const categories = [...new Set(mainData.map(d => d.kategoria))].filter(Boolean).sort();
+      categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.innerText = cat;
+        catSelect.appendChild(opt);
+      });
+    }
+
+    const roleSelect = document.getElementById('genRoleFilter');
+    if (roleSelect) {
+      const roles = [...new Set(genData.map(d => d.funkcja))].filter(Boolean).sort();
+      roles.forEach(role => {
+        const opt = document.createElement('option');
+        opt.value = role;
+        opt.innerText = role;
+        roleSelect.appendChild(opt);
+      });
+    }
+
+    const distSelect = document.getElementById('genDistrictFilter');
+    if (distSelect) {
+      const dists = [...new Set(genData.map(d => d.miejsce))].filter(Boolean).sort();
+      dists.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.innerText = d;
+        distSelect.appendChild(opt);
+      });
+    }
+
+    renderMainTable();
+    renderGenTable();
+  </script>
+</body>
+</html>
