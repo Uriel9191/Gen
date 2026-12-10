@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Partia 2 (skany #1-#50) — Generator bazy genealogicznej J31:
+tworzy gen_data_j31_part2.json oraz krasnik_j31_slownik_genealogiczny.csv
+na bazie main_data_j31_part2.json.
+"""
+
+import csv
+import json
+import re
+
+with open("/home/ubuntu/workspace/Gen/main_data_j31_part2.json", "r", encoding="utf-8") as f:
+    main_data = json.load(f)
+
+gen_data = []
+by_key = {}
+by_name_loose = {}
+
+
+def merge_or_add(imie, nazwisko, wariant, miejsce, funkcja, wystapienia_nowe):
+    key = (imie, nazwisko, miejsce)
+    target = by_key.get(key) or by_name_loose.get((imie.lower(), nazwisko.lower()))
+    if target is not None:
+        p = target
+        existing_vars = [v.strip() for v in p.get("wariant_nazwiska", "").split(",") if v.strip()]
+        new_vars = [v.strip() for v in wariant.split(",") if v.strip()]
+        p["wariant_nazwiska"] = ", ".join(list(dict.fromkeys(existing_vars + new_vars)))
+        if funkcja and funkcja not in p["funkcja"]:
+            p["funkcja"] = f"{p['funkcja']}; {funkcja}" if p["funkcja"] else funkcja
+
+        existing_skans = set(p["skany_list"])
+        for w_item in wystapienia_nowe:
+            if not any(ew["skan"] == w_item["skan"] and ew["rola"] == w_item["rola"] for ew in p["wystapienia"]):
+                p["wystapienia"].append(w_item)
+            existing_skans.add(w_item["skan"])
+
+        p["skany_list"] = sorted(existing_skans)
+        p["skany_roboczo"] = ", ".join(f"#{s}" for s in p["skany_list"])
+        years = sorted({int(w_item["rok"]) for w_item in p["wystapienia"] if str(w_item["rok"]).isdigit()})
+        if years:
+            p["zakres_lat"] = f"{years[0]}" if years[0] == years[-1] else f"{years[0]}–{years[-1]}"
+        p["liczba_wystapien"] = len(p["wystapienia"])
+    else:
+        skany_list = sorted({w_item["skan"] for w_item in wystapienia_nowe})
+        years = sorted({int(w_item["rok"]) for w_item in wystapienia_nowe if str(w_item["rok"]).isdigit()})
+        zakres_lat = f"{years[0]}" if len(years) == 1 else (f"{years[0]}–{years[-1]}" if years else "1738")
+        p = {
+            "lp": len(gen_data) + 1,
+            "imie": imie,
+            "nazwisko": nazwisko,
+            "wariant_nazwiska": wariant,
+            "miejsce": miejsce,
+            "funkcja": funkcja,
+            "skany_list": skany_list,
+            "skany_roboczo": ", ".join(f"#{s}" for s in skany_list),
+            "zakres_lat": zakres_lat,
+            "liczba_wystapien": len(wystapienia_nowe),
+            "wystapienia": list(wystapienia_nowe),
+        }
+        gen_data.append(p)
+        by_key[key] = p
+        by_name_loose[(imie.lower(), nazwisko.lower())] = p
+
+
+CANON = {
+    "Małgosia": ("Małgosia", "[Potokowiczówna?]", "Małgosia", "Kraśnik (z akt)", "Siostra Maryanny Potokowiczówny"),
+    "Maryanna Smorzonowska": ("Maryanna", "Tokarzowa", "Maryanna Smorzonowska", "Kraśnik (z akt)", "Nieboszczka 1. żona Wojciecha Tokarza"),
+    "Maryanna Potokowiczowna": ("Maryanna", "Potokowiczówna", "Maryanna de gente Potokowiczowna", "Kraśnik (z akt)", "Żona Wojciecha Tokarza / wierzycielka"),
+    "Ewa Sołoniakowa": ("Ewa", "Sołoniakowa", "Ewa Sołoniakowa, Ewa Przypadowska?", "Góry i Podlesie (Kraśnik)", "Żona Adama Sołoniaka, nabywczyni"),
+    "Katarzyna Kaweyna": ("Katarzyna", "Kaweyska", "Katarzyna Kaweyna, Katarzyna Kaweyska", "Kraśnik (z akt)", "Wdowa"),
+    "Wojciechowa Kaweyska": ("Wojciechowa", "Kaweyska", "Wojciechowa Kaweyska", "Kraśnik (z akt)", "Uwięziona"),
+    "Żydówka Łaskowna": ("", "Żydówka Łaskowna", "Żydówka Łaskowna?", "Kraśnik", "Gospodyni"),
+    "Pawłowa Kendralowa": ("Pawłowa", "Kendralowa", "Pawłowa Kendralowa, Pawłowa Gendralowa?", "Kraśnik (z akt)", "Aktorka"),
+    "Kazimierzowa Tokarczykowa": ("Kazimierzowa", "Tokarczykowa", "Kazimierzowa Tokarczykowa", "Przedmieście Piasek (Kraśnik)", "Przedmieszczanka z Piasku, protestantka"),
+    "Kazimierzowa Pilaszkiewiczowa": ("Kazimierzowa", "Pilaszkiewiczowa", "Kazimierzowa Pilaszkiewiczowa", "Kraśnik (z akt)", "Obdukowana / pozwana"),
+    "J. Dolinowski": ("J.", "Dolinowski", "J. Dolinski SPP", "Kraśnik", "Sędzia pokoju powiatu kraśnickiego XIX w."),
+    "Szymon Marszałek": ("Szymon", "Marszałek", "Szymon Marszałek", "Kraśnik", "Burmistrz kraśnicki"),
+    "Wojciech Wilczyński": ("Wojciech", "Wilczyński", "Wojciech Wilczyński", "Kraśnik", "Mieszczanin, pozwany"),
+    "Wojciechowa Wilczyńska": ("Wojciechowa", "Wilczyńska", "Wojciechowa Wilczyńska", "Kraśnik", "Mieszczanka, pozwana"),
+    "Augustynowa Piasecka": ("Augustynowa", "Piasecka", "Augustynowa Piasecka", "Kraśnik", "Świadek"),
+    "Miernik": ("Miernik", "[Żyd podmiejski]", "Niewierny Miernik", "Kraśnik (z akt)", "Żyd podmiejski, aktor"),
+    "Jakub": ("Jakub", "[Żyd kraśnicki]", "Jakub Żyd", "Kraśnik", "Przedmieszczanin kraśnicki, świadek"),
+    "Semocha": ("Semocha", "[Żydówka]", "Semocha Żydówka", "Kraśnik", "Żydówka, wierzycielka"),
+    "Zosia": ("Zosia", "[córka]", "Zosia", "Kraśnik (z akt)", "Wspomniana w inkwizycji"),
+    "Mateusz": ("Mateusz", "Pilaszkiewicz", "Mateusz", "Kraśnik (z akt)", "Brat Kazimierza Pilaszkiewicza"),
+    "Furman z Bychawy": ("", "Furman z Bychawy", "Furman z Bychowa?", "Bychawa", "Furman, dłużnik"),
+    "Żyd spod Zamościa": ("", "Żyd spod Zamościa", "Żyd z pod Zamościa", "Okolice Zamościa", "Wierzyciel"),
+    "Krotlicz": ("", "Krotlicz", "JMć Pan Krotlicz?", "Korona (wojsko J.K.M.)", "Towarzysz chorągwi J.K.M."),
+    "Cynerowicz": ("", "Cynerowicz", "JMć Pan Cynerowicz", "Korona (wojsko J.K.M.)", "Deputowany od komendy wojskowej"),
+    "Leon Krzeczowski": ("Leon", "Krzeczkowski", "Leon Krzeczowski", "Korona (wojsko J.K.M.)", "Rotmistrz J.K.M."),
+    "Franciszek Dzierżanowski": ("Franciszek", "Dzierżanowski", "Franciszek Dzierżanowski", "Ordynacja Zamojska", "Komisarz generalny Ordynacji Zamojskiej"),
+    "Maciej Kamiński": ("Maciej", "Kamiński", "M. J. Kamiński", "Ordynacja Zamojska", "Administrator klucza kraśnickiego"),
+    "Józef Suchodolski": ("Józef", "Suchodolski", "JMPan Józef Suchodolski", "Okolice Kraśnika (szlachta)", "Szlachcic"),
+    "Alexander Wronowski": ("Alexander", "Wronowski", "JMPan Alexander Wronowski", "Okolice Kraśnika (szlachta)", "Szlachcic"),
+}
+
+for rec in main_data:
+    skan = int(rec["nr_skanu"])
+    rok_raw = rec.get("data_rok", "")
+    rok_m = re.search(r"\b(17\d{2}|18\d{2}|19\d{2})\b", rok_raw)
+    rok = rok_m.group(1) if rok_m else "1738"
+    kategoria = rec.get("kategoria", "")
+    opis = rec.get("opis_sprawy", "")
+    raw = rec.get("osoby_i_podmioty", "")
+    if "Brak podmiotów" in raw:
+        continue
+
+    for item in [x.strip() for x in raw.split(";") if x.strip()]:
+        role_match = re.search(r"\(([^)]+)\)\s*$", item)
+        rola_txt = role_match.group(1).strip() if role_match else "Występujący"
+        entity_part = item[:role_match.start()].strip() if role_match else item
+
+        brackets = re.findall(r"\[([^\]]+)\]", entity_part)
+        clean_name = re.sub(r"\[[^\]]+\]", "", entity_part).strip()
+        clean_name = re.sub(r"\s+", " ", clean_name).strip()
+
+        variants_list = [clean_name]
+        for b in brackets:
+            for alt in b.split("/"):
+                alt_c = alt.strip()
+                if alt_c:
+                    variants_list.append(alt_c)
+
+        if clean_name in CANON:
+            imie, nazwisko, wariant_canon, miejsce, funkcja_canon = CANON[clean_name]
+            existing_vars = [v.strip() for v in wariant_canon.split(",") if v.strip()]
+            all_vars = ", ".join(list(dict.fromkeys(existing_vars + variants_list)))
+            funkcja = f"{funkcja_canon} ({rola_txt})" if rola_txt and rola_txt.lower() not in funkcja_canon.lower() else funkcja_canon
+        else:
+            parts = clean_name.split()
+            if len(parts) == 1:
+                imie, nazwisko = "", parts[0]
+            elif len(parts) == 2:
+                imie, nazwisko = parts[0], parts[1]
+            else:
+                imie = parts[0]
+                nazwisko = " ".join(parts[1:])
+            all_vars = ", ".join(list(dict.fromkeys(variants_list)))
+            miejsce = "Kraśnik (z akt)"
+            if "Skorczyc" in rola_txt:
+                miejsce = "Skorczyce"
+            elif "Bychaw" in rola_txt or "Bychaw" in clean_name:
+                miejsce = "Bychawa"
+            elif "Miasto" in kategoria:
+                miejsce = "Kraśnik"
+            funkcja = rola_txt
+
+        wystapienie = [{
+            "skan": skan,
+            "rok": rok,
+            "rola": rola_txt,
+            "opis": opis[:140] + ("..." if len(opis) > 140 else ""),
+        }]
+        merge_or_add(imie, nazwisko, all_vars, miejsce, funkcja, wystapienie)
+
+gen_data.sort(key=lambda x: (x["nazwisko"].lower(), x["imie"].lower()))
+for idx, p in enumerate(gen_data, 1):
+    p["lp"] = idx
+
+seen_keys = set()
+known_vocab = set()
+for p in gen_data:
+    key = (p["nazwisko"], p["imie"], p["miejsce"])
+    if key in seen_keys:
+        raise AssertionError(f"Duplikat w gen_data_j31_part2.json: {key}")
+    seen_keys.add(key)
+    full = f"{p['imie']} {p['nazwisko']}".strip()
+    known_vocab.add(full)
+    known_vocab.add(p["nazwisko"])
+    for v in p.get("wariant_nazwiska", "").split(","):
+        if v.strip():
+            known_vocab.add(v.strip())
+
+missing = set()
+total_entities = 0
+for rec in main_data:
+    raw = rec.get("osoby_i_podmioty", "")
+    if "Brak podmiotów" in raw:
+        continue
+    for item in [x.strip() for x in raw.split(";") if x.strip()]:
+        role_match = re.search(r"\(([^)]+)\)\s*$", item)
+        entity_part = item[:role_match.start()].strip() if role_match else item
+        entity = re.sub(r"\[[^\]]+\]", "", entity_part).strip()
+        entity = re.sub(r"\s+", " ", entity).strip()
+        total_entities += 1
+        if entity not in known_vocab:
+            missing.add(entity)
+
+if missing:
+    raise AssertionError(f"Brakujące podmioty w gen_data_j31_part2.json ({len(missing)}): {sorted(missing)}")
+
+with open("/home/ubuntu/workspace/Gen/gen_data_j31_part2.json", "w", encoding="utf-8") as f:
+    json.dump(gen_data, f, ensure_ascii=False, indent=2)
+
+fieldnames = [
+    "Lp",
+    "Nazwisko",
+    "Imię",
+    "Miejsce",
+    "Funkcja społeczna / zawód",
+    "Skany źródłowe",
+    "Zakres lat",
+    "Liczba wzmianek",
+    "Warianty nazwiska",
+]
+with open("/home/ubuntu/workspace/Gen/krasnik_j31_slownik_genealogiczny.csv", "w", encoding="utf-8-sig", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=fieldnames, delimiter=";", quoting=csv.QUOTE_ALL)
+    writer.writeheader()
+    for p in gen_data:
+        writer.writerow({
+            "Lp": p["lp"],
+            "Nazwisko": p["nazwisko"],
+            "Imię": p["imie"],
+            "Miejsce": p["miejsce"],
+            "Funkcja społeczna / zawód": p["funkcja"],
+            "Skany źródłowe": p["skany_roboczo"],
+            "Zakres lat": p["zakres_lat"],
+            "Liczba wzmianek": p["liczba_wystapien"],
+            "Warianty nazwiska": p["wariant_nazwiska"],
+        })
+
+print(f"Wygenerowano gen_data_j31_part2.json ({len(gen_data)} profili) i CSV. 0 duplikatów. Pokrycie podmiotów: {total_entities}/{total_entities} (100%).")
