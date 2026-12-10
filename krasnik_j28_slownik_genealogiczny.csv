@@ -87,13 +87,13 @@
 86;Pinkwas;N.;Miasto Kraśnik;arendarz żydowski;28, 46, 48, 59;1711–1717;4;Pinkwas
 87;Połokowicz;Adam;Miasto Kraśnik;"wójt, burmistrz; wójt, deputat na Trybunał Zamoyski; wójt, burmistrz, deputat";28, 29, 31, 33, 38, 48, 60, 72, 79, 82, 86, 90, 94, 95, 96, 100;1711–1728;16;Adam Połokowicz
 88;Barankowicz;Jan;Miasto Kraśnik;burmistrz, lentwójt, deputat, szafarz;28, 29, 31, 38, 39, 50, 53, 54, 55, 58, 64, 71, 72, 84, 86, 89, 90, 100;1711–1728;18;Jan Barankowicz, Jan Barankiewicz
-89;Pilaszkiewicz;Wawrzyniec;Miasto Kraśnik;"burmistrz / rajca; wójt, burmistrz";28, 38, 72, 77, 86, 89, 90, 94, 96, 100, 103, 106, 116, 117;1711–1733;14;Wawrzyniec Pilaszkiewicz
+89;Pilaszkiewicz;Wawrzyniec;Miasto Kraśnik;"burmistrz / rajca; wójt, burmistrz; ustępujący rajca / burmistrz";28, 38, 72, 77, 86, 89, 90, 94, 96, 100, 103, 106, 116, 117, 129;1711–1737;15;Wawrzyniec Pilaszkiewicz
 90;Nowacki;Matyasz;Miasto Kraśnik;burmistrz / rajca;28, 29, 31, 55;1711–1717;4;Matyasz Nowacki
 91;Zminda;Jan;Miasto Kraśnik;lentwójt, burmistrz;28, 29, 31, 38, 41, 45, 79, 80;1711–1719;8;Jan Zminda, Żmindlina
 92;Boszkowski;Wawrzyniec;Miasto Kraśnik;deputat miejski;28;1711;1;Wawrzyniec Boszkowski, Broszkowski?
 93;Wilk;Adam;Miasto Kraśnik;"pisarz miejski; pisarz miejski, wójt";28, 72;1711–1719;2;Adam Wilk
 94;Opatowski;Stanisław;Miasto Kraśnik;szafarz miejski, exactor;28, 34, 35, 45, 48, 84, 89, 103;1711–1728;8;Stanisław Opatowski, Opatowski
-95;Młynarz;Jan;Miasto Kraśnik;młynarz;29, 31, 55;1711–1717;3;Młynarz Jan
+95;Młynarz;Jan;Miasto Kraśnik;"młynarz; mieszczanin, młynarz";29, 31, 55, 150;1711–1744;4;Młynarz Jan, Jan Młynarz
 96;Krawiec;Żyd;Miasto Kraśnik;krawiec;29, 31;1711;2;Żyd Krawiec
 97;Maryanka;N.;Miasto Kraśnik;mieszkanka / wierzycielka;29, 31, 45, 61, 85;1711–1722;5;Maryanka
 98;Berko;Moszkowicz;Miasto Kraśnik;arendarz Ratusza kraśnickiego;30, 32, 42, 49, 66, 89, 90, 94, 95, 104, 109;1711–1730;11;Berko Żyd, Berko Moszkowicz
@@ -219,10 +219,10 @@
 218;Hirszko;Stary;Miasto Kraśnik;wierzyciel żydowski;85;1722;1;Hirszko Stary
 219;Hayzykówna;Rochla;Miasto Kraśnik;wierzycielka żydowska;85;1722;1;Rochla Hayzykówna
 220;Rożyński;N.;Miasto Kraśnik;wierzyciel;85;1722;1;Rożyński?, Koźmiński?
-221;Szankiewicz;Szymon;Miasto Kraśnik;"burmistrz; mieszczanin, burmistrz; burmistrz, rezydent";86, 90, 100, 106, 116;1722–1733;5;Szymon Szankiewicz
+221;Szankiewicz;Szymon;Miasto Kraśnik;"burmistrz; mieszczanin, burmistrz; burmistrz, rezydent; wójt, burmistrz";86, 90, 100, 106, 116, 129, 132, 138, 149;1722–1744;9;Szymon Szankiewicz
 222;Giżyński;N.;Miasto Kraśnik;burmistrz;86;1722;1;Giżyński
 223;Wilczyński;Adam;Miasto Kraśnik;burmistrz, rajca;86, 89, 91, 94, 95, 96, 103, 106, 116;1722–1733;9;Adam Wilczyński
-224;Sadowski;Andrzej;Miasto Kraśnik;pisarz miejski, deputat;86, 91, 95, 96, 105, 106, 116, 117;1722–1733;8;Sadowski, Andrzej Sadowski, P. Sadowski
+224;Sadowski;Andrzej;Miasto Kraśnik;"pisarz miejski, deputat; pisarz miejski, koekwator";86, 91, 95, 96, 105, 106, 116, 117, 132, 138, 142, 146, 149;1722–1744;13;Sadowski, Andrzej Sadowski, P. Sadowski, Pisarz Miejski (Andrzej Sadowski)
 225;Jankowicz;Andrzej;Miasto Kraśnik;szafarz miejski;86, 90;1722;2;Andrzej Jankowicz
 226;Głowacki;Adam;Przedmieście Piasek;"szafarz miejski; szafarz, deputat na Trybunał";86, 90, 101, 104, 105, 106, 107, 108;1722–1730;8;Adam Głowacki
 227;Hayzyk;Stary;Miasto Kraśnik;wierzyciel żydowski;89;1722;1;Hayzyk Stary
@@ -230,8 +230,8 @@
 229;Kowal;Gabryel;Miasto Kraśnik;mieszczanin;90;1722;1;Gabryel Kowal
 230;Roski;Wawrzyniec;Miasto Kraśnik;mieszczanin (budujący);90;1722;1;Wawrzyniec Roski?, Broski?
 231;Śmigura;Andrzej;Miasto Kraśnik;mieszczanin;90, 110;1722–1730;2;Andrzej Śmigura
-232;Połokowicz;Franciszek;Miasto Kraśnik;mieszczanin;90;1722;1;Franciszek Połokowicz
-233;Strzałkowski;Benedykt;Miasto Kraśnik;"mieszczanin; burmistrz / radny";90, 100, 106, 116, 122;1722–1733;5;Benedykt Strzałkowski
+232;Połokowicz;Franciszek;Miasto Kraśnik;"mieszczanin; ławnik, mieszczanin";90, 132, 150;1722–1744;3;Franciszek Połokowicz
+233;Strzałkowski;Benedykt;Miasto Kraśnik;"mieszczanin; burmistrz / radny; burmistrz, aktor";90, 100, 106, 116, 122, 134, 138;1722–1738;7;Benedykt Strzałkowski, Strzałkowski
 234;Wienczurek;Łukasz;Miasto Kraśnik;mieszczanin;90, 100;1722–1728;2;Łukasz Wienczurek, Łukasz Wieczorek
 235;Zdyb;Stanisław;Na Podwalu;mieszkaniec;90;1722;1;Stanisław Zdyb
 236;Czostkiewicz;Wojciech;Na Podwalu;mieszkaniec;90;1722;1;Wojciech Czostkiewicz
@@ -254,7 +254,7 @@
 253;Smarowicz;Kazimierz;Miasto Kraśnik;mieszczanin;90;1722;1;Kazimierz Smarowicz?
 254;Kęmpka;Michał;Miasto Kraśnik;mieszczanin;90;1722;1;Michał Kęmpka
 255;Potęczny;Wojciech;Miasto Kraśnik;mieszczanin;90, 101;1722–1728;2;Wojciech Potęczny?, Postny?, Wojciech Potęczny
-256;Jardzyk;Jan;Miasto Kraśnik;mieszczanin;90, 101;1722–1728;2;Jan Jardzyk
+256;Jardzyk;Jan;Miasto Kraśnik;mieszczanin;90, 101, 147, 150;1722–1744;4;Jan Jardzyk
 257;Kmieć;Tomasz;Winiarze;winiarz / mieszkaniec;90;1722;1;Tomasz Kmieć?, Kneć?
 258;Chudzik;Jan;Winiarze;winiarz / mieszkaniec;90;1722;1;Jan Chudzik
 259;Maziarczyk;Matyasz;Winiarze;winiarz / mieszkaniec;90;1722;1;Matyasz Maziarczyk
@@ -278,14 +278,14 @@
 277;Brodzik;Szymon;Przedmieście Piasek;przedmieszczanin;91;1722;1;Szymon Brodzik
 278;Sucha;Sebastyan;Przedmieście Piasek;przedmieszczanin;91;1722;1;Sebastyan Sucha
 279;Żak;Marcin;Przedmieście Piasek;przedmieszczanin;91;1722;1;Marcin Żak
-280;Nowaczek;Mikołaj;Przedmieście Piasek;przedmieszczanin;91, 101;1722–1728;2;Mikołaj Nowaczek
+280;Nowaczek;Mikołaj;Przedmieście Piasek;przedmieszczanin;91, 101, 147, 150;1722–1744;4;Mikołaj Nowaczek
 281;Decyk;Bartosz;Przedmieście Piasek;przedmieszczanin;91;1722;1;Bartosz Decyk
 282;Mędala;Bartosz;Przedmieście Piasek;przedmieszczanin;91, 101;1722–1728;2;Bartosz Mędala
 283;Tokarczyk;Andrzej;Przedmieście Piasek;przedmieszczanin;91;1722;1;Andrzej Tokarczyk
-284;Tokarczyk;Kazimierz;Przedmieście Piasek;"przedmieszczanin; poborca przedmiejski";91, 101, 125;1722–1737;3;Kazimierz Tokarczyk
+284;Tokarczyk;Kazimierz;Przedmieście Piasek;"przedmieszczanin; poborca przedmiejski";91, 101, 125, 147;1722–1744;4;Kazimierz Tokarczyk
 285;Kęmpa;Jan;Przedmieście Piasek;przedmieszczanin;91, 101;1722–1728;2;Jan Kęmpa, Jan Kępa
 286;Rymarczyk;Paweł;Przedmieście Piasek;przedmieszczanin;91, 101;1722–1728;2;Paweł Rymarczyk
-287;Jajczyk;Antoni;Przedmieście Piasek;przedmieszczanin;91, 101;1722–1728;2;Antoni Jajczyk
+287;Jajczyk;Antoni;Przedmieście Piasek;przedmieszczanin;91, 101, 147;1722–1744;3;Antoni Jajczyk
 288;Żak;Jan;Przedmieście Piasek;"przedmieszczanin; przedmieszczanin, poborca";91, 101, 115;1722–1733;3;Jan Żak, Jan Celi?, Jan Cegley?
 289;Nowaczek;Krzysztof;Przedmieście Piasek;przedmieszczanin;91;1722;1;Krzysztof Nowaczek
 290;Trayczak;Tomasz;Przedmieście Piasek;przedmieszczanin;91;1722;1;Tomasz Trayczak
@@ -297,8 +297,8 @@
 296;Jardzyk;Wojciech;Przedmieście Zarzecze;przedmieszczanin;91, 101;1722–1728;2;Wojciech Jardzyk
 297;Rodzonek;Jan;Przedmieście Zarzecze;przedmieszczanin, dziesiętnik;91, 101;1722–1728;2;Jan Rodzonek
 298;Kęmpka;Marcin;Przedmieście Zarzecze;przedmieszczanin;91, 101;1722–1728;2;Marcin Kęmpka, Marcin Kępa
-299;Piotrowczyk;Augustyn;Przedmieście Zarzecze;przedmieszczanin;91, 101;1722–1728;2;Augustyn Piotrowczyk
-300;Łysak;Kazimierz;Przedmieście Zarzecze;przedmieszczanin;91, 101;1722–1728;2;Kazimierz Łysak
+299;Piotrowczyk;Augustyn;Przedmieście Zarzecze;"przedmieszczanin; koekwator, przedmieszczanin";91, 101, 146, 147;1722–1744;4;Augustyn Piotrowczyk
+300;Łysak;Kazimierz;Przedmieście Zarzecze;"przedmieszczanin; poborca przedmiejski";91, 101, 126, 148;1722–1744;4;Kazimierz Łysak
 301;Pyzik;Stanisław;Przedmieście Zarzecze;przedmieszczanin;91, 101;1722–1728;2;Stanisław Pyzik
 302;Drąsik;Wawrzyniec;Przedmieście Zarzecze;przedmieszczanin;91, 101;1722–1728;2;Wawrzyniec Drąsik
 303;Plewnik;Adam;Przedmieście Zarzecze;przedmieszczanin;91;1722;1;Adam Plewnik
@@ -308,8 +308,8 @@
 307;Biegay;Stanisław;Przedmieście Zarzecze;przedmieszczanin;91, 102;1722–1728;2;Stanisław Biegay
 308;Wójcik;Łukasz;Przedmieście Zarzecze;przedmieszczanin;91, 102;1722–1728;2;Łukasz Wójcik
 309;Soley;Tomasz;Przedmieście Zarzecze;przedmieszczanin;91;1722;1;Tomasz Soley
-310;Jardzyk;Józef;Przedmieście Zarzecze;przedmieszczanin;91, 102;1722–1728;2;Józef Jardzyk
-311;Koza;Wojciech;Przedmieście Zarzecze;przedmieszczanin;91, 102;1722–1728;2;Wojciech Koza
+310;Jardzyk;Józef;Przedmieście Zarzecze;przedmieszczanin;91, 102, 148;1722–1744;3;Józef Jardzyk
+311;Koza;Wojciech;Przedmieście Zarzecze;przedmieszczanin;91, 102, 148;1722–1744;3;Wojciech Koza
 312;Janczurkowa;Wdowa;Przedmieście Zarzecze;wdowa;91;1722;1;Wdowa Janczurkowa
 313;Kudryś;Paweł;Przedmieście Zarzecze;przedmieszczanin;91, 102;1722–1728;2;Paweł Kudryś
 314;Młynarczyk;Szymon;Przedmieście Zarzecze;przedmieszczanin;91, 102;1722–1728;2;Szymon Młynarczyk
@@ -381,10 +381,10 @@
 380;Szczygłowa;Wdowa;Miasto Kraśnik;wdowa;100;1728;1;Wdowa Szczygłowa?, Sabigłowa?
 381;Połokowicz;Stasar;Miasto Kraśnik;mieszkaniec z chałupy Połokowicza;100;1728;1;Stasar Połokowicz?
 382;Szankiewicz;Jędrzej;Miasto Kraśnik;mieszczanin;100;1728;1;Jędrzej Szankiewicz
-383;Dudek;Szymon;Miasto Kraśnik;mieszczanin;100;1728;1;Szymon Dudek
+383;Dudek;Szymon;Miasto Kraśnik;mieszczanin;100, 146;1728–1744;2;Szymon Dudek
 384;Połokowicz;Jan;Miasto Kraśnik;mieszczanin;100;1728;1;Jan Połokowicz
-385;Zdyb;Stanisław;Miasto Kraśnik;mieszczanin;100;1728;1;Stanisław Zdyb
-386;Zdyb;Jan;Miasto Kraśnik;mieszczanin;100;1728;1;Jan Zdyb
+385;Zdyb;Stanisław;Miasto Kraśnik;mieszczanin;100, 146, 149;1728–1744;3;Stanisław Zdyb
+386;Zdyb;Jan;Miasto Kraśnik;mieszczanin;100, 146, 149;1728–1744;3;Jan Zdyb
 387;Czostkiewicz;Wojciech;Miasto Kraśnik;mieszczanin;100;1728;1;Wojciech Czostkiewicz
 388;Piwowar;Marcin;Miasto Kraśnik;mieszczanin;100;1728;1;Marcin Piwowar
 389;Szymańska;Wdowa;Miasto Kraśnik;wdowa;100;1728;1;Wdowa Szymańska
@@ -394,15 +394,15 @@
 393;Chudzik;Jan;Miasto Kraśnik;mieszczanin;100;1728;1;Jan Chudzik
 394;Panek;Marcin;Miasto Kraśnik;mieszczanin;100;1728;1;Marcin Panek
 395;Traszka;Matyasz;Miasto Kraśnik;mieszczanin;100;1728;1;Matyasz Traszka
-396;Stachowicz;Kazimierz;Miasto Kraśnik;mieszczanin;100;1728;1;Kazimierz Stachowicz
+396;Stachowicz;Kazimierz;Miasto Kraśnik;mieszczanin;100, 149;1728–1744;2;Kazimierz Stachowicz
 397;Latoszowicz;Antoni;Miasto Kraśnik;mieszczanin;100;1728;1;Antoni Latoszowicz
 398;Zagórski;Matyasz;Miasto Kraśnik;mieszczanin;100;1728;1;Matyasz Zagayski
 399;Moryk;Jan;Miasto Kraśnik;mieszczanin;100;1728;1;Jan Moryk?, Morys?
 400;Kuzyński;Maciej;Miasto Kraśnik;burmistrz;100;1728;1;Maciej Kuzyński
-401;Zdybowicz;Jędrzej;Miasto Kraśnik;"mieszczanin; burmistrz / radny";100, 116, 121;1728–1733;3;Jędrzej Zdybowicz
+401;Zdybowicz;Jędrzej;Miasto Kraśnik;"mieszczanin; burmistrz / radny";100, 116, 121, 129, 132, 138;1728–1738;6;Jędrzej Zdybowicz
 402;Latoszowicz;Józef;Miasto Kraśnik;mieszczanin;100;1728;1;Józef Latoszowicz
 403;Posuniak;Michał;Miasto Kraśnik;mieszczanin;100;1728;1;Michał Posuniak
-404;Okoń;Mikołaj;Miasto Kraśnik;mieszczanin;100;1728;1;Mikołaj Okoń
+404;Okoń;Mikołaj;Miasto Kraśnik;"mieszczanin; deputat, koekwator";100, 132, 146, 147;1728–1744;4;Mikołaj Okoń, Okoniewicz
 405;Nagórny;Matyasz;Miasto Kraśnik;mieszczanin;100;1728;1;Matyasz Nagórny
 406;Barankowicz;Kazimierz;Miasto Kraśnik;mieszczanin;100;1728;1;Kazimierz Barankiewicz
 407;Jardzyk;Wawrzyniec;Miasto Kraśnik;mieszczanin;100;1728;1;Wawrzyniec Jardzyk
@@ -412,7 +412,7 @@
 411;Trzaskawka;Szymon;Miasto Kraśnik;"mieszczanin; poborca / mieszkaniec";100, 105, 108;1728–1730;3;Szymon Trzaskawka
 412;Trzaskawka;Mikołaj;Miasto Kraśnik;mieszczanin;101;1728;1;Mikołaj Trzaskawka
 413;Furman;Błażej;Miasto Kraśnik;mieszczanin;101;1728;1;Błażej Furman
-414;Pilaszkiewicz;Grzegorz;Miasto Kraśnik;mieszczanin, szafarz;101;1728;1;Grzegorz Pilaszkiewicz
+414;Pilaszkiewicz;Grzegorz;Miasto Kraśnik;"mieszczanin, szafarz; szafarz miejski";101, 132, 138, 150;1728–1744;4;Grzegorz Pilaszkiewicz
 415;Wolakowa;Wdowa;Miasto Kraśnik;wdowa;101;1728;1;Wdowa Wolakowa
 416;Zdyb;Bartosz;Miasto Kraśnik;mieszczanin;101;1728;1;Bartosz Zdyb
 417;Stolaniak;Jan;Miasto Kraśnik;mieszczanin;101;1728;1;Jan Stolaniak?
@@ -426,7 +426,7 @@
 425;Bednarz;Marcin;Miasto Kraśnik;mieszczanin;101;1728;1;Marcin Bednarz
 426;Tkaczyk;Jędrzej;Przedmieście Piasek;przedmieszczanin;101;1728;1;Jędrzej Tkaczyk
 427;Ziętak;Andrzej;Przedmieście Piasek;przedmieszczanin;101;1728;1;Andrzej Ziętak
-428;Jeś;Wawrzyniec;Przedmieście Piasek;przedmieszczanin;101;1728;1;Wawrzyniec Jeś
+428;Jeś;Wawrzyniec;Przedmieście Piasek;przedmieszczanin;101, 147, 150;1728–1744;3;Wawrzyniec Jeś
 429;Tokarczyk;Paweł;Przedmieście Piasek;przedmieszczanin;101;1728;1;Paweł Tokarczyk
 430;Rymarczyk;Wawrzyniec;Przedmieście Piasek;przedmieszczanin;101;1728;1;Wawrzyniec Rymarczyk
 431;Tokarczyk;Szymon;Przedmieście Piasek;przedmieszczanin;101;1728;1;Szymon Tokarczyk
@@ -444,7 +444,7 @@
 443;Kuśmierczyk;Józef;Przedmieście Zarzecze;przedmieszczanin;101;1728;1;Józef Kuśmierczyk
 444;Sadowski;Andrzej;Przedmieście Zarzecze;pisarz miejski;102;1728;1;Andrzej Sadowski
 445;Tyrawski;Tomasz;Przedmieście Zarzecze;"przedmieszczanin, exactor; szafarz, exactor";102, 104, 105, 106, 108, 114, 122;1728–1733;7;Tomasz Tyrawski
-446;Kowal;Grzegorz;Przedmieście Zarzecze;kowal;102;1728;1;Grzegorz Kowal, Grzegorz Rycers
+446;Kowal;Grzegorz;Przedmieście Zarzecze;"kowal; przedmieszczanin";102, 148;1728–1744;2;Grzegorz Kowal, Grzegorz Rycers
 447;Biegayczyk;Mikołaj;Przedmieście Zarzecze;przedmieszczanin;102;1728;1;Mikołaj Biegayczyk
 448;Trayczak;Tomasz;Przedmieście Zarzecze;przedmieszczanin;102;1728;1;Tomasz Trayczak
 449;Żak;Tomasz;Przedmieście Zarzecze;przedmieszczanin;102;1728;1;Tomasz Żak, Tomasz Celi?
@@ -477,20 +477,20 @@
 476;Kusarczyk;Jan;Miasto Kraśnik;sługa miejski;105;1730;1;Jan Kusarczyk?
 477;Proboszcz Kraśnicki;JM X.;Kraśnik;proboszcz kraśnicki;106, 109, 115;1730–1733;3;JM X. Proboszcz Kraśnicki
 478;Leśko;Wojciech;Miasto Kraśnik;strażnik miejski;106;1730;1;Wojciech Leśko?
-479;Marszałek;Szymon;Miasto Kraśnik;burmistrz / radny;106, 116;1730–1733;2;Szymon Marszałek
+479;Marszałek;Szymon;Miasto Kraśnik;"burmistrz / radny; burmistrz, deputat na Trybunał";106, 116, 129, 132, 134, 138, 139, 149;1730–1744;8;Szymon Marszałek
 480;Sidacz;Stanisław;Na Podwalu;exactor, mieszkaniec;106, 114, 121;1730–1733;3;Stanisław Sidacz
 481;Syma;Żydówka;Miasto Kraśnik;wierzycielka żydowska;108;1730;1;Syma Żydówka
 482;Ożyja;Starszy Kraśnicki;Miasto Kraśnik;starszy żydowski kraśnicki;108, 115;1730–1733;2;Ożyja? Starszy Kraśnicki, Ożyja?
 483;Kaźmierski;Balcer;Miasto Kraśnik;mieszczanin;110;1730;1;Balcer Kaźmierski?
 484;Fiszer;Jan;Miasto Kraśnik;kotlarz;110;1730;1;Jan Fiszer?
-485;Kowal;Franciszek;Miasto Kraśnik;kowal / mieszczanin;110;1730;1;Franciszek Kowal
+485;Kowal;Franciszek;Miasto Kraśnik;"kowal / mieszczanin; burmistrz";110, 132, 138, 149;1730–1744;4;Franciszek Kowal
 486;Wietrzyk;Franciszek;Miasto Kraśnik;mieszczanin;110;1730;1;Franciszek Wietrzyk
 487;Grymuza;Michał;Miasto Kraśnik;mieszczanin;110;1730;1;Michał Grymuza
 488;Mordejowski;Jan;Miasto Kraśnik;mieszczanin;110;1730;1;Jan Mordejowski
 489;Jagiełczyk;Stanisław;Miasto Kraśnik;mieszczanin;110;1730;1;Stanisław Jagiełczyk?
 490;Chudzikowa;Janowa;Miasto Kraśnik;mieszkanka;110;1730;1;Janowa Chudzikowa
 491;Młynarka;Wdowa;Miasto Kraśnik;wdowa;110;1730;1;Młynarka Wdowa
-492;Połokowicz;Piotr;Miasto Kraśnik;mieszczanin;110;1730;1;Piotr Połokowicz
+492;Połokowicz;Piotr;Miasto Kraśnik;mieszczanin;110, 146, 150;1730–1744;3;Piotr Połokowicz
 493;Pełon;Franciszek;Miasto Kraśnik;mieszczanin;110;1730;1;Franciszek Pełon?
 494;Dominik;z Chałupki;Miasto Kraśnik;mieszczanin;110;1730;1;Dominik z Chałupki, Dominik
 495;Piatkowski;Jan;Miasto Kraśnik;mieszczanin;110;1730;1;Jan Piatkowski?
@@ -501,7 +501,7 @@
 500;Potęczna;Wdowa;Miasto Kraśnik;wdowa;111;1730;1;Wdowa Potęczna
 501;Frankowicz;Wojciech;Miasto Kraśnik;mieszczanin;111;1730;1;Wojciech Frankowicz
 502;Ruga;Matyasz;Miasto Kraśnik;mieszczanin;111;1730;1;Matyasz Ruga?
-503;Tkaczyk;Paweł;Przedmieście Piasek;przedmieszczanin;111;1730;1;Paweł Tkaczyk
+503;Tkaczyk;Paweł;Przedmieście Piasek;przedmieszczanin;111, 147, 150;1730–1744;3;Paweł Tkaczyk
 504;Taraszek;Matyasz;Przedmieście Piasek;przedmieszczanin;111;1730;1;Matyasz Taraszek
 505;Flisiak;Stanisław;Przedmieście Piasek;przedmieszczanin;111;1730;1;Stanisław Flisiak
 506;Łaganka;Jan;Przedmieście Piasek;przedmieszczanin;111;1730;1;Jan Łaganka?
@@ -540,8 +540,8 @@
 539;Łapina;Wdowa;Przedmieście Piasek;wdowa;122;1733;1;Wdowa Łapina
 540;Jeś;Maryasz;Przedmieście Piasek;przedmieszczanin;122;1733;1;Maryasz Jeś
 541;Wdowa;Matyaszowa;Przedmieście Piasek;wdowa;122;1733;1;Matyaszowa Wdowa
-542;Młynarz;Jakub;Przedmieście Piasek;młynarz;122;1733;1;Jakub Młynarz
-543;Rymarczyk;Jędrzej;Przedmieście Zarzecze;przedmieszczanin;122;1733;1;Jędrzej Rymarczyk
+542;Młynarz;Jakub;Przedmieście Piasek;"młynarz; przedmieszczanin, młynarz";122, 147;1733–1744;2;Jakub Młynarz
+543;Rymarczyk;Jędrzej;Przedmieście Zarzecze;przedmieszczanin;122, 148;1733–1744;2;Jędrzej Rymarczyk
 544;Kołtonek;Szymon;Przedmieście Zarzecze;przedmieszczanin;122;1733;1;Szymon Kołtonek
 545;Pyzik;Wojciech;Przedmieście Zarzecze;przedmieszczanin;122;1733;1;Wojciech Pyzik
 546;Janczurkowy;Walek Zięć;Przedmieście Zarzecze;przedmieszczanin;123;1733;1;Walek Zięć Janczurkowy
@@ -559,3 +559,185 @@
 558;Borzęcki;N.;Ordynacja Zamoyska / Skarb;poborca / oficjalista skarbowy;123;1733;1;JM Pan Borzęcki
 559;Leyzor;N.;Miasto Kraśnik;wierzyciel żydowski;123;1733;1;Leyzor
 560;Zamoyski;Tomasz Antoni;Zamość / Kraśnik;ordynat zamoyski, starosta płoskirowski;124;1737;1;Tomasz Antoni Zamoyski
+561;Jardzyk;Wojciech;Góry i Podlesie;poborca przedmiejski;126;1737;1;Wojciech Jardzyk
+562;Pinkwas;(nieboszczyk);Kraśnik (mieszkańcy / kupcy);wierzyciel miejski;126;1737;1;Pinkwas (nieboszczyk)
+563;Ekonom Generalny;Pan Miecznik (nieboszczyk);Ordynacja Zamojska;ekonom generalny;127, 128;1737;2;Pan Miecznik Ekonom Generalny (nieboszczyk)
+564;Grzymek;Mikołaj;Góry i Podlesie;ławnik, przedmieszczanin;127, 128, 132, 148;1737–1744;4;Mikołaj Grzymek
+565;Magistrat;Kraśnicki;Miasto Kraśnik;władza miejska;127, 128, 130, 131, 136, 139, 140, 141, 142, 143, 144, 145;1737–1744;12;Magistrat Kraśnicki
+566;Synagoga;Kraśnicka;Miasto Kraśnik (gmina żydowska);gmina żydowska;129, 130, 131, 134, 135, 140, 141, 142, 143;1737–1738;9;Synagoga, Żydzi Kraśniccy
+567;Proboszcz;Kraśnicki (JM Ksiądz);Kościół parafialny w Kraśniku;duchowny;130, 131;1737;2;Ksiądz Proboszcz Kraśnicki
+568;Sidacz;Stanisław;Miasto Kraśnik;burmistrz;132;1737;1;Stanisław Sidacz, Sidacki
+569;Wilczyński;Wojciech;Miasto Kraśnik;szafarz miejski;132, 138, 147, 150;1737–1744;4;Wojciech Wilczyński
+570;Biegaj;Mikołaj;Kraśnik (szafarz);szafarz miejski;132, 137, 143, 145;1737–1744;4;Mikołaj Biegaj
+571;Dzierżanowski;F. Grzymała;Ordynacja Zamojska;komisarz ordynacki;132, 134, 135, 136;1737–1738;4;F. Grzymała Dzierżanowski
+572;Kommissarz;Pan;Ordynacja Zamojska;komisarz;133;1738;1;Pan Kommissarz
+573;Administrator;Pan;Ordynacja Zamojska;administrator;133;1738;1;Pan Administrator
+574;Moszkowicz;Eliasz;Miasto Kraśnik (gmina żydowska);starszy synagogi;134;1738;1;Eliasz Moszkowicz
+575;Szlomowicz;Jakub;Miasto Kraśnik (gmina żydowska);starszy synagogi;134;1738;1;Jakub Szlomowicz
+576;Zamoyski;Tomasz Antoni;Ordynacja Zamojska;ordynat zamojski, starosta płoskirowski;136, 145;1738–1744;2;Tomasz Antoni Zamoyski
+577;Sawicz;Stefan;Ordynacja Zamojska;miecznik buski, komisarz generalny;136, 144, 145;1738–1744;3;Stefan Sawicz
+578;Czeleja;Jan;Przedmieście Piasek;egzaktor, wójt przedmiejski, koekwator;137, 143, 145, 146, 147;1738–1744;5;Jan Czeleja
+579;Taraszkiewicz;Matyasz;Przedmieście Piasek;egzaktor, wójt przedmiejski;137, 143, 145;1738–1744;3;Matyasz Taraszkiewicz
+580;Białkowski;Bartosz;Przedmieście Zarzecze;egzaktor przedmiejski;137, 138;1738;2;Bartosz Białkowski
+581;Wołczko;Kawiec? / Karzec?;Góry i Podlesie;egzaktor przedmiejski;138;1738;1;Kawiec Wołczko?, Karzec Wołczko?
+582;Łożoniak;Adam;Miasto Kraśnik;burmistrz, mieszczanin;138, 147, 150;1738–1744;3;Adam Łożoniak
+583;Deputaci;(Magistratu);Miasto Kraśnik;deputaci;140;1738;1;Deputaci
+584;Rzadkowski;(egzaktor);Kraśnik (przedmieścia);egzaktor;143;1738;1;Rzadkowski
+585;Witecha;(egzaktor);Kraśnik (przedmieścia);egzaktor;143;1738;1;Witecha
+586;Firzer;Jan;Miasto Kraśnik;mieszczanin;144, 146, 149;1738–1744;3;Jan Firzer
+587;Młynarski;Domin;Miasto Kraśnik;mieszczanin;144;1738;1;Domin Młynarski
+588;Sroka;Jan;Miasto Kraśnik;koekwator;146;1744;1;Jan Sroka
+589;Kilianek;Stanisław;Przedmieście Zarzecze;koekwator, przedmieszczanin;146, 147;1744;2;Stanisław Kilianek
+590;Tokarczyk;Antoni;Przedmieście Zalki;koekwator;146;1744;1;Antoni Tokarczyk (z Zalków)
+591;Tokarczyk;Antoni;Przedmieście Piasek;koekwator, przedmieszczanin;146, 147, 150;1744;3;Antoni Tokarczyk (z Piasku), Antoni Tokarczyk
+592;Kosidło;Franciszek;Miasto Kraśnik;mieszczanin;146;1744;1;Franciszek Kosidło
+593;Szymura;Michał;Miasto Kraśnik;mieszczanin;146, 149;1744;2;Michał Szymura
+594;Zanieski;Antoni;Miasto Kraśnik;mieszczanin;146, 149;1744;2;Antoni Zanieski
+595;Wolak;Matyasz;Miasto Kraśnik;mieszczanin;146, 149;1744;2;Matyasz Wolak
+596;Ślusarz;Jakub;Miasto Kraśnik;mieszczanin, ślusarz;146, 150;1744;2;Jakub Ślusarz
+597;Paprzyk;Stanisław;Miasto Kraśnik;mieszczanin;146;1744;1;Stanisław Paprzyk
+598;Drąga;Matyasz;Miasto Kraśnik;mieszczanin;146, 150;1744;2;Matyasz Drąga
+599;Latosiewicz;Antoni;Miasto Kraśnik;mieszczanin;146, 149, 150;1744;3;Antoni Latosiewicz
+600;Zychowska;Wdowa;Miasto Kraśnik;wdowa;147;1744;1;Wdowa Zychowska
+601;Kość;Jan;Miasto Kraśnik;mieszczanin;147;1744;1;Jan Kość
+602;Latosiewicz;Matyasz;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Matyasz Latosiewicz
+603;Zdybowiczowa;Wdowa;Miasto Kraśnik;wdowa;147;1744;1;Wdowa Zdybowiczowa
+604;Latosiewiczowa;Wdowa;Miasto Kraśnik;wdowa;147, 150;1744;2;Wdowa Latosiewiczowa, Latosiewiczowa wdowa
+605;Łożoniak;Wawrzyniec;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Wawrzyniec Łożoniak
+606;Sidaczowa;Wdowa;Miasto Kraśnik;wdowa;147, 150;1744;2;Sidaczowa wdowa
+607;Kępa;Grzegorz;Miasto Kraśnik;mieszczanin;147;1744;1;Grzegorz Kępa
+608;Kępa;Antoni;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Antoni Kępa
+609;Barankiewicz;Franciszek;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Franciszek Barankiewicz
+610;Barankiewicz;Kazimierz;Miasto Kraśnik;mieszczanin;147;1744;1;Kazimierz Barankiewicz
+611;Młynarski;Kazimierz;Miasto Kraśnik;mieszczanin;147;1744;1;Kazimierz Młynarski
+612;Młynarski;Dominik;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Dominik Młynarski
+613;Ponikowski;Kazimierz;Miasto Kraśnik;mieszczanin;147;1744;1;Kazimierz Ponikowski
+614;Połokowicz;Wojciech;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Wojciech Połokowicz
+615;Strzałkowska;Wdowa;Miasto Kraśnik;wdowa;147;1744;1;Strzałkowska wdowa
+616;Witkowa;Wdowa;Miasto Kraśnik;wdowa;147, 150;1744;2;Witkowa wdowa, Wdowa Witkowa
+617;Boguła;Andrzej;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Andrzej Boguła
+618;Puczyński;Grzegorz;Miasto Kraśnik;mieszczanin;147;1744;1;Grzegorz Puczyński
+619;Piasecki;Augustyn;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Augustyn Piasecki
+620;Lachon;Kazimierz;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Kazimierz Lachon
+621;Kacimirski;Balcer;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Balcer Kacimirski
+622;Szubciński;Antoni;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Antoni Szubciński
+623;Cieśla;Józef;Miasto Kraśnik;mieszczanin, cieśla;147;1744;1;Józef Cieśla
+624;Chmurowiczowa;Wdowa;Miasto Kraśnik;wdowa;147, 150;1744;2;Chmurowiczowa wdowa
+625;Macąb;Łukasz;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Łukasz Macąb
+626;Keykowa;Jędrzejowa;Miasto Kraśnik;mieszkanka;147;1744;1;Jędrzejowa Keykowa
+627;Pilaszkiewicz;Antoni;Miasto Kraśnik;mieszczanin;147, 150;1744;2;Antoni Pilaszkiewicz
+628;Wolak;Stanisław;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Stanisław Wolak
+629;Antonikowa;Wdowa;Przedmieście Piasek;wdowa;147, 150;1744;2;Antonikowa wdowa
+630;Tokarczykowa;Kazimierzowa;Przedmieście Piasek;mieszkanka;147;1744;1;Kazimierzowa Tokarczykowa
+631;Grządka;Wojciech;Przedmieście Piasek;przedmieszczanin;147;1744;1;Wojciech Grządka
+632;Pašek;Jan;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Jan Pašek
+633;Bieniek;Paweł;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Paweł Bieniek
+634;Rząd...;Bartłomiej;Przedmieście Piasek;przedmieszczanin;147;1744;1;Bartłomiej Rząd...
+635;Nowak;Tomasz;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Tomasz Nowak
+636;Rymarczyk;Matheusz;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Matheusz Rymarczyk
+637;Komor...;Jaśkiewiczowa;Przedmieście Piasek;mieszkanka;147;1744;1;Jaśkiewiczowa Komor...
+638;Tokarczyk;Wojciech;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Wojciech Tokarczyk
+639;Laganka;Jan;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Jan Laganka
+640;Łapka;Matyasz;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Matyasz Łapka
+641;Jajczyk;Jan;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Jan Jajczyk
+642;Zdyb;Marcin;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Marcin Zdyb
+643;Czeleja;Matyasz;Przedmieście Piasek;przedmieszczanin;147, 150;1744;2;Matyasz Czeleja
+644;Tokarczykowa;Pawłowa;Przedmieście Piasek;mieszkanka;147;1744;1;Pawłowa Tokarczykowa
+645;Wiatrkowa;Wdowa;Przedmieście Piasek;wdowa;147;1744;1;Wiatrkowa wdowa
+646;Walkowa;Wdowa;Przedmieście Piasek;wdowa;147;1744;1;Walkowa wdowa
+647;Kępa;Jan;Przedmieście Piasek;przedmieszczanin;147;1744;1;Jan Kępa
+648;Troyczak;Wojciech;Przedmieście Piasek;przedmieszczanin;147;1744;1;Wojciech Troyczak
+649;Rzadkowski;Jędrzej;Przedmieście Piasek;przedmieszczanin;147;1744;1;Jędrzej Rzadkowski
+650;Garczyński;Jan;Przedmieście Piasek;przedmieszczanin;147;1744;1;Jan Garczyński
+651;Bartoszkówna;Zofia;Przedmieście Piasek;mieszkanka;147;1744;1;Zofia Bartoszkówna
+652;Troyczak;Józef;Przedmieście Piasek;przedmieszczanin;147;1744;1;Józef Troyczak
+653;Jardzyk;Grzegorz;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Grzegorz Jardzyk
+654;Decykowa;Wdowa;Przedmieście Zarzecze;wdowa;147;1744;1;Decykowa wdowa
+655;Wiatrek;Jan;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Jan Wiatrek
+656;Łachan;Tomasz;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Tomasz Łachan
+657;Wardęga;Łukasz;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Łukasz Wardęga
+658;Ćwieka;Kazimierz;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Kazimierz Ćwieka
+659;Jardzikowa;Wdowa;Przedmieście Zarzecze;wdowa;147;1744;1;Jardzikowa wdowa
+660;Rodzenkowa;Wdowa;Przedmieście Zarzecze;wdowa;147;1744;1;Rodzenkowa wdowa
+661;Rodzenek;Piotr;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Piotr Rodzenek
+662;Politanski;Jan;Przedmieście Zarzecze;przedmieszczanin;147;1744;1;Jan Politanski
+663;Przepań;Mikołaj;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Mikołaj Przepań
+664;Kosaczek;Sebastyan;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Sebastyan Kosaczek
+665;Rymarczyk;Marcin;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Marcin Rymarczyk
+666;Kieliszek;Szymon;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Szymon Kieliszek
+667;Przybylski;Jędrzej;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Jędrzej Przybylski
+668;Rzadkowski;Bartłomiej;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Bartłomiej Rzadkowski
+669;Olichowski;Józef;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Józef Olichowski
+670;Dubacowa;Wdowa;Przedmieście Zarzecze;wdowa;148;1744;1;Dubacowa wdowa
+671;Grządka;Wojciech;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Wojciech Grządka
+672;Troyczak;Tomasz;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Tomasz Troyczak
+673;Biegaj;Paweł;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Paweł Biegaj
+674;Wójcik;Stanisław;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Stanisław Wójcik
+675;Czelej;Krzysztof;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Krzysztof Czelej
+676;Koza;Marcin;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Marcin Koza
+677;Rudzeń;Paweł;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Paweł Rudzeń
+678;Młynarczekowa;Wdowa;Przedmieście Zarzecze;wdowa;148;1744;1;Młynarczekowa wdowa
+679;Piotrowczyk;Stanisław;Przedmieście Zarzecze;przedmieszczanin;148;1744;1;Stanisław Piotrowczyk
+680;Michot;Wojciech;Góry i Podlesie;przedmieszczanin;148;1744;1;Wojciech Michot
+681;Kępa;Tomasz;Góry i Podlesie;przedmieszczanin;148;1744;1;Tomasz Kępa
+682;Młynarczyk;Tomasz;Góry i Podlesie;przedmieszczanin;148;1744;1;Tomasz Młynarczyk
+683;Grzymek;Krzysztof;Góry i Podlesie;przedmieszczanin;148;1744;1;Krzysztof Grzymek
+684;Troyczak;Jakub;Góry i Podlesie;przedmieszczanin;148;1744;1;Jakub Troyczak
+685;Strażniczek;Matyasz;Góry i Podlesie;przedmieszczanin;148;1744;1;Matyasz Strażniczek
+686;Ziętak;Andrzej;Góry i Podlesie;przedmieszczanin;148;1744;1;Andrzej Ziętak
+687;Tokarczyk;Antoni;Góry i Podlesie;przedmieszczanin;148;1744;1;Antoni Tokarczyk
+688;Kusakowa;Wdowa;Góry i Podlesie;wdowa;148;1744;1;Kusakowa wdowa
+689;Wilczyński;Antoni;Góry i Podlesie;przedmieszczanin;148;1744;1;Antoni Wilczyński
+690;Łapka;Józef;Góry i Podlesie;przedmieszczanin;148;1744;1;Józef Łapka
+691;Zdyb;Bartłomiej;Góry i Podlesie;przedmieszczanin;148;1744;1;Bartłomiej Zdyb
+692;Ćwieka;Jan;Góry i Podlesie;przedmieszczanin;148;1744;1;Jan Ćwieka
+693;Wilczyński;Matyasz;Góry i Podlesie;przedmieszczanin;148;1744;1;Matyasz Wilczyński
+694;Wardęga;Wojciech;Góry i Podlesie;przedmieszczanin;148;1744;1;Wojciech Wardęga
+695;Furman;Błażej;Góry i Podlesie;przedmieszczanin;148;1744;1;Błażej Furman
+696;Kawka;Mikołaj;Góry i Podlesie;przedmieszczanin;148;1744;1;Mikołaj Kawka
+697;Świetliczka;Wdowa;Góry i Podlesie;wdowa;148;1744;1;Świetliczka wdowa
+698;Szustakowa;Wdowa;Góry i Podlesie;wdowa;148;1744;1;Szustakowa wdowa
+699;Koza;Józef;Góry i Podlesie;przedmieszczanin;148;1744;1;Józef Koza
+700;Ćwieka;Marcin;Góry i Podlesie;przedmieszczanin;148;1744;1;Marcin Ćwieka
+701;Zakoński;Wojciech;Góry i Podlesie;przedmieszczanin;148;1744;1;Wojciech Zakoński
+702;Boguta;Jan;Góry i Podlesie;przedmieszczanin;148;1744;1;Jan Boguta
+703;Jardzyk;Wawrzyniec;Góry i Podlesie;przedmieszczanin;148;1744;1;Wawrzyniec Jardzyk
+704;Latosiewicz;Jakub;Góry i Podlesie;przedmieszczanin;148;1744;1;Jakub Latosiewicz
+705;Połokowicz;Andrzej;Miasto Kraśnik;mieszczanin;149;1744;1;Andrzej Połokowicz
+706;Sulkowski;Antoni;Miasto Kraśnik;mieszczanin;149;1744;1;Antoni Sulkowski
+707;Janczyk;Stanisław;Miasto Kraśnik;mieszczanin;149;1744;1;Stanisław Janczyk
+708;Gierka;Michał;Miasto Kraśnik;mieszczanin;150;1744;1;Michał Gierka
+709;Brygida;Wojciech;Miasto Kraśnik;mieszczanin;150;1744;1;Wojciech Brygida
+710;Zychowa;Wdowa;Miasto Kraśnik;wdowa;150;1744;1;Zychowa wdowa
+711;Zdybowiczowa;Szymonowa;Miasto Kraśnik;mieszkanka;150;1744;1;Szymonowa Zdybowiczowa
+712;Korol;Marcin;Miasto Kraśnik;mieszczanin;150;1744;1;Marcin Korol
+713;Łożoniak;Michał;Miasto Kraśnik;mieszczanin;150;1744;1;Michał Łożoniak
+714;Fundoniak;Łukasz;Miasto Kraśnik;mieszczanin;150;1744;1;Łukasz Fundoniak
+715;Wojtowiczówna;(brak imienia);Miasto Kraśnik;mieszkanka;150;1744;1;Wojtowiczówna
+716;Okoń;Jan;Miasto Kraśnik;mieszczanin;150;1744;1;Jan Okoń
+717;Okoń;Antoni;Miasto Kraśnik;mieszczanin;150;1744;1;Antoni Okoń
+718;Ponikowska;Łukaszowa;Miasto Kraśnik;mieszkanka;150;1744;1;Łukaszowa Ponikowska
+719;Janczyk;Franciszek;Miasto Kraśnik;mieszczanin;150;1744;1;Franciszek Janczyk
+720;Młynarczyk;Kazimierz;Miasto Kraśnik;mieszczanin;150;1744;1;Kazimierz Młynarczyk
+721;Tokarczykowa;Adamowa;Miasto Kraśnik;mieszkanka;150;1744;1;Adamowa Tokarczykowa
+722;Pilaszkiewicz;Kazimierz;Miasto Kraśnik;mieszczanin;150;1744;1;Kazimierz Pilaszkiewicz
+723;Winniczek;Michał;Miasto Kraśnik;mieszczanin;150;1744;1;Michał Winniczek
+724;Skakba;Adam;Miasto Kraśnik;mieszczanin;150;1744;1;Adam Skakba
+725;Winniczek;Antoni;Miasto Kraśnik;mieszczanin;150;1744;1;Antoni Winniczek
+726;Balysa;Stanisław;Miasto Kraśnik;mieszczanin;150;1744;1;Stanisław Balysa
+727;Winniczek;Garczarek;Miasto Kraśnik;mieszczanin;150;1744;1;Garczarek Winniczek
+728;Stachowiczowa;Sobkowa;Miasto Kraśnik;mieszkanka;150;1744;1;Sobkowa Stachowiczowa
+729;Łysina;Marcinowa;Miasto Kraśnik;mieszkanka (z córką);150;1744;1;Marcinowa Łysina
+730;Wieczorkowa;Łukaszowa;Miasto Kraśnik;mieszkanka;150;1744;1;Łukaszowa Wieczorkowa
+731;Zdybiowa;Wdowa;Miasto Kraśnik;wdowa;150;1744;1;Zdybiowa wdowa
+732;Woźniczówna;Dudkowa;Miasto Kraśnik;mieszkanka;150;1744;1;Dudkowa Woźniczówna
+733;Kaczkówna;Agnieszka;Miasto Kraśnik;mieszkanka;150;1744;1;Agnieszka Kaczkówna
+734;Kaczkówna;Krzyska;Miasto Kraśnik;mieszkanka;150;1744;1;Krzyska Kaczkówna
+735;Gorczyczonka;Anna;Miasto Kraśnik;mieszkanka;150;1744;1;Anna Gorczyczonka
+736;Banachówna;Jadwiga;Miasto Kraśnik;mieszkanka;150;1744;1;Jadwiga Banachówna
+737;Zysikówna;Wdowa;Miasto Kraśnik;wdowa;150;1744;1;Zysikówna wdowa
+738;Boguczonka;Petryna;Miasto Kraśnik;mieszkanka;150;1744;1;Petryna Boguczonka
+739;Rogalski;Walenty;Miasto Kraśnik;mieszczanin;150;1744;1;Walenty Rogalski
+740;Łapka;Bartosz;Przedmieście Piasek;przedmieszczanin;150;1744;1;Bartosz Łapka
+741;Tokarczykowa;Szymonowa;Przedmieście Piasek;mieszkanka;150;1744;1;Szymonowa Tokarczykowa
+742;Czeleja;Wojciech;Przedmieście Piasek;przedmieszczanin;150;1744;1;Wojciech Czeleja
