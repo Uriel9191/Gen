@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Test onomastyczny i integralności dla Partii 1 Jednostki 29 (skany 1–25 z 318)."""
+import csv
+import json
+
+with open("main_data_j29_part1.json", encoding="utf-8") as f:
+    main_data = json.load(f)
+
+with open("gen_data_j29_part1.json", encoding="utf-8") as f:
+    gen_data = json.load(f)
+
+assert len(main_data) == 25, f"Oczekiwano 25 skanów, jest {len(main_data)}"
+assert [int(r["nr_skanu"]) for r in main_data] == list(range(1, 26)), "Brak ciągłości nr_skanu 1..25"
+
+for r in main_data:
+    for k in ("nr_skanu", "pagina", "data_rok", "osoby_i_podmioty", "kategoria", "opis_sprawy", "kwoty_i_podatki", "transkrypcja", "link_swa"):
+        assert k in r and r[k], f"Brak pola {k} w skanie {r.get('nr_skanu')}"
+    assert r["link_swa"] == "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990239"
+
+seen = set()
+known_vocab = set()
+for p in gen_data:
+    key = (p["nazwisko"], p["imie"], p["miejsce"])
+    assert key not in seen, f"Duplikat w gen_data: {key}"
+    seen.add(key)
+    known_vocab.add(f"{p['imie']} {p['nazwisko']}".strip())
+    known_vocab.add(p["nazwisko"])
+    for v in p.get("wariant_nazwiska", "").split(","):
+        if v.strip():
+            known_vocab.add(v.strip())
+
+missing = set()
+total_entities = 0
+for r in main_data:
+    raw = r["osoby_i_podmioty"]
+    if "Brak podmiotów" in raw:
+        continue
+    for item in [x.strip() for x in raw.split(";") if x.strip()]:
+        entity = item.split("(")[0].strip()
+        total_entities += 1
+        if entity not in known_vocab:
+            missing.add(entity)
+
+assert not missing, f"Brakujące podmioty w gen_data: {sorted(missing)}"
+
+with open("krasnik_j29_slownik_genealogiczny.csv", encoding="utf-8-sig", newline="") as f:
+    rows = list(csv.DictReader(f, delimiter=";"))
+assert len(rows) == len(gen_data), f"Niezgodna liczba wierszy CSV ({len(rows)}) vs gen_data ({len(gen_data)})"
+
+print(f"PASS: test_j29_part1_onomastics ({len(main_data)} skanów, {len(gen_data)} profili, 0 duplikatów, {total_entities}/{total_entities} podmiotów = 100%).")
