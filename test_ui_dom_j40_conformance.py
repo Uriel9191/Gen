@@ -462,6 +462,7 @@ def main():
         ('j29', '/home/ubuntu/workspace/Gen/krasnik_j29_kompendium_calosc.html', '/home/ubuntu/workspace/Gen/krasnik_j29_slownik_genealogiczny.csv'),
         ('j30', '/home/ubuntu/workspace/Gen/krasnik_j30_kompendium_calosc.html', '/home/ubuntu/workspace/Gen/krasnik_j30_slownik_genealogiczny.csv'),
         ('j31', '/home/ubuntu/workspace/Gen/krasnik_j31_kompendium_calosc.html', '/home/ubuntu/workspace/Gen/krasnik_j31_slownik_genealogiczny.csv'),
+        ('j32', '/home/ubuntu/workspace/Gen/krasnik_j32_kompendium_calosc.html', '/home/ubuntu/workspace/Gen/krasnik_j32_slownik_genealogiczny.csv'),
     ]
 
     all_passed = True
