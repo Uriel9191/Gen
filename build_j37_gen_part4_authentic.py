@@ -1,0 +1,316 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Jednostka 37 (sygn. 35/40/0/1/37) — Partie 1–4 (skany #1–#100 z 482)
+Generator bazy genealogicznej genData oraz słownika CSV (Wariant 2).
+"""
+import csv
+import json
+import re
+
+main_data = []
+for i in range(1, 5):
+    with open(f"/home/ubuntu/workspace/Gen/main_data_j37_part{i}.json", "r", encoding="utf-8") as f:
+        main_data.extend(json.load(f))
+
+with open("/home/ubuntu/workspace/Gen/main_data_j37_part1_4.json", "w", encoding="utf-8") as f:
+    json.dump(main_data, f, ensure_ascii=False, indent=2)
+
+CANON = {
+    # Partia 1
+    "Stanisław Bryszkiewicz": ("Stanisław", "Bryszkiewicz", "Bryszkiewicz, Briszkiewicz, Briskiewicz", "Kraśnik", "Sławetny burmistrz, rajca i pisarz miejski kraśnicki (1757–1758)"),
+    "Antoni Kołton": ("Antoni", "Kołton", "Kołton", "Kraśnik", "Uczciwy obywatel / majster kunsztu szewskiego (1757)"),
+    "Mikołaj Kawka": ("Mikołaj", "Kawka", "Kawka, Kawko", "Kraśnik", "Uczciwy obywatel / przedmieszczanin kraśnicki (1757)"),
+    "Jan Szubertowski": ("Jan", "Szubertowski", "Szubertowski", "Kraśnik", "Sławetny ławnik kraśnicki (1757)"),
+    "Łukasz Trzeszkowski": ("Łukasz", "Trzeszkowski", "Trzeszkowski", "Kraśnik", "Sławetny rajca kraśnicki (1757)"),
+    "Grzegorz Jardzik": ("Grzegorz", "Jardzik", "Jardzik, Gardzik?", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Wojciech Laska": ("Wojciech", "Laska", "Laska", "Kraśnik", "Uczciwy pozwany w sprawie o 16 złt (1757)"),
+    "Kazimierz Laska": ("Kazimierz", "Laska", "Laska", "Kraśnik", "Świadek / strona w sprawie z Łukaszem Trzeszkowskim (1757)"),
+    "Łukasz Pałka": ("Łukasz", "Pałka", "Pałka", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757–1758)"),
+    "Antoni Panek": ("Antoni", "Panek", "Panek", "Kraśnik", "Uczciwy obywatel kraśnicki, pozwany przez Ł. Pałkę (1757)"),
+    "Wojciech Drąś": ("Wojciech", "Drąś", "Drąś, Drąg?, Drąs", "Kraśnik", "Uczciwy obywatel kraśnicki (1757)"),
+    "Wojciech Pałka": ("Wojciech", "Pałka", "Pałka", "Kraśnik", "Uczciwy obywatel kraśnicki, brat Łukasza (1757)"),
+    "Wawrzyniec Jardzik": ("Wawrzyniec", "Jardzik", "Jardzik, Gardzik?", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Jan Łypa": ("Jan", "Łypa", "Łypa", "Kraśnik", "Uczciwy mieszczanin kraśnicki, świadek wizji (1757)"),
+    "Mateusz Łapka": ("Mateusz", "Łapka", "Łapka, Matyasz", "Kraśnik", "Uczciwy mieszczanin kraśnicki, świadek wizji (1757)"),
+    "Matyasz Łapka": ("Mateusz", "Łapka", "Łapka, Matyasz", "Kraśnik", "Uczciwy mieszczanin kraśnicki, świadek wizji (1757)"),
+    "Antoni Mazurkiewicz": ("Antoni", "Mazurkiewicz", "Mazurkiewicz", "Kraśnik", "Sławetny obywatel kraśnicki, posiadacz ćwierci Chmarowiczowskiej (1757)"),
+    "Antoni Wilk": ("Antoni", "Wilk", "Wilk", "Kraśnik (Podlesie)", "Uczciwy przedmieszczanin z Podlesia (1757)"),
+    "Józef Gyska": ("Józef", "Gyska", "Gyska", "Kraśnik (Podlesie)", "Uczciwy przedmieszczanin z Podlesia (1757)"),
+    "Wojciech Bzuś": ("Wojciech", "Bzuś", "Bzuś, Buś?, Bzduch?", "Kraśnik (Podlesie)", "Uczciwy przedmieszczanin z Podlesia (1757)"),
+    "Franciszek Barankiewicz": ("Franciszek", "Barankiewicz", "Barankiewicz", "Kraśnik", "Sławetny ławnik kraśnicki, szwagier Kazimierza Młynarskiego (1757)"),
+    "Kazimierz Młynarski": ("Kazimierz", "Młynarski", "Młynarski", "Kraśnik", "Sławetny cechmistrz pierwszy kunsztu szewskiego, szwagier F. Barankiewicza (1757–1758)"),
+    "Krzysztof Rupak": ("Krzysztof", "Rupak", "Rupak", "Kraśnik", "Uczciwy dłużnik i strona spłaty ćwierci pola (1757)"),
+    "Szymon Koszowski": ("Szymon", "Koszowski", "Koszowski, Kroszowski?", "Kraśnik", "Sławetny ławnik kraśnicki (1757)"),
+    "Szymon Kroszowski": ("Szymon", "Koszowski", "Koszowski, Kroszowski?", "Kraśnik", "Sławetny ławnik kraśnicki (1757)"),
+    "Franciszek Grabowski": ("Franciszek", "Grabowski", "Grabowski", "Kraśnik", "Uczciwy obywatel kraśnicki, nabywca chałupki (1757)"),
+    "Jakub Latoszkowicz": ("Jakub", "Latoszkowicz", "Latoszkowicz", "Kraśnik", "Uczciwy zbywca chałupki (1757)"),
+    "Stanisław Wójcik": ("Stanisław", "Wójcik", "Wójcik, Woycik", "Kraśnik", "Uczciwy obywatel kraśnicki, poszkodowany przez J. Kozę (1757)"),
+    "Józef Koza": ("Józef", "Koza", "Koza", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, zięć Tomaszowej Piotrkowskiej (1757–1758)"),
+    "Maciej Łapka": ("Maciej", "Łapka", "Łapka, Mathias", "Kraśnik", "Uczciwy mieszczanin kraśnicki (1757)"),
+    "Mikołaj Nowak": ("Mikołaj", "Nowak", "Nowak", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Grzegorz Grymusa": ("Grzegorz", "Grymusa", "Grymusa, Grymus?, Grymuska?", "Kraśnik", "Oskarżony o kradzież krowy (1757)"),
+    "Adam Wyszyski": ("Adam", "Wyszyski", "Wyszyski, Wyszyński?", "Kraśnik", "Osadzony w detencji, świadek w sprawie kradzieży krowy (1757)"),
+    "Józef Kośka": ("Józef", "Kośka", "Kośka, Koska?", "Kraśnik", "Oskarżony o podżeganie do kradzieży krowy Majera Ickowicza (1757)"),
+    "Majer Ickowicz": ("Majer", "Ickowicz", "Ickowicz", "Kraśnik", "Starozakonny obywatel kraśnicki (1757)"),
+    "Żona Majera Ickowicza": ("Majerowa", "Ickowicz", "Ickowiczowa", "Kraśnik", "Żona starozakonnego Majera Ickowicza (1757)"),
+    "Michał Stachowicz": ("Michał", "Stachowicz", "Stachowicz", "Kraśnik", "Świadek w sprawie o kradzież krowy (1757)"),
+    "Sebastian Piotrkowski": ("Sebastian", "Piotrkowski", "Piotrkowski, Sobestyan", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757–1758)"),
+    "Tomaszowa Piotrkowska?": ("Tomaszowa", "Piotrkowski", "Piotrkowska?", "Kraśnik", "Pozwana matka w sprawie działu rodzinnego z S. Piotrkowskim (1757–1758)"),
+    "Tomaszowa Piotrkowska": ("Tomaszowa", "Piotrkowski", "Piotrkowska?", "Kraśnik", "Pozwana matka w sprawie działu rodzinnego z S. Piotrkowskim (1757–1758)"),
+    "Marianna Młynarczykówna": ("Marianna", "Młynarczyk", "Młynarczykówna, Młynarczikówna, Młynarczykowa, Maryanna", "Kraśnik", "Córka Tomaszowej Piotrkowskiej (1757–1758)"),
+    "Małgorzata Sekułówna": ("Małgorzata", "Sekuła", "Sekułówna, Sekyłówna?", "Kraśnik", "Córka Tomaszowej Piotrkowskiej (1757)"),
+    "Małgorzata Kozina": ("Małgorzata", "Koza", "Kozina, Sekułówna?", "Kraśnik", "Żona Józefa Kozy, córka Tomaszowej Piotrkowskiej (1758)"),
+    "Wawrzyniec Starobrat": ("Wawrzyniec", "Starobrat", "Starobrat", "Kraśnik", "Uczciwy obywatel kraśnicki (1757)"),
+    "Wulf Witkoławski": ("Wulf", "Witkoławski", "Witkoławski", "Kraśnik", "Niewierny obywatel kraśnicki, skazany za kontumację (1757)"),
+    "Walenty Szafrański": ("Walenty", "Szafrański", "Szafrański", "Kraśnik", "Uczciwy majster kunsztu szewskiego (1757)"),
+    "Jakub Pałka": ("Jakub", "Pałka", "Pałka, Jakób", "Kraśnik", "Uczciwy obywatel kraśnicki, aresztujący pole W. Pałki (1757)"),
+    "Antoni Suliczyński": ("Antoni", "Suliczyński", "Suliczyński", "Kraśnik", "Sławetny ławnik kraśnicki (1757)"),
+    "Wojciech Latoszkowicz": ("Wojciech", "Latoszkowicz", "Latoszkowicz", "Kraśnik", "Sławetny rajca dawny kraśnicki (1757)"),
+    "Wojciech Marszałkowski": ("Wojciech", "Marszałkowski", "Marszałkowski", "Kraśnik", "Urodzony, syn sławetnego Szymona Marszałkowskiego (1757)"),
+    "Szymon Marszałkowski": ("Szymon", "Marszałkowski", "Marszałkowski", "Kraśnik", "Sławetny mieszczanin kraśnicki, deputat Trybunału Zamoyskiego (1757)"),
+    "Antoni Okoń": ("Antoni", "Okoń", "Okoń", "Kraśnik", "Uczciwy / sławetny majster kunsztu szewskiego (1757–1758)"),
+    "Dawid Ulanowski": ("Dawid", "Ulanowski", "Ulanowski", "Kraśnik", "Starozakonny majster kunsztu krawieckiego, obywatel kraśnicki (1757)"),
+    "Andrzej Kosecki": ("Andrzej", "Kosecki", "Kosecki", "Kraśnik / okolice", "Jegomość Pan, właściciel roli i dłużnik mieszczan kraśnickich (1757)"),
+    "Srul Rzeźnik": ("Srul", "Rzeźnik", "Rzeźnik", "Kraśnik", "Niewierny rzeźnik, obywatel kraśnicki (1757)"),
+    "Dominik Frankiewicz": ("Dominik", "Frankiewicz", "Frankiewicz", "Kraśnik", "Urodzony, organista konwentu kraśnickiego (1757)"),
+    "Marcin Koza": ("Marcin", "Koza", "Koza", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, posiadacz ćwierci pola i chałupy (1757)"),
+    "Wawrzyniec Janczorkiewicz": ("Wawrzyniec", "Janczorkiewicz", "Janczorkiewicz, Janczarek?", "Kraśnik", "Uczciwy strona sporu o sukcesję ćwierci pola i chałupy (1757)"),
+    "Wawrzyniec Janczarek": ("Wawrzyniec", "Janczorkiewicz", "Janczorkiewicz, Janczarek?", "Kraśnik", "Uczciwy strona sporu o sukcesję ćwierci pola i chałupy (1757)"),
+    "Andrzej Janczorkiewicz": ("Andrzej", "Janczorkiewicz", "Janczorkiewicz, Jędrzej, Janczorek", "Kraśnik", "Uczciwy strona w tekście polskim sporu z Marcinem Kozą (1757)"),
+    "Zofia Witkowska": ("Zofia", "Witkowska", "Witkowska", "Kraśnik", "Starozakonna aktorka w sporze o długi z W. Szafrańskim (1757)"),
+    "Lejba Pantolowicz": ("Lejba", "Pantolowicz", "Pantolowicz, Pantełowicz?, Lepon?", "Kraśnik", "Starozakonny aktor w sprawie z F. Barankiewiczem o 10 złt (1757)"),
+
+    # Partia 2
+    "Teresa Słomkowska": ("Teresa", "Słomkowski", "Słomkowska", "Kraśnik", "Uczciwa wdowa, uwolniona od fur i narzutów dworskich na rok (1757)"),
+    "Krzysztof Pilaszkiewicz": ("Krzysztof", "Pilaszkiewicz", "Pilaszkiewicz", "Kraśnik", "Uczciwy szwagier Franciszka Barankiewicza (1757)"),
+    "Antoni Pilaszkiewicz": ("Antoni", "Pilaszkiewicz", "Pilaszkiewicz", "Kraśnik", "Sławetny ławnik kraśnicki (1757)"),
+    "Bartłomiej Zdybł": ("Bartłomiej", "Zdybł", "Zdybł, Zdyb, Bartosz", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, posesor niwki Jardzikowskiej (1757)"),
+    "Bartosz Zdybł": ("Bartłomiej", "Zdybł", "Zdybł, Zdyb, Bartosz", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, posesor niwki Jardzikowskiej (1757)"),
+    "Józef Gąska": ("Józef", "Gąska", "Gąska, Gonska", "Kraśnik (Pasieka / przedmieście)", "Uczciwy przedmieszczanin kraśnicki, nabywca placu pod Pasieką i pszczelarz (1757)"),
+    "Antoni Zdybł": ("Antoni", "Zdybł", "Zdybł, Zdyb, Zdyblicki", "Kraśnik", "Uczciwy mieszczanin kraśnicki, posesor części niwki Jardzikowskiej (1757)"),
+    "Andrzej Domański": ("Andrzej", "Domański", "Domański", "Kraśnik", "Uczciwy cieśla, mieszczanin kraśnicki (1757)"),
+    "Szymon Kobiałka": ("Szymon", "Kobiałka", "Kobiałka, Kobiłka?", "Kraśnik (przedmieście)", "Parobek starobracika, przedmieszczanin kraśnicki (1757)"),
+    "Andrzej Surowiak": ("Andrzej", "Surowiak", "Surowiak", "Kraśnik", "Opatrzny sługa miejski kraśnicki (1757)"),
+    "Adam Posuniak": ("Adam", "Posuniak", "Posuniak, Posoniak", "Kraśnik", "Uczciwy majster kunsztu szewskiego i mieszczanin kraśnicki (1757–1758)"),
+    "Maciejowa Latosiewiczowa": ("Maciejowa", "Latosiewicz", "Latosiewiczowa", "Kraśnik", "Uczciwa wdowa, mieszczka kraśnicka (1757)"),
+    "Wojciech Ćwich": ("Wojciech", "Ćwich", "Ćwich, Cwicha, Woyciech", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757–1758)"),
+    "Antoni Olechowski": ("Antoni", "Olechowski", "Olechowski", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Andrzej Rzatkowski": ("Andrzej", "Rzatkowski", "Rzatkowski, Rzadkowski", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Naucjowa Latosiewiczowa": ("Naucjowa", "Latosiewicz", "Latosiewiczowa, Latoszowiczowa?", "Kraśnik", "Córka Bartłomieja Zdybła, strona sporu o niwkę (1757)"),
+    "Marianna Zduńkowa": ("Marianna", "Zduńkow", "Zduńkowa, Zdunkowa", "Kraśnik", "Uczciwa aktorka przeciw zięciowi Szymonowi Krzeszowskiemu (1757)"),
+    "Szymon Krzeszowski": ("Szymon", "Krzeszowski", "Krzeszowski", "Kraśnik", "Sławetny ławnik kraśnicki, zięć Marianny Zduńkowej (1757)"),
+    "Jakub Bielecki": ("Jakub", "Bielecki", "Bielecki", "Kraśnik", "Uczciwy skazany za kontumację (1757)"),
+    "Andrzej Feś": ("Andrzej", "Feś", "Feś, Fesio?", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Jakub Wróbel": ("Jakub", "Wróbel", "Wróbel, Wrubel, Wrobel, Jakob", "Kraśnik", "Uczciwy mieszczanin kraśnicki (1757)"),
+    "Marcin Morel": ("Marcin", "Morel", "Morel", "Kraśnik", "Sławetny dawny deputat i majster płóciennicki (1757)"),
+    "Dawid Majerowicz": ("Dawid", "Majerowicz", "Majerowicz, Maiorowicz", "Kraśnik", "Niewierny obywatel kraśnicki (1757)"),
+    "Welwio Herkowicz": ("Welwio", "Herkowicz", "Herkowicz, Welwia?", "Kraśnik", "Niewierny wierny kahału kraśnickiego (1757)"),
+    "Hałka Gierszonowy": ("Hałka", "Gierszonowy", "Gierszonowy, Chałka?", "Kraśnik", "Niewierny obywatel kraśnicki (1757)"),
+    "Icek Jarosławski": ("Icek", "Jarosławski", "Jarosławski, Jcek", "Kraśnik", "Niewierny obywatel kraśnicki, arendator (1757)"),
+    "Chawa Gierszonowa": ("Chawa", "Gierszon", "Gierszonowa, Hawa?", "Kraśnik", "Niewierna żona Gierszona, obywatelka kraśnicka (1757)"),
+    "Moszek Piaszczowicz": ("Moszek", "Piaszczowicz", "Piaszczowicz, Piaskowicz?", "Kraśnik", "Niewierny syn Gierszona (1757)"),
+    "Majer Dawidowicz": ("Majer", "Dawidowicz", "Dawidowicz", "Kraśnik", "Niewierny syn Dawida Majerowicza (1757)"),
+    "Jan Przestawski": ("Jan", "Przestawski", "Przestawski, Prestawski", "Kraśnik", "Sławetny ławnik dawny i cechmistrz wtóry szewski (1757–1758)"),
+    "Marcyanna Kozina": ("Marcyanna", "Koza", "Kozina, Marcjanna", "Kraśnik", "Uczciwa mieszczka kraśnicka, poszkodowana pobiciem (1757)"),
+    "Grzegorz Pilaszkiewicz": ("Grzegorz", "Pilaszkiewicz", "Pilaszkiewicz", "Kraśnik", "Sławetny burmistrz i rezydent kraśnicki (1757–1758)"),
+    "Antoni Polaczyk": ("Antoni", "Polaczyk", "Polaczyk, Podarczyk?", "Kraśnik", "Sławetny ławnik dawny kraśnicki (1757)"),
+    "Mikołaj Biegaj": ("Mikołaj", "Biegaj", "Biegaj", "Kraśnik", "Sławetny rajca i burmistrz dawny kraśnicki (1757)"),
+    "Herszko Clickowicz": ("Herszko", "Clickowicz", "Clickowicz, Ickowicz?, Herszek", "Kraśnik", "Niewierny w sporze z Sebastianem Zdybłem (1757)"),
+    "Sebastian Zdybł": ("Sebastian", "Zdybł", "Zdybł, Sobestyan, Zdybicki", "Kraśnik", "Uczciwy obywatel kraśnicki (1757)"),
+    "Walenty Zdybł": ("Walenty", "Zdybł", "Zdybł", "Kraśnik", "Krewny Sebastiana Zdybła, którego dokumenty okazano (1757)"),
+    "Antoni Kawecki": ("Antoni", "Kawecki", "Kawecki", "Kraśnik", "Uczciwy magister kunsztu tkackiego / płóciennego (1757)"),
+    "Szloma Ostrowicz": ("Szloma", "Ostrowicz", "Ostrowicz", "Kraśnik", "Niewierny winiarz, aktor w sprawie o kradzież pieniędzy (1757)"),
+    "Andrzej Aniołek?": ("Andrzej", "Aniołek", "Aniołek?, Anierko?", "Kraśnik", "Pozwany brat rodzony w sprawie o kradzież pieniędzy (1757)"),
+    "Wawrzyniec Aniołek?": ("Wawrzyniec", "Aniołek", "Aniołek?, Anierko?", "Kraśnik", "Pozwany brat rodzony w sprawie o kradzież pieniędzy (1757)"),
+    "Grzegorz Januszek": ("Grzegorz", "Januszek", "Januszek, Janowska?", "Kraśnik", "Nieboszczyk wspomniany w sprawie Szlomy Ostrowicza (1757)"),
+    "Stanisław Przybyła": ("Stanisław", "Przybyła", "Przybyła, Prybyła?", "Kraśnik", "Wspomniany w sprawie Szlomy Ostrowicza (1757)"),
+    "Adam Radła": ("Adam", "Radła", "Radła, Zandel?", "Kraśnik", "Sławetny ławnik kraśnicki (1757–1758)"),
+    "Matyasz Fruga": ("Matyasz", "Fruga", "Fruga", "Kraśnik", "Uczciwy obywatel kraśnicki (1757)"),
+    "Antoni Latosiewicz": ("Antoni", "Latosiewicz", "Latosiewicz", "Kraśnik", "Sławetny obywatel kraśnicki (1757)"),
+    "Antoni Wilczyński": ("Antoni", "Wilczyński", "Wilczyński", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757)"),
+    "Franciszka Bryszkiewiczowa": ("Franciszka", "Bryszkiewicz", "Bryszkiewiczowa, Briszkiewiczowa", "Kraśnik", "Sławetna żona rajcy Stanisława Bryszkiewicza (1757)"),
+    "Franciszek Czukrowski": ("Franciszek", "Czukrowski", "Czukrowski, Cukrowski?, Krakowski?", "Kraśnik", "Uczciwy magister kunsztu płóciennickiego (1757–1758)"),
+    "Wawrzyniec Wróbel": ("Wawrzyniec", "Wróbel", "Wróbel, Wrubel", "Kraśnik", "Ojciec Jana Wróbla, pozwany o pobicie F. Czukrowskiego (1757)"),
+    "Jan Wróbel": ("Jan", "Wróbel", "Wróbel, Wrubel", "Kraśnik", "Syn Wawrzyńca Wróbla, pozwany o pobicie F. Czukrowskiego (1757)"),
+    "Michał Krzywicki": ("Michał", "Krzywicki", "Krzywicki, Michał Ignacy", "Kraśnik", "Sławetny wójt, sędzia i pisarz przysięgły kraśnicki (1757–1758)"),
+    "Michał Ignacy Krzywicki": ("Michał", "Krzywicki", "Krzywicki, Michał Ignacy", "Kraśnik", "Sławetny wójt, sędzia i pisarz przysięgły kraśnicki (1757–1758)"),
+    "Szymon Frankiewicz": ("Szymon", "Frankiewicz", "Frankiewicz", "Kraśnik", "Sławetny rezydent i pisarz przysięgły kraśnicki (1757)"),
+    "Łukasz Krzeszowski": ("Łukasz", "Krzeszowski", "Krzeszowski", "Kraśnik", "Sławetny burmistrz i rezydent kraśnicki (1757)"),
+    "Antoni Tokarczyk": ("Antoni", "Tokarczyk", "Tokarczyk", "Kraśnik", "Sławetny rajca stary kraśnicki (1757)"),
+    "Jan Ćwicha": ("Jan", "Ćwicha", "Ćwicha, Cwicha", "Kraśnik (przedmieście)", "Sąsiad przy nadaniu gruntu Józefowi Gąsce (1757)"),
+    "Mateusz Surowiec": ("Mateusz", "Surowiec", "Surowiec, Matusz Suroca?", "Blinów", "Pracowity poddany z Blinowa, oskarżony o pobicie J. Kozy (1757)"),
+    "Stanisław Jędrzejczak": ("Stanisław", "Jędrzejczak", "Jędrzejczak", "Blinów", "Pracowity poddany z Blinowa, oskarżony o pobicie J. Kozy (1757)"),
+    "Sebastian Cieśla": ("Sebastian", "Cieśla", "Cieśla, Cieślak?, Sobestyan", "Blinów", "Pracowity poddany z Blinowa, oskarżony o pobicie J. Kozy (1757)"),
+    "Nawtyl Leyzorowicz": ("Nawtyl", "Leyzorowicz", "Leyzorowicz, Nawsyt Leyzurowicz?", "Kraśnik", "Niewierny obywatel kraśnicki, strona banicji z Zamku Zamoyskiego (1757)"),
+    "Andrzej Mazurkiewicz": ("Andrzej", "Mazurkiewicz", "Mazurkiewicz, Marczewicz?, Marcowicz?", "Kraśnik", "Uczciwy magister kunsztu bednarskiego, nabywca placu za winiarnią (1757)"),
+
+    # Partia 3
+    "Antoni Ostrowski": ("Antoni", "Ostrowski", "Ostrowski", "Kraśnik", "Uczciwy magister kunsztu zegarmistrzowskiego, naprawiający zegar konwentu (1757)"),
+    "Beruś Szymonowicz": ("Beruś", "Szymonowicz", "Szymonowicz", "Kraśnik", "Starozakonny obywatel kraśnicki (1757)"),
+    "Faweł": ("Faweł", "Szymonowicz?", "Faweł, Paweł?", "Kraśnik", "Starozakonny sąsiad Berusia Szymonowicza (1757)"),
+    "Paweł Szachnowicz": ("Paweł", "Szachnowicz", "Szachnowicz, Szacknowicz?", "Kraśnik", "Sąsiad przy placu Berusia Szymonowicza (1757)"),
+    "Michał Grymar?": ("Michał", "Grymar?", "Grymar?, Kruman?", "Kraśnik", "Sławetny burmistrz dawny / świadek wizji (1757)"),
+    "Janowa Garczyńska": ("Janowa", "Garczyński", "Garczyńska", "Kraśnik", "Uczciwa matka poszkodowanego syna, strona ugody z J. Bielecką (1757)"),
+    "Jakubowa Bielecka": ("Jakubowa", "Bielecki", "Bielecka", "Kraśnik", "Uczciwa młynarka grzebienna, strona ugody z J. Garczyńską (1757)"),
+    "Józef Jardzik": ("Józef", "Jardzik", "Jardzik, Gardzik?", "Kraśnik", "Świadek ugody J. Garczyńskiej z J. Bielecką (1757)"),
+    "Kazimierz Tokarczyk": ("Kazimierz", "Tokarczyk", "Tokarczyk", "Kraśnik", "Świadek ugody J. Garczyńskiej z J. Bielecką (1757)"),
+    "Jan Wiatr": ("Jan", "Wiatr", "Wiatr, Wiatek?, Wiatrek", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, posiadacz zastawu ogrodu (1757)"),
+    "Jan Wiatrek": ("Jan", "Wiatr", "Wiatr, Wiatek?, Wiatrek", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, posiadacz zastawu ogrodu (1757)"),
+    "Walenty Jorgiel": ("Walenty", "Jorgiel", "Jorgiel, Gorgiel?", "Kraśnik", "Uczciwy obywatel kraśnicki (1757)"),
+    "Maciej Walczyński": ("Maciej", "Walczyński", "Walczyński", "Kraśnik", "Sprzedawca śliwek, skazany na karę za wywołanie kłótni (1757)"),
+    "Marcinowa Morelowa": ("Marcinowa", "Morel", "Morelowa", "Kraśnik", "Sławetna żona Marcina Morela, poszkodowana pobiciem (1757)"),
+    "Samuel Kosecki": ("Samuel", "Kosecki", "Kosecki", "Kraśnik / okolice", "Urodzony, brat Andrzeja Koseckiego (1757)"),
+    "Wawrzyniec Królikiewicz": ("Wawrzyniec", "Królikiewicz", "Królikiewicz", "Krzeszów / Kraśnik", "Uczciwy posesor krzeszowski, sprzedawca sit i przetaków (1757)"),
+    "Wojciech Potokowicz": ("Wojciech", "Potokowicz", "Potokowicz", "Kraśnik", "Sławetny rajca stary i mieszczanin kraśnicki (1757)"),
+    "Walenty Rachoń": ("Walenty", "Rachoń", "Rachoń, Rachun", "Kraśnik", "Uczciwy szwagier Marcina Morela (1757)"),
+    "Beruś": ("Beruś", "N. (starozakonny)", "Beruś, Berko?", "Kraśnik", "Starozakonny aktor w sprawie o 8 złt przeciw A. Tokarzowej (1757)"),
+    "Adamowa Tokarzowa": ("Adamowa", "Tokarz", "Tokarzowa", "Kraśnik (Zarzecze)", "Żona Adama Tokarczyka, wykupująca zastaw ogrodu na Zarzeczu (1757)"),
+    "Antoni Patkowicz": ("Antoni", "Patkowicz", "Patkowicz", "Kraśnik", "Dłużnik zbiegły za eksces (1757)"),
+    "Mikołaj Koza": ("Mikołaj", "Koza", "Koza, Sukoca?", "Kraśnik", "Uczciwy aktor w sprawie z Walentym Jorgielem (1757)"),
+    "Antoni Trojczak": ("Antoni", "Trojczak", "Trojczak, Troyczak", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki (1757–1758)"),
+    "Piotr Gołębiowski": ("Piotr", "Gołębiowski", "Gołębiowski", "Kraśnik", "Uczciwy poręczyciel i świadek (1757)"),
+    "Maciej Wilczyński": ("Maciej", "Wilczyński", "Wilczyński", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, strona ugody z J. Gąską (1757)"),
+    "Tomaszowa Krzeszowska": ("Tomaszowa", "Krzeszowski", "Krzeszowska, Krajowska?", "Kraśnik", "Siostra żony Antoniego Trojczaka, strona spłaty ćwierci pola (1757)"),
+    "Łucja Bielecka": ("Łucja", "Bielecka", "Bielecka, Lucya", "Kraśnik", "Uczciwa młynarka stara grzebienna (1757)"),
+    "Łukasz Pilaszkiewicz?": ("Łukasz", "Pilaszkiewicz", "Pilaszkiewicz, Kazimierz?", "Kraśnik", "Uczciwy wspomniany w sporze Krzeszowskiego z Młynarskim (1757)"),
+
+    # Partia 4
+    "Kazimierz Pilaszkiewicz": ("Kazimierz", "Pilaszkiewicz", "Pilaszkiewicz", "Kraśnik", "Uczciwy strona sprawy z Kazimierzem Młynarskim (1757)"),
+    "Jan Lubartowski": ("Jan", "Lubartowski", "Lubartowski", "Kraśnik", "Sławetny ławnik i mieszczanin kraśnicki (1757)"),
+    "Michał Grymusa": ("Michał", "Grymusa", "Grymusa, Grymuza?", "Kraśnik", "Sławetny magister kunsztu szewskiego (1757)"),
+    "Jakub Grzybka": ("Jakub", "Grzybka", "Grzybka, Jakob", "Kraśnik", "Uczciwy poszkodowany przez W. Jardzika (1757)"),
+    "Katarzyna Grzybczyna": ("Katarzyna", "Grzybka", "Grzybczyna", "Kraśnik", "Uczciwa żona Jakuba Grzybki (1757)"),
+    "Maciej Fruga": ("Maciej", "Fruga", "Fruga", "Kraśnik", "Uczciwy ojciec Pawła Frugi (1757)"),
+    "Paweł Fruga": ("Paweł", "Fruga", "Fruga", "Kraśnik", "Syn Macieja Frugi (1757)"),
+    "Józef Nowak": ("Józef", "Nowak", "Nowak", "Kraśnik (przedmieście)", "Syn Mikołaja Nowaka (1757)"),
+    "Antoni Poniatowski": ("Antoni", "Poniatowski", "Poniatowski, Pontowski?", "Kraśnik", "Wspomniany w manifeście Mikołaja Nowaka (1757)"),
+    "Herszko z Chrzanowa?": ("Herszko", "z Chrzanowa?", "Herszek", "Chrzanów / Kraśnik", "Żyd wspomniany w manifeście Mikołaja Nowaka (1757)"),
+    "Adam Tokarczyk": ("Adam", "Tokarczyk", "Tokarczyk", "Kraśnik (Zarzecze)", "Mąż Adamowej Tokarzowej, wzięty na żołnierza króla Augusta III (1757)"),
+    "Antoni Janicki": ("Antoni", "Janicki", "Janicki", "Kraśnik", "Jegomość Pan, pierwszy wierzyciel na ogrodzie A. Tokarczyka (1757)"),
+    "Michał Posuniak": ("Michał", "Posuniak", "Posuniak", "Kraśnik", "Uczciwy brat chorego Adama Posuniaka (1758)"),
+    "Wawrzyniec Biegaj?": ("Wawrzyniec", "Biegaj?", "Biegaj?, Siergaj?, Piegaj?", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, pozwany przez S. Piotrkowskiego (1758)"),
+    "Glusia": ("Glusia", "N. (starozakonna)", "Glusia, Husia?", "Kraśnik", "Niewierna żydówka wdowa, aktorka przeciw A. Trojczakowi (1758)"),
+    "Herszko Herszkowicz": ("Herszko", "Herszkowicz", "Herszkowicz", "Kraśnik", "Niewierny cyrulik żydowski w Kraśniku (1758)"),
+    "Katarzyna Popowiczowa Bogucinka": ("Katarzyna", "Popowicz Bogucinka", "Popowiczowa Bogucinka", "Kraśnik", "Uczciwa wdowa, wierzycielka Adama Radły (1758)"),
+    "Matyasz Piotroszczyk": ("Matyasz", "Piotroszczyk", "Piotroszczyk, Mateusz", "Kraśnik (przedmieście)", "Uczciwy przedmieszczanin kraśnicki, donator kaplicy Pana Jezusa (1758)"),
+    "Helena Piotroszczykowa": ("Helena", "Piotroszczyk", "Piotroszczykowa", "Kraśnik (przedmieście)", "Małżonka Matyasza Piotroszczyka, donatorka (1758)"),
+    "Berko Moszkowicz Pichara": ("Berko", "Moszkowicz Pichara", "Moszkowicz Pichara, Picharra", "Kraśnik", "Niewierny obywatel kraśnicki, dłużnik M. Piotroszczyka (1758)"),
+    "Józef Laska": ("Józef", "Laska", "Laska", "Kraśnik", "Uczciwy aktor przeciw Marcinowi Kołtonowi (1758)"),
+    "Marcin Kołton": ("Marcin", "Kołton", "Kołton", "Kraśnik", "Uczciwy pozwany przez Józefa Laskę o ćwierć pola (1758)"),
+    "Maciej Łysak": ("Maciej", "Łysak", "Łysak", "Kraśnik", "Uczciwy aktor przez apelację z sądu wójtowskiego (1758)"),
+    "Bartłomiej Rzatkowski": ("Bartłomiej", "Rzatkowski", "Rzatkowski, Rzadkowski", "Kraśnik", "Uczciwy świadek w sprawie Marcina Kołtona (1758)"),
+    "Antoni Dudkowski": ("Antoni", "Dudkowski", "Dudkowski", "Kraśnik", "Brat cechowy szewski raniony przez Adama Posuniaka (1758)"),
+    "Stanisław Pilaszkiewicz": ("Stanisław", "Pilaszkiewicz", "Pilaszkiewicz", "Kraśnik", "Brat cechowy / strona kosztów w sprawie z A. Posuniakiem (1758)"),
+}
+
+SKIP_NO_FULLNAME = {
+    "Wojewódzkie Archiwum Państwowe w Lublinie",
+    "F. Doliński",
+    "Konopacki",
+    "Rojza",
+    "Kachna wdowa",
+    "Wójt kraśnicki",
+    "Bractwo Różańcowe",
+    "Moszek",
+    "Gierszon",
+    "Żona Jana Wróbla",
+    "Franciszka Czukrowskiego żona",
+    "Ordynat Zamoyski",
+    "Frejda",
+    "Syn Janowej Garczyńskiej",
+    "Icek",
+    "Chrzanowski",
+    "Kownacki",
+    "Kanonicy Regularni Lateraneńscy w Kraśniku",
+    "Żona Adama Radły",
+    "Żona Adama Posuniaka",
+}
+
+gen_data = []
+index_map = {}
+
+
+def merge_or_add(imie, nazwisko, wariant, miejsce, funkcja, wystapienia):
+    key = (imie, nazwisko)
+    if key not in index_map:
+        rec = {
+            "lp": 0,
+            "imie": imie,
+            "nazwisko": nazwisko,
+            "wariant_nazwiska": wariant,
+            "miejsce": miejsce,
+            "funkcja": funkcja,
+            "skany_roboczo": "",
+            "zakres_lat": "",
+            "liczba_wystapien": 0,
+            "wystapienia": [],
+        }
+        gen_data.append(rec)
+        index_map[key] = rec
+    rec = index_map[key]
+    existing = {(w["skan"], w["rok"], w["rola"]) for w in rec["wystapienia"]}
+    for w in wystapienia:
+        tup = (w["skan"], w["rok"], w["rola"])
+        if tup not in existing:
+            rec["wystapienia"].append(w)
+            existing.add(tup)
+    rec["liczba_wystapien"] = len(rec["wystapienia"])
+    seen_skany = []
+    for w in sorted(rec["wystapienia"], key=lambda x: x["skan"]):
+        tag = f"#{w['skan']}"
+        if tag not in seen_skany:
+            seen_skany.append(tag)
+    rec["skany_roboczo"] = ", ".join(seen_skany)
+    years = sorted({int(w["rok"]) for w in rec["wystapienia"] if str(w["rok"]).isdigit()})
+    if years:
+        rec["zakres_lat"] = str(years[0]) if years[0] == years[-1] else f"{years[0]}–{years[-1]}"
+
+
+for rec in main_data:
+    nr = int(rec["nr_skanu"])
+    raw = rec.get("osoby_i_podmioty", "")
+    if "Brak podmiotów" in raw:
+        continue
+    rok_match = re.findall(r"\b17\d{2}\b|\b18\d{2}\b", rec.get("data_rok", ""))
+    rok = rok_match[0] if rok_match else "1757"
+    for item in [x.strip() for x in raw.split(";") if x.strip()]:
+        role_match = re.search(r"\(([^)]+)\)\s*$", item)
+        rola = role_match.group(1).strip() if role_match else "Wystąpienie"
+        entity_part = item[:role_match.start()].strip() if role_match else item
+        entity = re.sub(r"\[[^\]]+\]", "", entity_part).strip()
+        entity = re.sub(r"\s+", " ", entity).strip()
+        if entity in SKIP_NO_FULLNAME:
+            continue
+        if entity not in CANON:
+            raise ValueError(f"Nieznany podmiot w skanie #{nr}: {entity!r}")
+        imie, nazwisko, wariant, miejsce, funkcja = CANON[entity]
+        merge_or_add(imie, nazwisko, wariant, miejsce, funkcja, [{"skan": nr, "rok": rok, "rola": rola}])
+
+gen_data.sort(key=lambda x: (x["nazwisko"].lower(), x["imie"].lower()))
+for idx, p in enumerate(gen_data, 1):
+    p["lp"] = idx
+
+out_json = "/home/ubuntu/workspace/Gen/gen_data_j37_part1_4.json"
+with open(out_json, "w", encoding="utf-8") as f:
+    json.dump(gen_data, f, ensure_ascii=False, indent=2)
+
+out_csv = "/home/ubuntu/workspace/Gen/krasnik_j37_slownik_genealogiczny.csv"
+with open(out_csv, "w", encoding="utf-8-sig", newline="") as f:
+    writer = csv.writer(f, delimiter=";")
+    writer.writerow(["Lp", "Nazwisko", "Imię", "Miejsce", "Funkcja społeczna / zawód", "Skany źródłowe", "Zakres lat", "Liczba wzmianek", "Warianty nazwiska"])
+    for p in gen_data:
+        writer.writerow([
+            p["lp"],
+            p["nazwisko"],
+            p["imie"],
+            p["miejsce"],
+            p["funkcja"],
+            p["skany_roboczo"],
+            p["zakres_lat"],
+            p["liczba_wystapien"],
+            p["wariant_nazwiska"],
+        ])
+
+total_mentions = sum(p["liczba_wystapien"] for p in gen_data)
+print(f"Zapisano {len(gen_data)} profili ({total_mentions} wzmianek) do {out_json} i {out_csv}")
