@@ -1282,12 +1282,12 @@
         if (cent && (!d.data_rok || !d.data_rok.includes(cent))) return false;
         if (!q) return true;
         const opis = d.opis_pozycji || d.opis_sprawy || '';
-        const kwoty = d.kwoty_miary || d.kwoty_podatki || '';
+        const kwoty = d.kwoty_miary || d.kwoty_podatki || d.kwoty_i_podatki || '';
         return (
           String(d.nr_skanu).includes(q) ||
-          (d.strona_pagina && d.strona_pagina.toLowerCase().includes(q)) ||
+          ((d.strona_pagina || d.pagina) && (d.strona_pagina || d.pagina).toLowerCase().includes(q)) ||
           (d.data_rok && d.data_rok.toLowerCase().includes(q)) ||
-          (d.osoby_podmioty && d.osoby_podmioty.toLowerCase().includes(q)) ||
+          ((d.osoby_podmioty || d.osoby_i_podmioty) && (d.osoby_podmioty || d.osoby_i_podmioty).toLowerCase().includes(q)) ||
           (d.kategoria && d.kategoria.toLowerCase().includes(q)) ||
           opis.toLowerCase().includes(q) ||
           kwoty.toLowerCase().includes(q) ||
@@ -1376,13 +1376,13 @@
       let html = '';
       pageData.forEach(r => {
         const opis = r.opis_pozycji || r.opis_sprawy || '';
-        const kwoty = r.kwoty_miary || r.kwoty_podatki || '—';
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || r.kwoty_i_podatki || '—';
         html += `
           <tr onclick="openMainModal(${r.nr_skanu})">
             <td><span class="badge-scan">#${r.nr_skanu}</span></td>
-            <td>${escapeHtml(r.strona_pagina)}</td>
+            <td>${escapeHtml(r.strona_pagina || r.pagina || '—')}</td>
             <td><span class="badge-years">${escapeHtml(r.data_rok)}</span></td>
-            <td>${escapeHtml(r.osoby_podmioty || '—')}</td>
+            <td>${escapeHtml(r.osoby_podmioty || r.osoby_i_podmioty || '—')}</td>
             <td><span class="badge-role">${escapeHtml(r.kategoria)}</span></td>
             <td>${escapeHtml(opis)}</td>
             <td style="font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--gold-primary);">${escapeHtml(kwoty)}</td>
@@ -1548,7 +1548,7 @@
       if (!item) return;
 
       currentModalScan = item;
-      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
+      document.getElementById('modalTitle').innerText = `SKAN #${item.nr_skanu} (${item.strona_pagina || item.pagina || ''}) – ${item.data_rok || ''}`.toUpperCase();
 
       const tabsBar = document.getElementById('modalTabsBar');
       if (tabsBar) tabsBar.style.display = 'flex';
@@ -1557,7 +1557,7 @@
         ? escapeHtml(item.transkrypcja)
         : '<em style="color:#94a3b8;">Brak transkrypcji tekstowej dla tego skanu.</em>';
       const opis = item.opis_pozycji || item.opis_sprawy || '—';
-      const kwoty = item.kwoty_miary || item.kwoty_podatki || 'Brak danych finansowych';
+      const kwoty = item.kwoty_miary || item.kwoty_podatki || item.kwoty_i_podatki || 'Brak danych finansowych';
       const linkUrl = item.link_swa || item.link_archiwum || 'https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6990228';
 
       document.getElementById('modalBody').innerHTML = `
@@ -1565,7 +1565,7 @@
           <div class="modal-section">
             <div class="modal-section-title">Identyfikacja archiwalna i kodykologiczna</div>
             <div><strong>Jednostka:</strong> AP Lublin, Akta miasta Kraśnika, sygn. 35/40/0/1/20 (dawny Tom 9 / mikr. 110358)</div>
-            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina)}</div>
+            <div><strong>Oznaczenie skanu:</strong> Skan #${item.nr_skanu} &nbsp;|&nbsp; <strong>Paginacja oryginalna:</strong> ${escapeHtml(item.strona_pagina || item.pagina || '—')}</div>
             <div><strong>Datacja zapisu:</strong> <span class="badge-years">${escapeHtml(item.data_rok)}</span> &nbsp;|&nbsp; <strong>Kategoria:</strong> <span class="badge-role">${escapeHtml(item.kategoria)}</span></div>
           </div>
 
@@ -1579,7 +1579,7 @@
           <div class="modal-section">
             <div class="modal-section-title">Występujące osoby, instytucje i urzędy</div>
             <div style="font-size:0.9rem; line-height:1.6; color:#cbd5e1;">
-              ${escapeHtml(item.osoby_podmioty || 'Brak danych')}
+              ${escapeHtml(item.osoby_podmioty || item.osoby_i_podmioty || 'Brak danych')}
             </div>
           </div>
 
@@ -1756,8 +1756,8 @@
       let csv = "\ufeff" + headers.join(';') + "\r\n";
       filteredMain.forEach(r => {
         const opis = r.opis_pozycji || r.opis_sprawy || '';
-        const kwoty = r.kwoty_miary || r.kwoty_podatki || '';
-        const row = [r.nr_skanu, r.strona_pagina, r.data_rok, r.kategoria, opis, r.osoby_podmioty, kwoty]
+        const kwoty = r.kwoty_miary || r.kwoty_podatki || r.kwoty_i_podatki || '';
+        const row = [r.nr_skanu, r.strona_pagina || r.pagina || '', r.data_rok, r.kategoria, opis, r.osoby_podmioty || r.osoby_i_podmioty || '', kwoty]
           .map(val => `"${String(val || '').replace(/"/g, '""')}"`)
           .join(';');
         csv += row + "\r\n";

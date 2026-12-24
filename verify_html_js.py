@@ -47,6 +47,21 @@ def check_file(path):
         finally:
             os.unlink(tpath)
 
+    # 4. Zgodność nazw pól mainData z renderowaniem JS (ochrona przed pustymi kolumnami)
+    if main_arr:
+        sample_keys = set(main_arr[0].keys())
+        for alt_key, fallback_key in [
+            ("osoby_i_podmioty", "osoby_podmioty"),
+            ("pagina", "strona_pagina"),
+            ("kwoty_i_podatki", "kwoty_podatki"),
+        ]:
+            if alt_key in sample_keys:
+                js_zone = "\n".join(sc for sc in scripts if "mainData" not in sc or "function " in sc)
+                if alt_key not in js_zone.replace(f'"{alt_key}"', ""):
+                    raise AssertionError(
+                        f"{name}: mainData używa '{alt_key}', ale JS nie odwołuje się do '{alt_key}' (sprawdza tylko '{fallback_key}'?)"
+                    )
+
     print(f"PASS {name}: mainData={len(main_arr)}, genData={len(gen_arr)}, DOM=4/4, node --check=OK")
 
 
